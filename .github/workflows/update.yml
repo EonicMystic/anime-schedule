@@ -26,6 +26,7 @@ jobs:
       - name: Build data.json
         env:
           ANIMESCHEDULE_TOKEN: ${{ secrets.ANIMESCHEDULE_TOKEN }}
+          MAL_CLIENT_ID: ${{ secrets.MAL_CLIENT_ID }}
         run: python scripts/update.py
 
       - name: Commit if changed
