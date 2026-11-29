@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Anime Schedule</title>
-<meta name="description" content="This season's anime by premiere date and weekly time slot in Central Time, with where each one streams in the US. Updated daily.">
+<meta name="description" content="This season's anime by US streaming premiere and weekly release time in Central Time, with where each one streams. Updated daily.">
 <meta property="og:title" content="Anime Schedule">
 <meta property="og:description" content="This season's anime by day, time and streaming service, updated daily.">
 <meta property="og:url" content="https://eonicmystic.github.io/anime-schedule/">
@@ -63,8 +63,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .t{font-weight:600}
 .t a{color:inherit;text-decoration:none}
 .t a:hover{text-decoration:underline}
-.sub{display:block;font-size:11px;color:var(--muted);margin-top:2px}
-.time.jp{color:var(--muted)}
+.sub{display:block;white-space:nowrap;font-size:11px;color:var(--muted);margin-top:2px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:3px;font-size:12.5px;color:var(--muted);align-items:center}
 .plat{display:inline-flex;align-items:center;gap:5px;font-weight:600}
 .flag{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;background:var(--accent-soft);color:var(--accent);padding:1px 6px;border-radius:4px}
@@ -81,7 +80,7 @@ footer a{color:var(--accent)}
   <header>
     <div class="eyebrow" id="eyebrow">Central Time · updated daily</div>
     <h1 id="h1">Anime Schedule</h1>
-    <p>Every TV anime this season with a confirmed premiere, by first air date, plus the weekly slot each one keeps after that.</p>
+    <p>This season's anime by the day it starts streaming in the US, plus the weekly time each new episode goes up.</p>
   </header>
 
   <div class="note" id="note"><b>About the times.</b> Loading…</div>
@@ -108,39 +107,34 @@ const dt=d=>new Date(d+"T12:00:00");
 function fmtTime(t){if(!t)return "TBA";let[h,m]=t.split(":").map(Number);const ap=h<12?"AM":"PM";h=h%12||12;return `${h}:${String(m).padStart(2,"0")} ${ap}`}
 const svc=s=>s.services.length?s.services:["tba"];
 function plats(s){return svc(s).map(p=>{const[n,v]=P[p]||[p,"--tba"];return `<span class="plat"><span class="dot" style="background:var(${v})"></span>${n}</span>`}).join("")}
-// Main time: US sub release when known, otherwise Japanese air time (both in Central).
-function slot(s){return s.usTime?{t:s.usTime,wd:s.usWeekday,us:true}:{t:s.jpTime,wd:s.weekday,us:false}}
-function timeCell(s,forDate){
-  const o=slot(s);
-  if(o.us) return `<div class="time">${fmtTime(o.t)}<span class="sub">US sub</span>${s.jpTime?`<span class="sub">Japan ${fmtTime(s.jpTime)}</span>`:""}</div>`;
-  return `<div class="time ${o.t?"jp":"na"}">${fmtTime(o.t)}${o.t?'<span class="sub">Japan air</span>':""}</div>`;
-}
+// All times are US streaming release times in Central.
+function timeCell(s){return `<div class="time ${s.time?"":"na"}">${fmtTime(s.time)}</div>`}
 function title(s){return s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}
 function row(s,showDate){
   const flags=s.note?`<span class="flag">${esc(s.note)}</span>`:"";
   const date=showDate&&s.premiere?`<span>Starts ${dt(s.premiere).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
   return `<div class="row">${timeCell(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${date}${flags}</div></div></div>`;
 }
-const key=s=>slot(s).t||"99";
+const key=s=>s.time||"99";
 const byTime=(a,b)=>key(a)<key(b)?-1:key(a)>key(b)?1:0;
 function render(){
   const list=shows.filter(s=>svc(s).some(p=>active.has(p)));
-  const dated=list.filter(s=>s.premiere), undated=list.filter(s=>!s.premiere);
+  const dated=list.filter(s=>s.premiere), timed=list.filter(s=>s.time&&s.weekday!=null), undated=list.filter(s=>!s.premiere&&!s.time);
   let h="";
   if(view==="prem"){
     const by={};dated.forEach(s=>(by[s.premiere]??=[]).push(s));
     Object.keys(by).sort().forEach(d=>{
-      h+=`<section class="day"><h2>${dt(d).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"})}<small>${by[d].length} premiere${by[d].length>1?"s":""} · Japan date</small></h2>${by[d].sort(byTime).map(s=>row(s,false)).join("")}</section>`;
+      h+=`<section class="day"><h2>${dt(d).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"})}<small>${by[d].length} premiere${by[d].length>1?"s":""}</small></h2>${by[d].sort(byTime).map(s=>row(s,false)).join("")}</section>`;
     });
   }else{
     const by=[[],[],[],[],[],[],[]];
-    dated.forEach(s=>{const w=slot(s).wd;by[w??(dt(s.premiere).getDay()+6)%7].push(s)});
+    timed.forEach(s=>by[s.weekday].push(s));
     DOW.forEach((name,i)=>{
       const items=by[i].sort(byTime);
       h+=`<section class="day"><h2>${name}s<small>${items.length} show${items.length===1?"":"s"}</small></h2>${items.length?items.map(s=>row(s,true)).join(""):`<div class="empty">Nothing airs this day with the current filter.</div>`}</section>`;
     });
   }
-  if(undated.length) h+=`<section class="day tba-list"><h2>Date not announced<small>${undated.length} shows</small></h2>${undated.map(s=>`<div class="row"><div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div></div></div>`).join("")}</section>`;
+  if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div></div></div>`).join("")}</section>`;
   if(!h) h=`<div class="note">No shows match this filter. Turn a service back on above.</div>`;
   document.getElementById("out").innerHTML=`<div style="display:grid;gap:14px">${h}</div>`;
 }
@@ -154,9 +148,7 @@ fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status
   document.title=`${name} Anime Schedule`;
   const upd=new Date(d.updated.replace(/([+-]\d\d)(\d\d)$/,"$1:$2"));
   document.getElementById("eyebrow").textContent=`Central Time · updated ${upd.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}`;
-  document.getElementById("note").innerHTML=d.hasUsTimes
-    ?"<b>About the times.</b> Where a US release time is known, it's shown first as <b>US sub</b>, with the Japanese TV time under it. Shows without one list their Japanese air time, converted to Central; US simulcasts usually follow within a few hours. Short-form shows and films are left out."
-    :"<b>About the times.</b> Each time is the Japanese TV air time, converted to Central. US simulcasts usually go up at that time or within a few hours. Short-form shows and films are left out.";
+  document.getElementById("note").innerHTML="<b>About the times.</b> Every time is when the episode goes up on US streaming, in Central Time. Shows without an announced US time are listed at the bottom until one is posted. Short-form shows and films are left out.";
   const used=new Set(shows.flatMap(svc));
   const F=document.getElementById("filters");F.innerHTML="";
   Object.entries(P).filter(([k])=>used.has(k)).forEach(([k,[n,v]])=>{
