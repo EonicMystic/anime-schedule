@@ -1,8 +1,13 @@
 name: Backfill archive
 
-# Run by hand from the Actions tab. Builds past seasons into the archive.
-# Seasons that are already archived are skipped, so it's safe to run again.
+# Builds past seasons into the archive.
+# - Monthly (1st of the month, about 2:23 AM CST): rebuilds every archived season
+#   with current data, so shows added or corrected on AniList/MAL show up.
+# - By hand from the Actions tab: seasons already archived are skipped unless
+#   "force" is ticked, so it's safe to run again if it stops partway.
 on:
+  schedule:
+    - cron: "23 8 1 * *"
   workflow_dispatch:
     inputs:
       from:
@@ -40,9 +45,9 @@ jobs:
         env:
           ANIMESCHEDULE_TOKEN: ${{ secrets.ANIMESCHEDULE_TOKEN }}
           MAL_CLIENT_ID: ${{ secrets.MAL_CLIENT_ID }}
-          FROM: ${{ inputs.from }}
-          TO: ${{ inputs.to }}
-          FORCE: ${{ inputs.force && '--force' || '' }}
+          FROM: ${{ inputs.from || '1963-winter' }}
+          TO: ${{ inputs.to || '' }}
+          FORCE: ${{ (github.event_name == 'schedule' || inputs.force) && '--force' || '' }}
         run: python scripts/update.py backfill "$FROM" "$TO" $FORCE
 
       # Runs even if the build stops partway, so finished seasons are kept.
@@ -55,6 +60,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes"
           else
-            git commit -m "Backfill archive"
+            git commit -m "${{ github.event_name == 'schedule' && 'Monthly archive refresh' || 'Backfill archive' }}"
             git push
           fi
