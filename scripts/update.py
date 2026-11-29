@@ -343,6 +343,15 @@ def add_us_times(shows, season, year, token):
         print("AnimeSchedule returned no shows for the season. Leaving data.json unchanged.")
         sys.exit(1)
 
+    # Diagnostics: what AnimeSchedule actually sends (public show data only).
+    if entries:
+        first = entries[0]
+        print("AnimeSchedule fields:", ", ".join(sorted(first.keys())))
+        print("AnimeSchedule sample:", json.dumps({k: first.get(k) for k in
+              ("title", "names", "premier", "subPremier", "subTime", "jpnTime", "episodes")}, ensure_ascii=False)[:600])
+        print("AnimeSchedule sample websites:", json.dumps(first.get("websites"), ensure_ascii=False)[:400])
+    found = with_date = 0
+
     matched = 0
     for e in entries:
         names_obj = e.get("names") or {}
@@ -351,6 +360,9 @@ def add_us_times(shows, season, year, token):
         show = match_show(shows, by_name, id_from(web.get("aniList")), id_from(web.get("mal")), names)
         if not show:
             continue
+        found += 1
+        if as_dt(e.get("subPremier")):
+            with_date += 1
         add_services(show, [x.get("platform") or x.get("name") for x in web.get("streams") or [] if isinstance(x, dict)])
         if not show.get("episodes") and e.get("episodes"):
             show["episodes"] = e["episodes"]
@@ -368,7 +380,8 @@ def add_us_times(shows, season, year, token):
             show["usTime"] = t.strftime("%H:%M")
             show["usWeekday"] = t.weekday()
             matched += 1
-    print(f"AnimeSchedule: {len(entries)} shows listed, matched {matched} US sub premieres")
+    print(f"AnimeSchedule: {len(entries)} shows listed, {found} matched to our list, "
+          f"{with_date} have a US sub date, {matched} US sub premieres saved")
 
     # 2) This week's timetable: exact slots for shows already airing (moves, breaks).
     y, w, _ = date.today().isocalendar()
