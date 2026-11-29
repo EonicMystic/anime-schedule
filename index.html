@@ -85,9 +85,12 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .seasons button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
 .seasons button[aria-pressed="true"] small{color:var(--accent)}
 .seasons button:disabled{opacity:.45;cursor:default}
-.archive-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;padding:14px 16px}
-.archive-list a{display:block;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink);text-decoration:none;font-weight:600}
-.archive-list a:hover{border-color:var(--accent);color:var(--accent)}
+.yr{display:grid;grid-template-columns:52px repeat(4,minmax(0,1fr));gap:6px;align-items:center;padding:8px 16px;border-top:1px solid var(--line)}
+.yr:first-of-type{border-top:0}
+.yr b{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.yr a{display:block;text-align:center;border:1px solid var(--line);border-radius:8px;padding:6px 4px;color:var(--ink);text-decoration:none;font-size:13px;font-weight:600}
+.yr a:hover{border-color:var(--accent);color:var(--accent)}
+.yr span{display:block}
 .crumb{font-size:13.5px;color:var(--muted)}
 .crumb a{color:var(--accent)}
 .cont{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border:1px solid var(--line);padding:0 6px;border-radius:4px}
@@ -222,8 +225,12 @@ function showArchive(){
   markSeason("archive");season=null;$("controls").hidden=true;
   $("h1").textContent="Anime Schedule Archive";document.title="Anime Schedule Archive";
   $("note").innerHTML="<b>Archive.</b> Seasons move here once they're older than the previous season. Each one is saved as it was on its last update, with every view and filter still working.";
+  // Group by decade, one row per year with its four seasons in order.
+  const years={};index.archive.forEach(a=>{const [y,se]=a.key.split("-");(years[y]??={})[se]=a});
+  const decades={};Object.keys(years).forEach(y=>(decades[y.slice(0,3)+"0s"]??=[]).push(y));
+  const SEAS=["winter","spring","summer","fall"];
   $("out").innerHTML=index.archive.length
-    ?`<section class="day"><h2>Past seasons<small>${index.archive.length}</small></h2><div class="archive-list">${index.archive.map(a=>`<a href="#${a.key}">${esc(a.label)}</a>`).join("")}</div></section>`
+    ?`<div style="display:grid;gap:14px">${Object.keys(decades).sort().reverse().map(dec=>`<section class="day"><h2>${dec}<small>${decades[dec].reduce((n,y)=>n+Object.keys(years[y]).length,0)} seasons</small></h2>${decades[dec].sort().reverse().map(y=>`<div class="yr"><b>${y}</b>${SEAS.map(se=>years[y][se]?`<a href="#${y}-${se}">${se[0].toUpperCase()+se.slice(1)}</a>`:"<span></span>").join("")}</div>`).join("")}</section>`).join("")}</div>`
     :`<div class="note"><b>Nothing archived yet.</b> When ${esc(index.previous?index.previous.label:"the previous season")} moves out of the Previous spot, it will be saved here.</div>`;
 }
 function loadSeason(key){
