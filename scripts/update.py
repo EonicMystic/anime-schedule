@@ -117,6 +117,7 @@ query ($season: MediaSeason, $year: Int, $page: Int) {
       siteUrl
       format
       episodes
+      duration
       status
       title { english romaji }
       synonyms
@@ -175,6 +176,7 @@ def build_show(m):
         "romaji": m["title"]["romaji"],
         "url": m["siteUrl"],
         "episodes": m.get("episodes"),
+        "length": m.get("duration"),  # minutes per episode
         "services": services_from_links(m.get("externalLinks")),
         "premiere": None,      # YYYY-MM-DD in CST
         "jpTime": None,        # HH:MM CST, Japanese broadcast
@@ -251,6 +253,8 @@ def merge_mal(shows, season, year, client_id):
             show["_names"] |= names
             if not show.get("episodes") and n.get("num_episodes"):
                 show["episodes"] = n["num_episodes"]
+            if not show.get("length") and n.get("average_episode_duration"):
+                show["length"] = round(n["average_episode_duration"] / 60)
             if en and show["title"] == show["romaji"]:
                 show["title"] = en
                 titled += 1
@@ -260,6 +264,7 @@ def merge_mal(shows, season, year, client_id):
         shows.append({
             "id": None, "malId": n["id"], "title": en or n.get("title"), "romaji": n.get("title"),
             "url": f"https://myanimelist.net/anime/{n['id']}", "episodes": n.get("num_episodes") or None,
+            "length": round(n["average_episode_duration"] / 60) if n.get("average_episode_duration") else None,
             "services": [], "premiere": None, "jpTime": None, "weekday": None,
             "usTime": None, "usWeekday": None, "dub": None, "note": None, "_names": names,
         })
@@ -389,6 +394,8 @@ def add_us_times(shows, season, year, token):
         add_services(show, [x.get("platform") or x.get("name") for x in web.get("streams") or [] if isinstance(x, dict)])
         if not show.get("episodes") and e.get("episodes"):
             show["episodes"] = e["episodes"]
+        if not show.get("length") and e.get("lengthMin"):
+            show["length"] = e["lengthMin"]
         if names_obj.get("english") and show["title"] == show.get("romaji"):
             show["title"] = names_obj["english"]
         dub = as_dt(e.get("dubPremier"))
