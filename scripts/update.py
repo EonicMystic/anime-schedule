@@ -270,14 +270,23 @@ def add_us_times(shows, season, year, token):
     for s in shows:
         for n in s["_names"]:
             by_name.setdefault(n, s)
-    matched = 0
+    matched = ok = 0
     for y, w in as_weeks(season, year):
         url = f"{AS_URL}?tz=America/Chicago&year={y}&week={w}"
         try:
             entries = get_json(url, {"Authorization": f"Bearer {token}"})
-        except Exception as e:  # keep the AniList data if AnimeSchedule fails
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403):
+                print(f"AnimeSchedule rejected the token (HTTP {e.code}). Check the ANIMESCHEDULE_TOKEN secret: "
+                      "it must be the application token from your app's page on animeschedule.net. "
+                      "Leaving data.json unchanged.")
+                sys.exit(1)
             print(f"AnimeSchedule week {y}-W{w} failed: {e}")
             continue
+        except Exception as e:
+            print(f"AnimeSchedule week {y}-W{w} failed: {e}")
+            continue
+        ok += 1
         if isinstance(entries, dict):
             entries = pick(entries, "timetables", "anime", "data") or []
         for e in entries:
@@ -303,7 +312,10 @@ def add_us_times(shows, season, year, token):
                     show["services"].append(k)
             matched += 1
         time.sleep(1)
-    print(f"AnimeSchedule: matched {matched} sub releases")
+    print(f"AnimeSchedule: {ok} weeks loaded, matched {matched} sub releases")
+    if ok == 0:
+        print("Could not load any weeks from AnimeSchedule. Leaving data.json unchanged.")
+        sys.exit(1)
 
 
 def main():
