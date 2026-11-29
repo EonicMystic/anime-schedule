@@ -265,57 +265,132 @@ def pick(d, *keys):
     return None
 
 
+AS_ANIME_URL = "https://animeschedule.net/api/v3/anime"
+
+STREAM_KEYS = (("crunchyroll", "cr"), ("netflix", "nf"), ("hidive", "hd"), ("amazon", "pv"),
+               ("prime", "pv"), ("hulu", "hu"), ("disney", "dp"))
+
+
+def as_get(url, token):
+    """GET from AnimeSchedule; stop the run if the token is rejected."""
+    try:
+        return get_json(url, {"Authorization": f"Bearer {token}"})
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403):
+            print(f"AnimeSchedule rejected the token (HTTP {e.code}). Check the ANIMESCHEDULE_TOKEN secret: "
+                  "it must be the application token from your app's page on animeschedule.net. "
+                  "Leaving data.json unchanged.")
+            sys.exit(1)
+        raise
+
+
+def as_dt(v):
+    """Parse an AnimeSchedule datetime; None for blanks and placeholder years."""
+    if not v or not isinstance(v, str):
+        return None
+    try:
+        d = datetime.fromisoformat(v.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if d.year < 2000:
+        return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def id_from(v):
+    m = re.search(r"(\d+)", str(v or ""))
+    return int(m.group(1)) if m else None
+
+
+def add_services(show, platforms):
+    for p in platforms:
+        p = (p or "").lower()
+        for name, k in STREAM_KEYS:
+            if name in p and k not in show["services"]:
+                show["services"].append(k)
+
+
+def match_show(shows, by_name, al, mal, names):
+    for s in shows:
+        if (al and s.get("id") == al) or (mal and s.get("malId") == mal):
+            return s
+    return next((by_name[norm(n)] for n in names if n and norm(n) in by_name), None)
+
+
 def add_us_times(shows, season, year, token):
     by_name = {}
     for s in shows:
         for n in s["_names"]:
             by_name.setdefault(n, s)
-    matched = ok = 0
-    for y, w in as_weeks(season, year):
-        url = f"{AS_URL}?tz=America/Chicago&year={y}&week={w}"
+
+    # 1) Season list: each show's US sub premiere and weekly sub time.
+    entries, page = [], 1
+    while page <= 10:
+        url = f"{AS_ANIME_URL}?seasons={season.lower()}&years={year}&page={page}"
         try:
-            entries = get_json(url, {"Authorization": f"Bearer {token}"})
-        except urllib.error.HTTPError as e:
-            if e.code in (401, 403):
-                print(f"AnimeSchedule rejected the token (HTTP {e.code}). Check the ANIMESCHEDULE_TOKEN secret: "
-                      "it must be the application token from your app's page on animeschedule.net. "
-                      "Leaving data.json unchanged.")
-                sys.exit(1)
-            print(f"AnimeSchedule week {y}-W{w} failed: {e}")
-            continue
+            data = as_get(url, token)
         except Exception as e:
-            print(f"AnimeSchedule week {y}-W{w} failed: {e}")
-            continue
-        ok += 1
-        if isinstance(entries, dict):
-            entries = pick(entries, "timetables", "anime", "data") or []
-        for e in entries:
-            if (pick(e, "airType", "air_type") or "sub").lower() != "sub":
-                continue
-            names = [pick(e, "english"), pick(e, "romaji"), pick(e, "title")]
-            show = next((by_name[norm(n)] for n in names if n and norm(n) in by_name), None)
-            when = pick(e, "episodeDate", "episode_date")
-            if not show or not when:
-                continue
-            t = datetime.fromisoformat(when.replace("Z", "+00:00")).astimezone(TZ)
-            ep = pick(e, "episodeNumber", "episode_number") or 0
-            # Keep the latest weekly slot we see, and the date of episode 1.
-            if show.get("_usEp", -1) < ep:
-                show["_usEp"] = ep
-                show["usTime"] = t.strftime("%H:%M")
-                show["usWeekday"] = t.weekday()
-            if ep == 1:
-                show["usPremiere"] = t.strftime("%Y-%m-%d")
-            for svc, k in (("crunchyroll", "cr"), ("netflix", "nf"), ("hidive", "hd"),
-                           ("amazon", "pv"), ("hulu", "hu")):
-                if (pick(e, "streams") or {}).get(svc) and k not in show["services"]:
-                    show["services"].append(k)
-            matched += 1
+            print(f"AnimeSchedule season list page {page} failed: {e}")
+            break
+        batch = (data.get("anime") if isinstance(data, dict) else data) or []
+        entries.extend(batch)
+        total = data.get("totalAmount") if isinstance(data, dict) else None
+        if not batch or (total and len(entries) >= total):
+            break
+        page += 1
         time.sleep(1)
-    print(f"AnimeSchedule: {ok} weeks loaded, matched {matched} sub releases")
-    if ok == 0:
-        print("Could not load any weeks from AnimeSchedule. Leaving data.json unchanged.")
+    if not entries:
+        print("AnimeSchedule returned no shows for the season. Leaving data.json unchanged.")
         sys.exit(1)
+
+    matched = 0
+    for e in entries:
+        names_obj = e.get("names") or {}
+        names = [names_obj.get("english"), names_obj.get("romaji"), e.get("title")] + list(names_obj.get("synonyms") or [])
+        web = e.get("websites") or {}
+        show = match_show(shows, by_name, id_from(web.get("aniList")), id_from(web.get("mal")), names)
+        if not show:
+            continue
+        add_services(show, [x.get("platform") or x.get("name") for x in web.get("streams") or [] if isinstance(x, dict)])
+        if not show.get("episodes") and e.get("episodes"):
+            show["episodes"] = e["episodes"]
+        if names_obj.get("english") and show["title"] == show.get("romaji"):
+            show["title"] = names_obj["english"]
+        prem = as_dt(e.get("subPremier"))
+        st = as_dt(e.get("subTime"))
+        if prem and st:
+            # subTime holds the weekly hour and minute; put it on the premiere's date.
+            prem = prem.astimezone(timezone.utc).replace(hour=st.astimezone(timezone.utc).hour,
+                                                       minute=st.astimezone(timezone.utc).minute)
+        if prem:
+            t = prem.astimezone(TZ)
+            show["usPremiere"] = t.strftime("%Y-%m-%d")
+            show["usTime"] = t.strftime("%H:%M")
+            show["usWeekday"] = t.weekday()
+            matched += 1
+    print(f"AnimeSchedule: {len(entries)} shows listed, matched {matched} US sub premieres")
+
+    # 2) This week's timetable: exact slots for shows already airing (moves, breaks).
+    y, w, _ = date.today().isocalendar()
+    try:
+        week = as_get(f"{AS_URL}?tz=America/Chicago&year={y}&week={w}", token)
+    except Exception as e:
+        print(f"AnimeSchedule this week's timetable skipped: {e}")
+        return
+    if isinstance(week, dict):
+        week = pick(week, "timetables", "anime", "data") or []
+    n = 0
+    for e in week:
+        if (pick(e, "airType") or "sub").lower() != "sub":
+            continue
+        show = match_show(shows, by_name, None, None, [pick(e, "english"), pick(e, "romaji"), pick(e, "title")])
+        t = as_dt(pick(e, "episodeDate"))
+        if show and t:
+            t = t.astimezone(TZ)
+            show["usTime"] = t.strftime("%H:%M")
+            show["usWeekday"] = t.weekday()
+            n += 1
+    print(f"AnimeSchedule: this week's timetable updated {n} shows")
 
 
 def main():
