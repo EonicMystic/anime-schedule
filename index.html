@@ -171,19 +171,26 @@ const dubTag=s=>s.dub?`<span class="dub">English dub${s.dub.premiere?` from ${sh
 const eps=s=>`<span>${s.episodes?`${s.episodes} episode${s.episodes===1?"":"s"}`:"Episodes TBA"}${s.length?` · ${s.length} min`:""}</span>`;
 // Anime Tracker (/anime-tracker/): shared list in this browser, synced to AniList when logged in there.
 const TR=()=>window.Tracker||null;
+// Tracker id for a show: its AniList id, or for shows only on MyAnimeList, a custom entry
+// (current season and older only; AniList usually adds upcoming shows before they air).
+function tid(s){
+  if(s.id>0) return s.id;
+  if(!s.malId||!TR()||!TR().addCustom||!season||slotOf(season.key)==="next") return null;
+  return -s.malId;
+}
 function trk(s){
-  const T=TR(); if(!T||!(s.id>0)) return "";
-  const e=T.entry(s.id);
+  const T=TR(); const id=tid(s); if(!T||!id) return "";
+  const e=T.entry(id);
   const opts=cur=>T.STATUSES.map(x=>`<option value="${x}" ${x===cur?"selected":""}>${T.LABELS[x]}</option>`).join("");
-  if(!e) return `<div class="trk"><select data-track="${s.id}" aria-label="Add ${esc(s.title)} to your anime tracker"><option value="">Track…</option>${opts("")}</select></div>`;
+  if(!e) return `<div class="trk"><select data-track="${id}" aria-label="Add ${esc(s.title)} to your anime tracker"><option value="">Track…</option>${opts("")}</select></div>`;
   const total=e.episodes||s.episodes;
   const out=Math.max(s.aired??0,e.aired??0)||null;
   const behind=out!=null?Math.max(0,out-(e.progress||0)):0;
   const next=(e.progress||0)+1;
   const canMark=e.status!=="COMPLETED"&&(!total||next<=total)&&(out==null||next<=out);
-  return `<div class="trk"><select data-track="${s.id}" aria-label="Tracker list for ${esc(s.title)}">${opts(e.status)}<option value="REMOVE">Stop tracking</option></select>
+  return `<div class="trk"><select data-track="${id}" aria-label="Tracker list for ${esc(s.title)}">${opts(e.status)}<option value="REMOVE">Stop tracking</option></select>
     <span class="prog">Ep ${e.progress||0}${total?"/"+total:""}</span>${behind?`<span class="newb">${behind} new</span>`:""}
-    ${canMark?`<button class="ep" data-ep="${s.id}" aria-label="Mark episode ${next} of ${esc(s.title)} watched">✓ Ep ${next}</button>`:""}</div>`;
+    ${id<0?'<span title="Not on AniList yet; tracked in this browser only">Custom</span>':""}${canMark?`<button class="ep" data-ep="${id}" aria-label="Mark episode ${next} of ${esc(s.title)} watched">✓ Ep ${next}</button>`:""}</div>`;
 }
 function row(s,showDate){
   const flags=s.note?`<span class="flag">${esc(s.note)}</span>`:"";
@@ -231,10 +238,11 @@ VIEWS.forEach(x=>document.getElementById("v-"+x).onclick=()=>setView(x));
 setView(view);
 document.getElementById("out").addEventListener("change",async e=>{
   const sel=e.target.closest("select[data-track]"); const T=TR(); if(!sel||!T) return;
-  const id=Number(sel.dataset.track), s=shows.find(x=>x.id===id);
+  const id=Number(sel.dataset.track), s=shows.find(x=>tid(x)===id);
   if(sel.value==="REMOVE") await T.remove(id);
+  else if(sel.value&&id<0&&!T.entry(id)) await T.addCustom({title:s.title,malId:s.malId,episodes:s.episodes,duration:s.length,format:"TV",seasonYear:season.year,season:season.season.toUpperCase(),url:s.url,aired:s.aired??null},{status:sel.value});
   else if(sel.value) await T.set(id,{status:sel.value},T.entry(id)?null:{title:s.title,romaji:s.romaji,episodes:s.episodes,duration:s.length,url:s.url,aired:s.aired??null});
-  if(sel.value&&sel.value!=="REMOVE"&&!T.entry(id).cover) T.refreshMedia([id]).catch(()=>{});
+  if(id>0&&sel.value&&sel.value!=="REMOVE"&&!T.entry(id).cover) T.refreshMedia([id]).catch(()=>{});
 });
 document.getElementById("out").addEventListener("click",async e=>{
   const ep=e.target.closest("button[data-ep]"); const T=TR();
@@ -313,7 +321,7 @@ fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.
   route();
 }).catch(()=>{$("note").innerHTML="<b>Couldn't load the schedule.</b> If the site was just set up, run the Update schedule action once, then refresh.";});
 </script>
-<script src="/anime-tracker/core.js?v=2026-11-29b" async onload="trackerReady()"></script>
+<script src="/anime-tracker/core.js?v=2026-11-29c" async onload="trackerReady()"></script>
 <script>
 // The tracker is optional: if it isn't deployed, the schedule works without it.
 function trackerReady(){
