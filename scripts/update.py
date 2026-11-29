@@ -1,18 +1,21 @@
-"""Build data.json for the anime schedule page.
+"""Build the anime schedule data for the previous, current and next season.
 
 Runs daily from GitHub Actions. Uses only the Python standard library.
 
-Sources
-- AniList (no key): every TV/ONA anime in the season and the streaming
-  services listed for each show.
-- MyAnimeList (optional, MAL_CLIENT_ID secret): cross-reference that adds
-  shows AniList is missing, official English titles, and extra title
-  spellings for matching. MAL has no US streaming times.
-- AnimeSchedule.net (needs the ANIMESCHEDULE_TOKEN secret): the date and time
-  each episode's English sub goes up on US streaming.
+Output
+- data/seasons/<year>-<season>.json for the previous, current and next season,
+  rebuilt every run.
+- data/index.json says which season is previous, current and next, and lists
+  every older season file as the archive. Archived files are never rewritten.
 
-Only US streaming release times are written, in Central Time
-(America/Chicago). Japanese TV air times are not used.
+Sources
+- AniList (no key): every TV/ONA anime in each season and its streaming services.
+- MyAnimeList (optional, MAL_CLIENT_ID secret): cross-reference that adds shows
+  AniList is missing, official English titles, and extra title spellings.
+- AnimeSchedule.net (needs the ANIMESCHEDULE_TOKEN secret): US sub and dub
+  release dates and times.
+
+Only US streaming release times are written, in Central Time (America/Chicago).
 """
 
 import json
@@ -26,7 +29,9 @@ from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 TZ = ZoneInfo("America/Chicago")
-OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data.json")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(ROOT, "data")
+SEASONS_DIR = os.path.join(DATA_DIR, "seasons")
 
 ANILIST_URL = "https://graphql.anilist.co"
 AS_URL = "https://animeschedule.net/api/v3/timetables/sub"
@@ -34,12 +39,8 @@ AS_URL = "https://animeschedule.net/api/v3/timetables/sub"
 SEASONS = ["WINTER", "SPRING", "SUMMER", "FALL"]
 SEASON_START_MONTH = {"WINTER": 1, "SPRING": 4, "SUMMER": 7, "FALL": 10}
 
-# How early the next season's page takes over (days before the season starts).
-LOOKAHEAD_DAYS = 35
-
 # US streaming services the page shows. Edit services.json to add one.
-SERVICES_FILE = os.path.join(os.path.dirname(OUT), "services.json")
-with open(SERVICES_FILE, encoding="utf-8") as _f:
+with open(os.path.join(ROOT, "services.json"), encoding="utf-8") as _f:
     SERVICE_LIST = json.load(_f)
 UNLISTED = {}  # service name -> number of shows, for ones not in services.json
 
@@ -61,13 +62,25 @@ UA = {"User-Agent": "anime-schedule-site (github.com/EonicMystic)"}
 
 def season_for(d: date):
     """Season name and year that contain date d."""
-    idx = (d.month - 1) // 3
-    return SEASONS[idx], d.year
+    return SEASONS[(d.month - 1) // 3], d.year
 
 
-def pick_season(today: date):
-    """Show the upcoming season once it is within LOOKAHEAD_DAYS."""
-    return season_for(today + timedelta(days=LOOKAHEAD_DAYS))
+def shift(season, year, n):
+    """The season n seasons after (or before, if negative) the given one."""
+    i = SEASONS.index(season) + year * 4 + n
+    return SEASONS[i % 4], i // 4
+
+
+def season_key(season, year):
+    return f"{year}-{season.lower()}"
+
+
+def season_label(season, year):
+    return f"{season.title()} {year}"
+
+
+def season_start(season, year):
+    return date(year, SEASON_START_MONTH[season], 1)
 
 
 def post_json(url, payload, headers=None, tries=4):
@@ -108,6 +121,7 @@ query ($season: MediaSeason, $year: Int, $page: Int) {
       title { english romaji }
       synonyms
       startDate { year month day }
+      endDate { year month day }
       nextAiringEpisode { airingAt episode }
       airingSchedule(perPage: 3) { nodes { airingAt episode } }
       externalLinks { site type url }
@@ -190,6 +204,9 @@ def build_show(m):
         show["note"] = "2-episode premiere"
     names = {norm(m["title"]["english"]), norm(m["title"]["romaji"])} | {norm(s) for s in m.get("synonyms") or []}
     show["_names"] = {n for n in names if n}
+    ed = m.get("endDate") or {}
+    show["_end"] = date(ed["year"], ed["month"], ed["day"]) if ed.get("year") and ed.get("month") and ed.get("day") else None
+    show["_status"] = m.get("status")
     return show
 
 
@@ -213,7 +230,7 @@ def merge_mal(shows, season, year, client_id):
     try:
         nodes = fetch_mal(season, year, client_id)
     except Exception as e:  # MAL is optional; keep going without it
-        print(f"MyAnimeList failed: {e}")
+        print(f"  MyAnimeList failed: {e}")
         return
     by_mal = {s["malId"]: s for s in shows if s.get("malId")}
     added = titled = 0
@@ -247,22 +264,7 @@ def merge_mal(shows, season, year, client_id):
             "usTime": None, "usWeekday": None, "dub": None, "note": None, "_names": names,
         })
         added += 1
-    print(f"MyAnimeList: {len(nodes)} listed, {added} shows added, {titled} English titles filled in")
-
-
-def as_weeks(season, year):
-    """ISO weeks to check on AnimeSchedule: the whole season, plus the week before."""
-    start = date(year, SEASON_START_MONTH[season], 1) - timedelta(days=7)
-    weeks = []
-    for i in range(15):
-        y, w, _ = (start + timedelta(weeks=i)).isocalendar()
-        if (y, w) not in weeks:
-            weeks.append((y, w))
-    # Also the current week, so shows already airing keep their slot.
-    y, w, _ = date.today().isocalendar()
-    if (y, w) not in weeks:
-        weeks.append((y, w))
-    return weeks
+    print(f"  MyAnimeList: {len(nodes)} listed, {added} shows added, {titled} English titles filled in")
 
 
 def pick(d, *keys):
@@ -284,7 +286,7 @@ def as_get(url, token):
         if e.code in (401, 403):
             print(f"AnimeSchedule rejected the token (HTTP {e.code}). Check the ANIMESCHEDULE_TOKEN secret: "
                   "it must be the application token from your app's page on animeschedule.net. "
-                  "Leaving data.json unchanged.")
+                  "Leaving the data unchanged.")
             sys.exit(1)
         raise
 
@@ -358,16 +360,9 @@ def add_us_times(shows, season, year, token):
         page += 1
         time.sleep(1)
     if not entries:
-        print("AnimeSchedule returned no shows for the season. Leaving data.json unchanged.")
-        sys.exit(1)
+        print("  AnimeSchedule: no shows listed for this season")
+        return False
 
-    # Diagnostics: what AnimeSchedule actually sends (public show data only).
-    if entries:
-        first = entries[0]
-        print("AnimeSchedule fields:", ", ".join(sorted(first.keys())))
-        print("AnimeSchedule sample:", json.dumps({k: first.get(k) for k in
-              ("title", "names", "premier", "subPremier", "subTime", "jpnTime", "episodes")}, ensure_ascii=False)[:600])
-        print("AnimeSchedule sample websites:", json.dumps(first.get("websites"), ensure_ascii=False)[:400])
     found = with_date = dubbed = 0
 
     matched = 0
@@ -407,15 +402,23 @@ def add_us_times(shows, season, year, token):
             show["usTime"] = t.strftime("%H:%M")
             show["usWeekday"] = t.weekday()
             matched += 1
-    print(f"AnimeSchedule: {len(entries)} shows listed, {found} matched to our list, "
-          f"{with_date} have a US sub date, {matched} US sub premieres saved, {dubbed} English dubs announced")
+    print(f"  AnimeSchedule: {len(entries)} listed, {found} matched, {matched} with a US sub date, "
+          f"{dubbed} with an English dub announced")
+    return True
 
-    # 2) This week's timetable: exact slots for shows already airing (moves, breaks).
+
+def apply_this_week(shows, token):
+    """This week's US sub timetable: exact slots for shows already airing (moves, breaks)."""
+    by_name = {}
+    for s in shows:
+        for n in s["_names"]:
+            by_name.setdefault(n, s)
+
     y, w, _ = date.today().isocalendar()
     try:
         week = as_get(f"{AS_URL}?tz=America/Chicago&year={y}&week={w}", token)
     except Exception as e:
-        print(f"AnimeSchedule this week's timetable skipped: {e}")
+        print(f"This week's timetable skipped: {e}")
         return
     if isinstance(week, dict):
         week = pick(week, "timetables", "anime", "data") or []
@@ -430,60 +433,148 @@ def add_us_times(shows, season, year, token):
             show["usTime"] = t.strftime("%H:%M")
             show["usWeekday"] = t.weekday()
             n += 1
-    print(f"AnimeSchedule: this week's timetable updated {n} shows")
+    print(f"This week's timetable: updated {n} shows")
+
+
+
+def build_season(season, year, mal_id, token):
+    """Every show that starts in this season, with US times. None if AniList had nothing."""
+    print(f"{season_label(season, year)}:")
+    try:
+        media = fetch_anilist(season, year)
+    except Exception as e:
+        print(f"  AniList failed: {e}")
+        return None, False
+    shows = [build_show(m) for m in media]
+    print(f"  AniList: {len(shows)} shows")
+    if not shows:
+        return None, False
+    if mal_id:
+        merge_mal(shows, season, year, mal_id)
+    ok = add_us_times(shows, season, year, token)
+    time.sleep(1)
+    return shows, ok
+
+
+def continues_into(show, start):
+    """Whether a show from the season before is still airing when this season starts."""
+    if show.get("_end"):
+        return show["_end"] >= start
+    if show.get("_status") in ("RELEASING", "HIATUS"):
+        eps = show.get("episodes")
+        return eps is None or eps > 13
+    return False
+
+
+def finish(s):
+    """Keep only US streaming info: premiere = US sub premiere, time/weekday = US sub slot."""
+    out = {k: v for k, v in s.items() if not k.startswith("_") and k not in
+           ("jpTime", "usPremiere", "usTime", "usWeekday", "premiere", "weekday")}
+    out["premiere"] = s.get("usPremiere")
+    out["time"] = s.get("usTime")
+    out["weekday"] = s.get("usWeekday")
+    return out
+
+
+def write_json(path, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
 
 
 def main():
-    today = datetime.now(TZ).date()
-    season, year = pick_season(today)
-    print(f"Building {season.title()} {year}")
-    media = fetch_anilist(season, year)
-    shows = [build_show(m) for m in media]
-    print(f"AniList: {len(shows)} shows")
-
-    mal_id = os.environ.get("MAL_CLIENT_ID", "").strip()
-    if mal_id:
-        merge_mal(shows, season, year, mal_id)
-    else:
-        print("No MAL_CLIENT_ID set; skipping MyAnimeList cross-reference")
-
     token = os.environ.get("ANIMESCHEDULE_TOKEN", "").strip()
     if not token:
         print("ANIMESCHEDULE_TOKEN is not set. Add it as a repository secret; "
-              "US streaming times come from AnimeSchedule.net. Leaving data.json unchanged.")
+              "US streaming times come from AnimeSchedule.net. Leaving the data unchanged.")
         sys.exit(1)
-    add_us_times(shows, season, year, token)
+    mal_id = os.environ.get("MAL_CLIENT_ID", "").strip()
+    if not mal_id:
+        print("No MAL_CLIENT_ID set; skipping the MyAnimeList cross-reference")
 
-    # Keep only US streaming info: premiere = US sub premiere, time/weekday = US sub slot.
-    for s in shows:
-        s["premiere"] = s.pop("usPremiere", None)
-        s["time"] = s.pop("usTime", None)
-        s["weekday"] = s.pop("usWeekday", None)
-        s.pop("jpTime", None)
-        for k in [k for k in s if k.startswith("_")]:
-            del s[k]
+    today = datetime.now(TZ).date()
+    cur = season_for(today)
+    slots = {"previous": shift(*cur, -1), "current": cur, "next": shift(*cur, 1)}
+    before = shift(*cur, -2)  # only used for shows continuing into the previous season
 
-    if not shows:
-        # Don't wipe a good file with an empty one.
-        print("No shows returned; leaving data.json unchanged")
+    built, any_ok = {}, False
+    for sy in [before, slots["previous"], cur, slots["next"]]:
+        shows, ok = build_season(*sy, mal_id, token)
+        built[sy] = shows
+        any_ok = any_ok or ok
+    if not any_ok:
+        print("AnimeSchedule didn't return any season. Leaving the data unchanged.")
         sys.exit(1)
+
+    everything = [s for shows in built.values() if shows for s in shows]
+    apply_this_week(everything, token)
+
+    now = datetime.now(TZ).strftime("%Y-%m-%dT%H:%M%z")
+    written = []
+    for slot in ("previous", "current", "next"):
+        sy = slots[slot]
+        shows = built.get(sy)
+        if not shows:
+            print(f"{season_label(*sy)}: nothing from AniList, keeping the existing file")
+            continue
+        out = [finish(s) for s in shows]
+        prev = shift(*sy, -1)
+        carried = 0
+        for s in built.get(prev) or []:
+            if continues_into(s, season_start(*sy)):
+                c = finish(s)
+                c["continuing"] = season_label(*prev)
+                out.append(c)
+                carried += 1
+        used = {k for sh in out for k in sh["services"]}
+        write_json(os.path.join(SEASONS_DIR, season_key(*sy) + ".json"), {
+            "key": season_key(*sy),
+            "season": sy[0].title(),
+            "year": sy[1],
+            "label": season_label(*sy),
+            "updated": now,
+            "services": {v["key"]: {"name": v["name"], "color": v["color"]} for v in SERVICE_LIST if v["key"] in used},
+            "shows": out,
+        })
+        written.append(sy)
+        print(f"{season_label(*sy)}: wrote {len(out)} shows ({carried} continuing from {season_label(*prev)})")
+
+    # Archive: every saved season older than the previous one. Those files are never rewritten.
+    prev_key = season_key(*slots["previous"])
+    archive = []
+    if os.path.isdir(SEASONS_DIR):
+        for fn in os.listdir(SEASONS_DIR):
+            m = re.fullmatch(r"(\d{4})-(winter|spring|summer|fall)\.json", fn)
+            if not m:
+                continue
+            y, sname = int(m.group(1)), m.group(2).upper()
+            if (y, SEASONS.index(sname)) < (slots["previous"][1], SEASONS.index(slots["previous"][0])):
+                archive.append({"key": season_key(sname, y), "label": season_label(sname, y),
+                                "order": y * 4 + SEASONS.index(sname)})
+    archive.sort(key=lambda a: -a["order"])
+    for a in archive:
+        del a["order"]
+
+    def slot_info(sy):
+        exists = os.path.exists(os.path.join(SEASONS_DIR, season_key(*sy) + ".json"))
+        return {"key": season_key(*sy), "label": season_label(*sy)} if exists else None
+
+    write_json(os.path.join(DATA_DIR, "index.json"), {
+        "updated": now,
+        "previous": slot_info(slots["previous"]),
+        "current": slot_info(cur),
+        "next": slot_info(slots["next"]),
+        "archive": archive,
+    })
+    print(f"Index: previous {prev_key}, current {season_key(*cur)}, next {season_key(*slots['next'])}, "
+          f"{len(archive)} archived")
 
     if UNLISTED:
         print("Streaming services not in services.json (not shown on the page): " +
               ", ".join(f"{n} ({c})" for n, c in sorted(UNLISTED.items(), key=lambda x: -x[1])))
         print("To show one, add a line for it to services.json.")
-
-    used = {k for sh in shows for k in sh["services"]}
-    data = {
-        "season": season.title(),
-        "year": year,
-        "updated": datetime.now(TZ).strftime("%Y-%m-%dT%H:%M%z"),
-        "services": {v["key"]: {"name": v["name"], "color": v["color"]} for v in SERVICE_LIST if v["key"] in used},
-        "shows": shows,
-    }
-    with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
-    print(f"Wrote {OUT}")
 
 
 if __name__ == "__main__":
