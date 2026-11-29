@@ -94,6 +94,11 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .crumb{font-size:13.5px;color:var(--muted)}
 .crumb a{color:var(--accent)}
 .cont{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border:1px solid var(--line);padding:0 6px;border-radius:4px}
+.trk{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:6px;font-size:12.5px;color:var(--muted)}
+.trk select{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:3px 8px;font:500 12.5px var(--body)}
+.trk .ep{border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 10px;font:600 12.5px var(--body);cursor:pointer}
+.trk .prog{font-family:var(--mono);font-size:12px;color:var(--ink)}
+.trk .newb{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
 footer{font-size:12.5px;color:var(--muted)}
 footer a{color:var(--accent)}
 @media (max-width:560px){.seg{display:grid;grid-template-columns:1fr 1fr;width:100%}}
@@ -151,7 +156,7 @@ function loadWatchlist(k){
 view=store.get("view","prem");
 const sid=s=>s.id>0?"al"+s.id:s.malId?"mal"+s.malId:"t:"+s.title;
 const isMine=()=>view==="myprem"||view==="myweek";
-function watchBtn(s){const on=watched.has(sid(s));return `<button class="watch" data-id="${esc(sid(s))}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} my shows: ${esc(s.title)}">${on?"✓ Watching":"+ Watch"}</button>`}
+function watchBtn(s){const on=watched.has(sid(s));return `<button class="watch" data-id="${esc(sid(s))}" aria-pressed="${on}" aria-label="${on?"Unfollow":"Follow"} ${esc(s.title)} for this season's My tabs">${on?"✓ Following":"+ Follow"}</button>`}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const dt=d=>new Date(d+"T12:00:00");
 function fmtTime(t){if(!t)return "TBA";let[h,m]=t.split(":").map(Number);const ap=h<12?"AM":"PM";h=h%12||12;return `${h}:${String(m).padStart(2,"0")} ${ap}`}
@@ -164,11 +169,27 @@ const done=s=>s.status==="FINISHED"||s.status==="CANCELLED";
 const short=d=>dt(d).toLocaleDateString("en-US",{month:"short",day:"numeric"});
 const dubTag=s=>s.dub?`<span class="dub">English dub${s.dub.premiere?` from ${short(s.dub.premiere)}${s.dub.time?`, ${fmtTime(s.dub.time)}`:""}`:""}</span>`:`<span class="nodub">No dub announced</span>`;
 const eps=s=>`<span>${s.episodes?`${s.episodes} episode${s.episodes===1?"":"s"}`:"Episodes TBA"}${s.length?` · ${s.length} min`:""}</span>`;
+// Anime Tracker (/anime-tracker/): shared list in this browser, synced to AniList when logged in there.
+const TR=()=>window.Tracker||null;
+function trk(s){
+  const T=TR(); if(!T||!(s.id>0)) return "";
+  const e=T.entry(s.id);
+  const opts=cur=>T.STATUSES.map(x=>`<option value="${x}" ${x===cur?"selected":""}>${T.LABELS[x]}</option>`).join("");
+  if(!e) return `<div class="trk"><select data-track="${s.id}" aria-label="Add ${esc(s.title)} to your anime tracker"><option value="">Track…</option>${opts("")}</select></div>`;
+  const total=e.episodes||s.episodes;
+  const out=Math.max(s.aired??0,e.aired??0)||null;
+  const behind=out!=null?Math.max(0,out-(e.progress||0)):0;
+  const next=(e.progress||0)+1;
+  const canMark=e.status!=="COMPLETED"&&(!total||next<=total)&&(out==null||next<=out);
+  return `<div class="trk"><select data-track="${s.id}" aria-label="Tracker list for ${esc(s.title)}">${opts(e.status)}<option value="REMOVE">Stop tracking</option></select>
+    <span class="prog">Ep ${e.progress||0}${total?"/"+total:""}</span>${behind?`<span class="newb">${behind} new</span>`:""}
+    ${canMark?`<button class="ep" data-ep="${s.id}" aria-label="Mark episode ${next} of ${esc(s.title)} watched">✓ Ep ${next}</button>`:""}</div>`;
+}
 function row(s,showDate){
   const flags=s.note?`<span class="flag">${esc(s.note)}</span>`:"";
   const fin=done(s)?`<span class="cont">${s.status==="CANCELLED"?"Cancelled":"Finished"}</span>`:"";
   const date=s.continuing?`<span class="cont">Continuing</span>${s.weekday!=null&&!showDate?`<span>${DOW[s.weekday]}s</span>`:""}`:showDate&&s.premiere?`<span>Starts ${dt(s.premiere).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
-  return `<div class="row">${timeCell(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${date}${fin}${flags}</div></div>${watchBtn(s)}</div>`;
+  return `<div class="row">${timeCell(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${date}${fin}${flags}</div>${trk(s)}</div>${watchBtn(s)}</div>`;
 }
 const key=s=>s.time||"99";
 const byTime=(a,b)=>key(a)<key(b)?-1:key(a)>key(b)?1:0;
@@ -178,7 +199,7 @@ function render(){
   const n=shows.filter(s=>watched.has(sid(s))).length;
   document.getElementById("c1").textContent=n?`(${n})`:"";
   document.getElementById("c2").textContent=n?`(${n})`:"";
-  if(mine&&!n){document.getElementById("out").innerHTML=`<div class="note"><b>No shows picked for ${esc(season?season.label:"this season")} yet.</b> Tap <b>+ Watch</b> on any show in Premieres or Weekly, and it shows up here. Each season has its own list, saved in this browser.</div>`;return}
+  if(mine&&!n){document.getElementById("out").innerHTML=`<div class="note"><b>No shows picked for ${esc(season?season.label:"this season")} yet.</b> Tap <b>+ Follow</b> on any show in Premieres or Weekly, and it shows up here. Each season has its own list, saved in this browser.</div>`;return}
   const fresh=list.filter(s=>!s.continuing), cont=list.filter(s=>s.continuing);
   const dated=fresh.filter(s=>s.premiere), timed=list.filter(s=>s.time&&s.weekday!=null), undated=fresh.filter(s=>!s.premiere&&!s.time);
   let h="";
@@ -200,7 +221,7 @@ function render(){
       h+=`<section class="day"><h2>${name}s<small>${items.length} show${items.length===1?"":"s"}</small></h2>${items.length?items.map(s=>row(s,true)).join(""):`<div class="empty">${mine?"None of your shows air this day.":"Nothing airs this day with the current filter."}</div>`}</section>`;
     });
   }
-  if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div></div>${watchBtn(s)}</div>`).join("")}</section>`;
+  if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div>${trk(s)}</div>${watchBtn(s)}</div>`).join("")}</section>`;
   if(!h) h=`<div class="note">No shows match these filters.${airingOnly?" Every show here has finished; turn off Airing only to see the whole season.":""}${dubOnly?" No English dubs have been announced for this selection yet.":" Turn a service back on above."}</div>`;
   document.getElementById("out").innerHTML=`<div style="display:grid;gap:14px">${h}</div>`;
 }
@@ -208,7 +229,17 @@ const VIEWS=["prem","week","myprem","myweek"];
 function setView(v){if(!VIEWS.includes(v))v="prem";view=v;store.set("view",v);VIEWS.forEach(x=>document.getElementById("v-"+x).setAttribute("aria-pressed",x===v));if(shows.length)render()}
 VIEWS.forEach(x=>document.getElementById("v-"+x).onclick=()=>setView(x));
 setView(view);
-document.getElementById("out").addEventListener("click",e=>{
+document.getElementById("out").addEventListener("change",async e=>{
+  const sel=e.target.closest("select[data-track]"); const T=TR(); if(!sel||!T) return;
+  const id=Number(sel.dataset.track), s=shows.find(x=>x.id===id);
+  if(sel.value==="REMOVE") await T.remove(id);
+  else if(sel.value) await T.set(id,{status:sel.value},T.entry(id)?null:{title:s.title,romaji:s.romaji,episodes:s.episodes,duration:s.length,url:s.url,aired:s.aired??null});
+  if(sel.value&&sel.value!=="REMOVE"&&!T.entry(id).cover) T.refreshMedia([id]).catch(()=>{});
+});
+document.getElementById("out").addEventListener("click",async e=>{
+  const ep=e.target.closest("button[data-ep]"); const T=TR();
+  if(ep&&T){const id=Number(ep.dataset.ep), en=T.entry(id); if(en) await T.set(id,{progress:(en.progress||0)+1}); return}
+
   const b=e.target.closest(".watch");if(!b)return;
   const id=b.dataset.id;watched.has(id)?watched.delete(id):watched.add(id);
   if(season)store.set(wlKey(season.key),[...watched]);render();
@@ -281,6 +312,16 @@ fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.
   window.addEventListener("hashchange",route);
   route();
 }).catch(()=>{$("note").innerHTML="<b>Couldn't load the schedule.</b> If the site was just set up, run the Update schedule action once, then refresh.";});
+</script>
+<script src="/anime-tracker/core.js" async onload="trackerReady()"></script>
+<script>
+// The tracker is optional: if it isn't deployed, the schedule works without it.
+function trackerReady(){
+  const T=window.Tracker; if(!T) return;
+  T.onChange(()=>{if(shows.length)render()});
+  if(shows.length) render();
+  if(T.auth()) T.sync().catch(()=>{});  // pull changes made on other devices
+}
 </script>
 </body>
 </html>
