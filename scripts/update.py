@@ -177,6 +177,9 @@ def build_show(m):
         "url": m["siteUrl"],
         "episodes": m.get("episodes"),
         "length": m.get("duration"),  # minutes per episode
+        # Episodes out so far (as of this run), for "new episode" badges on tracked shows.
+        "aired": (m.get("episodes") if m.get("status") == "FINISHED"
+                  else (m["nextAiringEpisode"]["episode"] - 1 if m.get("nextAiringEpisode") else None)),
         "services": services_from_links(m.get("externalLinks")),
         "premiere": None,      # YYYY-MM-DD in CST
         "jpTime": None,        # HH:MM CST, Japanese broadcast
