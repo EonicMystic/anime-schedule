@@ -313,7 +313,7 @@ fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.
   route();
 }).catch(()=>{$("note").innerHTML="<b>Couldn't load the schedule.</b> If the site was just set up, run the Update schedule action once, then refresh.";});
 </script>
-<script src="/anime-tracker/core.js" async onload="trackerReady()"></script>
+<script src="/anime-tracker/core.js?v=2026-11-29b" async onload="trackerReady()"></script>
 <script>
 // The tracker is optional: if it isn't deployed, the schedule works without it.
 function trackerReady(){
