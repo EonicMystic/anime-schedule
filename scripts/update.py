@@ -167,6 +167,7 @@ def build_show(m):
         "weekday": None,       # 0=Monday ... 6=Sunday, in Central
         "usTime": None,        # HH:MM Central, US sub release (AnimeSchedule)
         "usWeekday": None,
+        "dub": None,           # {"premiere": YYYY-MM-DD, "time": HH:MM or None} when an English dub is announced
         "note": None,
     }
     slot = first or (m.get("nextAiringEpisode")) or (nodes[0] if nodes else None)
@@ -243,7 +244,7 @@ def merge_mal(shows, season, year, client_id):
             "id": None, "malId": n["id"], "title": en or n.get("title"), "romaji": n.get("title"),
             "url": f"https://myanimelist.net/anime/{n['id']}", "episodes": n.get("num_episodes") or None,
             "services": [], "premiere": None, "jpTime": None, "weekday": None,
-            "usTime": None, "usWeekday": None, "note": None, "_names": names,
+            "usTime": None, "usWeekday": None, "dub": None, "note": None, "_names": names,
         })
         added += 1
     print(f"MyAnimeList: {len(nodes)} listed, {added} shows added, {titled} English titles filled in")
@@ -301,6 +302,20 @@ def as_dt(v):
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
 
 
+def as_time(v):
+    """Parse an AnimeSchedule time-of-day field. Only hour and minute matter; the
+    date part is often a placeholder (year 1). 00:00 on year 1 means unset."""
+    if not v or not isinstance(v, str):
+        return None
+    try:
+        d = datetime.fromisoformat(v.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if d.year < 2000 and d.hour == 0 and d.minute == 0:
+        return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
 def id_from(v):
     m = re.search(r"(\d+)", str(v or ""))
     return int(m.group(1)) if m else None
@@ -353,7 +368,7 @@ def add_us_times(shows, season, year, token):
         print("AnimeSchedule sample:", json.dumps({k: first.get(k) for k in
               ("title", "names", "premier", "subPremier", "subTime", "jpnTime", "episodes")}, ensure_ascii=False)[:600])
         print("AnimeSchedule sample websites:", json.dumps(first.get("websites"), ensure_ascii=False)[:400])
-    found = with_date = 0
+    found = with_date = dubbed = 0
 
     matched = 0
     for e in entries:
@@ -371,8 +386,17 @@ def add_us_times(shows, season, year, token):
             show["episodes"] = e["episodes"]
         if names_obj.get("english") and show["title"] == show.get("romaji"):
             show["title"] = names_obj["english"]
+        dub = as_dt(e.get("dubPremier"))
+        if dub:
+            dt_ = as_time(e.get("dubTime"))
+            if dt_:
+                dub = dub.astimezone(timezone.utc).replace(hour=dt_.astimezone(timezone.utc).hour,
+                                                           minute=dt_.astimezone(timezone.utc).minute)
+            t = dub.astimezone(TZ)
+            show["dub"] = {"premiere": t.strftime("%Y-%m-%d"), "time": t.strftime("%H:%M") if dt_ else None}
+            dubbed += 1
         prem = as_dt(e.get("subPremier"))
-        st = as_dt(e.get("subTime"))
+        st = as_time(e.get("subTime"))
         if prem and st:
             # subTime holds the weekly hour and minute; put it on the premiere's date.
             prem = prem.astimezone(timezone.utc).replace(hour=st.astimezone(timezone.utc).hour,
@@ -384,7 +408,7 @@ def add_us_times(shows, season, year, token):
             show["usWeekday"] = t.weekday()
             matched += 1
     print(f"AnimeSchedule: {len(entries)} shows listed, {found} matched to our list, "
-          f"{with_date} have a US sub date, {matched} US sub premieres saved")
+          f"{with_date} have a US sub date, {matched} US sub premieres saved, {dubbed} English dubs announced")
 
     # 2) This week's timetable: exact slots for shows already airing (moves, breaks).
     y, w, _ = date.today().isocalendar()
