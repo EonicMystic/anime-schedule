@@ -163,7 +163,7 @@ function title(s){return s.url?`<a href="${esc(s.url)}" target="_blank" rel="noo
 const done=s=>s.status==="FINISHED"||s.status==="CANCELLED";
 const short=d=>dt(d).toLocaleDateString("en-US",{month:"short",day:"numeric"});
 const dubTag=s=>s.dub?`<span class="dub">English dub${s.dub.premiere?` from ${short(s.dub.premiere)}${s.dub.time?`, ${fmtTime(s.dub.time)}`:""}`:""}</span>`:`<span class="nodub">No dub announced</span>`;
-const eps=s=>`<span>${s.episodes?`${s.episodes} episode${s.episodes===1?"":"s"}`:"Episodes TBA"}</span>`;
+const eps=s=>`<span>${s.episodes?`${s.episodes} episode${s.episodes===1?"":"s"}`:"Episodes TBA"}${s.length?` · ${s.length} min`:""}</span>`;
 function row(s,showDate){
   const flags=s.note?`<span class="flag">${esc(s.note)}</span>`:"";
   const fin=done(s)?`<span class="cont">${s.status==="CANCELLED"?"Cancelled":"Finished"}</span>`:"";
