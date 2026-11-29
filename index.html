@@ -34,6 +34,7 @@ html,body{margin:0}
   --accent:#7d9bff; --accent-soft:#1f2a4a; --snow:#141b2c;
   --cr:#ff8a3d; --nf:#ff5560; --hd:#4cc0f5; --pv:#4fb3e8; --hu:#4fd383; --dp:#7d95ff; --tba:#7f88a0; color-scheme:dark}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
 .wrap{max-width:860px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:20px}
 header h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,6vw,44px);line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
@@ -78,10 +79,22 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .dub{font-weight:600;color:var(--ink)}
 .nodub{color:var(--muted)}
 .count{font-family:var(--mono);font-size:11px;margin-left:5px;opacity:.8}
+.seasons{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.seasons button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 12px;border-radius:12px;cursor:pointer;font:600 15px var(--display);min-width:0}
+.seasons button small{font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.seasons button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.seasons button[aria-pressed="true"] small{color:var(--accent)}
+.seasons button:disabled{opacity:.45;cursor:default}
+.archive-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;padding:14px 16px}
+.archive-list a{display:block;border:1px solid var(--line);border-radius:10px;padding:10px 12px;color:var(--ink);text-decoration:none;font-weight:600}
+.archive-list a:hover{border-color:var(--accent);color:var(--accent)}
+.crumb{font-size:13.5px;color:var(--muted)}
+.crumb a{color:var(--accent)}
+.cont{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border:1px solid var(--line);padding:0 6px;border-radius:4px}
 footer{font-size:12.5px;color:var(--muted)}
 footer a{color:var(--accent)}
 @media (max-width:560px){.seg{display:grid;grid-template-columns:1fr 1fr;width:100%}}
-@media (max-width:480px){.row{grid-template-columns:72px minmax(0,1fr) auto}}
+@media (max-width:480px){.row{grid-template-columns:72px minmax(0,1fr) auto}.seasons{grid-template-columns:1fr 1fr}}
 </style>
 
 </head>
@@ -90,12 +103,19 @@ footer a{color:var(--accent)}
   <header>
     <div class="eyebrow" id="eyebrow">Central Time · updated daily</div>
     <h1 id="h1">Anime Schedule</h1>
-    <p>This season's anime by the day it starts streaming in the US, plus the weekly time each new episode goes up.</p>
+    <p>Anime by the day it starts streaming in the US, plus the weekly time each new episode goes up. Last season, this season and next, with older seasons in the archive.</p>
   </header>
+
+  <nav class="seasons" aria-label="Season">
+    <button id="s-previous" aria-pressed="false" disabled><small>Previous</small><span>…</span></button>
+    <button id="s-current" aria-pressed="false" disabled><small>Current</small><span>…</span></button>
+    <button id="s-next" aria-pressed="false" disabled><small>Next</small><span>…</span></button>
+    <button id="s-archive" aria-pressed="false"><small>Archive</small><span>Past seasons</span></button>
+  </nav>
 
   <div class="note" id="note"><b>About the times.</b> Loading…</div>
 
-  <div class="controls">
+  <div class="controls" id="controls">
     <div class="seg" role="group" aria-label="View">
       <button id="v-prem" aria-pressed="true">Premieres</button>
       <button id="v-week" aria-pressed="false">Weekly</button>
@@ -111,13 +131,20 @@ footer a{color:var(--accent)}
 </div>
 
 <script>
-// Streaming services come from data.json (edit services.json in the repo to add one).
+// Streaming services come from each season file (edit services.json in the repo to add one).
 let P={cr:["Crunchyroll","#f47521"],nf:["Netflix","#e50914"],hd:["HIDIVE","#1a9ad6"],pv:["Prime Video","#1399c6"],hu:["Hulu","#1ce783"],dp:["Disney+","#3d63f2"],tba:["Service TBA","var(--tba)"]};
 const DOW=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
 let view="prem", active=new Set(Object.keys(P)), shows=[], dubOnly=false;
-// Watchlist: saved in this browser only.
+// Watchlists: one per season, saved in this browser only.
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const watched=new Set(store.get("watchlist",[]));
+let watched=new Set();
+const wlKey=k=>"watchlist:"+k;
+function loadWatchlist(k){
+  let list=store.get(wlKey(k),null);
+  // One-time move of the old single watchlist into Winter 2027, the season it was made for.
+  if(list==null&&k==="2027-winter"){list=store.get("watchlist",[]);if(list.length)store.set(wlKey(k),list)}
+  watched=new Set(list||[]);
+}
 view=store.get("view","prem");
 const sid=s=>s.id>0?"al"+s.id:s.malId?"mal"+s.malId:"t:"+s.title;
 const isMine=()=>view==="myprem"||view==="myweek";
@@ -135,7 +162,7 @@ const dubTag=s=>s.dub?`<span class="dub">English dub${s.dub.premiere?` from ${sh
 const eps=s=>`<span>${s.episodes?`${s.episodes} episode${s.episodes===1?"":"s"}`:"Episodes TBA"}</span>`;
 function row(s,showDate){
   const flags=s.note?`<span class="flag">${esc(s.note)}</span>`:"";
-  const date=showDate&&s.premiere?`<span>Starts ${dt(s.premiere).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
+  const date=s.continuing?`<span class="cont">Continuing</span>${s.weekday!=null&&!showDate?`<span>${DOW[s.weekday]}s</span>`:""}`:showDate&&s.premiere?`<span>Starts ${dt(s.premiere).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
   return `<div class="row">${timeCell(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${date}${flags}</div></div>${watchBtn(s)}</div>`;
 }
 const key=s=>s.time||"99";
@@ -146,10 +173,15 @@ function render(){
   const n=shows.filter(s=>watched.has(sid(s))).length;
   document.getElementById("c1").textContent=n?`(${n})`:"";
   document.getElementById("c2").textContent=n?`(${n})`:"";
-  if(mine&&!n){document.getElementById("out").innerHTML=`<div class="note"><b>No shows picked yet.</b> Tap <b>+ Watch</b> on any show in Premieres or Weekly, and it shows up here. Your picks are saved in this browser.</div>`;return}
-  const dated=list.filter(s=>s.premiere), timed=list.filter(s=>s.time&&s.weekday!=null), undated=list.filter(s=>!s.premiere&&!s.time);
+  if(mine&&!n){document.getElementById("out").innerHTML=`<div class="note"><b>No shows picked for ${esc(season?season.label:"this season")} yet.</b> Tap <b>+ Watch</b> on any show in Premieres or Weekly, and it shows up here. Each season has its own list, saved in this browser.</div>`;return}
+  const fresh=list.filter(s=>!s.continuing), cont=list.filter(s=>s.continuing);
+  const dated=fresh.filter(s=>s.premiere), timed=list.filter(s=>s.time&&s.weekday!=null), undated=fresh.filter(s=>!s.premiere&&!s.time);
   let h="";
   if(view==="prem"||view==="myprem"){
+    if(cont.length){
+      const order=s=>(s.weekday??9)*10000+Number((s.time||"99:99").replace(":",""));
+      h+=`<section class="day"><h2>Continuing from ${esc(cont[0].continuing)}<small>${cont.length} show${cont.length===1?"":"s"}</small></h2>${cont.sort((a,b)=>order(a)-order(b)).map(s=>row(s,false)).join("")}</section>`;
+    }
     const by={};dated.forEach(s=>(by[s.premiere]??=[]).push(s));
     Object.keys(by).sort().forEach(d=>{
       h+=`<section class="day"><h2>${dt(d).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"})}<small>${by[d].length} premiere${by[d].length>1?"s":""}</small></h2>${by[d].sort(byTime).map(s=>row(s,false)).join("")}</section>`;
@@ -174,30 +206,66 @@ setView(view);
 document.getElementById("out").addEventListener("click",e=>{
   const b=e.target.closest(".watch");if(!b)return;
   const id=b.dataset.id;watched.has(id)?watched.delete(id):watched.add(id);
-  store.set("watchlist",[...watched]);render();
+  if(season)store.set(wlKey(season.key),[...watched]);render();
 });
-fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
-  shows=d.shows;
-  if(d.services){P={};Object.entries(d.services).forEach(([k,v])=>P[k]=[v.name,v.color]);P.tba=["Service TBA","var(--tba)"];active=new Set(Object.keys(P));}
-  const name=`${d.season} ${d.year}`;
-  document.getElementById("h1").textContent=`${name} Anime Schedule`;
-  document.title=`${name} Anime Schedule`;
-  const upd=new Date(d.updated.replace(/([+-]\d\d)(\d\d)$/,"$1:$2"));
-  document.getElementById("eyebrow").textContent=`Central Time · updated ${upd.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}`;
-  document.getElementById("note").innerHTML="<b>About the times.</b> Every time is when the episode goes up on US streaming, in Central Time. Shows without an announced US time are listed at the bottom until one is posted. English dub status shows whether a dub has been announced. Short-form shows and films are left out.";
-  const used=new Set(shows.flatMap(svc));
-  const F=document.getElementById("filters");F.innerHTML="";
-  Object.entries(P).filter(([k])=>used.has(k)).forEach(([k,[n,v]])=>{
-    const b=document.createElement("button");b.id="f-"+k;b.setAttribute("aria-pressed","true");
-    b.innerHTML=`<span class="dot" style="background:${v}"></span>${esc(n)}`;
-    b.onclick=()=>{active.has(k)?active.delete(k):active.add(k);b.setAttribute("aria-pressed",active.has(k));render()};
-    F.appendChild(b);
-  });
-  const db=document.createElement("button");db.id="f-dub";db.setAttribute("aria-pressed","false");db.textContent="Dubbed only";
-  db.onclick=()=>{dubOnly=!dubOnly;db.setAttribute("aria-pressed",dubOnly);render()};
-  F.appendChild(db);
-  render();
-}).catch(()=>{document.getElementById("note").innerHTML="<b>Couldn't load the schedule.</b> Refresh the page to try again.";});
+// Seasons: data/index.json says which is previous, current and next; older ones are archived.
+const NOTE="<b>About the times.</b> Every time is when the episode goes up on US streaming, in Central Time. Shows without an announced US time are listed at the bottom until one is posted. English dub status shows whether a dub has been announced. Shows still airing from the season before are marked Continuing. Short-form shows and films are left out.";
+let index=null, season=null;
+const cache={};
+const $=id=>document.getElementById(id);
+function upd(d){const u=new Date(d.replace(/([+-]\d\d)(\d\d)$/,"$1:$2"));return u.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}
+function slotOf(key){for(const k of ["previous","current","next"]) if(index[k]&&index[k].key===key) return k; return index.archive.some(a=>a.key===key)?"archive":null}
+function markSeason(slot){["previous","current","next","archive"].forEach(k=>$("s-"+k).setAttribute("aria-pressed",k===slot))}
+function showArchive(){
+  markSeason("archive");season=null;$("controls").hidden=true;
+  $("h1").textContent="Anime Schedule Archive";document.title="Anime Schedule Archive";
+  $("note").innerHTML="<b>Archive.</b> Seasons move here once they're older than the previous season. Each one is saved as it was on its last update, with every view and filter still working.";
+  $("out").innerHTML=index.archive.length
+    ?`<section class="day"><h2>Past seasons<small>${index.archive.length}</small></h2><div class="archive-list">${index.archive.map(a=>`<a href="#${a.key}">${esc(a.label)}</a>`).join("")}</div></section>`
+    :`<div class="note"><b>Nothing archived yet.</b> When ${esc(index.previous?index.previous.label:"the previous season")} moves out of the Previous spot, it will be saved here.</div>`;
+}
+function loadSeason(key){
+  const slot=slotOf(key);
+  if(!slot){location.hash="";return}
+  markSeason(slot);$("controls").hidden=false;
+  const go=d=>{
+    season=d;shows=d.shows;loadWatchlist(d.key);
+    P={};Object.entries(d.services||{}).forEach(([k,v])=>P[k]=[v.name,v.color]);P.tba=["Service TBA","var(--tba)"];active=new Set(Object.keys(P));
+    $("h1").textContent=`${d.label} Anime Schedule`;document.title=`${d.label} Anime Schedule`;
+    $("eyebrow").textContent=`Central Time · ${slot==="archive"?"archived, last updated":"updated"} ${upd(d.updated)}`;
+    $("note").innerHTML=(slot==="archive"?`<div class="crumb"><a href="#archive">← All archived seasons</a></div>`:"")+NOTE;
+    const used=new Set(shows.flatMap(svc));
+    const F=$("filters");F.innerHTML="";
+    Object.entries(P).filter(([k])=>used.has(k)).forEach(([k,[n,v]])=>{
+      const b=document.createElement("button");b.id="f-"+k;b.setAttribute("aria-pressed","true");
+      b.innerHTML=`<span class="dot" style="background:${v}"></span>${esc(n)}`;
+      b.onclick=()=>{active.has(k)?active.delete(k):active.add(k);b.setAttribute("aria-pressed",active.has(k));render()};
+      F.appendChild(b);
+    });
+    const db=document.createElement("button");db.id="f-dub";db.setAttribute("aria-pressed",dubOnly);db.textContent="Dubbed only";
+    db.onclick=()=>{dubOnly=!dubOnly;db.setAttribute("aria-pressed",dubOnly);render()};
+    F.appendChild(db);
+    render();
+  };
+  if(cache[key]) return go(cache[key]);
+  $("out").innerHTML="";
+  fetch(`data/seasons/${key}.json`,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{cache[key]=d;if(location.hash.slice(1)===key||(!location.hash&&index.current&&index.current.key===key))go(d)})
+    .catch(()=>{$("note").innerHTML="<b>Couldn't load this season.</b> Refresh the page to try again."});
+}
+function route(){
+  const h=location.hash.slice(1);
+  if(h==="archive") return showArchive();
+  const def=(index.current||index.next||index.previous||{}).key;
+  loadSeason(h&&slotOf(h)?h:def);
+}
+fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  index=d;
+  ["previous","current","next"].forEach(k=>{const b=$("s-"+k);if(d[k]){b.disabled=false;b.querySelector("span").textContent=d[k].label;b.onclick=()=>{location.hash=d[k].key}}else b.querySelector("span").textContent="Not built yet"});
+  $("s-archive").querySelector("span").textContent=d.archive.length?`${d.archive.length} season${d.archive.length===1?"":"s"}`:"Past seasons";
+  $("s-archive").onclick=()=>{location.hash="archive"};
+  window.addEventListener("hashchange",route);
+  route();
+}).catch(()=>{$("note").innerHTML="<b>Couldn't load the schedule.</b> If the site was just set up, run the Update schedule action once, then refresh.";});
 </script>
 </body>
 </html>
