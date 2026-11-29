@@ -513,65 +513,35 @@ def write_json(path, data):
     os.replace(tmp, path)
 
 
-def main():
-    token = os.environ.get("ANIMESCHEDULE_TOKEN", "").strip()
-    if not token:
-        print("ANIMESCHEDULE_TOKEN is not set. Add it as a repository secret; "
-              "US streaming times come from AnimeSchedule.net. Leaving the data unchanged.")
-        sys.exit(1)
-    mal_id = os.environ.get("MAL_CLIENT_ID", "").strip()
-    if not mal_id:
-        print("No MAL_CLIENT_ID set; skipping the MyAnimeList cross-reference")
+def write_season(sy, shows, prev_shows, now):
+    """Write one season file: its own shows plus shows continuing from the season before."""
+    out = [finish(s) for s in shows]
+    prev = shift(*sy, -1)
+    carried = 0
+    for s in prev_shows or []:
+        if continues_into(s, season_start(*sy)):
+            c = finish(s)
+            c["continuing"] = season_label(*prev)
+            out.append(c)
+            carried += 1
+    used = {k for sh in out for k in sh["services"]}
+    write_json(os.path.join(SEASONS_DIR, season_key(*sy) + ".json"), {
+        "key": season_key(*sy),
+        "season": sy[0].title(),
+        "year": sy[1],
+        "label": season_label(*sy),
+        "updated": now,
+        "services": {v["key"]: {"name": v["name"], "color": v["color"]} for v in SERVICE_LIST if v["key"] in used},
+        "shows": out,
+    })
+    print(f"{season_label(*sy)}: wrote {len(out)} shows ({carried} continuing from {season_label(*prev)})")
 
-    today = datetime.now(TZ).date()
-    cur = season_for(today)
+
+def write_index(now):
+    """data/index.json: previous, current and next season, and every older season as the archive."""
+    cur = season_for(datetime.now(TZ).date())
     slots = {"previous": shift(*cur, -1), "current": cur, "next": shift(*cur, 1)}
-    before = shift(*cur, -2)  # only used for shows continuing into the previous season
-
-    built, any_ok = {}, False
-    for sy in [before, slots["previous"], cur, slots["next"]]:
-        shows, ok = build_season(*sy, mal_id, token)
-        built[sy] = shows
-        any_ok = any_ok or ok
-    if not any_ok:
-        print("AnimeSchedule didn't return any season. Leaving the data unchanged.")
-        sys.exit(1)
-
-    everything = [s for shows in built.values() if shows for s in shows]
-    apply_this_week(everything, token)
-
-    now = datetime.now(TZ).strftime("%Y-%m-%dT%H:%M%z")
-    written = []
-    for slot in ("previous", "current", "next"):
-        sy = slots[slot]
-        shows = built.get(sy)
-        if not shows:
-            print(f"{season_label(*sy)}: nothing from AniList, keeping the existing file")
-            continue
-        out = [finish(s) for s in shows]
-        prev = shift(*sy, -1)
-        carried = 0
-        for s in built.get(prev) or []:
-            if continues_into(s, season_start(*sy)):
-                c = finish(s)
-                c["continuing"] = season_label(*prev)
-                out.append(c)
-                carried += 1
-        used = {k for sh in out for k in sh["services"]}
-        write_json(os.path.join(SEASONS_DIR, season_key(*sy) + ".json"), {
-            "key": season_key(*sy),
-            "season": sy[0].title(),
-            "year": sy[1],
-            "label": season_label(*sy),
-            "updated": now,
-            "services": {v["key"]: {"name": v["name"], "color": v["color"]} for v in SERVICE_LIST if v["key"] in used},
-            "shows": out,
-        })
-        written.append(sy)
-        print(f"{season_label(*sy)}: wrote {len(out)} shows ({carried} continuing from {season_label(*prev)})")
-
-    # Archive: every saved season older than the previous one. Those files are never rewritten.
-    prev_key = season_key(*slots["previous"])
+    prev = slots["previous"]
     archive = []
     if os.path.isdir(SEASONS_DIR):
         for fn in os.listdir(SEASONS_DIR):
@@ -579,9 +549,9 @@ def main():
             if not m:
                 continue
             y, sname = int(m.group(1)), m.group(2).upper()
-            if (y, SEASONS.index(sname)) < (slots["previous"][1], SEASONS.index(slots["previous"][0])):
-                archive.append({"key": season_key(sname, y), "label": season_label(sname, y),
-                                "order": y * 4 + SEASONS.index(sname)})
+            order = y * 4 + SEASONS.index(sname)
+            if order < prev[1] * 4 + SEASONS.index(prev[0]):
+                archive.append({"key": season_key(sname, y), "label": season_label(sname, y), "order": order})
     archive.sort(key=lambda a: -a["order"])
     for a in archive:
         del a["order"]
@@ -592,19 +562,121 @@ def main():
 
     write_json(os.path.join(DATA_DIR, "index.json"), {
         "updated": now,
-        "previous": slot_info(slots["previous"]),
+        "previous": slot_info(prev),
         "current": slot_info(cur),
         "next": slot_info(slots["next"]),
         "archive": archive,
     })
-    print(f"Index: previous {prev_key}, current {season_key(*cur)}, next {season_key(*slots['next'])}, "
-          f"{len(archive)} archived")
+    print(f"Index: previous {season_key(*prev)}, current {season_key(*cur)}, "
+          f"next {season_key(*slots['next'])}, {len(archive)} archived")
 
+
+def report_unlisted():
     if UNLISTED:
         print("Streaming services not in services.json (not shown on the page): " +
               ", ".join(f"{n} ({c})" for n, c in sorted(UNLISTED.items(), key=lambda x: -x[1])))
         print("To show one, add a line for it to services.json.")
 
 
+def main():
+    token = os.environ.get("ANIMESCHEDULE_TOKEN", "").strip()
+    if not token:
+        print("ANIMESCHEDULE_TOKEN is not set. Add it as a repository secret; "
+              "US streaming times come from AnimeSchedule.net. Leaving the data unchanged.")
+        sys.exit(1)
+    mal_id = os.environ.get("MAL_CLIENT_ID", "").strip()
+    if not mal_id:
+        print("No MAL_CLIENT_ID set; skipping the MyAnimeList cross-reference")
+
+    cur = season_for(datetime.now(TZ).date())
+    slots = [shift(*cur, -1), cur, shift(*cur, 1)]
+    before = shift(*cur, -2)  # only used for shows continuing into the previous season
+
+    built, any_ok = {}, False
+    for sy in [before] + slots:
+        shows, ok = build_season(*sy, mal_id, token)
+        built[sy] = shows
+        any_ok = any_ok or ok
+    if not any_ok:
+        print("AnimeSchedule didn't return any season. Leaving the data unchanged.")
+        sys.exit(1)
+
+    apply_this_week([s for shows in built.values() if shows for s in shows], token)
+
+    now = datetime.now(TZ).strftime("%Y-%m-%dT%H:%M%z")
+    for sy in slots:
+        if not built.get(sy):
+            print(f"{season_label(*sy)}: nothing from AniList, keeping the existing file")
+            continue
+        write_season(sy, built[sy], built.get(shift(*sy, -1)), now)
+    write_index(now)
+    report_unlisted()
+
+
+def parse_season(text):
+    m = re.fullmatch(r"\s*(\d{4})-(winter|spring|summer|fall)\s*", (text or "").lower())
+    if not m:
+        raise SystemExit(f"Season '{text}' should look like 1963-winter or 2015-fall.")
+    return m.group(2).upper(), int(m.group(1))
+
+
+def backfill(start_text, end_text, force):
+    """Build archive files for every season from start to end (both included).
+    Seasons that already have a file are skipped unless force is set."""
+    token = os.environ.get("ANIMESCHEDULE_TOKEN", "").strip()
+    mal_id = os.environ.get("MAL_CLIENT_ID", "").strip()
+    if not token:
+        print("No ANIMESCHEDULE_TOKEN set; archived seasons will have no US times.")
+    cur = season_for(datetime.now(TZ).date())
+    newest = shift(*cur, -2)  # the season right before Previous
+    start = parse_season(start_text)
+    end = parse_season(end_text) if end_text else newest
+    order = lambda sy: sy[1] * 4 + SEASONS.index(sy[0])
+    if order(end) > order(newest):
+        print(f"Stopping at {season_label(*newest)}: newer seasons are kept up to date by the daily update.")
+        end = newest
+    if order(start) > order(end):
+        raise SystemExit("The start season is after the end season.")
+
+    total = order(end) - order(start) + 1
+    print(f"Backfilling {total} seasons, {season_label(*start)} to {season_label(*end)}")
+    now = datetime.now(TZ).strftime("%Y-%m-%dT%H:%M%z")
+    prev_shows, sy, done, skipped = None, start, 0, 0
+    while order(sy) <= order(end):
+        path = os.path.join(SEASONS_DIR, season_key(*sy) + ".json")
+        if os.path.exists(path) and not force:
+            print(f"{season_label(*sy)}: already archived, skipping")
+            prev_shows, skipped = None, skipped + 1
+        else:
+            shows, _ = build_season(*sy, mal_id, token) if token else build_season_no_times(*sy, mal_id)
+            if shows:
+                write_season(sy, shows, prev_shows, now)
+                done += 1
+            else:
+                print(f"{season_label(*sy)}: no TV anime listed, skipping")
+            prev_shows = shows
+        sy = shift(*sy, 1)
+        if (done + skipped) % 20 == 0:
+            write_index(now)  # keep the archive list current as the run goes
+    write_index(now)
+    report_unlisted()
+    print(f"Backfill finished: {done} seasons written, {skipped} skipped")
+
+
+def build_season_no_times(season, year, mal_id):
+    print(f"{season_label(season, year)}:")
+    shows = [build_show(m) for m in fetch_anilist(season, year)]
+    print(f"  AniList: {len(shows)} shows")
+    if shows and mal_id:
+        merge_mal(shows, season, year, mal_id)
+    return shows, False
+
+
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1 and sys.argv[1] == "backfill":
+        args = sys.argv[2:]
+        force = "--force" in args
+        args = [a for a in args if a != "--force"]
+        backfill(args[0] if args else "1963-winter", args[1] if len(args) > 1 and args[1] else None, force)
+    else:
+        main()
