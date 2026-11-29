@@ -75,6 +75,8 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .watch{align-self:start;border:1px solid var(--line);background:var(--surface);color:var(--muted);font:600 12.5px var(--body);padding:5px 10px;border-radius:999px;cursor:pointer;white-space:nowrap}
 .watch:hover{border-color:var(--accent);color:var(--ink)}
 .watch[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.dub{font-weight:600;color:var(--ink)}
+.nodub{color:var(--muted)}
 .count{font-family:var(--mono);font-size:11px;margin-left:5px;opacity:.8}
 footer{font-size:12.5px;color:var(--muted)}
 footer a{color:var(--accent)}
@@ -112,7 +114,7 @@ footer a{color:var(--accent)}
 // Streaming services come from data.json (edit services.json in the repo to add one).
 let P={cr:["Crunchyroll","#f47521"],nf:["Netflix","#e50914"],hd:["HIDIVE","#1a9ad6"],pv:["Prime Video","#1399c6"],hu:["Hulu","#1ce783"],dp:["Disney+","#3d63f2"],tba:["Service TBA","var(--tba)"]};
 const DOW=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
-let view="prem", active=new Set(Object.keys(P)), shows=[];
+let view="prem", active=new Set(Object.keys(P)), shows=[], dubOnly=false;
 // Watchlist: saved in this browser only.
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const watched=new Set(store.get("watchlist",[]));
@@ -128,17 +130,19 @@ function plats(s){return svc(s).map(p=>{const[n,c]=P[p]||[p,"var(--tba)"];return
 // All times are US streaming release times in Central.
 function timeCell(s){return `<div class="time ${s.time?"":"na"}">${fmtTime(s.time)}</div>`}
 function title(s){return s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}
+const short=d=>dt(d).toLocaleDateString("en-US",{month:"short",day:"numeric"});
+const dubTag=s=>s.dub?`<span class="dub">English dub${s.dub.premiere?` from ${short(s.dub.premiere)}${s.dub.time?`, ${fmtTime(s.dub.time)}`:""}`:""}</span>`:`<span class="nodub">No dub announced</span>`;
 const eps=s=>`<span>${s.episodes?`${s.episodes} episode${s.episodes===1?"":"s"}`:"Episodes TBA"}</span>`;
 function row(s,showDate){
   const flags=s.note?`<span class="flag">${esc(s.note)}</span>`:"";
   const date=showDate&&s.premiere?`<span>Starts ${dt(s.premiere).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
-  return `<div class="row">${timeCell(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${date}${flags}</div></div>${watchBtn(s)}</div>`;
+  return `<div class="row">${timeCell(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${date}${flags}</div></div>${watchBtn(s)}</div>`;
 }
 const key=s=>s.time||"99";
 const byTime=(a,b)=>key(a)<key(b)?-1:key(a)>key(b)?1:0;
 function render(){
   const mine=isMine();
-  const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s))));
+  const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s)))&&(!dubOnly||s.dub));
   const n=shows.filter(s=>watched.has(sid(s))).length;
   document.getElementById("c1").textContent=n?`(${n})`:"";
   document.getElementById("c2").textContent=n?`(${n})`:"";
@@ -159,8 +163,8 @@ function render(){
       h+=`<section class="day"><h2>${name}s<small>${items.length} show${items.length===1?"":"s"}</small></h2>${items.length?items.map(s=>row(s,true)).join(""):`<div class="empty">${mine?"None of your shows air this day.":"Nothing airs this day with the current filter."}</div>`}</section>`;
     });
   }
-  if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div></div>${watchBtn(s)}</div>`).join("")}</section>`;
-  if(!h) h=`<div class="note">No shows match this filter. Turn a service back on above.</div>`;
+  if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div></div>${watchBtn(s)}</div>`).join("")}</section>`;
+  if(!h) h=`<div class="note">No shows match these filters.${dubOnly?" No English dubs have been announced for this selection yet.":" Turn a service back on above."}</div>`;
   document.getElementById("out").innerHTML=`<div style="display:grid;gap:14px">${h}</div>`;
 }
 const VIEWS=["prem","week","myprem","myweek"];
@@ -180,7 +184,7 @@ fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status
   document.title=`${name} Anime Schedule`;
   const upd=new Date(d.updated.replace(/([+-]\d\d)(\d\d)$/,"$1:$2"));
   document.getElementById("eyebrow").textContent=`Central Time · updated ${upd.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}`;
-  document.getElementById("note").innerHTML="<b>About the times.</b> Every time is when the episode goes up on US streaming, in Central Time. Shows without an announced US time are listed at the bottom until one is posted. Short-form shows and films are left out.";
+  document.getElementById("note").innerHTML="<b>About the times.</b> Every time is when the episode goes up on US streaming, in Central Time. Shows without an announced US time are listed at the bottom until one is posted. English dub status shows whether a dub has been announced. Short-form shows and films are left out.";
   const used=new Set(shows.flatMap(svc));
   const F=document.getElementById("filters");F.innerHTML="";
   Object.entries(P).filter(([k])=>used.has(k)).forEach(([k,[n,v]])=>{
@@ -189,6 +193,9 @@ fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status
     b.onclick=()=>{active.has(k)?active.delete(k):active.add(k);b.setAttribute("aria-pressed",active.has(k));render()};
     F.appendChild(b);
   });
+  const db=document.createElement("button");db.id="f-dub";db.setAttribute("aria-pressed","false");db.textContent="Dubbed only";
+  db.onclick=()=>{dubOnly=!dubOnly;db.setAttribute("aria-pressed",dubOnly);render()};
+  F.appendChild(db);
   render();
 }).catch(()=>{document.getElementById("note").innerHTML="<b>Couldn't load the schedule.</b> Refresh the page to try again.";});
 </script>
