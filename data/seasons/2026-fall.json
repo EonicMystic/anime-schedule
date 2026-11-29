@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-11-29T04:05-0600",
+ "updated": "2026-11-29T04:15-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -43,9 +43,11 @@
    ],
    "dub": null,
    "note": "2-episode premiere",
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-10-20",
+   "time": "01:01",
+   "weekday": 1,
+   "status": "FINISHED"
   },
   {
    "id": 195516,
@@ -60,12 +62,14 @@
    ],
    "dub": {
     "premiere": "2026-10-16",
-    "time": "10:00"
+    "time": "09:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-02",
    "time": "09:00",
-   "weekday": 4
+   "weekday": 4,
+   "status": "RELEASING"
   },
   {
    "id": 195604,
@@ -79,12 +83,14 @@
    ],
    "dub": {
     "premiere": "2026-10-17",
-    "time": "10:00"
+    "time": "09:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-03",
    "time": "09:00",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 212888,
@@ -98,12 +104,14 @@
    ],
    "dub": {
     "premiere": "2026-09-27",
-    "time": "09:31"
+    "time": "08:31"
    },
    "note": null,
+   "est": false,
    "premiere": "2026-09-27",
    "time": "08:31",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 205909,
@@ -117,12 +125,14 @@
    ],
    "dub": {
     "premiere": "2026-10-23",
-    "time": "11:00"
+    "time": "10:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-09",
    "time": "10:00",
-   "weekday": 4
+   "weekday": 4,
+   "status": "RELEASING"
   },
   {
    "id": 191656,
@@ -134,12 +144,14 @@
    "services": [],
    "dub": {
     "premiere": "2026-10-31",
-    "time": "13:00"
+    "time": "12:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-03",
    "time": "12:00",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 159042,
@@ -154,12 +166,14 @@
    ],
    "dub": {
     "premiere": "2026-10-21",
-    "time": "12:00"
+    "time": "11:00"
    },
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-09-30",
+   "time": "09:30",
+   "weekday": 2,
+   "status": "RELEASING"
   },
   {
    "id": 207329,
@@ -173,12 +187,14 @@
    ],
    "dub": {
     "premiere": "2026-10-06",
-    "time": "10:30"
+    "time": "09:30"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-06",
    "time": "09:30",
-   "weekday": 1
+   "weekday": 1,
+   "status": "RELEASING"
   },
   {
    "id": 189123,
@@ -192,12 +208,14 @@
    ],
    "dub": {
     "premiere": "2026-10-04",
-    "time": "03:00"
+    "time": "02:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-04",
    "time": "02:00",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 210482,
@@ -211,9 +229,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-09-25",
+   "time": "02:01",
+   "weekday": 4,
+   "status": "RELEASING"
   },
   {
    "id": 213805,
@@ -227,9 +247,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-01",
    "time": "09:30",
-   "weekday": 3
+   "weekday": 3,
+   "status": "RELEASING"
   },
   {
    "id": 178083,
@@ -244,12 +266,14 @@
    ],
    "dub": {
     "premiere": "2026-10-02",
-    "time": "12:00"
+    "time": "11:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-02",
    "time": "11:00",
-   "weekday": 4
+   "weekday": 4,
+   "status": "RELEASING"
   },
   {
    "id": 172192,
@@ -263,12 +287,14 @@
    ],
    "dub": {
     "premiere": "2026-10-07",
-    "time": "12:15"
+    "time": "11:15"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-07",
    "time": "11:15",
-   "weekday": 2
+   "weekday": 2,
+   "status": "RELEASING"
   },
   {
    "id": 207191,
@@ -282,9 +308,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-05",
    "time": "06:31",
-   "weekday": 0
+   "weekday": 0,
+   "status": "RELEASING"
   },
   {
    "id": 213457,
@@ -298,9 +326,11 @@
    ],
    "dub": null,
    "note": "2-episode premiere",
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-11-26",
    "time": "02:01",
-   "weekday": 3
+   "weekday": 3,
+   "status": "FINISHED"
   },
   {
    "id": 206949,
@@ -317,9 +347,11 @@
     "time": "11:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-06",
    "time": "06:55",
-   "weekday": 1
+   "weekday": 1,
+   "status": "RELEASING"
   },
   {
    "id": 206814,
@@ -338,9 +370,11 @@
     "time": "10:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-11",
    "time": "10:00",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 186541,
@@ -354,12 +388,14 @@
    ],
    "dub": {
     "premiere": "2026-10-04",
-    "time": "09:00"
+    "time": "08:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-04",
    "time": "08:00",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 185756,
@@ -373,12 +409,14 @@
    ],
    "dub": {
     "premiere": "2026-10-11",
-    "time": "10:01"
+    "time": "09:01"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-09-27",
    "time": "09:01",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 191788,
@@ -392,12 +430,14 @@
    ],
    "dub": {
     "premiere": "2026-10-18",
-    "time": "04:00"
+    "time": "03:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-04",
    "time": "03:00",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 202250,
@@ -411,9 +451,11 @@
    ],
    "dub": null,
    "note": null,
+   "est": false,
    "premiere": "2026-10-03",
    "time": "12:00",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 169581,
@@ -427,12 +469,14 @@
    ],
    "dub": {
     "premiere": "2026-10-03",
-    "time": "11:30"
+    "time": "10:30"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-03",
    "time": "10:30",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 152677,
@@ -446,12 +490,14 @@
    ],
    "dub": {
     "premiere": "2026-10-21",
-    "time": "08:30"
+    "time": "07:30"
    },
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-10-07",
+   "time": "07:30",
+   "weekday": 2,
+   "status": "RELEASING"
   },
   {
    "id": 204389,
@@ -465,9 +511,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-09-26",
    "time": "07:31",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 205896,
@@ -481,12 +529,14 @@
    ],
    "dub": {
     "premiere": "2026-10-25",
-    "time": "09:31"
+    "time": "08:31"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-11",
    "time": "08:31",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 204011,
@@ -500,12 +550,14 @@
    ],
    "dub": {
     "premiere": "2026-10-19",
-    "time": "09:30"
+    "time": "08:30"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-05",
    "time": "08:30",
-   "weekday": 0
+   "weekday": 0,
+   "status": "RELEASING"
   },
   {
    "id": 209502,
@@ -519,9 +571,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-06",
    "time": "07:30",
-   "weekday": 1
+   "weekday": 1,
+   "status": "RELEASING"
   },
   {
    "id": 209219,
@@ -535,9 +589,11 @@
    ],
    "dub": null,
    "note": "2-episode premiere",
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-05",
    "time": "07:01",
-   "weekday": 0
+   "weekday": 0,
+   "status": "RELEASING"
   },
   {
    "id": 212503,
@@ -551,12 +607,14 @@
    ],
    "dub": {
     "premiere": "2026-10-22",
-    "time": "12:00"
+    "time": "11:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-08",
    "time": "11:00",
-   "weekday": 3
+   "weekday": 3,
+   "status": "RELEASING"
   },
   {
    "id": 211778,
@@ -570,12 +628,14 @@
    ],
    "dub": {
     "premiere": "2026-10-21",
-    "time": "08:01"
+    "time": "07:01"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-07",
    "time": "07:01",
-   "weekday": 2
+   "weekday": 2,
+   "status": "RELEASING"
   },
   {
    "id": 204650,
@@ -591,12 +651,14 @@
    ],
    "dub": {
     "premiere": "2026-10-23",
-    "time": "03:00"
+    "time": "02:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-02",
    "time": "10:00",
-   "weekday": 4
+   "weekday": 4,
+   "status": "RELEASING"
   },
   {
    "id": 187402,
@@ -610,9 +672,11 @@
    ],
    "dub": null,
    "note": "2-episode premiere",
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-03",
    "time": "07:01",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 180894,
@@ -626,9 +690,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-03",
    "time": "07:00",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 206401,
@@ -642,12 +708,14 @@
    ],
    "dub": {
     "premiere": "2026-10-01",
-    "time": "07:31"
+    "time": "06:31"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-01",
    "time": "06:31",
-   "weekday": 3
+   "weekday": 3,
+   "status": "RELEASING"
   },
   {
    "id": 195571,
@@ -661,9 +729,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-10",
    "time": "03:30",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 209872,
@@ -677,12 +747,14 @@
    ],
    "dub": {
     "premiere": "2026-10-03",
-    "time": "12:00"
+    "time": "11:00"
    },
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-10-03",
+   "time": "11:00",
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 186742,
@@ -696,9 +768,11 @@
    ],
    "dub": null,
    "note": null,
+   "est": false,
    "premiere": "2026-10-09",
    "time": "09:30",
-   "weekday": 4
+   "weekday": 4,
+   "status": "RELEASING"
   },
   {
    "id": 198727,
@@ -712,9 +786,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-13",
    "time": "10:30",
-   "weekday": 1
+   "weekday": 1,
+   "status": "RELEASING"
   },
   {
    "id": 176314,
@@ -728,12 +804,14 @@
    ],
    "dub": {
     "premiere": "2026-10-21",
-    "time": "08:01"
+    "time": "07:01"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-07",
    "time": "07:01",
-   "weekday": 2
+   "weekday": 2,
+   "status": "RELEASING"
   },
   {
    "id": 200455,
@@ -747,9 +825,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-04",
    "time": "08:31",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 203275,
@@ -763,9 +843,11 @@
    ],
    "dub": null,
    "note": "Starts at episode 2",
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-11-06",
    "time": "06:01",
-   "weekday": 4
+   "weekday": 4,
+   "status": "RELEASING"
   },
   {
    "id": 178868,
@@ -779,12 +861,14 @@
    ],
    "dub": {
     "premiere": "2026-10-21",
-    "time": "10:15"
+    "time": "09:15"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-07",
    "time": "09:15",
-   "weekday": 2
+   "weekday": 2,
+   "status": "RELEASING"
   },
   {
    "id": 199007,
@@ -798,12 +882,14 @@
    ],
    "dub": {
     "premiere": "2026-10-03",
-    "time": "10:00"
+    "time": "09:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-03",
    "time": "09:00",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 213657,
@@ -818,9 +904,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-11",
    "time": "02:30",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 209499,
@@ -834,12 +922,14 @@
    ],
    "dub": {
     "premiere": "2026-10-04",
-    "time": "09:30"
+    "time": "08:30"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-04",
    "time": "08:30",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 187316,
@@ -854,9 +944,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-03",
    "time": "08:31",
-   "weekday": 1
+   "weekday": 1,
+   "status": "RELEASING"
   },
   {
    "id": 212799,
@@ -870,12 +962,14 @@
    ],
    "dub": {
     "premiere": "2026-10-03",
-    "time": "10:00"
+    "time": "09:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-03",
    "time": "09:00",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 200294,
@@ -889,9 +983,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-06",
    "time": "08:30",
-   "weekday": 1
+   "weekday": 1,
+   "status": "RELEASING"
   },
   {
    "id": 160803,
@@ -903,9 +999,11 @@
    "services": [],
    "dub": null,
    "note": null,
+   "est": false,
    "premiere": "2026-10-05",
    "time": "11:30",
-   "weekday": 0
+   "weekday": 0,
+   "status": "RELEASING"
   },
   {
    "id": 203473,
@@ -919,12 +1017,14 @@
    ],
    "dub": {
     "premiere": "2026-10-24",
-    "time": "12:15"
+    "time": "11:15"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-10",
    "time": "11:15",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 202079,
@@ -938,9 +1038,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-04",
    "time": "08:00",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 209463,
@@ -954,9 +1056,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-04",
    "time": "10:00",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 216895,
@@ -971,9 +1075,11 @@
     "time": "13:00"
    },
    "note": null,
+   "est": false,
    "premiere": "2026-11-05",
    "time": "13:00",
-   "weekday": 3
+   "weekday": 3,
+   "status": "RELEASING"
   },
   {
    "id": 209562,
@@ -987,9 +1093,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-03",
    "time": "10:00",
-   "weekday": 5
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 213658,
@@ -1003,9 +1111,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-11",
    "time": "03:00",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 199594,
@@ -1022,9 +1132,11 @@
     "time": "11:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-08",
    "time": "10:00",
-   "weekday": 3
+   "weekday": 3,
+   "status": "RELEASING"
   },
   {
    "id": 188034,
@@ -1038,7 +1150,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": "RELEASING"
   },
   {
    "id": 199426,
@@ -1052,9 +1166,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-04",
    "time": "09:15",
-   "weekday": 6
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 213068,
@@ -1068,9 +1184,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-07",
    "time": "11:00",
-   "weekday": 2
+   "weekday": 2,
+   "status": "RELEASING"
   },
   {
    "id": 179876,
@@ -1084,9 +1202,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-13",
    "time": "11:45",
-   "weekday": 1
+   "weekday": 1,
+   "status": "RELEASING"
   },
   {
    "id": 215835,
@@ -1098,9 +1218,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-09-27",
+   "time": "07:30",
+   "weekday": 6,
+   "status": "RELEASING"
   },
   {
    "id": 187990,
@@ -1114,9 +1236,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-06",
    "time": "08:30",
-   "weekday": 1
+   "weekday": 1,
+   "status": "RELEASING"
   },
   {
    "id": 216557,
@@ -1130,9 +1254,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-10-02",
    "time": "19:00",
-   "weekday": 4
+   "weekday": 4,
+   "status": "RELEASING"
   },
   {
    "id": 199068,
@@ -1146,12 +1272,14 @@
    ],
    "dub": {
     "premiere": "2026-10-14",
-    "time": "11:00"
+    "time": "10:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-09-30",
    "time": "10:00",
-   "weekday": 2
+   "weekday": 2,
+   "status": "RELEASING"
   },
   {
    "id": 209032,
@@ -1163,9 +1291,11 @@
    "services": [],
    "dub": null,
    "note": null,
+   "est": false,
    "premiere": "2026-10-09",
    "time": "18:01",
-   "weekday": 4
+   "weekday": 4,
+   "status": "RELEASING"
   },
   {
    "id": 177636,
@@ -1177,9 +1307,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": true,
+   "premiere": "2026-11-05",
+   "time": "18:00",
+   "weekday": 3,
+   "status": "FINISHED"
   },
   {
    "id": 218532,
@@ -1193,7 +1325,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": "RELEASING"
   },
   {
    "id": 214536,
@@ -1205,9 +1339,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-11-06",
+   "time": "17:01",
+   "weekday": 4,
+   "status": "FINISHED"
   },
   {
    "id": 218938,
@@ -1221,7 +1357,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": "RELEASING"
   },
   {
    "id": 209709,
@@ -1233,9 +1371,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-10-03",
+   "time": "01:29",
+   "weekday": 5,
+   "status": "RELEASING"
   },
   {
    "id": 208367,
@@ -1247,9 +1387,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-10-09",
+   "time": "06:00",
+   "weekday": 4,
+   "status": "RELEASING"
   },
   {
    "id": 207217,
@@ -1263,7 +1405,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": "RELEASING"
   },
   {
    "id": 217624,
@@ -1275,9 +1419,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-10-01",
+   "time": "03:30",
+   "weekday": 3,
+   "status": "RELEASING"
   },
   {
    "id": 219507,
@@ -1291,7 +1437,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": "RELEASING"
   },
   {
    "id": null,
@@ -1305,7 +1453,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": null,
@@ -1317,9 +1467,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-11-21",
+   "time": "22:00",
+   "weekday": 5,
+   "status": null
   },
   {
    "id": null,
@@ -1331,9 +1483,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-10-02",
+   "time": "20:00",
+   "weekday": 4,
+   "status": null
   },
   {
    "id": null,
@@ -1345,9 +1499,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-10-01",
+   "time": "10:05",
+   "weekday": 3,
+   "status": null
   },
   {
    "id": null,
@@ -1361,7 +1517,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": null,
@@ -1375,7 +1533,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": null,
@@ -1389,7 +1549,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": null,
@@ -1403,7 +1565,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": null,
@@ -1415,9 +1579,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-10-15",
+   "time": "04:00",
+   "weekday": 3,
+   "status": null
   },
   {
    "id": null,
@@ -1429,9 +1595,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-10-02",
+   "time": "03:40",
+   "weekday": 4,
+   "status": null
   },
   {
    "id": null,
@@ -1445,7 +1613,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": null,
@@ -1459,7 +1629,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": null,
@@ -1471,9 +1643,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-12-10",
+   "time": "20:00",
+   "weekday": 3,
+   "status": null
   },
   {
    "id": null,
@@ -1487,7 +1661,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": null,
@@ -1499,9 +1675,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null
+   "est": false,
+   "premiere": "2026-10-29",
+   "time": "22:00",
+   "weekday": 3,
+   "status": null
   },
   {
    "id": null,
@@ -1515,7 +1693,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": null,
@@ -1529,7 +1709,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": null,
@@ -1543,7 +1725,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": null,
@@ -1557,7 +1741,9 @@
    "note": null,
    "premiere": null,
    "time": null,
-   "weekday": null
+   "weekday": null,
+   "est": false,
+   "status": null
   },
   {
    "id": 185874,
@@ -1572,12 +1758,14 @@
    ],
    "dub": {
     "premiere": "2026-08-29",
-    "time": "09:30"
+    "time": "08:30"
    },
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
+   "est": false,
+   "premiere": "2026-07-25",
+   "time": "09:30",
+   "weekday": 5,
+   "status": "FINISHED",
    "continuing": "Summer 2026"
   },
   {
@@ -1593,12 +1781,14 @@
    ],
    "dub": {
     "premiere": "2026-07-16",
-    "time": "11:00"
+    "time": "10:00"
    },
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-07-02",
    "time": "10:00",
    "weekday": 3,
+   "status": "RELEASING",
    "continuing": "Summer 2026"
   },
   {
@@ -1614,12 +1804,14 @@
    ],
    "dub": {
     "premiere": "2026-07-19",
-    "time": "03:30"
+    "time": "02:30"
    },
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
+   "est": false,
+   "premiere": "2026-07-05",
+   "time": "02:30",
+   "weekday": 6,
+   "status": "FINISHED",
    "continuing": "Summer 2026"
   },
   {
@@ -1635,12 +1827,14 @@
    ],
    "dub": {
     "premiere": "2026-08-21",
-    "time": "11:00"
+    "time": "10:00"
    },
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
+   "est": false,
+   "premiere": "2026-07-17",
+   "time": "10:00",
+   "weekday": 4,
+   "status": "FINISHED",
    "continuing": "Summer 2026"
   },
   {
@@ -1655,9 +1849,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-07-03",
    "time": "10:30",
    "weekday": 4,
+   "status": "RELEASING",
    "continuing": "Summer 2026"
   },
   {
@@ -1673,9 +1869,11 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "est": false,
+   "premiere": "2026-07-07",
    "time": "11:35",
    "weekday": 1,
+   "status": "RELEASING",
    "continuing": "Summer 2026"
   },
   {
@@ -1688,9 +1886,11 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
+   "est": false,
+   "premiere": "2026-08-06",
+   "time": "18:00",
+   "weekday": 3,
+   "status": "RELEASING",
    "continuing": "Summer 2026"
   },
   {
@@ -1706,6 +1906,8 @@
    "premiere": null,
    "time": null,
    "weekday": null,
+   "est": false,
+   "status": "RELEASING",
    "continuing": "Summer 2026"
   }
  ]
