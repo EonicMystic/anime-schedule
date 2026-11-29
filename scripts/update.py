@@ -121,6 +121,7 @@ query ($season: MediaSeason, $year: Int, $page: Int) {
       status
       title { english romaji }
       synonyms
+      coverImage { medium }
       startDate { year month day }
       endDate { year month day }
       nextAiringEpisode { airingAt episode }
@@ -177,6 +178,7 @@ def build_show(m):
         "url": m["siteUrl"],
         "episodes": m.get("episodes"),
         "length": m.get("duration"),  # minutes per episode
+        "cover": (m.get("coverImage") or {}).get("medium"),
         # Episodes out so far (as of this run), for "new episode" badges on tracked shows.
         "aired": (m.get("episodes") if m.get("status") == "FINISHED"
                   else (m["nextAiringEpisode"]["episode"] - 1 if m.get("nextAiringEpisode") else None)),
@@ -216,7 +218,7 @@ def build_show(m):
 
 
 MAL_URL = "https://api.myanimelist.net/v2/anime/season/{year}/{season}"
-MAL_FIELDS = "alternative_titles,media_type,start_season,average_episode_duration,num_episodes,nsfw"
+MAL_FIELDS = "alternative_titles,media_type,start_season,average_episode_duration,num_episodes,nsfw,main_picture"
 
 
 def fetch_mal(season, year, client_id):
@@ -267,6 +269,7 @@ def merge_mal(shows, season, year, client_id):
         shows.append({
             "id": None, "malId": n["id"], "title": en or n.get("title"), "romaji": n.get("title"),
             "url": f"https://myanimelist.net/anime/{n['id']}", "episodes": n.get("num_episodes") or None,
+            "cover": (n.get("main_picture") or {}).get("medium"),
             "length": round(n["average_episode_duration"] / 60) if n.get("average_episode_duration") else None,
             "services": [], "premiere": None, "jpTime": None, "weekday": None,
             "usTime": None, "usWeekday": None, "dub": None, "note": None, "_names": names,
@@ -401,6 +404,14 @@ def add_us_times(shows, season, year, token):
             show["length"] = e["lengthMin"]
         if names_obj.get("english") and show["title"] == show.get("romaji"):
             show["title"] = names_obj["english"]
+        if e.get("route"):
+            show["_route"] = e["route"]
+        # Delays and breaks (US sub first, then the Japanese airing).
+        dfrom = as_dt(e.get("subDelayedFrom")) or as_dt(e.get("delayedFrom"))
+        duntil = as_dt(e.get("subDelayedUntil")) or as_dt(e.get("delayedUntil"))
+        if duntil and duntil.astimezone(TZ).date() >= datetime.now(TZ).date():
+            show["delay"] = {"from": dfrom.astimezone(TZ).strftime("%Y-%m-%d") if dfrom else None,
+                             "until": duntil.astimezone(TZ).strftime("%Y-%m-%d")}
         dub = as_dt(e.get("dubPremier"))
         if dub:
             dt_ = as_time(e.get("dubTime"))
@@ -444,34 +455,44 @@ def add_us_times(shows, season, year, token):
 
 
 def apply_this_week(shows, token):
-    """This week's US sub timetable: exact slots for shows already airing (moves, breaks)."""
-    by_name = {}
+    """US sub timetable for this week and next: exact upcoming episodes (number and time,
+    delays included) and the current weekly slot for shows already airing."""
+    by_name, by_route = {}, {}
     for s in shows:
         for n in s["_names"]:
             by_name.setdefault(n, s)
-
-    y, w, _ = date.today().isocalendar()
-    try:
-        week = as_get(f"{AS_URL}?tz=UTC&year={y}&week={w}", token)
-    except Exception as e:
-        print(f"This week's timetable skipped: {e}")
-        return
-    if isinstance(week, dict):
-        week = pick(week, "timetables", "anime", "data") or []
+        if s.get("_route"):
+            by_route.setdefault(s["_route"], s)
+    today = date.today()
     n = 0
-    for e in week:
-        if (pick(e, "airType") or "sub").lower() != "sub":
+    for d in (today, today + timedelta(days=7)):
+        y, w, _ = d.isocalendar()
+        try:
+            week = as_get(f"{AS_URL}?tz=UTC&year={y}&week={w}", token)
+        except Exception as e:
+            print(f"Timetable for {y}-W{w} skipped: {e}")
             continue
-        show = match_show(shows, by_name, None, None, [pick(e, "english"), pick(e, "romaji"), pick(e, "title")])
-        t = as_dt(pick(e, "episodeDate"))
-        if show and t:
+        if isinstance(week, dict):
+            week = pick(week, "timetables", "anime", "data") or []
+        for e in week:
+            if (pick(e, "airType") or "sub").lower() != "sub":
+                continue
+            show = by_route.get(pick(e, "route")) or match_show(shows, by_name, None, None,
+                                                               [pick(e, "english"), pick(e, "romaji"), pick(e, "title")])
+            t = as_dt(pick(e, "episodeDate"))
+            if not (show and t):
+                continue
             t = t.astimezone(TZ)
-            show["usTime"] = t.strftime("%H:%M")
-            show["usWeekday"] = t.weekday()
-            show["est"] = False
+            ep = pick(e, "episodeNumber")
+            eps = show.setdefault("_eps", {})
+            eps[t.isoformat()] = {"ep": ep, "at": t.strftime("%Y-%m-%dT%H:%M")}
+            if d == today:
+                show["usTime"] = t.strftime("%H:%M")
+                show["usWeekday"] = t.weekday()
+                show["est"] = False
             n += 1
-    print(f"This week's timetable: updated {n} shows")
-
+        time.sleep(1)
+    print(f"Timetable: {n} upcoming episodes matched")
 
 
 def build_season(season, year, mal_id, token):
@@ -511,6 +532,10 @@ def finish(s):
     out["time"] = s.get("usTime")
     out["weekday"] = s.get("usWeekday")
     out["est"] = bool(s.get("est"))
+    # Upcoming US releases from the timetable, in CST, keeping ones from the last 12 hours
+    # so a just-released episode can still show as out now.
+    cutoff = (datetime.now(TZ) - timedelta(hours=12)).strftime("%Y-%m-%dT%H:%M")
+    out["upcoming"] = sorted((v for v in (s.get("_eps") or {}).values() if v["at"] >= cutoff), key=lambda v: v["at"])
     out["status"] = s.get("_status")  # AniList: FINISHED, RELEASING, NOT_YET_RELEASED, HIATUS, CANCELLED
     return out
 
