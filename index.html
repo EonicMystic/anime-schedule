@@ -109,7 +109,8 @@ footer a{color:var(--accent)}
 </div>
 
 <script>
-const P={cr:["Crunchyroll","--cr"],nf:["Netflix","--nf"],hd:["HIDIVE","--hd"],pv:["Prime Video","--pv"],hu:["Hulu","--hu"],dp:["Disney+","--dp"],tba:["Service TBA","--tba"]};
+// Streaming services come from data.json (edit services.json in the repo to add one).
+let P={cr:["Crunchyroll","#f47521"],nf:["Netflix","#e50914"],hd:["HIDIVE","#1a9ad6"],pv:["Prime Video","#1399c6"],hu:["Hulu","#1ce783"],dp:["Disney+","#3d63f2"],tba:["Service TBA","var(--tba)"]};
 const DOW=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
 let view="prem", active=new Set(Object.keys(P)), shows=[];
 // Watchlist: saved in this browser only.
@@ -123,7 +124,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 const dt=d=>new Date(d+"T12:00:00");
 function fmtTime(t){if(!t)return "TBA";let[h,m]=t.split(":").map(Number);const ap=h<12?"AM":"PM";h=h%12||12;return `${h}:${String(m).padStart(2,"0")} ${ap}`}
 const svc=s=>s.services.length?s.services:["tba"];
-function plats(s){return svc(s).map(p=>{const[n,v]=P[p]||[p,"--tba"];return `<span class="plat"><span class="dot" style="background:var(${v})"></span>${n}</span>`}).join("")}
+function plats(s){return svc(s).map(p=>{const[n,c]=P[p]||[p,"var(--tba)"];return `<span class="plat"><span class="dot" style="background:${c}"></span>${esc(n)}</span>`}).join("")}
 // All times are US streaming release times in Central.
 function timeCell(s){return `<div class="time ${s.time?"":"na"}">${fmtTime(s.time)}</div>`}
 function title(s){return s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}
@@ -173,6 +174,7 @@ document.getElementById("out").addEventListener("click",e=>{
 });
 fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   shows=d.shows;
+  if(d.services){P={};Object.entries(d.services).forEach(([k,v])=>P[k]=[v.name,v.color]);P.tba=["Service TBA","var(--tba)"];active=new Set(Object.keys(P));}
   const name=`${d.season} ${d.year}`;
   document.getElementById("h1").textContent=`${name} Anime Schedule`;
   document.title=`${name} Anime Schedule`;
@@ -183,7 +185,7 @@ fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status
   const F=document.getElementById("filters");F.innerHTML="";
   Object.entries(P).filter(([k])=>used.has(k)).forEach(([k,[n,v]])=>{
     const b=document.createElement("button");b.id="f-"+k;b.setAttribute("aria-pressed","true");
-    b.innerHTML=`<span class="dot" style="background:var(${v})"></span>${n}`;
+    b.innerHTML=`<span class="dot" style="background:${v}"></span>${esc(n)}`;
     b.onclick=()=>{active.has(k)?active.delete(k):active.add(k);b.setAttribute("aria-pressed",active.has(k));render()};
     F.appendChild(b);
   });
