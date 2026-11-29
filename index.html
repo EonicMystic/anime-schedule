@@ -68,10 +68,18 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .plat{display:inline-flex;align-items:center;gap:5px;font-weight:600}
 .flag{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;background:var(--accent-soft);color:var(--accent);padding:1px 6px;border-radius:4px}
 .empty{padding:14px 16px;color:var(--muted);font-size:13.5px}
-.tba-list .row{grid-template-columns:minmax(0,1fr)}
+.row{grid-template-columns:86px minmax(0,1fr) auto}
+.tba-list .row{grid-template-columns:minmax(0,1fr) auto}
+.seg{display:inline-grid;grid-template-columns:repeat(4,auto);gap:2px;border-radius:14px}
+.seg button{border-radius:11px;white-space:nowrap}
+.watch{align-self:start;border:1px solid var(--line);background:var(--surface);color:var(--muted);font:600 12.5px var(--body);padding:5px 10px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.watch:hover{border-color:var(--accent);color:var(--ink)}
+.watch[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.count{font-family:var(--mono);font-size:11px;margin-left:5px;opacity:.8}
 footer{font-size:12.5px;color:var(--muted)}
 footer a{color:var(--accent)}
-@media (max-width:480px){.row{grid-template-columns:72px minmax(0,1fr)}}
+@media (max-width:560px){.seg{display:grid;grid-template-columns:1fr 1fr;width:100%}}
+@media (max-width:480px){.row{grid-template-columns:72px minmax(0,1fr) auto}}
 </style>
 
 </head>
@@ -89,6 +97,8 @@ footer a{color:var(--accent)}
     <div class="seg" role="group" aria-label="View">
       <button id="v-prem" aria-pressed="true">Premieres</button>
       <button id="v-week" aria-pressed="false">Weekly</button>
+      <button id="v-myprem" aria-pressed="false">My Premieres<span class="count" id="c1"></span></button>
+      <button id="v-myweek" aria-pressed="false">My Weekly<span class="count" id="c2"></span></button>
     </div>
     <div class="filters" id="filters" role="group" aria-label="Streaming service filter"></div>
   </div>
@@ -102,6 +112,13 @@ footer a{color:var(--accent)}
 const P={cr:["Crunchyroll","--cr"],nf:["Netflix","--nf"],hd:["HIDIVE","--hd"],pv:["Prime Video","--pv"],hu:["Hulu","--hu"],dp:["Disney+","--dp"],tba:["Service TBA","--tba"]};
 const DOW=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
 let view="prem", active=new Set(Object.keys(P)), shows=[];
+// Watchlist: saved in this browser only.
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const watched=new Set(store.get("watchlist",[]));
+view=store.get("view","prem");
+const sid=s=>s.id>0?"al"+s.id:s.malId?"mal"+s.malId:"t:"+s.title;
+const isMine=()=>view==="myprem"||view==="myweek";
+function watchBtn(s){const on=watched.has(sid(s));return `<button class="watch" data-id="${esc(sid(s))}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} my shows: ${esc(s.title)}">${on?"✓ Watching":"+ Watch"}</button>`}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const dt=d=>new Date(d+"T12:00:00");
 function fmtTime(t){if(!t)return "TBA";let[h,m]=t.split(":").map(Number);const ap=h<12?"AM":"PM";h=h%12||12;return `${h}:${String(m).padStart(2,"0")} ${ap}`}
@@ -110,18 +127,24 @@ function plats(s){return svc(s).map(p=>{const[n,v]=P[p]||[p,"--tba"];return `<sp
 // All times are US streaming release times in Central.
 function timeCell(s){return `<div class="time ${s.time?"":"na"}">${fmtTime(s.time)}</div>`}
 function title(s){return s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}
+const eps=s=>`<span>${s.episodes?`${s.episodes} episode${s.episodes===1?"":"s"}`:"Episodes TBA"}</span>`;
 function row(s,showDate){
   const flags=s.note?`<span class="flag">${esc(s.note)}</span>`:"";
   const date=showDate&&s.premiere?`<span>Starts ${dt(s.premiere).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
-  return `<div class="row">${timeCell(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${date}${flags}</div></div></div>`;
+  return `<div class="row">${timeCell(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${date}${flags}</div></div>${watchBtn(s)}</div>`;
 }
 const key=s=>s.time||"99";
 const byTime=(a,b)=>key(a)<key(b)?-1:key(a)>key(b)?1:0;
 function render(){
-  const list=shows.filter(s=>svc(s).some(p=>active.has(p)));
+  const mine=isMine();
+  const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s))));
+  const n=shows.filter(s=>watched.has(sid(s))).length;
+  document.getElementById("c1").textContent=n?`(${n})`:"";
+  document.getElementById("c2").textContent=n?`(${n})`:"";
+  if(mine&&!n){document.getElementById("out").innerHTML=`<div class="note"><b>No shows picked yet.</b> Tap <b>+ Watch</b> on any show in Premieres or Weekly, and it shows up here. Your picks are saved in this browser.</div>`;return}
   const dated=list.filter(s=>s.premiere), timed=list.filter(s=>s.time&&s.weekday!=null), undated=list.filter(s=>!s.premiere&&!s.time);
   let h="";
-  if(view==="prem"){
+  if(view==="prem"||view==="myprem"){
     const by={};dated.forEach(s=>(by[s.premiere]??=[]).push(s));
     Object.keys(by).sort().forEach(d=>{
       h+=`<section class="day"><h2>${dt(d).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"})}<small>${by[d].length} premiere${by[d].length>1?"s":""}</small></h2>${by[d].sort(byTime).map(s=>row(s,false)).join("")}</section>`;
@@ -131,16 +154,23 @@ function render(){
     timed.forEach(s=>by[s.weekday].push(s));
     DOW.forEach((name,i)=>{
       const items=by[i].sort(byTime);
-      h+=`<section class="day"><h2>${name}s<small>${items.length} show${items.length===1?"":"s"}</small></h2>${items.length?items.map(s=>row(s,true)).join(""):`<div class="empty">Nothing airs this day with the current filter.</div>`}</section>`;
+      if(mine&&!items.length) return;
+      h+=`<section class="day"><h2>${name}s<small>${items.length} show${items.length===1?"":"s"}</small></h2>${items.length?items.map(s=>row(s,true)).join(""):`<div class="empty">${mine?"None of your shows air this day.":"Nothing airs this day with the current filter."}</div>`}</section>`;
     });
   }
-  if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div></div></div>`).join("")}</section>`;
+  if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div></div>${watchBtn(s)}</div>`).join("")}</section>`;
   if(!h) h=`<div class="note">No shows match this filter. Turn a service back on above.</div>`;
   document.getElementById("out").innerHTML=`<div style="display:grid;gap:14px">${h}</div>`;
 }
-function setView(v){view=v;document.getElementById("v-prem").setAttribute("aria-pressed",v==="prem");document.getElementById("v-week").setAttribute("aria-pressed",v==="week");render()}
-document.getElementById("v-prem").onclick=()=>setView("prem");
-document.getElementById("v-week").onclick=()=>setView("week");
+const VIEWS=["prem","week","myprem","myweek"];
+function setView(v){if(!VIEWS.includes(v))v="prem";view=v;store.set("view",v);VIEWS.forEach(x=>document.getElementById("v-"+x).setAttribute("aria-pressed",x===v));if(shows.length)render()}
+VIEWS.forEach(x=>document.getElementById("v-"+x).onclick=()=>setView(x));
+setView(view);
+document.getElementById("out").addEventListener("click",e=>{
+  const b=e.target.closest(".watch");if(!b)return;
+  const id=b.dataset.id;watched.has(id)?watched.delete(id):watched.add(id);
+  store.set("watchlist",[...watched]);render();
+});
 fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   shows=d.shows;
   const name=`${d.season} ${d.year}`;
@@ -161,3 +191,4 @@ fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status
 }).catch(()=>{document.getElementById("note").innerHTML="<b>Couldn't load the schedule.</b> Refresh the page to try again.";});
 </script>
 </body>
+</html>
