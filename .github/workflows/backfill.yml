@@ -1,0 +1,60 @@
+name: Backfill archive
+
+# Run by hand from the Actions tab. Builds past seasons into the archive.
+# Seasons that are already archived are skipped, so it's safe to run again.
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        description: "First season to build, like 1963-winter"
+        required: true
+        default: "1963-winter"
+      to:
+        description: "Last season to build (leave blank for the season before Previous)"
+        required: false
+        default: ""
+      force:
+        description: "Rebuild seasons that are already archived"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-schedule
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build archived seasons
+        env:
+          ANIMESCHEDULE_TOKEN: ${{ secrets.ANIMESCHEDULE_TOKEN }}
+          MAL_CLIENT_ID: ${{ secrets.MAL_CLIENT_ID }}
+          FROM: ${{ inputs.from }}
+          TO: ${{ inputs.to }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: python scripts/update.py backfill "$FROM" "$TO" $FORCE
+
+      # Runs even if the build stops partway, so finished seasons are kept.
+      - name: Commit archived seasons
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Backfill archive"
+            git push
+          fi
