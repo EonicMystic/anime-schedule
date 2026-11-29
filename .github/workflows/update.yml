@@ -38,5 +38,12 @@ jobs:
             echo "No changes"
           else
             git commit -m "Update schedule data"
-            git push
+            # Pull in anything committed while this ran (like edits you uploaded), then push.
+            # Data files are this workflow's own output, so its version wins any overlap.
+            for i in 1 2 3 4 5; do
+              git pull --rebase -X theirs origin main && git push && exit 0
+              echo "Push didn't go through (attempt $i), trying again"
+              sleep $((i * 10))
+            done
+            exit 1
           fi
