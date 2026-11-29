@@ -15,7 +15,7 @@ Sources
 - AnimeSchedule.net (needs the ANIMESCHEDULE_TOKEN secret): US sub and dub
   release dates and times.
 
-Only US streaming release times are written, in Central Time (America/Chicago).
+Only US streaming release times are written, all in CST (UTC-6) year-round.
 """
 
 import json
@@ -26,9 +26,9 @@ import time
 import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
-from zoneinfo import ZoneInfo
 
-TZ = ZoneInfo("America/Chicago")
+# Every time is written in CST (UTC-6) all year, with no switch to daylight time.
+TZ = timezone(timedelta(hours=-6), "CST")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 SEASONS_DIR = os.path.join(DATA_DIR, "seasons")
@@ -176,10 +176,10 @@ def build_show(m):
         "url": m["siteUrl"],
         "episodes": m.get("episodes"),
         "services": services_from_links(m.get("externalLinks")),
-        "premiere": None,      # YYYY-MM-DD in Central
-        "jpTime": None,        # HH:MM Central, Japanese broadcast
-        "weekday": None,       # 0=Monday ... 6=Sunday, in Central
-        "usTime": None,        # HH:MM Central, US sub release (AnimeSchedule)
+        "premiere": None,      # YYYY-MM-DD in CST
+        "jpTime": None,        # HH:MM CST, Japanese broadcast
+        "weekday": None,       # 0=Monday ... 6=Sunday, in CST
+        "usTime": None,        # HH:MM CST, US sub release (AnimeSchedule)
         "usWeekday": None,
         "dub": None,           # {"premiere": YYYY-MM-DD, "time": HH:MM or None} when an English dub is announced
         "note": None,
@@ -318,6 +318,15 @@ def as_time(v):
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
 
 
+def at_time(d, t):
+    """Date d (UTC) with the hour and minute of t (UTC); d unchanged if t is None."""
+    d = d.astimezone(timezone.utc)
+    if t is None:
+        return d
+    t = t.astimezone(timezone.utc)
+    return d.replace(hour=t.hour, minute=t.minute)
+
+
 def id_from(v):
     m = re.search(r"(\d+)", str(v or ""))
     return int(m.group(1)) if m else None
@@ -364,6 +373,7 @@ def add_us_times(shows, season, year, token):
         return False
 
     found = with_date = dubbed = 0
+    sources = {"sub": 0, "subtime": 0, "premiere": 0}
 
     matched = 0
     for e in entries:
@@ -390,20 +400,36 @@ def add_us_times(shows, season, year, token):
             t = dub.astimezone(TZ)
             show["dub"] = {"premiere": t.strftime("%Y-%m-%d"), "time": t.strftime("%H:%M") if dt_ else None}
             dubbed += 1
-        prem = as_dt(e.get("subPremier"))
+        # US sub time. AnimeSchedule leaves the sub date empty for many simulcasts
+        # ("Sub will use Raw if Sub is not available"), so fall back step by step.
         st = as_time(e.get("subTime"))
-        if prem and st:
-            # subTime holds the weekly hour and minute; put it on the premiere's date.
-            prem = prem.astimezone(timezone.utc).replace(hour=st.astimezone(timezone.utc).hour,
-                                                       minute=st.astimezone(timezone.utc).minute)
-        if prem:
-            t = prem.astimezone(TZ)
+        sub = as_dt(e.get("subPremier"))
+        raw = as_dt(e.get("premier"))
+        est = False
+        if sub:
+            when = at_time(sub, st)
+            how = "sub"
+        elif raw and st:
+            when = at_time(raw, st)
+            if when < raw:  # the sub can't come out before the Japanese airing
+                when += timedelta(days=1)
+            how = "subtime"
+        elif raw:
+            when = at_time(raw, as_time(e.get("jpnTime")))
+            est, how = True, "premiere"
+        else:
+            when = None
+        if when:
+            t = when.astimezone(TZ)
             show["usPremiere"] = t.strftime("%Y-%m-%d")
             show["usTime"] = t.strftime("%H:%M")
             show["usWeekday"] = t.weekday()
+            show["est"] = est
+            sources[how] += 1
             matched += 1
-    print(f"  AnimeSchedule: {len(entries)} listed, {found} matched, {matched} with a US sub date, "
-          f"{dubbed} with an English dub announced")
+    print(f"  AnimeSchedule: {len(entries)} listed, {found} matched, {matched} with a US time "
+          f"({sources['sub']} from the sub date, {sources['subtime']} from the sub time, "
+          f"{sources['premiere']} estimated from the premiere), {dubbed} with an English dub announced")
     return True
 
 
@@ -416,7 +442,7 @@ def apply_this_week(shows, token):
 
     y, w, _ = date.today().isocalendar()
     try:
-        week = as_get(f"{AS_URL}?tz=America/Chicago&year={y}&week={w}", token)
+        week = as_get(f"{AS_URL}?tz=UTC&year={y}&week={w}", token)
     except Exception as e:
         print(f"This week's timetable skipped: {e}")
         return
@@ -432,6 +458,7 @@ def apply_this_week(shows, token):
             t = t.astimezone(TZ)
             show["usTime"] = t.strftime("%H:%M")
             show["usWeekday"] = t.weekday()
+            show["est"] = False
             n += 1
     print(f"This week's timetable: updated {n} shows")
 
@@ -473,6 +500,8 @@ def finish(s):
     out["premiere"] = s.get("usPremiere")
     out["time"] = s.get("usTime")
     out["weekday"] = s.get("usWeekday")
+    out["est"] = bool(s.get("est"))
+    out["status"] = s.get("_status")  # AniList: FINISHED, RELEASING, NOT_YET_RELEASED, HIATUS, CANCELLED
     return out
 
 
