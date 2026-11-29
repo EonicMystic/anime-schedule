@@ -648,10 +648,15 @@ def backfill(start_text, end_text, force):
             print(f"{season_label(*sy)}: already archived, skipping")
             prev_shows, skipped = None, skipped + 1
         else:
-            shows, _ = build_season(*sy, mal_id, token) if token else build_season_no_times(*sy, mal_id)
-            if shows:
+            shows, ok = build_season(*sy, mal_id, token) if token else build_season_no_times(*sy, mal_id)
+            if shows and token and not ok and os.path.exists(path):
+                # Don't replace a saved season's US times if AnimeSchedule didn't answer this time.
+                print(f"{season_label(*sy)}: AnimeSchedule had nothing this run, keeping the saved file")
+            elif shows:
                 write_season(sy, shows, prev_shows, now)
                 done += 1
+            elif os.path.exists(path):
+                print(f"{season_label(*sy)}: AniList had nothing this run, keeping the saved file")
             else:
                 print(f"{season_label(*sy)}: no TV anime listed, skipping")
             prev_shows = shows
