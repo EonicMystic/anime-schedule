@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Winter 2027 Anime Schedule</title>
-<meta name="description" content="Every Winter 2027 anime by premiere date and weekly time slot in Central Time, with where each one streams in the US.">
-<meta property="og:title" content="Winter 2027 Anime Schedule">
-<meta property="og:description" content="Winter 2027 anime by day, time and streaming service.">
+<title>Anime Schedule</title>
+<meta name="description" content="This season's anime by premiere date and weekly time slot in Central Time, with where each one streams in the US. Updated daily.">
+<meta property="og:title" content="Anime Schedule">
+<meta property="og:description" content="This season's anime by day, time and streaming service, updated daily.">
 <meta property="og:url" content="https://eonicmystic.github.io/anime-schedule/">
 <meta property="og:image" content="https://eonicmystic.github.io/anime-schedule/anime-preview.png">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@ html,body{margin:0}
 :root{
   --bg:#f3f5f9; --surface:#ffffff; --ink:#141a2b; --muted:#5b6478; --line:#dde2ec;
   --accent:#2f5bea; --accent-soft:#e6ecfd; --snow:#eaf0fb;
-  --cr:#e8590c; --nf:#d61f2b; --hd:#1a8fc9; --pv:#0f79af; --tba:#8a93a6;
+  --cr:#e8590c; --nf:#d61f2b; --hd:#1a8fc9; --pv:#0f79af; --hu:#1c9b4f; --dp:#2b4fd6; --tba:#8a93a6;
   --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
   --body:"Inter",ui-sans-serif,system-ui,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
@@ -28,11 +28,11 @@ html,body{margin:0}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0e121c; --surface:#161c2a; --ink:#e8ecf5; --muted:#99a2b8; --line:#273047;
   --accent:#7d9bff; --accent-soft:#1f2a4a; --snow:#141b2c;
-  --cr:#ff8a3d; --nf:#ff5560; --hd:#4cc0f5; --pv:#4fb3e8; --tba:#7f88a0; color-scheme:dark}}
+  --cr:#ff8a3d; --nf:#ff5560; --hd:#4cc0f5; --pv:#4fb3e8; --hu:#4fd383; --dp:#7d95ff; --tba:#7f88a0; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0e121c; --surface:#161c2a; --ink:#e8ecf5; --muted:#99a2b8; --line:#273047;
   --accent:#7d9bff; --accent-soft:#1f2a4a; --snow:#141b2c;
-  --cr:#ff8a3d; --nf:#ff5560; --hd:#4cc0f5; --pv:#4fb3e8; --tba:#7f88a0; color-scheme:dark}
+  --cr:#ff8a3d; --nf:#ff5560; --hd:#4cc0f5; --pv:#4fb3e8; --hu:#4fd383; --dp:#7d95ff; --tba:#7f88a0; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
 .wrap{max-width:860px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:20px}
@@ -61,6 +61,10 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .time{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums;color:var(--ink);padding-top:1px}
 .time.na{color:var(--tba)}
 .t{font-weight:600}
+.t a{color:inherit;text-decoration:none}
+.t a:hover{text-decoration:underline}
+.sub{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+.time.jp{color:var(--muted)}
 .meta{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:3px;font-size:12.5px;color:var(--muted);align-items:center}
 .plat{display:inline-flex;align-items:center;gap:5px;font-weight:600}
 .flag{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;background:var(--accent-soft);color:var(--accent);padding:1px 6px;border-radius:4px}
@@ -75,138 +79,94 @@ footer a{color:var(--accent)}
 <body>
 <div class="wrap">
   <header>
-    <div class="eyebrow">Jan – Mar 2027 · Central Time</div>
-    <h1>Winter 2027 Anime Schedule</h1>
-    <p>Every Winter 2027 TV anime with a confirmed premiere, by first air date, plus the weekly slot each one keeps after that.</p>
+    <div class="eyebrow" id="eyebrow">Central Time · updated daily</div>
+    <h1 id="h1">Anime Schedule</h1>
+    <p>Every TV anime this season with a confirmed premiere, by first air date, plus the weekly slot each one keeps after that.</p>
   </header>
 
-  <div class="note"><b>About the times.</b> Each time is the first Japanese release, converted to Central. US simulcasts usually go up at that time or within a few hours after. Crunchyroll, HIDIVE and Netflix post exact US upload times in mid-December, so check back then. Short-form shows and films are left out. Info as of Nov 28, 2026.</div>
+  <div class="note" id="note"><b>About the times.</b> Loading…</div>
 
   <div class="controls">
     <div class="seg" role="group" aria-label="View">
       <button id="v-prem" aria-pressed="true">Premieres</button>
       <button id="v-week" aria-pressed="false">Weekly</button>
     </div>
-    <div class="filters" id="filters" role="group" aria-label="Platform filter"></div>
+    <div class="filters" id="filters" role="group" aria-label="Streaming service filter"></div>
   </div>
 
   <main id="out"></main>
 
-  <footer>Sources: <a href="https://www.livechart.me/winter-2027/all" target="_blank" rel="noopener">LiveChart Winter 2027</a> · <a href="https://primetimeanime.com/blog/new-anime-release-dates-2026-complete-schedule" target="_blank" rel="noopener">PrimeTime Anime</a> · <a href="https://animecorner.me/exclusive-giant-ojosama-joins-hidive-winter-2027-lineup-anime-frontier-premiere-set-for-december-4/" target="_blank" rel="noopener">Anime Corner (HIDIVE)</a></footer>
+  <footer id="foot">Data from <a href="https://anilist.co" target="_blank" rel="noopener">AniList</a> and <a href="https://animeschedule.net" target="_blank" rel="noopener">AnimeSchedule.net</a>. Vibe coded with Claude; check the streaming service if something looks off.</footer>
 </div>
 
 <script>
-const P={cr:["Crunchyroll","--cr"],nf:["Netflix","--nf"],hd:["HIDIVE","--hd"],pv:["Prime Video (JP)","--pv"],tba:["US streamer TBA","--tba"]};
-// date = premiere date in Central; t = Central time "HH:MM" (24h) or null when only a date is known
-const S=[
- {d:"2026-12-30",t:"09:00",n:"The Reincarnated Elf Left on a Journey to Master His Magic",p:"tba",note:"Japan streaming first"},
- {d:"2027-01-01",t:"07:30",n:"The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess",p:"tba"},
- {d:"2027-01-01",t:"10:00",n:"In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked",p:"tba"},
- {d:"2027-01-03",t:"08:30",n:"The Kept Man of the Princess Knight",p:"tba"},
- {d:"2027-01-04",t:"08:00",n:"Welcome to Demon School! Iruma-kun: IruMafia Edition",p:"tba"},
- {d:"2027-01-04",t:"11:00",n:"Shin Oishinbo",p:"tba"},
- {d:"2027-01-04",t:null,n:"Magical Buffs: The Support Caster Is Stronger Than He Realized!",p:"cr"},
- {d:"2027-01-04",t:null,n:"Mera × Death: The Strange Love Between Me and the Reaper",p:"tba"},
- {d:"2027-01-05",t:"09:00",n:"Medaka Kuroiwa Is Impervious to My Charms Season 2",p:"cr"},
- {d:"2027-01-06",t:"07:30",n:"Multi-Mind Mayhem",p:"tba",note:"2-episode premiere"},
- {d:"2027-01-06",t:"08:00",n:"Bride of the Barrier Master",p:"nf",note:"Double-length premiere"},
- {d:"2027-01-07",t:"06:25",n:"Gacha Girls Corps",p:"cr"},
- {d:"2027-01-07",t:"08:56",n:"CHARISMA",p:"tba"},
- {d:"2027-01-07",t:"09:00",n:"I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",p:"tba"},
- {d:"2027-01-07",t:"09:26",n:"Are You a Landmine, Chihara-san?",p:"tba"},
- {d:"2027-01-07",t:"09:30",n:"Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",p:"cr"},
- {d:"2027-01-08",t:"08:00",n:"The Guy She Was Interested In Wasn't a Guy At All",p:"cr"},
- {d:"2027-01-08",t:"08:30",n:"BLESS",p:"cr"},
- {d:"2027-01-08",t:"08:30",n:"BanG Dream! MyGO!!!!! // Ave Mujica",p:"tba"},
- {d:"2027-01-08",t:"09:30",n:"Now That We Draw",p:"tba"},
- {d:"2027-01-08",t:"10:23",n:"Historie",p:"pv",note:"2-episode premiere"},
- {d:"2027-01-08",t:null,n:"Cardfight!! Vanguard Veil Lift",p:"tba"},
- {d:"2027-01-09",t:"02:30",n:"YAIBA: Samurai Legend Season 2",p:"tba"},
- {d:"2027-01-09",t:"07:00",n:"The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",p:"cr"},
- {d:"2027-01-09",t:"08:00",n:"Wound & Bandage",p:"tba"},
- {d:"2027-01-09",t:"08:30",n:"Akane-banashi Season 2",p:"tba",note:"Season 1 is on Netflix"},
- {d:"2027-01-09",t:"09:00",n:"Mashle: Magic and Muscles Season 3",p:"cr"},
- {d:"2027-01-09",t:"09:55",n:"The Fable Season 2",p:"tba"},
- {d:"2027-01-09",t:"10:00",n:"A Pen, Handcuffs, and a Common-Law Marriage",p:"tba"},
- {d:"2027-01-10",t:"01:30",n:"Mercedes and the Waning Moon",p:"tba"},
- {d:"2027-01-10",t:"02:00",n:"Shangri-La Frontier Season 3",p:"cr",note:"Two cours back-to-back"},
- {d:"2027-01-10",t:"02:30",n:"Red Cat Ramen Season 2",p:"tba",note:"Season 1 was on Crunchyroll"},
- {d:"2027-01-10",t:"07:30",n:"Love Live! Hasunosora Jogakuin School Idol Club",p:"tba",note:"7 episodes"},
- {d:"2027-01-10",t:"08:30",n:"Inherit the Winds",p:"tba"},
- {d:"2027-01-18",t:"09:00",n:"SAKAMOTO DAYS Season 2",p:"nf",note:"Later episodes hit Netflix before the TV slot"}
-];
-const TBA=[
- {n:"Giant Ojosama",p:"hd",note:"HIDIVE exclusive"},
- {n:"One-Punch Man Season 3 Part 2",p:"tba",note:"Part 1 is on Hulu"},
- {n:"Spice and Wolf: Merchant Meets the Wise Wolf Season 2",p:"cr"},
- {n:"The Cat and the Dragon Season 2",p:"cr"},
- {n:"The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",p:"cr"},
- {n:"Though I Am an Inept Villainess Cour 2",p:"cr"},
- {n:"SSS-Class Revival Hunter",p:"cr"},
- {n:"Sekiro: No Defeat",p:"cr"},
- {n:"Dengeki Daisy",p:"cr"},
- {n:"Hirayasumi",p:"nf"},
- {n:"Marriagetoxin Season 2",p:"tba"},
- {n:"Isshiki-san Wants to Know About Love",p:"tba"},
- {n:"I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too Season 2",p:"tba"},
- {n:"Tales of Matsurika: The Girl Who Never Forgets",p:"tba"},
- {n:"Murciélago",p:"tba"},
- {n:"Tsugumi Project",p:"tba"},
- {n:"Red Riding Hood: A Detective Story",p:"tba"},
- {n:"The Fledgling Demon Lord's Starter Shop",p:"tba"},
- {n:"Because I, the True Saint, Was Banished, That Country Is Done For!",p:"tba"},
- {n:"The Diary of a Middle-Aged Sage's Carefree Life in Another World",p:"tba"},
- {n:"Reincarnation in the Game World Dankatsu",p:"tba"},
- {n:"My Sword Saint Master Is Too Cute to Live With!",p:"tba"},
- {n:"Getting Shots on a Frying Pan",p:"tba"},
- {n:"ARCANADEA",p:"tba"},
- {n:"Golden Kamuy Final Season: Runaway Train Arc",p:"tba",note:"Winter 2027 window only"},
- {n:"THE ONE PIECE",p:"nf",note:"February · all 7 episodes at once"}
-];
-const DOW=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-let view="prem", active=new Set(Object.keys(P));
-const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const P={cr:["Crunchyroll","--cr"],nf:["Netflix","--nf"],hd:["HIDIVE","--hd"],pv:["Prime Video","--pv"],hu:["Hulu","--hu"],dp:["Disney+","--dp"],tba:["Service TBA","--tba"]};
+const DOW=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
+let view="prem", active=new Set(Object.keys(P)), shows=[];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const dt=d=>new Date(d+"T12:00:00");
 function fmtTime(t){if(!t)return "TBA";let[h,m]=t.split(":").map(Number);const ap=h<12?"AM":"PM";h=h%12||12;return `${h}:${String(m).padStart(2,"0")} ${ap}`}
-function plat(p){const[n,v]=P[p];return `<span class="plat"><span class="dot" style="background:var(${v})"></span>${n}</span>`}
+const svc=s=>s.services.length?s.services:["tba"];
+function plats(s){return svc(s).map(p=>{const[n,v]=P[p]||[p,"--tba"];return `<span class="plat"><span class="dot" style="background:var(${v})"></span>${n}</span>`}).join("")}
+// Main time: US sub release when known, otherwise Japanese air time (both in Central).
+function slot(s){return s.usTime?{t:s.usTime,wd:s.usWeekday,us:true}:{t:s.jpTime,wd:s.weekday,us:false}}
+function timeCell(s,forDate){
+  const o=slot(s);
+  if(o.us) return `<div class="time">${fmtTime(o.t)}<span class="sub">US sub</span>${s.jpTime?`<span class="sub">Japan ${fmtTime(s.jpTime)}</span>`:""}</div>`;
+  return `<div class="time ${o.t?"jp":"na"}">${fmtTime(o.t)}${o.t?'<span class="sub">Japan air</span>':""}</div>`;
+}
+function title(s){return s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}
 function row(s,showDate){
   const flags=s.note?`<span class="flag">${esc(s.note)}</span>`:"";
-  const date=showDate?`<span>Starts ${dt(s.d).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
-  return `<div class="row"><div class="time ${s.t?"":"na"}">${fmtTime(s.t)}</div><div><div class="t">${esc(s.n)}</div><div class="meta">${plat(s.p)}${date}${flags}</div></div></div>`;
+  const date=showDate&&s.premiere?`<span>Starts ${dt(s.premiere).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
+  return `<div class="row">${timeCell(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${date}${flags}</div></div></div>`;
 }
-function sortT(a,b){return (a.t||"99")<(b.t||"99")?-1:(a.t||"99")>(b.t||"99")?1:0}
+const key=s=>slot(s).t||"99";
+const byTime=(a,b)=>key(a)<key(b)?-1:key(a)>key(b)?1:0;
 function render(){
-  const list=S.filter(s=>active.has(s.p));
+  const list=shows.filter(s=>svc(s).some(p=>active.has(p)));
+  const dated=list.filter(s=>s.premiere), undated=list.filter(s=>!s.premiere);
   let h="";
   if(view==="prem"){
-    const by={};list.forEach(s=>(by[s.d]??=[]).push(s));
+    const by={};dated.forEach(s=>(by[s.premiere]??=[]).push(s));
     Object.keys(by).sort().forEach(d=>{
-      const x=dt(d);
-      h+=`<section class="day"><h2>${x.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"})}<small>${by[d].length} premiere${by[d].length>1?"s":""}</small></h2>${by[d].sort(sortT).map(s=>row(s,false)).join("")}</section>`;
+      h+=`<section class="day"><h2>${dt(d).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"})}<small>${by[d].length} premiere${by[d].length>1?"s":""} · Japan date</small></h2>${by[d].sort(byTime).map(s=>row(s,false)).join("")}</section>`;
     });
   }else{
-    const by=[[],[],[],[],[],[],[]];list.forEach(s=>by[dt(s.d).getDay()].push(s));
-    [1,2,3,4,5,6,0].forEach(i=>{
-      const items=by[i].sort(sortT);
-      h+=`<section class="day"><h2>${DOW[i]}s<small>${items.length} show${items.length===1?"":"s"}</small></h2>${items.length?items.map(s=>row(s,true)).join(""):`<div class="empty">Nothing new airs this day with the current filter.</div>`}</section>`;
+    const by=[[],[],[],[],[],[],[]];
+    dated.forEach(s=>{const w=slot(s).wd;by[w??(dt(s.premiere).getDay()+6)%7].push(s)});
+    DOW.forEach((name,i)=>{
+      const items=by[i].sort(byTime);
+      h+=`<section class="day"><h2>${name}s<small>${items.length} show${items.length===1?"":"s"}</small></h2>${items.length?items.map(s=>row(s,true)).join(""):`<div class="empty">Nothing airs this day with the current filter.</div>`}</section>`;
     });
   }
-  const t=TBA.filter(s=>active.has(s.p));
-  if(t.length) h+=`<section class="day tba-list"><h2>January, day not announced<small>${t.length} shows</small></h2>${t.map(s=>`<div class="row"><div><div class="t">${esc(s.n)}</div><div class="meta">${plat(s.p)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div></div></div>`).join("")}</section>`;
-  if(!h) h=`<div class="note">No shows match this filter. Turn a platform back on above.</div>`;
+  if(undated.length) h+=`<section class="day tba-list"><h2>Date not announced<small>${undated.length} shows</small></h2>${undated.map(s=>`<div class="row"><div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div></div></div>`).join("")}</section>`;
+  if(!h) h=`<div class="note">No shows match this filter. Turn a service back on above.</div>`;
   document.getElementById("out").innerHTML=`<div style="display:grid;gap:14px">${h}</div>`;
 }
-const F=document.getElementById("filters");
-Object.entries(P).forEach(([k,[n,v]])=>{
-  const b=document.createElement("button");b.id="f-"+k;b.setAttribute("aria-pressed","true");
-  b.innerHTML=`<span class="dot" style="background:var(${v})"></span>${n.replace(" (JP)","")}`;
-  b.onclick=()=>{active.has(k)?active.delete(k):active.add(k);b.setAttribute("aria-pressed",active.has(k));render()};
-  F.appendChild(b);
-});
 function setView(v){view=v;document.getElementById("v-prem").setAttribute("aria-pressed",v==="prem");document.getElementById("v-week").setAttribute("aria-pressed",v==="week");render()}
 document.getElementById("v-prem").onclick=()=>setView("prem");
 document.getElementById("v-week").onclick=()=>setView("week");
-render();
+fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  shows=d.shows;
+  const name=`${d.season} ${d.year}`;
+  document.getElementById("h1").textContent=`${name} Anime Schedule`;
+  document.title=`${name} Anime Schedule`;
+  const upd=new Date(d.updated.replace(/([+-]\d\d)(\d\d)$/,"$1:$2"));
+  document.getElementById("eyebrow").textContent=`Central Time · updated ${upd.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}`;
+  document.getElementById("note").innerHTML=d.hasUsTimes
+    ?"<b>About the times.</b> Where a US release time is known, it's shown first as <b>US sub</b>, with the Japanese TV time under it. Shows without one list their Japanese air time, converted to Central; US simulcasts usually follow within a few hours. Short-form shows and films are left out."
+    :"<b>About the times.</b> Each time is the Japanese TV air time, converted to Central. US simulcasts usually go up at that time or within a few hours. Short-form shows and films are left out.";
+  const used=new Set(shows.flatMap(svc));
+  const F=document.getElementById("filters");F.innerHTML="";
+  Object.entries(P).filter(([k])=>used.has(k)).forEach(([k,[n,v]])=>{
+    const b=document.createElement("button");b.id="f-"+k;b.setAttribute("aria-pressed","true");
+    b.innerHTML=`<span class="dot" style="background:var(${v})"></span>${n}`;
+    b.onclick=()=>{active.has(k)?active.delete(k):active.add(k);b.setAttribute("aria-pressed",active.has(k));render()};
+    F.appendChild(b);
+  });
+  render();
+}).catch(()=>{document.getElementById("note").innerHTML="<b>Couldn't load the schedule.</b> Refresh the page to try again.";});
 </script>
 </body>
 </html>
