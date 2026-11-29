@@ -5,6 +5,9 @@ Runs daily from GitHub Actions. Uses only the Python standard library.
 Sources
 - AniList (no key): every TV/ONA anime in the season and the streaming
   services listed for each show.
+- MyAnimeList (optional, MAL_CLIENT_ID secret): cross-reference that adds
+  shows AniList is missing, official English titles, and extra title
+  spellings for matching. MAL has no US streaming times.
 - AnimeSchedule.net (needs the ANIMESCHEDULE_TOKEN secret): the date and time
   each episode's English sub goes up on US streaming.
 
@@ -91,6 +94,7 @@ query ($season: MediaSeason, $year: Int, $page: Int) {
     media(season: $season, seasonYear: $year, type: ANIME, format_in: [TV, ONA],
           countryOfOrigin: "JP", isAdult: false, sort: POPULARITY_DESC) {
       id
+      idMal
       siteUrl
       format
       episodes
@@ -146,6 +150,7 @@ def build_show(m):
     first = next((n for n in nodes if n["episode"] == 1), None)
     show = {
         "id": m["id"],
+        "malId": m.get("idMal"),
         "title": title,
         "romaji": m["title"]["romaji"],
         "url": m["siteUrl"],
@@ -179,6 +184,63 @@ def build_show(m):
     names = {norm(m["title"]["english"]), norm(m["title"]["romaji"])} | {norm(s) for s in m.get("synonyms") or []}
     show["_names"] = {n for n in names if n}
     return show
+
+
+MAL_URL = "https://api.myanimelist.net/v2/anime/season/{year}/{season}"
+MAL_FIELDS = "alternative_titles,media_type,start_season,average_episode_duration,num_episodes,nsfw"
+
+
+def fetch_mal(season, year, client_id):
+    url = MAL_URL.format(year=year, season=season.lower()) + f"?limit=500&fields={MAL_FIELDS}&nsfw=false"
+    out = []
+    while url:
+        data = get_json(url, {"X-MAL-CLIENT-ID": client_id})
+        out.extend(n["node"] for n in data.get("data", []))
+        url = (data.get("paging") or {}).get("next")
+        time.sleep(1)
+    return out
+
+
+def merge_mal(shows, season, year, client_id):
+    """Cross-reference AniList with MyAnimeList."""
+    try:
+        nodes = fetch_mal(season, year, client_id)
+    except Exception as e:  # MAL is optional; keep going without it
+        print(f"MyAnimeList failed: {e}")
+        return
+    by_mal = {s["malId"]: s for s in shows if s.get("malId")}
+    added = titled = 0
+    for n in nodes:
+        st = n.get("start_season") or {}
+        if st.get("season") != season.lower() or st.get("year") != year:
+            continue  # continuing shows from earlier seasons
+        if n.get("media_type") not in ("tv", "ona"):
+            continue
+        if (n.get("average_episode_duration") or 0) and n["average_episode_duration"] < 600:
+            continue  # short-form
+        alt = n.get("alternative_titles") or {}
+        en = (alt.get("en") or "").strip()
+        names = {norm(n.get("title")), norm(en)} | {norm(x) for x in alt.get("synonyms") or []}
+        names.discard("")
+        show = by_mal.get(n["id"])
+        if show:
+            show["_names"] |= names
+            if not show.get("episodes") and n.get("num_episodes"):
+                show["episodes"] = n["num_episodes"]
+            if en and show["title"] == show["romaji"]:
+                show["title"] = en
+                titled += 1
+            continue
+        if any(nm in s["_names"] for s in shows for nm in names):
+            continue  # same show, AniList just lacks the MAL id
+        shows.append({
+            "id": None, "malId": n["id"], "title": en or n.get("title"), "romaji": n.get("title"),
+            "url": f"https://myanimelist.net/anime/{n['id']}", "episodes": n.get("num_episodes") or None,
+            "services": [], "premiere": None, "jpTime": None, "weekday": None,
+            "usTime": None, "usWeekday": None, "note": None, "_names": names,
+        })
+        added += 1
+    print(f"MyAnimeList: {len(nodes)} listed, {added} shows added, {titled} English titles filled in")
 
 
 def as_weeks(season, year):
@@ -251,6 +313,12 @@ def main():
     media = fetch_anilist(season, year)
     shows = [build_show(m) for m in media]
     print(f"AniList: {len(shows)} shows")
+
+    mal_id = os.environ.get("MAL_CLIENT_ID", "").strip()
+    if mal_id:
+        merge_mal(shows, season, year, mal_id)
+    else:
+        print("No MAL_CLIENT_ID set; skipping MyAnimeList cross-reference")
 
     token = os.environ.get("ANIMESCHEDULE_TOKEN", "").strip()
     if not token:
