@@ -100,6 +100,20 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .trk .prog{font-family:var(--mono);font-size:12px;color:var(--ink)}
 .trk .epsel{font-family:var(--mono);font-size:12px;padding:2px 4px}
 .trk .newb{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
+.sh{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;align-items:start}
+.cv{width:40px;height:57px;border-radius:5px;object-fit:cover;background:var(--snow);display:block}
+.brk{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#b4560f;border:1px solid currentColor;padding:0 6px;border-radius:4px}
+.upnext{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.upnext h2{margin:0;display:flex;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font-family:var(--display);font-weight:600;font-size:19px}
+.upnext h2 small{font-family:var(--mono);font-size:12px;color:var(--muted);font-weight:500}
+.un{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 16px;border-top:1px solid var(--line)}
+.un:first-of-type{border-top:0}
+.un img,.un .ph{width:32px;height:45px;border-radius:4px;object-fit:cover;background:var(--snow)}
+.un .nm{font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.un .wh{font-size:12.5px;color:var(--muted)}
+.un .cd{font-family:var(--mono);font-size:12.5px;font-variant-numeric:tabular-nums;color:var(--accent);white-space:nowrap;text-align:right}
+.un .cd.out{color:#1f8a4c}
+.upmore{display:block;width:100%;border:0;border-top:1px solid var(--line);background:none;color:var(--accent);font:600 13px var(--body);padding:10px;cursor:pointer}
 footer{font-size:12.5px;color:var(--muted)}
 footer a{color:var(--accent)}
 @media (max-width:560px){.seg{display:grid;grid-template-columns:1fr 1fr;width:100%}}
@@ -123,6 +137,8 @@ footer a{color:var(--accent)}
   </nav>
 
   <div class="note" id="note"><b>About the times.</b> Loading…</div>
+
+  <section class="upnext" id="upnext" hidden aria-live="polite"></section>
 
   <div class="controls" id="controls">
     <div class="seg" role="group" aria-label="View">
@@ -193,15 +209,53 @@ function trk(s){
     <span class="prog">Ep <select class="epsel" data-epset="${id}" aria-label="Watched through episode of ${esc(s.title)}">${(()=>{const p=e.progress||0,max=total||Math.max(p+25,out||0,12);let o="";for(let i=0;i<=max;i++)o+=`<option value="${i}"${i===p?" selected":""}>${i}</option>`;return o})()}</select>${total?"/"+total:""}</span>${behind?`<span class="newb">${behind} new</span>`:""}
     ${id<0?'<span title="Not on AniList yet; tracked in this browser only">Custom</span>':""}${canMark?`<button class="ep" data-ep="${id}" aria-label="Mark episode ${next} of ${esc(s.title)} watched">✓ Ep ${next}</button>`:""}</div>`;
 }
+function cover(s){return s.cover?`<img class="cv" src="${esc(s.cover)}" alt="" loading="lazy" onerror="this.removeAttribute('src');this.onerror=null">`:`<div class="cv"></div>`}
+// Break or delay notice from AnimeSchedule, while it's current.
+function brk(s){
+  if(!s.delay||!s.delay.until) return "";
+  const today=new Date(Date.now()-6*3600e3).toISOString().slice(0,10);
+  if(s.delay.until<today) return "";
+  const u=short(s.delay.until);
+  return s.delay.from&&s.delay.from>today?`<span class="brk">Delayed ${short(s.delay.from)} – ${u}</span>`:`<span class="brk">On break · back ${u}</span>`;
+}
 function row(s,showDate){
   const flags=s.note?`<span class="flag">${esc(s.note)}</span>`:"";
   const fin=done(s)?`<span class="cont">${s.status==="CANCELLED"?"Cancelled":"Finished"}</span>`:"";
   const date=s.continuing?`<span class="cont">Continuing</span>${s.weekday!=null&&!showDate?`<span>${DOW[s.weekday]}s</span>`:""}`:showDate&&s.premiere?`<span>Starts ${dt(s.premiere).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
-  return `<div class="row">${timeCell(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${date}${fin}${flags}</div>${trk(s)}</div>${watchBtn(s)}</div>`;
+  return `<div class="row">${timeCell(s)}<div class="sh">${cover(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${date}${brk(s)}${fin}${flags}</div>${trk(s)}</div></div>${watchBtn(s)}</div>`;
 }
 const key=s=>s.time||"99";
 const byTime=(a,b)=>key(a)<key(b)?-1:key(a)>key(b)?1:0;
+// Up next: the next episode out for each show you track (Watching, Rewatching, Watchlist)
+// or follow, in the current season, soonest first, with a live countdown.
+let upAll=false;
+function upnextItems(){
+  const T=TR(); if(!T||!T.nextRelease||!season||slotOf(season.key)!=="current") return [];
+  const now=Date.now(), seen=new Set(), items=[];
+  for(const s of shows){
+    const id=tid(s), e=id?T.entry(id):null;
+    const mine=(e&&["CURRENT","REPEATING","PLANNING"].includes(e.status))||watched.has(sid(s));
+    if(!mine||seen.has(sid(s))) continue;
+    seen.add(sid(s));
+    const n=T.nextRelease(s,now); if(n) items.push({s,n});
+  }
+  return items.sort((a,b)=>a.n.at-b.n.at);
+}
+function renderUpNext(){
+  const box=document.getElementById("upnext"), T=TR();
+  const items=upnextItems();
+  if(!items.length){box.hidden=true;box.innerHTML="";return}
+  const shown=upAll?items:items.slice(0,5), now=Date.now();
+  box.hidden=false;
+  box.innerHTML=`<h2>Up next<small>your shows this season · CST</small></h2>${shown.map(({s,n})=>`<div class="un">${s.cover?`<img src="${esc(s.cover)}" alt="" loading="lazy" onerror="this.removeAttribute('src');this.onerror=null">`:'<div class="ph"></div>'}
+    <div style="min-width:0"><div class="nm">${esc(s.title)}</div><div class="wh">${n.ep?`Ep ${n.ep} · `:""}${n.est?"≈ ":""}${T.whenText(n.at,now)}</div></div>
+    <div class="cd ${n.at<=now?"out":""}" data-at="${n.at}">${T.countdown(n.at,now)}</div></div>`).join("")}${items.length>5?`<button class="upmore" id="upmore">${upAll?"Show fewer":`Show all ${items.length}`}</button>`:""}`;
+  const m=document.getElementById("upmore"); if(m) m.onclick=()=>{upAll=!upAll;renderUpNext()};
+}
+// Keep countdowns ticking without redrawing the page.
+setInterval(()=>{const T=TR(); if(!T||!T.countdown) return; document.querySelectorAll("#upnext .cd[data-at]").forEach(el=>{const at=Number(el.dataset.at);el.textContent=T.countdown(at);el.classList.toggle("out",at<=Date.now())})},30000);
 function render(){
+  renderUpNext();
   const mine=isMine();
   const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s)))&&(!dubOnly||s.dub)&&(!airingOnly||!done(s)));
   const n=shows.filter(s=>watched.has(sid(s))).length;
@@ -229,7 +283,7 @@ function render(){
       h+=`<section class="day"><h2>${name}s<small>${items.length} show${items.length===1?"":"s"}</small></h2>${items.length?items.map(s=>row(s,true)).join(""):`<div class="empty">${mine?"None of your shows air this day.":"Nothing airs this day with the current filter."}</div>`}</section>`;
     });
   }
-  if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div>${trk(s)}</div>${watchBtn(s)}</div>`).join("")}</section>`;
+  if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div class="sh">${cover(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${brk(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div>${trk(s)}</div></div>${watchBtn(s)}</div>`).join("")}</section>`;
   if(!h) h=`<div class="note">No shows match these filters.${airingOnly?" Every show here has finished; turn off Airing only to see the whole season.":""}${dubOnly?" No English dubs have been announced for this selection yet.":" Turn a service back on above."}</div>`;
   document.getElementById("out").innerHTML=`<div style="display:grid;gap:14px">${h}</div>`;
 }
@@ -264,7 +318,7 @@ function upd(d){const u=new Date(d.replace(/([+-]\d\d)(\d\d)$/,"$1:$2"));return 
 function slotOf(key){for(const k of ["previous","current","next"]) if(index[k]&&index[k].key===key) return k; return index.archive.some(a=>a.key===key)?"archive":null}
 function markSeason(slot){["previous","current","next","archive"].forEach(k=>$("s-"+k).setAttribute("aria-pressed",k===slot))}
 function showArchive(){
-  markSeason("archive");season=null;$("controls").hidden=true;
+  markSeason("archive");season=null;$("controls").hidden=true;$("upnext").hidden=true;
   $("h1").textContent="Anime Schedule Archive";document.title="Anime Schedule Archive";
   $("note").innerHTML="<b>Archive.</b> Seasons move here once they're older than the previous season. Each one is saved as it was on its last update, with every view and filter still working.";
   // Group by decade, one row per year with its four seasons in order.
@@ -324,7 +378,7 @@ fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.
   route();
 }).catch(()=>{$("note").innerHTML="<b>Couldn't load the schedule.</b> If the site was just set up, run the Update schedule action once, then refresh.";});
 </script>
-<script src="/anime-tracker/core.js?v=2026-11-29e" async onload="trackerReady()"></script>
+<script src="/anime-tracker/core.js?v=2026-11-29f" async onload="trackerReady()"></script>
 <script>
 // The tracker is optional: if it isn't deployed, the schedule works without it.
 function trackerReady(){
