@@ -37,18 +37,24 @@ SEASON_START_MONTH = {"WINTER": 1, "SPRING": 4, "SUMMER": 7, "FALL": 10}
 # How early the next season's page takes over (days before the season starts).
 LOOKAHEAD_DAYS = 35
 
-# Streaming service names as AniList writes them -> short key used by the page.
-SERVICES = {
-    "crunchyroll": "cr",
-    "netflix": "nf",
-    "hidive": "hd",
-    "amazon prime video": "pv",
-    "amazon": "pv",
-    "prime video": "pv",
-    "hulu": "hu",
-    "disney plus": "dp",
-    "disney+": "dp",
-}
+# US streaming services the page shows. Edit services.json to add one.
+SERVICES_FILE = os.path.join(os.path.dirname(OUT), "services.json")
+with open(SERVICES_FILE, encoding="utf-8") as _f:
+    SERVICE_LIST = json.load(_f)
+UNLISTED = {}  # service name -> number of shows, for ones not in services.json
+
+
+def service_key(name):
+    """services.json key for a streaming service name, or None if it isn't listed."""
+    n = (name or "").strip().lower()
+    if not n:
+        return None
+    for svc in SERVICE_LIST:
+        if any(re.search(r"\b" + re.escape(m.lower()) + r"\b", n) for m in svc["match"]):
+            return svc["key"]
+    UNLISTED[name.strip()] = UNLISTED.get(name.strip(), 0) + 1
+    return None
+
 
 UA = {"User-Agent": "anime-schedule-site (github.com/EonicMystic)"}
 
@@ -138,7 +144,7 @@ def services_from_links(links):
     for l in links or []:
         if (l.get("type") or "").upper() != "STREAMING":
             continue
-        k = SERVICES.get((l.get("site") or "").strip().lower())
+        k = service_key(l.get("site"))
         if k and k not in keys:
             keys.append(k)
     return keys
@@ -267,8 +273,6 @@ def pick(d, *keys):
 
 AS_ANIME_URL = "https://animeschedule.net/api/v3/anime"
 
-STREAM_KEYS = (("crunchyroll", "cr"), ("netflix", "nf"), ("hidive", "hd"), ("amazon", "pv"),
-               ("prime", "pv"), ("hulu", "hu"), ("disney", "dp"))
 
 
 def as_get(url, token):
@@ -304,10 +308,9 @@ def id_from(v):
 
 def add_services(show, platforms):
     for p in platforms:
-        p = (p or "").lower()
-        for name, k in STREAM_KEYS:
-            if name in p and k not in show["services"]:
-                show["services"].append(k)
+        k = service_key(p)
+        if k and k not in show["services"]:
+            show["services"].append(k)
 
 
 def match_show(shows, by_name, al, mal, names):
@@ -441,10 +444,17 @@ def main():
         print("No shows returned; leaving data.json unchanged")
         sys.exit(1)
 
+    if UNLISTED:
+        print("Streaming services not in services.json (not shown on the page): " +
+              ", ".join(f"{n} ({c})" for n, c in sorted(UNLISTED.items(), key=lambda x: -x[1])))
+        print("To show one, add a line for it to services.json.")
+
+    used = {k for sh in shows for k in sh["services"]}
     data = {
         "season": season.title(),
         "year": year,
         "updated": datetime.now(TZ).strftime("%Y-%m-%dT%H:%M%z"),
+        "services": {v["key"]: {"name": v["name"], "color": v["color"]} for v in SERVICE_LIST if v["key"] in used},
         "shows": shows,
     }
     with open(OUT, "w", encoding="utf-8") as f:
