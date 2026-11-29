@@ -3,12 +3,13 @@
 Runs daily from GitHub Actions. Uses only the Python standard library.
 
 Sources
-- AniList (no key): every TV/ONA anime in the season, the Japanese air time
-  of each episode, and the streaming services listed for the show.
-- AnimeSchedule.net (optional): the time the English sub goes up in the US.
-  Used only when the ANIMESCHEDULE_TOKEN environment variable is set.
+- AniList (no key): every TV/ONA anime in the season and the streaming
+  services listed for each show.
+- AnimeSchedule.net (needs the ANIMESCHEDULE_TOKEN secret): the date and time
+  each episode's English sub goes up on US streaming.
 
-All times are written in Central Time (America/Chicago).
+Only US streaming release times are written, in Central Time
+(America/Chicago). Japanese TV air times are not used.
 """
 
 import json
@@ -181,10 +182,10 @@ def build_show(m):
 
 
 def as_weeks(season, year):
-    """ISO weeks to check on AnimeSchedule: the season's first five weeks."""
+    """ISO weeks to check on AnimeSchedule: the whole season, plus the week before."""
     start = date(year, SEASON_START_MONTH[season], 1) - timedelta(days=7)
     weeks = []
-    for i in range(6):
+    for i in range(15):
         y, w, _ = (start + timedelta(weeks=i)).isocalendar()
         if (y, w) not in weeks:
             weeks.append((y, w))
@@ -252,12 +253,18 @@ def main():
     print(f"AniList: {len(shows)} shows")
 
     token = os.environ.get("ANIMESCHEDULE_TOKEN", "").strip()
-    if token:
-        add_us_times(shows, season, year, token)
-    else:
-        print("No ANIMESCHEDULE_TOKEN set; using Japanese air times only")
+    if not token:
+        print("ANIMESCHEDULE_TOKEN is not set. Add it as a repository secret; "
+              "US streaming times come from AnimeSchedule.net. Leaving data.json unchanged.")
+        sys.exit(1)
+    add_us_times(shows, season, year, token)
 
+    # Keep only US streaming info: premiere = US sub premiere, time/weekday = US sub slot.
     for s in shows:
+        s["premiere"] = s.pop("usPremiere", None)
+        s["time"] = s.pop("usTime", None)
+        s["weekday"] = s.pop("usWeekday", None)
+        s.pop("jpTime", None)
         for k in [k for k in s if k.startswith("_")]:
             del s[k]
 
@@ -270,7 +277,6 @@ def main():
         "season": season.title(),
         "year": year,
         "updated": datetime.now(TZ).strftime("%Y-%m-%dT%H:%M%z"),
-        "hasUsTimes": bool(token),
         "shows": shows,
     }
     with open(OUT, "w", encoding="utf-8") as f:
