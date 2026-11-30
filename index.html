@@ -174,7 +174,7 @@ footer a{color:var(--accent)}
 // Streaming services come from each season file (edit services.json in the repo to add one).
 let P={cr:["Crunchyroll","#f47521"],nf:["Netflix","#e50914"],hd:["HIDIVE","#1a9ad6"],pv:["Prime Video","#1399c6"],hu:["Hulu","#1ce783"],dp:["Disney+","#3d63f2"],tba:["Service TBA","var(--tba)"]};
 const DOW=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
-let view="prem", active=new Set(Object.keys(P)), shows=[], dubOnly=false, airingOnly=false;
+let view="prem", active=new Set(Object.keys(P)), shows=[], dubOnly=false, airingOnly=false, kind="";  // kind: "" all, "seq" sequels and spin-offs, "new" new series
 // Watchlists: one per season, saved in this browser only.
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let watched=new Set();
@@ -227,6 +227,7 @@ function trk(s){
 // For sequels and spin-offs: the oldest earlier season you haven't finished, with a button to put it on
 // your tracker Watchlist, or a caught-up note once you've finished them all.
 const chainOf=s=>s.chain||(s.first?[s.first]:[]);
+const isSeq=s=>chainOf(s).length>0;
 function firstSeason(s){
   const chain=chainOf(s); if(!chain.length) return "";
   const T=TR(), spin=s.related==="spinoff";
@@ -299,7 +300,7 @@ setInterval(()=>{const T=TR(); if(!T||!T.countdown) return; document.querySelect
 function render(){
   renderUpNext();
   const mine=isMine();
-  const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s)))&&(!dubOnly||s.dub)&&(!airingOnly||!done(s)));
+  const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s)))&&(!dubOnly||s.dub)&&(!airingOnly||!done(s))&&(!kind||(kind==="seq")===isSeq(s)));
   const n=shows.filter(s=>watched.has(sid(s))).length;
   document.getElementById("c1").textContent=n?`(${n})`:"";
   document.getElementById("c2").textContent=n?`(${n})`:"";
@@ -326,7 +327,7 @@ function render(){
     });
   }
   if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div class="sh">${cover(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${brk(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div>${trk(s)}${firstSeason(s)}</div></div>${watchBtn(s)}</div>`).join("")}</section>`;
-  if(!h) h=`<div class="note">No shows match these filters.${airingOnly?" Every show here has finished; turn off Airing only to see the whole season.":""}${dubOnly?" No English dubs have been announced for this selection yet.":" Turn a service back on above."}</div>`;
+  if(!h) h=`<div class="note">No shows match these filters.${airingOnly?" Every show here has finished; turn off Airing only to see the whole season.":""}${kind?` No ${kind==="seq"?"sequels or spin-offs":"new series"} match; turn that filter off to see everything.`:""}${dubOnly?" No English dubs have been announced for this selection yet.":" Turn a service back on above."}</div>`;
   document.getElementById("out").innerHTML=`<div style="display:grid;gap:14px">${h}</div>`;
 }
 const VIEWS=["prem","week","myprem","myweek"];
@@ -402,6 +403,12 @@ function loadSeason(key){
       ab.onclick=()=>{airingOnly=!airingOnly;ab.setAttribute("aria-pressed",airingOnly);render()};
       F.appendChild(ab);
     } else airingOnly=false;
+    // Sequels & spin-offs / New series: only one at a time. Offered once the season has sequel data.
+    if(shows.some(isSeq)){
+      const mk=(k,label)=>{const b=document.createElement("button");b.id="f-"+k;b.dataset.kind=k;b.setAttribute("aria-pressed",kind===k);b.textContent=label;
+        b.onclick=()=>{kind=kind===k?"":k;F.querySelectorAll("[data-kind]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.kind===kind));render()};F.appendChild(b)};
+      mk("seq","Sequels & spin-offs");mk("new","New series");
+    } else kind="";
     render();
   };
   if(cache[key]) return go(cache[key]);
