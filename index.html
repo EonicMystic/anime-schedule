@@ -165,7 +165,7 @@ footer a{color:var(--accent)}
 </head>
 <body>
 <div class="wrap">
-  <nav class="appnav" aria-label="Sites"><a class="home" href="/">← Blake's Sites</a><a href="/anime-schedule/" aria-current="page">Schedule</a><a href="/anime-tracker/">Tracker</a></nav>
+  <nav class="appnav" aria-label="Sites"><a class="home" href="/">← Blake's Sites</a><a href="/anime-schedule/" aria-current="page">Schedule</a><a href="/anime-tracker/">Tracker</a><a href="/anime-watch-order/">Watch Order</a></nav>
   <header>
     <div class="eyebrow" id="eyebrow">CST · updated daily</div>
     <h1 id="h1">Anime Schedule</h1>
@@ -493,7 +493,7 @@ fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.
   route();
 }).catch(()=>{$("note").innerHTML="<b>Couldn't load the schedule.</b> If the site was just set up, run the Update schedule action once, then refresh.";});
 </script>
-<script src="/anime-tracker/core.js?v=2026-11-30f" async onload="trackerReady()"></script>
+<script src="/anime-tracker/core.js?v=2026-11-30f" async onload="window.trackerReady&&trackerReady()"></script>
 <script>
 // The tracker is optional: if it isn't deployed, the schedule works without it.
 function trackerReady(){
@@ -502,6 +502,7 @@ function trackerReady(){
   if(shows.length) render();
   if(T.auth()) T.sync().catch(()=>{});  // pull changes made on other devices
 }
+if(window.Tracker)trackerReady();  // core.js loaded before this script ran
 </script>
 </body>
 </html>
