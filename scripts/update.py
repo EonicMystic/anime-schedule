@@ -217,6 +217,103 @@ def build_show(m):
     return show
 
 
+# ---------- first seasons ----------
+# For a sequel, follow its prequels back to the start; for a spin-off, go to the show it comes from,
+# then back to that show's start. Lets the schedule offer "add the first season to your Watchlist".
+REL_QUERY = """
+query ($ids: [Int]) {
+  Page(perPage: 25) {
+    media(id_in: $ids, type: ANIME) {
+      id idMal siteUrl format episodes title { english romaji } coverImage { medium } startDate { year month day }
+      relations { edges { relationType(version: 2) node { id type format startDate { year month day } } } }
+    }
+  }
+}
+"""
+REL = {}  # AniList id -> info and prequel/parent links, shared across seasons in one run
+REL_PREF = ["TV", "ONA", "TV_SHORT", "MOVIE", "OVA", "SPECIAL"]
+
+
+def _start(d):
+    d = d or {}
+    return (d.get("year") or 9999, d.get("month") or 12, d.get("day") or 31)
+
+
+def fetch_rel(ids):
+    ids = [i for i in dict.fromkeys(ids) if i and i > 0 and i not in REL]
+    for i in range(0, len(ids), 25):
+        chunk = ids[i:i + 25]
+        data = post_json(ANILIST_URL, {"query": REL_QUERY, "variables": {"ids": chunk}})
+        if "errors" in data:
+            raise RuntimeError(f"AniList error: {data['errors']}")
+        for m in data["data"]["Page"]["media"]:
+            links = {"PREQUEL": [], "PARENT": [], "SPIN_OFF": []}
+            for e in (m.get("relations") or {}).get("edges") or []:
+                n = e["node"]
+                if e["relationType"] in links and n.get("type") == "ANIME" and n.get("format") in REL_PREF:
+                    links[e["relationType"]].append((n["id"], n["format"], _start(n.get("startDate"))))
+            REL[m["id"]] = {
+                "id": m["id"], "malId": m.get("idMal"), "url": m.get("siteUrl"), "format": m.get("format"),
+                "episodes": m.get("episodes"), "title": m["title"]["english"] or m["title"]["romaji"],
+                "cover": (m.get("coverImage") or {}).get("medium"), "start": _start(m.get("startDate")), "links": links,
+            }
+        for x in chunk:
+            REL.setdefault(x, None)  # not found: don't ask again
+        time.sleep(1)
+
+
+def _best(cands):
+    """The main prequel or parent when there are several: a TV series over a movie or special, then the earliest."""
+    if not cands:
+        return None
+    return min(cands, key=lambda c: (REL_PREF.index(c[1]), c[2]))[0]
+
+
+def add_first_seasons(shows):
+    al = [s for s in shows if (s.get("id") or 0) > 0]
+    if not al:
+        return
+    try:
+        fetch_rel([s["id"] for s in al])
+        walk = {}
+        for s in al:
+            r = REL.get(s["id"])
+            if not r:
+                continue
+            p, kind = _best(r["links"]["PREQUEL"]), "sequel"
+            if not p:
+                # A spin-off points at its parent, or at an older show through a spin-off link.
+                older = [c for c in r["links"]["SPIN_OFF"] if c[2] < r["start"]]
+                p, kind = _best(r["links"]["PARENT"] or older), "spinoff"
+            if p:
+                walk[s["id"]] = {"cur": p, "seen": {s["id"], p}, "kind": kind, "done": False}
+        for _ in range(40):  # long franchises can be a dozen seasons deep
+            fetch_rel([w["cur"] for w in walk.values() if not w["done"]])
+            moved = False
+            for w in walk.values():
+                if w["done"]:
+                    continue
+                r = REL.get(w["cur"])
+                p = _best(r["links"]["PREQUEL"]) if r else None
+                if p and p not in w["seen"]:
+                    w["seen"].add(p); w["cur"] = p; moved = True
+                else:
+                    w["done"] = True
+            if not moved:
+                break
+        n = 0
+        for s in al:
+            w = walk.get(s["id"])
+            r = REL.get(w["cur"]) if w else None
+            if r:
+                s["first"] = {k: r[k] for k in ("id", "malId", "title", "url", "format", "episodes", "cover")}
+                s["related"] = w["kind"]
+                n += 1
+        print(f"  First seasons: found for {n} sequels and spin-offs")
+    except Exception as e:
+        print(f"  First seasons skipped: {e}")
+
+
 MAL_URL = "https://api.myanimelist.net/v2/anime/season/{year}/{season}"
 MAL_FIELDS = "alternative_titles,media_type,start_season,average_episode_duration,num_episodes,nsfw,main_picture"
 
@@ -509,6 +606,7 @@ def build_season(season, year, mal_id, token):
         return None, False
     if mal_id:
         merge_mal(shows, season, year, mal_id)
+    add_first_seasons(shows)
     ok = add_us_times(shows, season, year, token)
     time.sleep(1)
     return shows, ok
@@ -709,6 +807,7 @@ def build_season_no_times(season, year, mal_id):
     print(f"  AniList: {len(shows)} shows")
     if shows and mal_id:
         merge_mal(shows, season, year, mal_id)
+    add_first_seasons(shows)
     return shows, False
 
 
