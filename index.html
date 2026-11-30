@@ -94,6 +94,11 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .crumb{font-size:13.5px;color:var(--muted)}
 .crumb a{color:var(--accent)}
 .cont{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border:1px solid var(--line);padding:0 6px;border-radius:4px}
+.fs{margin-top:6px;font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.fs a{color:var(--ink);font-weight:600;text-decoration:none}
+.fs a:hover{text-decoration:underline}
+.fs-add{border:1px solid var(--accent);background:none;color:var(--accent);font:600 12px var(--body);padding:2px 9px;border-radius:999px;cursor:pointer}
+.fs-in{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em}
 .trk{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:6px;font-size:12.5px;color:var(--muted)}
 .trk select{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:3px 8px;font:500 12.5px var(--body)}
 .trk .ep{border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 10px;font:600 12.5px var(--body);cursor:pointer}
@@ -217,6 +222,15 @@ function trk(s){
     <span class="prog">Ep <select class="epsel" data-epset="${id}" aria-label="Watched through episode of ${esc(s.title)}">${(()=>{const p=e.progress||0,max=total||Math.max(p+25,out||0,12);let o="";for(let i=0;i<=max;i++)o+=`<option value="${i}"${i===p?" selected":""}>${i}</option>`;return o})()}</select>${total?"/"+total:""}</span>${behind?`<span class="newb">${behind} new</span>`:""}
     ${id<0?'<span title="Not on AniList yet; tracked in this browser only">Custom</span>':""}${canMark?`<button class="ep" data-ep="${id}" aria-label="Mark episode ${next} of ${esc(s.title)} watched">✓ Ep ${next}</button>`:""}</div>`;
 }
+// For sequels and spin-offs: the franchise's first season, with a button to put it on your tracker Watchlist.
+function firstSeason(s){
+  const f=s.first; if(!f||!f.id) return "";
+  const T=TR(), e=T&&T.entry?T.entry(f.id):null;
+  const name=`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.title)}</a>`;
+  const lead=s.related==="spinoff"?"Spin-off of":"First season:";
+  const act=!T?"":e?`<span class="fs-in">In your ${esc(T.LABELS[e.status])}</span>`:`<button class="fs-add" data-first="${f.id}" aria-label="Add ${esc(f.title)} to your tracker Watchlist">+ Watchlist</button>`;
+  return `<div class="fs">${lead} ${name} ${act}</div>`;
+}
 function cover(s){return s.cover?`<img class="cv" src="${esc(s.cover)}" alt="" loading="lazy" onerror="this.removeAttribute('src');this.onerror=null">`:`<div class="cv"></div>`}
 // Break or delay notice from AnimeSchedule, while it's current.
 function brk(s){
@@ -230,7 +244,7 @@ function row(s,showDate){
   const flags=s.note?`<span class="flag">${esc(s.note)}</span>`:"";
   const fin=done(s)?`<span class="cont">${s.status==="CANCELLED"?"Cancelled":"Finished"}</span>`:"";
   const date=s.continuing?`<span class="cont">Continuing</span>${s.weekday!=null&&!showDate?`<span>${DOW[s.weekday]}s</span>`:""}`:showDate&&s.premiere?`<span>Starts ${dt(s.premiere).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
-  return `<div class="row">${timeCell(s)}<div class="sh">${cover(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${date}${brk(s)}${fin}${flags}</div>${trk(s)}</div></div>${watchBtn(s)}</div>`;
+  return `<div class="row">${timeCell(s)}<div class="sh">${cover(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${date}${brk(s)}${fin}${flags}</div>${trk(s)}${firstSeason(s)}</div></div>${watchBtn(s)}</div>`;
 }
 const key=s=>s.time||"99";
 const byTime=(a,b)=>key(a)<key(b)?-1:key(a)>key(b)?1:0;
@@ -296,7 +310,7 @@ function render(){
       h+=`<section class="day"><h2>${name}s<small>${items.length} show${items.length===1?"":"s"}</small></h2>${items.length?items.map(s=>row(s,true)).join(""):`<div class="empty">${mine?"None of your shows air this day.":"Nothing airs this day with the current filter."}</div>`}</section>`;
     });
   }
-  if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div class="sh">${cover(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${brk(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div>${trk(s)}</div></div>${watchBtn(s)}</div>`).join("")}</section>`;
+  if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div class="sh">${cover(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${brk(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div>${trk(s)}${firstSeason(s)}</div></div>${watchBtn(s)}</div>`).join("")}</section>`;
   if(!h) h=`<div class="note">No shows match these filters.${airingOnly?" Every show here has finished; turn off Airing only to see the whole season.":""}${dubOnly?" No English dubs have been announced for this selection yet.":" Turn a service back on above."}</div>`;
   document.getElementById("out").innerHTML=`<div style="display:grid;gap:14px">${h}</div>`;
 }
@@ -316,6 +330,10 @@ document.getElementById("out").addEventListener("change",async e=>{
 });
 document.getElementById("out").addEventListener("click",async e=>{
   const ep=e.target.closest("button[data-ep]"); const T=TR();
+  const fa=e.target.closest("button[data-first]");
+  if(fa&&T){const fid=Number(fa.dataset.first), sh=shows.find(x=>x.first&&x.first.id===fid); if(!sh) return; const f=sh.first;
+    fa.disabled=true; await T.set(fid,{status:"PLANNING"},{title:f.title,cover:f.cover,url:f.url,format:f.format,episodes:f.episodes,malId:f.malId});
+    if(T.refreshMedia) T.refreshMedia([fid]).catch(()=>{}); render(); return}
   if(ep&&T){const id=Number(ep.dataset.ep), en=T.entry(id); if(en) await T.set(id,{progress:(en.progress||0)+1}); return}
 
   const b=e.target.closest(".watch");if(!b)return;
