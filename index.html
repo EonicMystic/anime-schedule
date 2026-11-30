@@ -107,6 +107,11 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .crumb{font-size:13.5px;color:var(--muted)}
 .crumb a{color:var(--accent)}
 .cont{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border:1px solid var(--line);padding:0 6px;border-radius:4px}
+.mysum{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:16px}
+.mysum h2{margin:0 0 10px;font-family:var(--display);font-weight:600;font-size:17px}
+.mysum .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px}
+.mysum .tiles b{display:block;font-family:var(--display);font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.mysum .tiles span{font-size:12px;color:var(--muted)}
 .fs{margin-top:6px;font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
 .fs a{color:var(--ink);font-weight:600;text-decoration:none}
 .fs a:hover{text-decoration:underline}
@@ -346,7 +351,7 @@ function render(){
   if(mine&&!n){document.getElementById("out").innerHTML=`<div class="note"><b>No shows picked for ${esc(season?season.label:"this season")} yet.</b> Tap <b>+ Follow</b> on any show in Premieres or Weekly, and it shows up here. Each season has its own list, saved in this browser.</div>`;return}
   const fresh=list.filter(s=>!s.continuing), cont=list.filter(s=>s.continuing);
   const dated=fresh.filter(s=>s.premiere), timed=list.filter(s=>s.time&&s.weekday!=null), undated=fresh.filter(s=>!s.premiere&&!s.time);
-  let h="";
+  let h=mine?mySummary(list):"";
   if(view==="prem"||view==="myprem"){
     if(cont.length){
       const order=s=>(s.weekday??9)*10000+Number((s.time||"99:99").replace(":",""));
@@ -396,6 +401,23 @@ document.getElementById("out").addEventListener("click",async e=>{
   const id=b.dataset.id;watched.has(id)?watched.delete(id):watched.add(id);
   if(season)store.set(wlKey(season.key),[...watched]);render();
 });
+// My season: how many shows you follow, the weekly watch time and the busiest days.
+function mySummary(list){
+  if(!list.length) return "";
+  const DAYS=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
+  const airing=list.filter(s=>!done(s)), weekly=airing.filter(s=>s.weekday!=null);
+  const mins=weekly.reduce((n,s)=>n+(s.length||24),0);
+  const by={};weekly.forEach(s=>by[s.weekday]=(by[s.weekday]||0)+1);
+  const top=Math.max(0,...Object.values(by)), busy=Object.keys(by).filter(d=>by[d]===top).map(d=>DAYS[d]);
+  const eps=list.reduce((n,s)=>n+(s.episodes||0),0), unknown=list.some(s=>!s.episodes);
+  const tile=(v,l)=>`<div><b>${v}</b><span>${l}</span></div>`;
+  return `<section class="mysum" aria-label="Your season"><h2>Your ${esc(season?season.label:"season")}</h2><div class="tiles">
+    ${tile(list.length,`show${list.length===1?"":"s"} followed`)}
+    ${tile(airing.length,"still airing")}
+    ${weekly.length?tile(mins>=60?`${(mins/60).toFixed(1)} h`:`${mins} min`,"of new episodes a week"):""}
+    ${top?tile(busy.length>2?`${busy.length} days`:busy.map(d=>d.slice(0,3)).join(" & "),`busiest (${top} show${top===1?"":"s"}${busy.length>1?" each":""})`):""}
+    ${eps?tile(`${eps}${unknown?"+":""}`,"episodes in total"):""}</div></section>`;
+}
 // Seasons: data/index.json says which is previous, current and next; older ones are archived.
 const NOTE="<b>About the times.</b> Every time is when the episode goes up on US streaming, in CST (UTC-6). Times stay on CST all year, so from March to early November they read an hour earlier than clocks on daylight time. Times marked ≈ est. are simulcasts where only the premiere time is known; the US upload is usually within an hour or so of it. Shows without any time yet are listed at the bottom. English dub status shows whether a dub has been announced. Shows still airing from the season before are marked Continuing. Short-form shows and films are left out.";
 let index=null, season=null;
@@ -471,7 +493,7 @@ fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.
   route();
 }).catch(()=>{$("note").innerHTML="<b>Couldn't load the schedule.</b> If the site was just set up, run the Update schedule action once, then refresh.";});
 </script>
-<script src="/anime-tracker/core.js?v=2026-11-30c" async onload="trackerReady()"></script>
+<script src="/anime-tracker/core.js?v=2026-11-30d" async onload="trackerReady()"></script>
 <script>
 // The tracker is optional: if it isn't deployed, the schedule works without it.
 function trackerReady(){
