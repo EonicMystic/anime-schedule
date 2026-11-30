@@ -342,7 +342,8 @@ def add_first_seasons(shows):
 
 
 MAL_URL = "https://api.myanimelist.net/v2/anime/season/{year}/{season}"
-MAL_FIELDS = "alternative_titles,media_type,start_season,average_episode_duration,num_episodes,nsfw,main_picture"
+MAL_FIELDS = "alternative_titles,media_type,start_season,average_episode_duration,num_episodes,nsfw,main_picture,mean"
+MAL_SCORES = {}  # MyAnimeList id -> MAL score, for every show seen this run (written to data/mal-scores.json)
 
 
 def fetch_mal(season, year, client_id):
@@ -351,6 +352,9 @@ def fetch_mal(season, year, client_id):
     while url:
         data = get_json(url, {"X-MAL-CLIENT-ID": client_id})
         out.extend(n["node"] for n in data.get("data", []))
+        for n in data.get("data", []):
+            if n["node"].get("mean"):
+                MAL_SCORES[n["node"]["id"]] = round(n["node"]["mean"], 2)
         url = (data.get("paging") or {}).get("next")
         time.sleep(1)
     return out
@@ -731,6 +735,22 @@ def write_index(now):
           f"next {season_key(*slots['next'])}, {len(archive)} archived")
 
 
+def write_mal_scores():
+    """Merge this run's MyAnimeList scores into data/mal-scores.json ({"malId": score}), used by the anime tracker."""
+    if not MAL_SCORES:
+        return
+    path = os.path.join(DATA_DIR, "mal-scores.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            scores = json.load(f)
+    except (OSError, ValueError):
+        scores = {}
+    scores.update({str(k): v for k, v in MAL_SCORES.items()})
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(scores.items(), key=lambda kv: int(kv[0]))), f, separators=(",", ":"))
+    print(f"MAL scores: {len(MAL_SCORES)} updated, {len(scores)} total")
+
+
 def report_unlisted():
     if UNLISTED:
         print("Streaming services not in services.json (not shown on the page): " +
@@ -770,6 +790,7 @@ def main():
             continue
         write_season(sy, built[sy], built.get(shift(*sy, -1)), now)
     write_index(now)
+    write_mal_scores()
     report_unlisted()
 
 
@@ -823,7 +844,9 @@ def backfill(start_text, end_text, force):
         sy = shift(*sy, 1)
         if (done + skipped) % 20 == 0:
             write_index(now)  # keep the archive list current as the run goes
+            write_mal_scores()
     write_index(now)
+    write_mal_scores()
     report_unlisted()
     print(f"Backfill finished: {done} seasons written, {skipped} skipped")
 
