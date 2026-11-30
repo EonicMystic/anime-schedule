@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 1993,
  "label": "Summer 1993",
- "updated": "2026-11-29T05:30-0600",
+ "updated": "2026-11-30T01:08-0600",
  "services": {
   "hu": {
    "name": "Hulu",
@@ -19,6 +19,8 @@
    "url": "https://anilist.co/anime/151765",
    "episodes": 9,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b151765-fsNKr9X1gZMk.png",
+   "aired": 9,
    "services": [],
    "dub": null,
    "note": null,
@@ -26,6 +28,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -35,6 +38,7 @@
    "romaji": "Mabeobsa-ui Adeul Cory",
    "url": "https://myanimelist.net/anime/30057",
    "episodes": 13,
+   "cover": "https://cdn.myanimelist.net/images/anime/2/72012.jpg",
    "length": 26,
    "services": [],
    "dub": null,
@@ -43,6 +47,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -53,15 +58,37 @@
    "url": "https://anilist.co/anime/740",
    "episodes": 43,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx740-XZhoxj6aJjNc.png",
+   "aired": 43,
    "services": [
     "hu"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 530,
+     "malId": 530,
+     "title": "Sailor Moon",
+     "url": "https://anilist.co/anime/530",
+     "format": "TV",
+     "episodes": 46
+    }
+   ],
+   "first": {
+    "id": 530,
+    "malId": 530,
+    "title": "Sailor Moon",
+    "url": "https://anilist.co/anime/530",
+    "format": "TV",
+    "episodes": 46
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1993"
   },
@@ -73,13 +100,117 @@
    "url": "https://anilist.co/anime/89",
    "episodes": 51,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx89-835MY29WPRdm.jpg",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 108039,
+     "malId": 39592,
+     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+     "url": "https://anilist.co/anime/108039",
+     "format": "TV",
+     "episodes": 13
+    },
+    {
+     "id": 80,
+     "malId": 80,
+     "title": "Mobile Suit Gundam",
+     "url": "https://anilist.co/anime/80",
+     "format": "TV",
+     "episodes": 43
+    },
+    {
+     "id": 85,
+     "malId": 85,
+     "title": "Mobile Suit Zeta Gundam",
+     "url": "https://anilist.co/anime/85",
+     "format": "TV",
+     "episodes": 50
+    },
+    {
+     "id": 86,
+     "malId": 86,
+     "title": "Mobile Suit Gundam ZZ",
+     "url": "https://anilist.co/anime/86",
+     "format": "TV",
+     "episodes": 47
+    },
+    {
+     "id": 21658,
+     "malId": 32792,
+     "title": "MOBILE SUIT GUNDAM UNICORN RE:0096",
+     "url": "https://anilist.co/anime/21658",
+     "format": "TV",
+     "episodes": 22
+    }
+   ],
+   "first": {
+    "id": 108039,
+    "malId": 39592,
+    "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+    "url": "https://anilist.co/anime/108039",
+    "format": "TV",
+    "episodes": 13
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 1092,
+     "malId": 1092,
+     "title": "Mobile Suit Gundam III: Encounters in Space",
+     "url": "https://anilist.co/anime/1092",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 87,
+     "malId": 87,
+     "title": "Mobile Suit Gundam: Char's Counterattack",
+     "url": "https://anilist.co/anime/87",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 2302,
+     "malId": 2302,
+     "title": "Kidou Senshi SD Gundam",
+     "url": "https://anilist.co/anime/2302",
+     "format": "SPECIAL",
+     "episodes": 3
+    },
+    {
+     "id": 82,
+     "malId": 82,
+     "title": "Mobile Suit Gundam 0080: War in the Pocket",
+     "url": "https://anilist.co/anime/82",
+     "format": "OVA",
+     "episodes": 6
+    },
+    {
+     "id": 88,
+     "malId": 88,
+     "title": "Mobile Suit Gundam F91",
+     "url": "https://anilist.co/anime/88",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 84,
+     "malId": 84,
+     "title": "Mobile Suit Gundam 0083: Stardust Memory",
+     "url": "https://anilist.co/anime/84",
+     "format": "OVA",
+     "episodes": 13
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1993"
   },
@@ -91,6 +222,8 @@
    "url": "https://anilist.co/anime/2400",
    "episodes": 45,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2400-qtL4ZLOVQeWH.jpg",
+   "aired": 45,
    "services": [],
    "dub": null,
    "note": null,
@@ -98,6 +231,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1993"
   },
@@ -109,6 +243,8 @@
    "url": "https://anilist.co/anime/2335",
    "episodes": 52,
    "length": 22,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2335-zdHIPIdf5Zr3.png",
+   "aired": 52,
    "services": [],
    "dub": null,
    "note": null,
@@ -116,6 +252,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1993"
   },
@@ -127,6 +264,8 @@
    "url": "https://anilist.co/anime/1199",
    "episodes": null,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1199-qguxpAkhdzap.png",
+   "aired": null,
    "services": [],
    "dub": null,
    "note": "Starts at episode 2143",
@@ -134,6 +273,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "RELEASING",
    "continuing": "Spring 1993"
   },
@@ -145,13 +285,43 @@
    "url": "https://anilist.co/anime/5395",
    "episodes": 51,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5395-z8hTWfe2jagh.jpg",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 1897,
+     "malId": 1897,
+     "title": "Matchless Raijin-Oh",
+     "url": "https://anilist.co/anime/1897",
+     "format": "TV",
+     "episodes": 51
+    },
+    {
+     "id": 2916,
+     "malId": 2916,
+     "title": "Energetic Bomb Ganbaruger",
+     "url": "https://anilist.co/anime/2916",
+     "format": "TV",
+     "episodes": 47
+    }
+   ],
+   "first": {
+    "id": 1897,
+    "malId": 1897,
+    "title": "Matchless Raijin-Oh",
+    "url": "https://anilist.co/anime/1897",
+    "format": "TV",
+    "episodes": 51
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1993"
   },
@@ -163,6 +333,8 @@
    "url": "https://anilist.co/anime/2758",
    "episodes": 52,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b2758-KLF834IktdBA.jpg",
+   "aired": 52,
    "services": [],
    "dub": null,
    "note": null,
@@ -170,6 +342,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1993"
   },
@@ -181,6 +354,8 @@
    "url": "https://anilist.co/anime/5197",
    "episodes": 39,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/5197.jpg",
+   "aired": 39,
    "services": [],
    "dub": null,
    "note": null,
@@ -188,6 +363,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1993"
   },
@@ -199,6 +375,8 @@
    "url": "https://anilist.co/anime/7681",
    "episodes": 60,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/7681.jpg",
+   "aired": 60,
    "services": [],
    "dub": null,
    "note": null,
@@ -206,6 +384,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1993"
   }

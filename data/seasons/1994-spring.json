@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1994,
  "label": "Spring 1994",
- "updated": "2026-11-29T05:30-0600",
+ "updated": "2026-11-30T01:08-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -27,16 +27,56 @@
    "url": "https://anilist.co/anime/532",
    "episodes": 38,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx532-D6yrPcsSxhSE.jpg",
+   "aired": 38,
    "services": [
     "hu",
     "nf"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 530,
+     "malId": 530,
+     "title": "Sailor Moon",
+     "url": "https://anilist.co/anime/530",
+     "format": "TV",
+     "episodes": 46
+    },
+    {
+     "id": 740,
+     "malId": 740,
+     "title": "Sailor Moon R",
+     "url": "https://anilist.co/anime/740",
+     "format": "TV",
+     "episodes": 43
+    }
+   ],
+   "first": {
+    "id": 530,
+    "malId": 530,
+    "title": "Sailor Moon",
+    "url": "https://anilist.co/anime/530",
+    "format": "TV",
+    "episodes": 46
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 531,
+     "malId": 531,
+     "title": "Sailor Moon R: The Movie",
+     "url": "https://anilist.co/anime/531",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -47,15 +87,63 @@
    "url": "https://anilist.co/anime/96",
    "episodes": 49,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx96-as1zJO34Qevb.png",
+   "aired": 49,
    "services": [
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 108039,
+     "malId": 39592,
+     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+     "url": "https://anilist.co/anime/108039",
+     "format": "TV",
+     "episodes": 13
+    },
+    {
+     "id": 80,
+     "malId": 80,
+     "title": "Mobile Suit Gundam",
+     "url": "https://anilist.co/anime/80",
+     "format": "TV",
+     "episodes": 43
+    }
+   ],
+   "first": {
+    "id": 108039,
+    "malId": 39592,
+    "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+    "url": "https://anilist.co/anime/108039",
+    "format": "TV",
+    "episodes": 13
+   },
+   "related": "spinoff",
+   "extras": [
+    {
+     "id": 2302,
+     "malId": 2302,
+     "title": "Kidou Senshi SD Gundam",
+     "url": "https://anilist.co/anime/2302",
+     "format": "SPECIAL",
+     "episodes": 3
+    },
+    {
+     "id": 82,
+     "malId": 82,
+     "title": "Mobile Suit Gundam 0080: War in the Pocket",
+     "url": "https://anilist.co/anime/82",
+     "format": "OVA",
+     "episodes": 6
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -66,15 +154,37 @@
    "url": "https://anilist.co/anime/334",
    "episodes": 76,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx334-j0qi6uccfNwv.jpg",
+   "aired": 76,
    "services": [
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 520,
+     "malId": 520,
+     "title": "Marmalade Boy Movie",
+     "url": "https://anilist.co/anime/520",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
+   "first": {
+    "id": 520,
+    "malId": 520,
+    "title": "Marmalade Boy Movie",
+    "url": "https://anilist.co/anime/520",
+    "format": "MOVIE",
+    "episodes": 1
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -85,6 +195,8 @@
    "url": "https://anilist.co/anime/3907",
    "episodes": 52,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3907-iXsAAbTSc94r.jpg",
+   "aired": 52,
    "services": [],
    "dub": null,
    "note": null,
@@ -92,6 +204,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -102,6 +215,8 @@
    "url": "https://anilist.co/anime/3672",
    "episodes": 50,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b3672-93nRmP6VDcFY.jpg",
+   "aired": 50,
    "services": [],
    "dub": null,
    "note": null,
@@ -109,6 +224,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -119,6 +235,8 @@
    "url": "https://anilist.co/anime/2283",
    "episodes": 49,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2283-bAqkdMy9J9fc.jpg",
+   "aired": 49,
    "services": [],
    "dub": null,
    "note": null,
@@ -126,6 +244,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -136,6 +255,8 @@
    "url": "https://anilist.co/anime/1848",
    "episodes": 52,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1848-UPYfy3ens4V1.jpg",
+   "aired": 52,
    "services": [],
    "dub": null,
    "note": null,
@@ -143,6 +264,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -153,6 +275,8 @@
    "url": "https://anilist.co/anime/4773",
    "episodes": 37,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b4773-c0mTBOjeiZ3N.jpg",
+   "aired": 37,
    "services": [],
    "dub": null,
    "note": null,
@@ -160,6 +284,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -170,6 +295,8 @@
    "url": "https://anilist.co/anime/3809",
    "episodes": 52,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b3809-x44N6HcaWfeA.jpg",
+   "aired": 52,
    "services": [],
    "dub": null,
    "note": null,
@@ -177,6 +304,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -187,6 +315,8 @@
    "url": "https://anilist.co/anime/2771",
    "episodes": 39,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2771.jpg",
+   "aired": 39,
    "services": [],
    "dub": null,
    "note": null,
@@ -194,6 +324,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -204,15 +335,37 @@
    "url": "https://anilist.co/anime/2467",
    "episodes": 26,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b2467-APhcxi6OTaQN.png",
+   "aired": 26,
    "services": [
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 151765,
+     "malId": null,
+     "title": "3 Choume no Tama: Uchi no Tama Shirimasen ka?",
+     "url": "https://anilist.co/anime/151765",
+     "format": "TV",
+     "episodes": 9
+    }
+   ],
+   "first": {
+    "id": 151765,
+    "malId": null,
+    "title": "3 Choume no Tama: Uchi no Tama Shirimasen ka?",
+    "url": "https://anilist.co/anime/151765",
+    "format": "TV",
+    "episodes": 9
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -223,6 +376,8 @@
    "url": "https://anilist.co/anime/4025",
    "episodes": 26,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/4025.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -230,6 +385,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -240,6 +396,8 @@
    "url": "https://anilist.co/anime/3313",
    "episodes": 52,
    "length": 26,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/3313.jpg",
+   "aired": 52,
    "services": [],
    "dub": null,
    "note": null,
@@ -247,6 +405,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -257,6 +416,8 @@
    "url": "https://anilist.co/anime/5217",
    "episodes": 39,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/5217-TGkYOtmC00m8.jpg",
+   "aired": 39,
    "services": [],
    "dub": null,
    "note": null,
@@ -264,6 +425,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -274,6 +436,8 @@
    "url": "https://anilist.co/anime/4470",
    "episodes": 56,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/4470.jpg",
+   "aired": 56,
    "services": [],
    "dub": null,
    "note": null,
@@ -281,6 +445,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -291,6 +456,8 @@
    "url": "https://anilist.co/anime/5140",
    "episodes": 20,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/5140-ItFAPplysb6H.jpg",
+   "aired": 20,
    "services": [],
    "dub": null,
    "note": null,
@@ -298,6 +465,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -308,6 +476,8 @@
    "url": "https://anilist.co/anime/10774",
    "episodes": 51,
    "length": 28,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/10774.jpg",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
@@ -315,6 +485,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -325,6 +496,8 @@
    "url": "https://anilist.co/anime/17624",
    "episodes": 39,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx17624-tk2ab6NHMzhN.jpg",
+   "aired": 39,
    "services": [],
    "dub": null,
    "note": null,
@@ -332,6 +505,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -342,6 +516,8 @@
    "url": "https://anilist.co/anime/103",
    "episodes": 74,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx103-v029gLfcQajN.jpg",
+   "aired": 74,
    "services": [],
    "dub": null,
    "note": null,
@@ -349,6 +525,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1994"
   },
@@ -360,6 +537,8 @@
    "url": "https://anilist.co/anime/5075",
    "episodes": 48,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5075-Ztiyz5rMk6wE.jpg",
+   "aired": 48,
    "services": [],
    "dub": null,
    "note": null,
@@ -367,6 +546,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1994"
   },
@@ -378,6 +558,8 @@
    "url": "https://anilist.co/anime/3199",
    "episodes": 39,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/n3199-vMMUBCkFaX1m.png",
+   "aired": 39,
    "services": [],
    "dub": null,
    "note": null,
@@ -385,6 +567,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1994"
   },
@@ -396,6 +579,8 @@
    "url": "https://anilist.co/anime/9768",
    "episodes": 726,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/9768.jpg",
+   "aired": 726,
    "services": [],
    "dub": null,
    "note": null,
@@ -403,6 +588,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1994"
   },
@@ -414,6 +600,8 @@
    "url": "https://anilist.co/anime/163258",
    "episodes": 56,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b163258-uU8PCDMNJ67K.png",
+   "aired": 56,
    "services": [],
    "dub": null,
    "note": null,
@@ -421,6 +609,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1994"
   }

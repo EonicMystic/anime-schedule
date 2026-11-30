@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2002,
  "label": "Winter 2002",
- "updated": "2026-11-29T05:30-0600",
+ "updated": "2026-11-30T01:08-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -39,6 +39,8 @@
    "url": "https://anilist.co/anime/71",
    "episodes": 24,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx71-Fi08vs7xNBMW.png",
+   "aired": 24,
    "services": [
     "hu",
     "cr",
@@ -51,6 +53,7 @@
    "premiere": "2002-01-08",
    "time": "03:31",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -61,6 +64,8 @@
    "url": "https://anilist.co/anime/195",
    "episodes": 12,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195-0qMiRJbg60Tc.png",
+   "aired": 12,
    "services": [
     "cr"
    ],
@@ -70,6 +75,7 @@
    "premiere": "2002-01-09",
    "time": "18:01",
    "weekday": 2,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -80,6 +86,8 @@
    "url": "https://anilist.co/anime/165",
    "episodes": 26,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx165-TBPrUsYj4SUL.jpg",
+   "aired": 26,
    "services": [
     "hd"
    ],
@@ -89,6 +97,7 @@
    "premiere": "2002-01-21",
    "time": "01:26",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -99,6 +108,8 @@
    "url": "https://anilist.co/anime/144",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx144-YdWsrDNssRIX.png",
+   "aired": 13,
    "services": [],
    "dub": null,
    "note": null,
@@ -106,6 +117,7 @@
    "premiere": "2002-01-30",
    "time": "18:00",
    "weekday": 2,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -116,15 +128,37 @@
    "url": "https://anilist.co/anime/1669",
    "episodes": 51,
    "length": 21,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b1669-BivChts2kGsj.png",
+   "aired": 51,
    "services": [
     "pv"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 288,
+     "malId": 288,
+     "title": "Beyblade",
+     "url": "https://anilist.co/anime/288",
+     "format": "TV",
+     "episodes": 51
+    }
+   ],
+   "first": {
+    "id": 288,
+    "malId": 288,
+    "title": "Beyblade",
+    "url": "https://anilist.co/anime/288",
+    "format": "TV",
+    "episodes": 51
+   },
+   "related": "sequel",
    "est": false,
    "premiere": "2002-01-07",
    "time": "03:00",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -135,13 +169,77 @@
    "url": "https://anilist.co/anime/353",
    "episodes": 51,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx353-OPqNN0mZ6onZ.jpg",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 350,
+     "malId": 350,
+     "title": "Magical DoReMi",
+     "url": "https://anilist.co/anime/350",
+     "format": "TV",
+     "episodes": 51
+    },
+    {
+     "id": 351,
+     "malId": 351,
+     "title": "Ojamajo Doremi Sharp",
+     "url": "https://anilist.co/anime/351",
+     "format": "TV",
+     "episodes": 49
+    },
+    {
+     "id": 352,
+     "malId": 352,
+     "title": "Motto! Ojamajo Doremi",
+     "url": "https://anilist.co/anime/352",
+     "format": "TV",
+     "episodes": 50
+    }
+   ],
+   "first": {
+    "id": 350,
+    "malId": 350,
+    "title": "Magical DoReMi",
+    "url": "https://anilist.co/anime/350",
+    "format": "TV",
+    "episodes": 51
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 2947,
+     "malId": 2947,
+     "title": "Ojamajo Doremi Sharp (Movie)",
+     "url": "https://anilist.co/anime/2947",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 2948,
+     "malId": 2948,
+     "title": "Motto! Ojamajo Doremi Kaeru Ishi no Himitsu",
+     "url": "https://anilist.co/anime/2948",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 12591,
+     "malId": 12591,
+     "title": "Ojamajo Doremi OVA",
+     "url": "https://anilist.co/anime/12591",
+     "format": "OVA",
+     "episodes": 3
+    }
+   ],
    "est": true,
    "premiere": "2002-02-02",
    "time": "18:00",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -152,13 +250,109 @@
    "url": "https://anilist.co/anime/1707",
    "episodes": 51,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/1707.jpg",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 3272,
+     "malId": 3272,
+     "title": "Kinnikuman",
+     "url": "https://anilist.co/anime/3272",
+     "format": "TV",
+     "episodes": 137
+    },
+    {
+     "id": 3281,
+     "malId": 3281,
+     "title": "Kinnikuman: Kinnikusei Oui Soudatsu-hen",
+     "url": "https://anilist.co/anime/3281",
+     "format": "TV",
+     "episodes": 46
+    }
+   ],
+   "first": {
+    "id": 3272,
+    "malId": 3272,
+    "title": "Kinnikuman",
+    "url": "https://anilist.co/anime/3272",
+    "format": "TV",
+    "episodes": 137
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 3280,
+     "malId": 3280,
+     "title": "Kinnikuman: Kessen! Shichinin no Seigi Choujin vs. Uchuu Nobushi",
+     "url": "https://anilist.co/anime/3280",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 3273,
+     "malId": 3273,
+     "title": "Kinnikuman: Ubawareta Championship Belt",
+     "url": "https://anilist.co/anime/3273",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 3274,
+     "malId": 3274,
+     "title": "Kinnikuman: Daiabare! Segi Choujin",
+     "url": "https://anilist.co/anime/3274",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 3275,
+     "malId": 3275,
+     "title": "Kinnikuman: Seigi Choujin vs. Kodai Choujin",
+     "url": "https://anilist.co/anime/3275",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 3276,
+     "malId": 3276,
+     "title": "Kinnikuman: Gyakushuu! Uchuu Kakure Choujin",
+     "url": "https://anilist.co/anime/3276",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 3277,
+     "malId": 3277,
+     "title": "Kinnikuman: Haresugata! Seigi Choujin",
+     "url": "https://anilist.co/anime/3277",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 3278,
+     "malId": 3278,
+     "title": "Kinnikuman: New York Kikiippatsu!",
+     "url": "https://anilist.co/anime/3278",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 3279,
+     "malId": 3279,
+     "title": "Kinnikuman: Seigi Choujin vs. Senshi Choujin",
+     "url": "https://anilist.co/anime/3279",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
    "est": false,
    "premiere": "2002-01-09",
    "time": "03:00",
    "weekday": 2,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -169,6 +363,8 @@
    "url": "https://anilist.co/anime/1019",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1019-9LhrLZSDWQOj.png",
+   "aired": 13,
    "services": [
     "hu"
    ],
@@ -178,6 +374,7 @@
    "premiere": "2002-01-06",
    "time": "18:01",
    "weekday": 6,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -188,6 +385,8 @@
    "url": "https://anilist.co/anime/623",
    "episodes": 25,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx623-4vLVAsUbQDO0.png",
+   "aired": 25,
    "services": [
     "tb"
    ],
@@ -197,6 +396,7 @@
    "premiere": "2002-01-10",
    "time": "03:00",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -207,15 +407,47 @@
    "url": "https://anilist.co/anime/652",
    "episodes": 9,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b652-Mn2wleNS7sKY.jpg",
+   "aired": 9,
    "services": [
     "rc"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 383,
+     "malId": 383,
+     "title": "Galaxy Angel",
+     "url": "https://anilist.co/anime/383",
+     "format": "TV_SHORT",
+     "episodes": 25
+    }
+   ],
+   "first": {
+    "id": 383,
+    "malId": 383,
+    "title": "Galaxy Angel",
+    "url": "https://anilist.co/anime/383",
+    "format": "TV_SHORT",
+    "episodes": 25
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 13287,
+     "malId": 13287,
+     "title": "Galaxy Angel: Five Sukiyaki Lunch Boxes",
+     "url": "https://anilist.co/anime/13287",
+     "format": "SPECIAL",
+     "episodes": 1
+    }
+   ],
    "est": false,
    "premiere": "2002-02-02",
    "time": "18:31",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -226,6 +458,8 @@
    "url": "https://anilist.co/anime/708",
    "episodes": 26,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/708.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -233,6 +467,7 @@
    "premiere": "2002-01-04",
    "time": "18:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -243,6 +478,8 @@
    "url": "https://anilist.co/anime/1224",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1224-U7RBE4Dc7lMy.png",
+   "aired": 13,
    "services": [],
    "dub": null,
    "note": null,
@@ -250,6 +487,7 @@
    "premiere": "2002-01-10",
    "time": "10:15",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -260,6 +498,8 @@
    "url": "https://anilist.co/anime/1102",
    "episodes": 5,
    "length": 6,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/1102.jpg",
+   "aired": 5,
    "services": [],
    "dub": null,
    "note": null,
@@ -267,6 +507,7 @@
    "premiere": "2002-01-04",
    "time": "18:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -277,6 +518,8 @@
    "url": "https://anilist.co/anime/1705",
    "episodes": 13,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b1705-DZLUVw9Pj3UX.png",
+   "aired": 13,
    "services": [],
    "dub": null,
    "note": null,
@@ -284,6 +527,7 @@
    "premiere": "2002-02-01",
    "time": "18:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -294,6 +538,8 @@
    "url": "https://anilist.co/anime/7525",
    "episodes": 26,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/7525.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -301,6 +547,7 @@
    "premiere": "2002-02-17",
    "time": "18:00",
    "weekday": 6,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -310,6 +557,7 @@
    "romaji": "Kakutou Ryouri Densetsu Bistro Recipe",
    "url": "https://myanimelist.net/anime/2287",
    "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1715/105092.jpg",
    "length": 25,
    "services": [],
    "dub": null,
@@ -318,6 +566,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -327,6 +576,7 @@
    "romaji": "Yobarete Tobidete Akubi-chan",
    "url": "https://myanimelist.net/anime/5474",
    "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1744/100646.jpg",
    "length": 20,
    "services": [],
    "dub": null,
@@ -335,6 +585,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -344,6 +595,7 @@
    "romaji": "Haerowa Toremi",
    "url": "https://myanimelist.net/anime/48215",
    "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1948/126940.jpg",
    "length": 25,
    "services": [],
    "dub": null,
@@ -352,6 +604,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -362,6 +615,8 @@
    "url": "https://anilist.co/anime/270",
    "episodes": 13,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b270-S2ProngvO6BU.jpg",
+   "aired": 13,
    "services": [
     "hu",
     "cr"
@@ -372,6 +627,7 @@
    "premiere": "2001-10-10",
    "time": "18:01",
    "weekday": 2,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -383,6 +639,8 @@
    "url": "https://anilist.co/anime/22",
    "episodes": 178,
    "length": 22,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx22-yEguU9EmxkjK.png",
+   "aired": 178,
    "services": [
     "cr"
    ],
@@ -395,6 +653,7 @@
    "premiere": "2001-10-09",
    "time": "18:01",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -406,6 +665,8 @@
    "url": "https://anilist.co/anime/135",
    "episodes": 75,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx135-egPcTb3lAnbu.jpg",
+   "aired": 75,
    "services": [
     "hu",
     "cr"
@@ -416,6 +677,7 @@
    "premiere": "2001-10-09",
    "time": "18:01",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -427,6 +689,8 @@
    "url": "https://anilist.co/anime/246",
    "episodes": 51,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx246-xhP6u3tih2Wc.jpg",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
@@ -434,6 +698,7 @@
    "premiere": "2001-10-12",
    "time": "18:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -445,16 +710,38 @@
    "url": "https://anilist.co/anime/156",
    "episodes": 24,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b156-MSqEz70iYng4.png",
+   "aired": 24,
    "services": [
     "cr",
     "pv"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 1043,
+     "malId": 1043,
+     "title": "Tokyo BABYLON",
+     "url": "https://anilist.co/anime/1043",
+     "format": "OVA",
+     "episodes": 2
+    }
+   ],
+   "first": {
+    "id": 1043,
+    "malId": 1043,
+    "title": "Tokyo BABYLON",
+    "url": "https://anilist.co/anime/1043",
+    "format": "OVA",
+    "episodes": 2
+   },
+   "related": "sequel",
    "est": false,
    "premiere": "2001-10-03",
    "time": "03:31",
    "weekday": 2,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -466,6 +753,8 @@
    "url": "https://anilist.co/anime/1614",
    "episodes": 52,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/1614-fRXNtx7QobbQ.jpg",
+   "aired": 52,
    "services": [
     "pv"
    ],
@@ -475,6 +764,7 @@
    "premiere": "2001-10-06",
    "time": "18:00",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -486,6 +776,8 @@
    "url": "https://anilist.co/anime/2390",
    "episodes": 100,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2390-SiSD2HIQLJTz.jpg",
+   "aired": 100,
    "services": [],
    "dub": null,
    "note": null,
@@ -493,6 +785,7 @@
    "premiere": "2001-10-06",
    "time": "04:30",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -504,16 +797,38 @@
    "url": "https://anilist.co/anime/181",
    "episodes": 13,
    "length": 22,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx181-MSG4LgXhyRhA.jpg",
+   "aired": 13,
    "services": [
     "hu",
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 180,
+     "malId": 180,
+     "title": "Vandread",
+     "url": "https://anilist.co/anime/180",
+     "format": "TV",
+     "episodes": 13
+    }
+   ],
+   "first": {
+    "id": 180,
+    "malId": 180,
+    "title": "Vandread",
+    "url": "https://anilist.co/anime/180",
+    "format": "TV",
+    "episodes": 13
+   },
+   "related": "sequel",
    "est": false,
    "premiere": "2001-10-04",
    "time": "18:01",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -525,6 +840,8 @@
    "url": "https://anilist.co/anime/1678",
    "episodes": 51,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1678-uOSEx7axxT56.jpg",
+   "aired": 51,
    "services": [
     "rc",
     "cr"
@@ -535,6 +852,7 @@
    "premiere": "2001-10-13",
    "time": "18:01",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -546,6 +864,8 @@
    "url": "https://anilist.co/anime/1157",
    "episodes": 25,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1157-Hq9HerLdrMgE.jpg",
+   "aired": 25,
    "services": [],
    "dub": null,
    "note": null,
@@ -553,6 +873,7 @@
    "premiere": "2001-10-02",
    "time": "03:30",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -564,6 +885,8 @@
    "url": "https://anilist.co/anime/831",
    "episodes": 24,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/831.jpg",
+   "aired": 24,
    "services": [
     "hd"
    ],
@@ -573,6 +896,7 @@
    "premiere": "2001-10-01",
    "time": "18:01",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -584,6 +908,8 @@
    "url": "https://anilist.co/anime/1145",
    "episodes": 25,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1145-xFgYFvS18f5v.png",
+   "aired": 25,
    "services": [],
    "dub": null,
    "note": null,
@@ -591,6 +917,7 @@
    "premiere": "2001-10-01",
    "time": "18:00",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -602,6 +929,8 @@
    "url": "https://anilist.co/anime/2277",
    "episodes": 24,
    "length": 5,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2277.jpg",
+   "aired": 24,
    "services": [
     "hu"
    ],
@@ -611,6 +940,7 @@
    "premiere": "2001-10-18",
    "time": "18:01",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -622,13 +952,35 @@
    "url": "https://anilist.co/anime/3012",
    "episodes": 68,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/3012.jpg",
+   "aired": 68,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 7048,
+     "malId": 7048,
+     "title": "Crush Gear Nitro",
+     "url": "https://anilist.co/anime/7048",
+     "format": "TV",
+     "episodes": 50
+    }
+   ],
+   "first": {
+    "id": 7048,
+    "malId": 7048,
+    "title": "Crush Gear Nitro",
+    "url": "https://anilist.co/anime/7048",
+    "format": "TV",
+    "episodes": 50
+   },
+   "related": "spinoff",
    "est": true,
    "premiere": "2001-10-06",
    "time": "18:00",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -640,15 +992,37 @@
    "url": "https://anilist.co/anime/1493",
    "episodes": 26,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b1493-sLFc2wR1q92E.jpg",
+   "aired": 26,
    "services": [
     "hu"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 1492,
+     "malId": 1492,
+     "title": "Project ARMS",
+     "url": "https://anilist.co/anime/1492",
+     "format": "TV",
+     "episodes": 26
+    }
+   ],
+   "first": {
+    "id": 1492,
+    "malId": 1492,
+    "title": "Project ARMS",
+    "url": "https://anilist.co/anime/1492",
+    "format": "TV",
+    "episodes": 26
+   },
+   "related": "sequel",
    "est": false,
    "premiere": "2001-10-05",
    "time": "18:01",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -660,6 +1034,8 @@
    "url": "https://anilist.co/anime/2287",
    "episodes": 26,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b2287-JqujhDOnWIJU.jpg",
+   "aired": 26,
    "services": [
     "pv",
     "tb",
@@ -671,6 +1047,7 @@
    "premiere": "2001-12-10",
    "time": "18:00",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -682,6 +1059,8 @@
    "url": "https://anilist.co/anime/2934",
    "episodes": 51,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2934-u62QsGy95F5A.png",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
@@ -689,6 +1068,7 @@
    "premiere": "2001-10-02",
    "time": "03:00",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -700,6 +1080,8 @@
    "url": "https://anilist.co/anime/2475",
    "episodes": 6,
    "length": 15,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2475.jpg",
+   "aired": 6,
    "services": [],
    "dub": null,
    "note": null,
@@ -707,6 +1089,7 @@
    "premiere": "2001-11-19",
    "time": "18:00",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -718,6 +1101,8 @@
    "url": "https://anilist.co/anime/20858",
    "episodes": 26,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b20858-aaKPfXFbw9Dp.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -725,6 +1110,7 @@
    "premiere": "2001-10-12",
    "time": "18:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -736,6 +1122,8 @@
    "url": "https://anilist.co/anime/3104",
    "episodes": 26,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/3104.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -743,6 +1131,7 @@
    "premiere": "2001-10-05",
    "time": "18:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -754,13 +1143,35 @@
    "url": "https://anilist.co/anime/3290",
    "episodes": 26,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/3290.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 4420,
+     "malId": 4420,
+     "title": "Nanchatte Vampiyan",
+     "url": "https://anilist.co/anime/4420",
+     "format": "SPECIAL",
+     "episodes": 1
+    }
+   ],
+   "first": {
+    "id": 4420,
+    "malId": 4420,
+    "title": "Nanchatte Vampiyan",
+    "url": "https://anilist.co/anime/4420",
+    "format": "SPECIAL",
+    "episodes": 1
+   },
+   "related": "sequel",
    "est": false,
    "premiere": "2001-10-13",
    "time": "03:30",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   },
@@ -772,6 +1183,8 @@
    "url": "https://anilist.co/anime/5474",
    "episodes": 26,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/5474.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -779,6 +1192,7 @@
    "premiere": "2001-12-10",
    "time": "18:00",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 2001"
   }

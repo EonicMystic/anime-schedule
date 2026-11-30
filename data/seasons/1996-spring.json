@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1996,
  "label": "Spring 1996",
- "updated": "2026-11-29T05:30-0600",
+ "updated": "2026-11-30T01:08-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -39,6 +39,8 @@
    "url": "https://anilist.co/anime/182",
    "episodes": 26,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx182-YzZtZWMZCSFf.png",
+   "aired": 26,
    "services": [
     "cr"
    ],
@@ -48,6 +50,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -58,15 +61,103 @@
    "url": "https://anilist.co/anime/996",
    "episodes": 34,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx996-lHMuAdqP4ReE.jpg",
+   "aired": 34,
    "services": [
     "hu"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 530,
+     "malId": 530,
+     "title": "Sailor Moon",
+     "url": "https://anilist.co/anime/530",
+     "format": "TV",
+     "episodes": 46
+    },
+    {
+     "id": 740,
+     "malId": 740,
+     "title": "Sailor Moon R",
+     "url": "https://anilist.co/anime/740",
+     "format": "TV",
+     "episodes": 43
+    },
+    {
+     "id": 532,
+     "malId": 532,
+     "title": "Sailor Moon S",
+     "url": "https://anilist.co/anime/532",
+     "format": "TV",
+     "episodes": 38
+    },
+    {
+     "id": 1239,
+     "malId": 1239,
+     "title": "Sailor Moon SuperS",
+     "url": "https://anilist.co/anime/1239",
+     "format": "TV",
+     "episodes": 39
+    }
+   ],
+   "first": {
+    "id": 530,
+    "malId": 530,
+    "title": "Sailor Moon",
+    "url": "https://anilist.co/anime/530",
+    "format": "TV",
+    "episodes": 46
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 531,
+     "malId": 531,
+     "title": "Sailor Moon R: The Movie",
+     "url": "https://anilist.co/anime/531",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 997,
+     "malId": 997,
+     "title": "Sailor Moon S Movie: Hearts in Ice",
+     "url": "https://anilist.co/anime/997",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 3076,
+     "malId": 3076,
+     "title": "Bishoujo Senshi Sailor Moon SuperS Special",
+     "url": "https://anilist.co/anime/3076",
+     "format": "SPECIAL",
+     "episodes": 3
+    },
+    {
+     "id": 1240,
+     "malId": 1240,
+     "title": "Sailor Moon SuperS the Movie: Black Dream Hole",
+     "url": "https://anilist.co/anime/1240",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 1278,
+     "malId": 1278,
+     "title": "Sailor Moon SuperS Plus: Ami's First Love",
+     "url": "https://anilist.co/anime/1278",
+     "format": "SPECIAL",
+     "episodes": 1
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -77,6 +168,8 @@
    "url": "https://anilist.co/anime/1486",
    "episodes": 102,
    "length": 22,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx1486-S1lSoaOlGBxQ.jpg",
+   "aired": 102,
    "services": [
     "cr"
    ],
@@ -86,6 +179,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -96,16 +190,64 @@
    "url": "https://anilist.co/anime/535",
    "episodes": 26,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx535-xCRCSK8YG89S.png",
+   "aired": 26,
    "services": [
     "hu",
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 534,
+     "malId": 534,
+     "title": "The Slayers",
+     "url": "https://anilist.co/anime/534",
+     "format": "TV",
+     "episodes": 26
+    }
+   ],
+   "first": {
+    "id": 534,
+    "malId": 534,
+    "title": "The Slayers",
+    "url": "https://anilist.co/anime/534",
+    "format": "TV",
+    "episodes": 26
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 536,
+     "malId": 536,
+     "title": "Slayers: The Motion Picture",
+     "url": "https://anilist.co/anime/536",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 1170,
+     "malId": 1170,
+     "title": "Slayers: The Book of Spells",
+     "url": "https://anilist.co/anime/1170",
+     "format": "OVA",
+     "episodes": 3
+    },
+    {
+     "id": 1171,
+     "malId": 1171,
+     "title": "Slayers Excellent",
+     "url": "https://anilist.co/anime/1171",
+     "format": "OVA",
+     "episodes": 3
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -116,15 +258,87 @@
    "url": "https://anilist.co/anime/92",
    "episodes": 39,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx92-QICvHYE9HKyq.png",
+   "aired": 39,
    "services": [
     "tb"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 108039,
+     "malId": 39592,
+     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+     "url": "https://anilist.co/anime/108039",
+     "format": "TV",
+     "episodes": 13
+    },
+    {
+     "id": 80,
+     "malId": 80,
+     "title": "Mobile Suit Gundam",
+     "url": "https://anilist.co/anime/80",
+     "format": "TV",
+     "episodes": 43
+    }
+   ],
+   "first": {
+    "id": 108039,
+    "malId": 39592,
+    "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+    "url": "https://anilist.co/anime/108039",
+    "format": "TV",
+    "episodes": 13
+   },
+   "related": "spinoff",
+   "extras": [
+    {
+     "id": 2302,
+     "malId": 2302,
+     "title": "Kidou Senshi SD Gundam",
+     "url": "https://anilist.co/anime/2302",
+     "format": "SPECIAL",
+     "episodes": 3
+    },
+    {
+     "id": 82,
+     "malId": 82,
+     "title": "Mobile Suit Gundam 0080: War in the Pocket",
+     "url": "https://anilist.co/anime/82",
+     "format": "OVA",
+     "episodes": 6
+    },
+    {
+     "id": 96,
+     "malId": 96,
+     "title": "Mobile Fighter G Gundam",
+     "url": "https://anilist.co/anime/96",
+     "format": "TV",
+     "episodes": 49
+    },
+    {
+     "id": 90,
+     "malId": 90,
+     "title": "Mobile Suit Gundam Wing",
+     "url": "https://anilist.co/anime/90",
+     "format": "TV",
+     "episodes": 49
+    },
+    {
+     "id": 81,
+     "malId": 81,
+     "title": "Mobile Suit Gundam: The 08th MS Team",
+     "url": "https://anilist.co/anime/81",
+     "format": "OVA",
+     "episodes": 12
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -135,6 +349,8 @@
    "url": "https://anilist.co/anime/2012",
    "episodes": 49,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2012.jpg",
+   "aired": 49,
    "services": [],
    "dub": null,
    "note": null,
@@ -142,6 +358,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -152,6 +369,8 @@
    "url": "https://anilist.co/anime/3010",
    "episodes": 52,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/3010.jpg",
+   "aired": 52,
    "services": [],
    "dub": null,
    "note": null,
@@ -159,6 +378,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -169,6 +389,8 @@
    "url": "https://anilist.co/anime/286",
    "episodes": 25,
    "length": 22,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx286-F7VBU6hw5Sfn.png",
+   "aired": 25,
    "services": [],
    "dub": null,
    "note": null,
@@ -176,6 +398,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -186,6 +409,8 @@
    "url": "https://anilist.co/anime/2817",
    "episodes": 26,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2817-mB2pQYkCZQt1.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -193,6 +418,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -203,6 +429,8 @@
    "url": "https://anilist.co/anime/1040",
    "episodes": 47,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/1040.jpg",
+   "aired": 47,
    "services": [],
    "dub": null,
    "note": null,
@@ -210,6 +438,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -220,16 +449,56 @@
    "url": "https://anilist.co/anime/2087",
    "episodes": 26,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2087-AbpORqks9HN5.png",
+   "aired": 26,
    "services": [
     "cr",
     "rc"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 2084,
+     "malId": 2084,
+     "title": "NG Knight Lamune & 40",
+     "url": "https://anilist.co/anime/2084",
+     "format": "TV",
+     "episodes": 38
+    }
+   ],
+   "first": {
+    "id": 2084,
+    "malId": 2084,
+    "title": "NG Knight Lamune & 40",
+    "url": "https://anilist.co/anime/2084",
+    "format": "TV",
+    "episodes": 38
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 2085,
+     "malId": 2085,
+     "title": "NG Knight Lamune & 40 EX",
+     "url": "https://anilist.co/anime/2085",
+     "format": "OVA",
+     "episodes": 3
+    },
+    {
+     "id": 2086,
+     "malId": 2086,
+     "title": "NG Knight Lamune & 40 DX",
+     "url": "https://anilist.co/anime/2086",
+     "format": "OVA",
+     "episodes": 3
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -240,6 +509,8 @@
    "url": "https://anilist.co/anime/3550",
    "episodes": 61,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b3550-4pe4g4EAIhR7.jpg",
+   "aired": 61,
    "services": [],
    "dub": null,
    "note": null,
@@ -247,6 +518,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -257,6 +529,8 @@
    "url": "https://anilist.co/anime/8764",
    "episodes": 39,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/8764.jpg",
+   "aired": 39,
    "services": [],
    "dub": null,
    "note": null,
@@ -264,6 +538,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -274,6 +549,8 @@
    "url": "https://anilist.co/anime/7639",
    "episodes": 24,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/7639.jpg",
+   "aired": 24,
    "services": [],
    "dub": null,
    "note": null,
@@ -281,6 +558,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -291,13 +569,35 @@
    "url": "https://anilist.co/anime/20081",
    "episodes": 46,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/20081.jpg",
+   "aired": 46,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 20079,
+     "malId": 20079,
+     "title": "Ijiwaru Baa-san",
+     "url": "https://anilist.co/anime/20079",
+     "format": "TV",
+     "episodes": 39
+    }
+   ],
+   "first": {
+    "id": 20079,
+    "malId": 20079,
+    "title": "Ijiwaru Baa-san",
+    "url": "https://anilist.co/anime/20079",
+    "format": "TV",
+    "episodes": 39
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -308,16 +608,192 @@
    "url": "https://anilist.co/anime/225",
    "episodes": 64,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx225-pzkDUVy7tKxH.png",
+   "aired": 64,
    "services": [
     "hu",
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 223,
+     "malId": 223,
+     "title": "Dragon Ball",
+     "url": "https://anilist.co/anime/223",
+     "format": "TV",
+     "episodes": 153
+    },
+    {
+     "id": 813,
+     "malId": 813,
+     "title": "Dragon Ball Z",
+     "url": "https://anilist.co/anime/813",
+     "format": "TV",
+     "episodes": 291
+    }
+   ],
+   "first": {
+    "id": 223,
+    "malId": 223,
+    "title": "Dragon Ball",
+    "url": "https://anilist.co/anime/223",
+    "format": "TV",
+    "episodes": 153
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 2520,
+     "malId": 2520,
+     "title": "Dragon Ball Specials",
+     "url": "https://anilist.co/anime/2520",
+     "format": "SPECIAL",
+     "episodes": 2
+    },
+    {
+     "id": 894,
+     "malId": 894,
+     "title": "Dragon Ball Z: Dead Zone",
+     "url": "https://anilist.co/anime/894",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 895,
+     "malId": 895,
+     "title": "Dragon Ball Z: The World's Strongest",
+     "url": "https://anilist.co/anime/895",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 896,
+     "malId": 896,
+     "title": "Dragon Ball Z: The Tree of Might",
+     "url": "https://anilist.co/anime/896",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 986,
+     "malId": 986,
+     "title": "Dragon Ball Z: Bardock – The Father of Goku",
+     "url": "https://anilist.co/anime/986",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 897,
+     "malId": 897,
+     "title": "Dragon Ball Z: Lord Slug",
+     "url": "https://anilist.co/anime/897",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 898,
+     "malId": 898,
+     "title": "Dragon Ball Z: Cooler's Revenge",
+     "url": "https://anilist.co/anime/898",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 899,
+     "malId": 899,
+     "title": "Dragon Ball Z: The Return of Cooler",
+     "url": "https://anilist.co/anime/899",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 900,
+     "malId": 900,
+     "title": "Dragon Ball Z: Super Android 13!",
+     "url": "https://anilist.co/anime/900",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 6714,
+     "malId": 6714,
+     "title": "Dragon Ball Z: Atsumare! Goku's World",
+     "url": "https://anilist.co/anime/6714",
+     "format": "OVA",
+     "episodes": 1
+    },
+    {
+     "id": 985,
+     "malId": 985,
+     "title": "Dragon Ball Z: The History of Trunks",
+     "url": "https://anilist.co/anime/985",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 901,
+     "malId": 901,
+     "title": "Dragon Ball Z: Broly - The Legendary Super Saiyan",
+     "url": "https://anilist.co/anime/901",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 902,
+     "malId": 902,
+     "title": "Dragon Ball Z: Bojack Unbound",
+     "url": "https://anilist.co/anime/902",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 984,
+     "malId": 984,
+     "title": "Dragon Ball Z: Plan to Eradicate the Saiyans",
+     "url": "https://anilist.co/anime/984",
+     "format": "OVA",
+     "episodes": 2
+    },
+    {
+     "id": 903,
+     "malId": 903,
+     "title": "Dragon Ball Z: Broly - Second Coming",
+     "url": "https://anilist.co/anime/903",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 904,
+     "malId": 904,
+     "title": "Dragon Ball Z: Bio-Broly",
+     "url": "https://anilist.co/anime/904",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 905,
+     "malId": 905,
+     "title": "Dragon Ball Z: Fusion Reborn",
+     "url": "https://anilist.co/anime/905",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 906,
+     "malId": 906,
+     "title": "Dragon Ball Z: Wrath of the Dragon",
+     "url": "https://anilist.co/anime/906",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1996"
   },
@@ -329,6 +805,8 @@
    "url": "https://anilist.co/anime/45",
    "episodes": 94,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx45-DEFgZRCxiGmF.png",
+   "aired": 94,
    "services": [
     "nf",
     "cr",
@@ -336,10 +814,30 @@
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 44,
+     "malId": 44,
+     "title": "Rurouni Kenshin OVA: Trust & Betrayal (Tsuioku-hen)",
+     "url": "https://anilist.co/anime/44",
+     "format": "OVA",
+     "episodes": 4
+    }
+   ],
+   "first": {
+    "id": 44,
+    "malId": 44,
+    "title": "Rurouni Kenshin OVA: Trust & Betrayal (Tsuioku-hen)",
+    "url": "https://anilist.co/anime/44",
+    "format": "OVA",
+    "episodes": 4
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1996"
   },
@@ -351,6 +849,8 @@
    "url": "https://anilist.co/anime/235",
    "episodes": null,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx235-MyYT7K3chBdO.jpg",
+   "aired": 1221,
    "services": [
     "cr",
     "nf",
@@ -362,10 +862,15 @@
     "time": "23:30"
    },
    "note": "Starts at episode 1067",
+   "delay": {
+    "from": "2026-11-27",
+    "until": "2026-12-04"
+   },
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "RELEASING",
    "continuing": "Winter 1996"
   },
@@ -377,6 +882,8 @@
    "url": "https://anilist.co/anime/2705",
    "episodes": 51,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2705.jpg",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
@@ -384,6 +891,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1996"
   },
@@ -395,6 +903,8 @@
    "url": "https://anilist.co/anime/3505",
    "episodes": 48,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3505-3auwLL8L7i7c.png",
+   "aired": 48,
    "services": [],
    "dub": null,
    "note": null,
@@ -402,6 +912,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1996"
   },
@@ -413,6 +924,8 @@
    "url": "https://anilist.co/anime/7619",
    "episodes": 114,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/7619.jpg",
+   "aired": 114,
    "services": [],
    "dub": null,
    "note": null,
@@ -420,6 +933,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1996"
   },
@@ -431,6 +945,8 @@
    "url": "https://anilist.co/anime/3425",
    "episodes": 25,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3425-A7AnnkhifQgU.jpg",
+   "aired": 25,
    "services": [],
    "dub": null,
    "note": null,
@@ -438,6 +954,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1996"
   },
@@ -449,6 +966,8 @@
    "url": "https://anilist.co/anime/9540",
    "episodes": 20,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/9540.jpg",
+   "aired": 20,
    "services": [],
    "dub": null,
    "note": null,
@@ -456,6 +975,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 1996"
   }

@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 1999,
  "label": "Winter 1999",
- "updated": "2026-11-29T05:30-0600",
+ "updated": "2026-11-30T01:08-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -31,6 +31,8 @@
    "url": "https://anilist.co/anime/350",
    "episodes": 51,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx350-iRi1NOntsTnG.jpg",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
@@ -38,6 +40,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -48,6 +51,8 @@
    "url": "https://anilist.co/anime/326",
    "episodes": 4,
    "length": 22,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx326-dCwCoSAE7dWZ.jpg",
+   "aired": 4,
    "services": [
     "hd"
    ],
@@ -57,6 +62,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -67,15 +73,37 @@
    "url": "https://anilist.co/anime/290",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx290-Bf2q1HYyKbNG.png",
+   "aired": 13,
    "services": [
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 1124,
+     "malId": 1124,
+     "title": "Passage of the Stars: Birth",
+     "url": "https://anilist.co/anime/1124",
+     "format": "SPECIAL",
+     "episodes": 1
+    }
+   ],
+   "first": {
+    "id": 1124,
+    "malId": 1124,
+    "title": "Passage of the Stars: Birth",
+    "url": "https://anilist.co/anime/1124",
+    "format": "SPECIAL",
+    "episodes": 1
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -86,6 +114,8 @@
    "url": "https://anilist.co/anime/142",
    "episodes": 44,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx142-gcfapg9oM7Qv.jpg",
+   "aired": 44,
    "services": [],
    "dub": null,
    "note": null,
@@ -93,6 +123,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -103,6 +134,8 @@
    "url": "https://anilist.co/anime/2210",
    "episodes": 1,
    "length": 1,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2210-LZO1V1atW9wt.jpg",
+   "aired": 1,
    "services": [],
    "dub": null,
    "note": null,
@@ -110,6 +143,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -120,6 +154,8 @@
    "url": "https://anilist.co/anime/360",
    "episodes": 12,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx360-aN0S0r2lbzC8.jpg",
+   "aired": 12,
    "services": [],
    "dub": null,
    "note": null,
@@ -127,6 +163,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -137,6 +174,8 @@
    "url": "https://anilist.co/anime/2699",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2699-Ngfk9mfGVcwa.png",
+   "aired": 13,
    "services": [
     "cr"
    ],
@@ -146,6 +185,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -156,13 +196,45 @@
    "url": "https://anilist.co/anime/6511",
    "episodes": 35,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx6511-AU8swbIbgNHZ.jpg",
+   "aired": 35,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 5070,
+     "malId": 5070,
+     "title": "Beast Wars Second Chou Seimeitai Transformers",
+     "url": "https://anilist.co/anime/5070",
+     "format": "TV",
+     "episodes": 43
+    }
+   ],
+   "first": {
+    "id": 5070,
+    "malId": 5070,
+    "title": "Beast Wars Second Chou Seimeitai Transformers",
+    "url": "https://anilist.co/anime/5070",
+    "format": "TV",
+    "episodes": 43
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 5289,
+     "malId": 5289,
+     "title": "Beast Wars II: Chou Seimeitai Transformers - Lio Convoy Kiki Ippatsu!",
+     "url": "https://anilist.co/anime/5289",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -173,13 +245,35 @@
    "url": "https://anilist.co/anime/1673",
    "episodes": 50,
    "length": 26,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b1673-IJAXBUsBj2wz.jpg",
+   "aired": 50,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 1672,
+     "malId": 1672,
+     "title": "Bomber Man & Marbleman's Explosive Side Story",
+     "url": "https://anilist.co/anime/1672",
+     "format": "TV",
+     "episodes": 48
+    }
+   ],
+   "first": {
+    "id": 1672,
+    "malId": 1672,
+    "title": "Bomber Man & Marbleman's Explosive Side Story",
+    "url": "https://anilist.co/anime/1672",
+    "format": "TV",
+    "episodes": 48
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -190,6 +284,8 @@
    "url": "https://anilist.co/anime/3114",
    "episodes": 52,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3114-g9EzK5VAw5pq.png",
+   "aired": 52,
    "services": [],
    "dub": null,
    "note": null,
@@ -197,6 +293,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -207,6 +304,8 @@
    "url": "https://anilist.co/anime/2702",
    "episodes": 18,
    "length": 40,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2702.jpg",
+   "aired": 18,
    "services": [],
    "dub": null,
    "note": null,
@@ -214,6 +313,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -224,13 +324,35 @@
    "url": "https://anilist.co/anime/3690",
    "episodes": 21,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/3690.jpg",
+   "aired": 21,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 3689,
+     "malId": 3689,
+     "title": "Hatsumei BOY Kanipan",
+     "url": "https://anilist.co/anime/3689",
+     "format": "TV",
+     "episodes": 31
+    }
+   ],
+   "first": {
+    "id": 3689,
+    "malId": 3689,
+    "title": "Hatsumei BOY Kanipan",
+    "url": "https://anilist.co/anime/3689",
+    "format": "TV",
+    "episodes": 31
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -240,6 +362,7 @@
    "romaji": "Kitty's Paradise",
    "url": "https://myanimelist.net/anime/4023",
    "episodes": 16,
+   "cover": "https://cdn.myanimelist.net/images/anime/6/29203.jpg",
    "length": 20,
    "services": [],
    "dub": null,
@@ -248,6 +371,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -257,6 +381,7 @@
    "romaji": "Restol: Teugsu Gujo Dae",
    "url": "https://myanimelist.net/anime/5636",
    "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1379/97015.jpg",
    "length": 25,
    "services": [],
    "dub": null,
@@ -265,6 +390,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -275,6 +401,8 @@
    "url": "https://anilist.co/anime/145",
    "episodes": 26,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx145-vcSv07afgy6c.png",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -282,6 +410,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -293,6 +422,8 @@
    "url": "https://anilist.co/anime/1017",
    "episodes": 24,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx1017-tPKIClRY3XhN.jpg",
+   "aired": 24,
    "services": [
     "hd"
    ],
@@ -302,6 +433,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -313,6 +445,8 @@
    "url": "https://anilist.co/anime/1483",
    "episodes": 24,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1483-LXbJYimBXUmF.png",
+   "aired": 24,
    "services": [],
    "dub": null,
    "note": null,
@@ -320,6 +454,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -331,6 +466,8 @@
    "url": "https://anilist.co/anime/568",
    "episodes": 26,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx568-XvVqG7WdO1jo.jpg",
+   "aired": 26,
    "services": [
     "hu",
     "cr"
@@ -341,6 +478,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -352,6 +490,8 @@
    "url": "https://anilist.co/anime/782",
    "episodes": 25,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx782-2DNw8xRZb3RK.png",
+   "aired": 25,
    "services": [
     "hu",
     "cr"
@@ -362,6 +502,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -373,6 +514,8 @@
    "url": "https://anilist.co/anime/1629",
    "episodes": 26,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx1629-MskO0PkbexoD.png",
+   "aired": 26,
    "services": [
     "rc"
    ],
@@ -382,6 +525,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -393,6 +537,8 @@
    "url": "https://anilist.co/anime/626",
    "episodes": 22,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/626.jpg",
+   "aired": 22,
    "services": [],
    "dub": null,
    "note": null,
@@ -400,6 +546,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -411,13 +558,45 @@
    "url": "https://anilist.co/anime/1231",
    "episodes": 26,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/1231.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 573,
+     "malId": 573,
+     "title": "Saber Marionette J",
+     "url": "https://anilist.co/anime/573",
+     "format": "TV",
+     "episodes": 25
+    }
+   ],
+   "first": {
+    "id": 573,
+    "malId": 573,
+    "title": "Saber Marionette J",
+    "url": "https://anilist.co/anime/573",
+    "format": "TV",
+    "episodes": 25
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 1191,
+     "malId": 1191,
+     "title": "Saber Marionette J Again",
+     "url": "https://anilist.co/anime/1191",
+     "format": "OVA",
+     "episodes": 6
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -429,6 +608,8 @@
    "url": "https://anilist.co/anime/2281",
    "episodes": 39,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b2281-WgsNAdQZCVvW.jpg",
+   "aired": 39,
    "services": [],
    "dub": null,
    "note": null,
@@ -436,6 +617,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -447,6 +629,8 @@
    "url": "https://anilist.co/anime/1660",
    "episodes": 24,
    "length": 15,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1660-YUEKCzxBrvic.jpg",
+   "aired": 24,
    "services": [],
    "dub": null,
    "note": null,
@@ -454,6 +638,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -465,6 +650,8 @@
    "url": "https://anilist.co/anime/2704",
    "episodes": 26,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2704-BWsQpPd1U99b.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -472,6 +659,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -483,6 +671,8 @@
    "url": "https://anilist.co/anime/2703",
    "episodes": 22,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b2703-8dt4G5QU1JXS.jpg",
+   "aired": 22,
    "services": [],
    "dub": null,
    "note": null,
@@ -490,6 +680,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -501,6 +692,8 @@
    "url": "https://anilist.co/anime/2766",
    "episodes": 52,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2766-n160fy24Mm4X.png",
+   "aired": 52,
    "services": [],
    "dub": null,
    "note": null,
@@ -508,6 +701,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -519,6 +713,8 @@
    "url": "https://anilist.co/anime/4191",
    "episodes": 25,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx4191-0lhSXP6OU3A0.png",
+   "aired": 25,
    "services": [],
    "dub": null,
    "note": null,
@@ -526,6 +722,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -537,6 +734,8 @@
    "url": "https://anilist.co/anime/4554",
    "episodes": 26,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b4554-flGGF75U98cH.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -544,6 +743,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -555,6 +755,8 @@
    "url": "https://anilist.co/anime/5278",
    "episodes": 25,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/5278.jpg",
+   "aired": 25,
    "services": [],
    "dub": null,
    "note": null,
@@ -562,6 +764,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -573,6 +776,8 @@
    "url": "https://anilist.co/anime/9811",
    "episodes": 43,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b9811-RY1ZEyO18wfR.png",
+   "aired": 43,
    "services": [],
    "dub": null,
    "note": null,
@@ -580,6 +785,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   },
@@ -591,6 +797,8 @@
    "url": "https://anilist.co/anime/12781",
    "episodes": 47,
    "length": 40,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/12781.jpg",
+   "aired": 47,
    "services": [],
    "dub": null,
    "note": null,
@@ -598,6 +806,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1998"
   }

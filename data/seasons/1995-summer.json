@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 1995,
  "label": "Summer 1995",
- "updated": "2026-11-29T05:30-0600",
+ "updated": "2026-11-30T01:08-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -35,6 +35,8 @@
    "url": "https://anilist.co/anime/386",
    "episodes": 41,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx386-x4amUWWKw0qR.jpg",
+   "aired": 41,
    "services": [],
    "dub": null,
    "note": null,
@@ -42,6 +44,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -52,6 +55,8 @@
    "url": "https://anilist.co/anime/616",
    "episodes": 35,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/616.jpg",
+   "aired": 35,
    "services": [],
    "dub": null,
    "note": null,
@@ -59,6 +64,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -69,15 +75,55 @@
    "url": "https://anilist.co/anime/6149",
    "episodes": null,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b6149-w9IRcMlFkn4i.jpg",
+   "aired": null,
    "services": [
     "cr"
    ],
    "dub": null,
    "note": "Starts at episode 1420",
+   "chain": [
+    {
+     "id": 951,
+     "malId": 951,
+     "title": "Chibi Maruko-chan",
+     "url": "https://anilist.co/anime/951",
+     "format": "TV",
+     "episodes": 142
+    }
+   ],
+   "first": {
+    "id": 951,
+    "malId": 951,
+    "title": "Chibi Maruko-chan",
+    "url": "https://anilist.co/anime/951",
+    "format": "TV",
+    "episodes": 142
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 3203,
+     "malId": 3203,
+     "title": "Chibi Maruko-chan Movie (1990)",
+     "url": "https://anilist.co/anime/3203",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 168571,
+     "malId": 62343,
+     "title": "Chibi Maruko-chan Special",
+     "url": "https://anilist.co/anime/168571",
+     "format": "SPECIAL",
+     "episodes": 1
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "RELEASING"
   },
   {
@@ -88,16 +134,72 @@
    "url": "https://anilist.co/anime/90",
    "episodes": 49,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b90-umBjF3yaeIdo.png",
+   "aired": 49,
    "services": [
     "hu",
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 108039,
+     "malId": 39592,
+     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+     "url": "https://anilist.co/anime/108039",
+     "format": "TV",
+     "episodes": 13
+    },
+    {
+     "id": 80,
+     "malId": 80,
+     "title": "Mobile Suit Gundam",
+     "url": "https://anilist.co/anime/80",
+     "format": "TV",
+     "episodes": 43
+    }
+   ],
+   "first": {
+    "id": 108039,
+    "malId": 39592,
+    "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+    "url": "https://anilist.co/anime/108039",
+    "format": "TV",
+    "episodes": 13
+   },
+   "related": "spinoff",
+   "extras": [
+    {
+     "id": 2302,
+     "malId": 2302,
+     "title": "Kidou Senshi SD Gundam",
+     "url": "https://anilist.co/anime/2302",
+     "format": "SPECIAL",
+     "episodes": 3
+    },
+    {
+     "id": 82,
+     "malId": 82,
+     "title": "Mobile Suit Gundam 0080: War in the Pocket",
+     "url": "https://anilist.co/anime/82",
+     "format": "OVA",
+     "episodes": 6
+    },
+    {
+     "id": 96,
+     "malId": 96,
+     "title": "Mobile Fighter G Gundam",
+     "url": "https://anilist.co/anime/96",
+     "format": "TV",
+     "episodes": 49
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -109,16 +211,54 @@
    "url": "https://anilist.co/anime/534",
    "episodes": 26,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx534-BPGH9zsSFPm3.png",
+   "aired": 26,
    "services": [
     "hu",
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 1171,
+     "malId": 1171,
+     "title": "Slayers Excellent",
+     "url": "https://anilist.co/anime/1171",
+     "format": "OVA",
+     "episodes": 3
+    },
+    {
+     "id": 1170,
+     "malId": 1170,
+     "title": "Slayers: The Book of Spells",
+     "url": "https://anilist.co/anime/1170",
+     "format": "OVA",
+     "episodes": 3
+    },
+    {
+     "id": 536,
+     "malId": 536,
+     "title": "Slayers: The Motion Picture",
+     "url": "https://anilist.co/anime/536",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
+   "first": {
+    "id": 1171,
+    "malId": 1171,
+    "title": "Slayers Excellent",
+    "url": "https://anilist.co/anime/1171",
+    "format": "OVA",
+    "episodes": 3
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -130,15 +270,71 @@
    "url": "https://anilist.co/anime/1239",
    "episodes": 39,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1239-bYf4KsFfsUhf.png",
+   "aired": 39,
    "services": [
     "hu"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 530,
+     "malId": 530,
+     "title": "Sailor Moon",
+     "url": "https://anilist.co/anime/530",
+     "format": "TV",
+     "episodes": 46
+    },
+    {
+     "id": 740,
+     "malId": 740,
+     "title": "Sailor Moon R",
+     "url": "https://anilist.co/anime/740",
+     "format": "TV",
+     "episodes": 43
+    },
+    {
+     "id": 532,
+     "malId": 532,
+     "title": "Sailor Moon S",
+     "url": "https://anilist.co/anime/532",
+     "format": "TV",
+     "episodes": 38
+    }
+   ],
+   "first": {
+    "id": 530,
+    "malId": 530,
+    "title": "Sailor Moon",
+    "url": "https://anilist.co/anime/530",
+    "format": "TV",
+    "episodes": 46
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 531,
+     "malId": 531,
+     "title": "Sailor Moon R: The Movie",
+     "url": "https://anilist.co/anime/531",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 997,
+     "malId": 997,
+     "title": "Sailor Moon S Movie: Hearts in Ice",
+     "url": "https://anilist.co/anime/997",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -150,6 +346,8 @@
    "url": "https://anilist.co/anime/123",
    "episodes": 52,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx123-nTVq4CHgK5Ly.jpg",
+   "aired": 52,
    "services": [
     "cr"
    ],
@@ -159,6 +357,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -170,6 +369,8 @@
    "url": "https://anilist.co/anime/696",
    "episodes": 26,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx696-q40thYobzxmz.jpg",
+   "aired": 26,
    "services": [
     "cr"
    ],
@@ -179,6 +380,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -190,6 +392,8 @@
    "url": "https://anilist.co/anime/1563",
    "episodes": 29,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1563-iBCCwEnUoRVm.png",
+   "aired": 29,
    "services": [
     "pv",
     "cr",
@@ -198,10 +402,30 @@
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 435,
+     "malId": 435,
+     "title": "Magic Knight Rayearth",
+     "url": "https://anilist.co/anime/435",
+     "format": "TV",
+     "episodes": 20
+    }
+   ],
+   "first": {
+    "id": 435,
+    "malId": 435,
+    "title": "Magic Knight Rayearth",
+    "url": "https://anilist.co/anime/435",
+    "format": "TV",
+    "episodes": 20
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -213,6 +437,8 @@
    "url": "https://anilist.co/anime/876",
    "episodes": 29,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/876.jpg",
+   "aired": 29,
    "services": [
     "cr"
    ],
@@ -222,6 +448,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -233,6 +460,8 @@
    "url": "https://anilist.co/anime/1533",
    "episodes": 51,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1533-O0g41fZc5sHa.jpg",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
@@ -240,6 +469,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -251,6 +481,8 @@
    "url": "https://anilist.co/anime/914",
    "episodes": 26,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/914.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -258,6 +490,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -269,6 +502,8 @@
    "url": "https://anilist.co/anime/1893",
    "episodes": 117,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b1893-mbbkRT2dg08o.png",
+   "aired": 117,
    "services": [],
    "dub": null,
    "note": null,
@@ -276,6 +511,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -287,6 +523,8 @@
    "url": "https://anilist.co/anime/3036",
    "episodes": 50,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3036-0MywYGWOr5RX.jpg",
+   "aired": 50,
    "services": [],
    "dub": null,
    "note": null,
@@ -294,6 +532,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -305,6 +544,8 @@
    "url": "https://anilist.co/anime/3099",
    "episodes": 26,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3099-SLMjE3v5BQj4.png",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -312,6 +553,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -323,6 +565,8 @@
    "url": "https://anilist.co/anime/2487",
    "episodes": 39,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2487-dDVkZFYQEFd0.jpg",
+   "aired": 39,
    "services": [],
    "dub": null,
    "note": null,
@@ -330,6 +574,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -341,6 +586,8 @@
    "url": "https://anilist.co/anime/2757",
    "episodes": 39,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2757-EaRs8t78rgir.png",
+   "aired": 39,
    "services": [],
    "dub": null,
    "note": null,
@@ -348,6 +595,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -359,6 +607,8 @@
    "url": "https://anilist.co/anime/4286",
    "episodes": 48,
    "length": 15,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/4286.jpg",
+   "aired": 48,
    "services": [],
    "dub": null,
    "note": null,
@@ -366,6 +616,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -377,6 +628,8 @@
    "url": "https://anilist.co/anime/7245",
    "episodes": 26,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/7245.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -384,6 +637,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -395,6 +649,8 @@
    "url": "https://anilist.co/anime/18819",
    "episodes": 56,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/18819.jpg",
+   "aired": 56,
    "services": [],
    "dub": null,
    "note": null,
@@ -402,6 +658,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -413,6 +670,8 @@
    "url": "https://anilist.co/anime/11197",
    "episodes": 30,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/11197.jpg",
+   "aired": 30,
    "services": [],
    "dub": null,
    "note": null,
@@ -420,6 +679,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   },
@@ -431,6 +691,8 @@
    "url": "https://anilist.co/anime/12793",
    "episodes": 39,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/12793.jpg",
+   "aired": 39,
    "services": [],
    "dub": null,
    "note": null,
@@ -438,6 +700,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Spring 1995"
   }

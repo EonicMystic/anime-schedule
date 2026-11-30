@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2013,
  "label": "Spring 2013",
- "updated": "2026-11-29T05:30-0600",
+ "updated": "2026-11-30T01:08-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -43,6 +43,8 @@
    "url": "https://anilist.co/anime/16498",
    "episodes": 25,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16498-buvcRTBx4NSm.jpg",
+   "aired": 25,
    "services": [
     "cr",
     "hu",
@@ -52,10 +54,30 @@
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 20811,
+     "malId": 25781,
+     "title": "Attack on Titan: No Regrets",
+     "url": "https://anilist.co/anime/20811",
+     "format": "OVA",
+     "episodes": 2
+    }
+   ],
+   "first": {
+    "id": 20811,
+    "malId": 25781,
+    "title": "Attack on Titan: No Regrets",
+    "url": "https://anilist.co/anime/20811",
+    "format": "OVA",
+    "episodes": 2
+   },
+   "related": "sequel",
    "est": false,
    "premiere": "2013-04-06",
    "time": "10:59",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -66,6 +88,8 @@
    "url": "https://anilist.co/anime/15809",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx15809-ECv3HyOYJKrk.jpg",
+   "aired": 13,
    "services": [
     "hu",
     "nf",
@@ -77,6 +101,7 @@
    "premiere": "2013-04-04",
    "time": "07:01",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -87,6 +112,8 @@
    "url": "https://anilist.co/anime/14813",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx14813-3mNvcKNEQcDs.jpg",
+   "aired": 13,
    "services": [
     "cr",
     "hd",
@@ -98,6 +125,7 @@
    "premiere": "2013-04-04",
    "time": "10:29",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -108,6 +136,8 @@
    "url": "https://anilist.co/anime/15583",
    "episodes": 12,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx15583-Sxd2J4RJdRhj.jpg",
+   "aired": 12,
    "services": [
     "hu",
     "cr"
@@ -118,6 +148,7 @@
    "premiere": "2013-04-05",
    "time": "10:31",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -128,6 +159,8 @@
    "url": "https://anilist.co/anime/16049",
    "episodes": 24,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx16049-FbOhOsQAuisF.jpg",
+   "aired": 24,
    "services": [
     "hu",
     "cr",
@@ -136,10 +169,56 @@
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 6213,
+     "malId": 6213,
+     "title": "A Certain Scientific Railgun",
+     "url": "https://anilist.co/anime/6213",
+     "format": "TV",
+     "episodes": 24
+    }
+   ],
+   "first": {
+    "id": 6213,
+    "malId": 6213,
+    "title": "A Certain Scientific Railgun",
+    "url": "https://anilist.co/anime/6213",
+    "format": "TV",
+    "episodes": 24
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 8023,
+     "malId": 8023,
+     "title": "Toaru Kagaku no Railgun: Motto Marutto Railgun",
+     "url": "https://anilist.co/anime/8023",
+     "format": "SPECIAL",
+     "episodes": 2
+    },
+    {
+     "id": 9063,
+     "malId": 9063,
+     "title": "Toaru Kagaku no Railgun: Entenka no Satsuei Model mo Raku ja Arimasen wa ne.",
+     "url": "https://anilist.co/anime/9063",
+     "format": "OVA",
+     "episodes": 1
+    },
+    {
+     "id": 9047,
+     "malId": 9047,
+     "title": "Toaru Kagaku no Railgun: Misaka-san wa Ima Chuumoku no Mato Desukara",
+     "url": "https://anilist.co/anime/9047",
+     "format": "OVA",
+     "episodes": 1
+    }
+   ],
    "est": false,
    "premiere": "2013-04-12",
    "time": "08:31",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -150,6 +229,8 @@
    "url": "https://anilist.co/anime/15225",
    "episodes": 12,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx15225-wQg1w96ABj0p.jpg",
+   "aired": 12,
    "services": [
     "cr",
     "hd"
@@ -160,6 +241,7 @@
    "premiere": "2013-04-13",
    "time": "07:31",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -170,16 +252,56 @@
    "url": "https://anilist.co/anime/13659",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx13659-dKbA53HH9vwR.png",
+   "aired": 13,
    "services": [
     "cr",
     "nf"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 8769,
+     "malId": 8769,
+     "title": "Oreimo",
+     "url": "https://anilist.co/anime/8769",
+     "format": "TV",
+     "episodes": 12
+    },
+    {
+     "id": 10020,
+     "malId": 10020,
+     "title": "Ore no Imouto ga Konna ni Kawaii Wake ga Nai TRUE ROUTE",
+     "url": "https://anilist.co/anime/10020",
+     "format": "ONA",
+     "episodes": 4
+    }
+   ],
+   "first": {
+    "id": 8769,
+    "malId": 8769,
+    "title": "Oreimo",
+    "url": "https://anilist.co/anime/8769",
+    "format": "TV",
+    "episodes": 12
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 10108,
+     "malId": 10108,
+     "title": "Oreimo Animated Commentary",
+     "url": "https://anilist.co/anime/10108",
+     "format": "SPECIAL",
+     "episodes": 16
+    }
+   ],
    "est": false,
    "premiere": "2013-04-06",
    "time": "18:01",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -190,6 +312,8 @@
    "url": "https://anilist.co/anime/16524",
    "episodes": 13,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16524-xox2OUR3L1at.png",
+   "aired": 13,
    "services": [
     "cr",
     "hu",
@@ -201,6 +325,7 @@
    "premiere": "2013-04-07",
    "time": "07:01",
    "weekday": 6,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -211,6 +336,8 @@
    "url": "https://anilist.co/anime/16201",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16201-rYR0GXDBve8Y.jpg",
+   "aired": 13,
    "services": [
     "cr",
     "hd"
@@ -221,6 +348,7 @@
    "premiere": "2013-04-04",
    "time": "18:01",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -231,15 +359,47 @@
    "url": "https://anilist.co/anime/15699",
    "episodes": 12,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx15699-x4ifamV2eqrh.jpg",
+   "aired": 12,
    "services": [
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 11785,
+     "malId": 11785,
+     "title": "Nyaruko: Crawling with Love!",
+     "url": "https://anilist.co/anime/11785",
+     "format": "TV",
+     "episodes": 12
+    }
+   ],
+   "first": {
+    "id": 11785,
+    "malId": 11785,
+    "title": "Nyaruko: Crawling with Love!",
+    "url": "https://anilist.co/anime/11785",
+    "format": "TV",
+    "episodes": 12
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 18713,
+     "malId": 18713,
+     "title": "Haiyore! Nyaruko-san: Yasashii Teki no Shitome-kata",
+     "url": "https://anilist.co/anime/18713",
+     "format": "OVA",
+     "episodes": 1
+    }
+   ],
    "est": false,
    "premiere": "2013-04-07",
    "time": "10:06",
    "weekday": 6,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -250,6 +410,8 @@
    "url": "https://anilist.co/anime/16035",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16035-TAbW2i7rtXVM.png",
+   "aired": 13,
    "services": [
     "hu",
     "cr"
@@ -260,6 +422,7 @@
    "premiere": "2013-04-03",
    "time": "18:01",
    "weekday": 2,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -270,6 +433,8 @@
    "url": "https://anilist.co/anime/16668",
    "episodes": 12,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16668-ShG8DE2t0ryW.png",
+   "aired": 12,
    "services": [
     "cr",
     "hu"
@@ -280,6 +445,7 @@
    "premiere": "2013-04-11",
    "time": "18:01",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -290,6 +456,8 @@
    "url": "https://anilist.co/anime/15911",
    "episodes": 12,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx15911-eS0Q6p7vBd0i.jpg",
+   "aired": 12,
    "services": [
     "cr"
    ],
@@ -299,6 +467,7 @@
    "premiere": "2013-04-09",
    "time": "10:31",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -309,6 +478,8 @@
    "url": "https://anilist.co/anime/16397",
    "episodes": 13,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16397-dSCC0RzWjWnk.jpg",
+   "aired": 13,
    "services": [
     "hu",
     "hd"
@@ -319,6 +490,7 @@
    "premiere": "2013-04-04",
    "time": "18:01",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -329,6 +501,8 @@
    "url": "https://anilist.co/anime/16512",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16512-6oMTjK0Vndto.jpg",
+   "aired": 13,
    "services": [
     "hd"
    ],
@@ -338,6 +512,7 @@
    "premiere": "2013-04-04",
    "time": "18:01",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -348,6 +523,8 @@
    "url": "https://anilist.co/anime/14921",
    "episodes": 12,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx14921-w925e6kTfEHW.jpg",
+   "aired": 12,
    "services": [
     "cr",
     "nf"
@@ -358,6 +535,7 @@
    "premiere": "2013-04-03",
    "time": "18:01",
    "weekday": 2,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -368,6 +546,8 @@
    "url": "https://anilist.co/anime/16355",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16355-hZ0rDhXEbsDl.jpg",
+   "aired": 13,
    "services": [
     "hd"
    ],
@@ -377,6 +557,7 @@
    "premiere": "2013-04-03",
    "time": "18:01",
    "weekday": 2,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -387,16 +568,56 @@
    "url": "https://anilist.co/anime/15377",
    "episodes": 12,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx15377-PHthXBKOeheF.png",
+   "aired": 12,
    "services": [
     "cr",
     "hd"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 8277,
+     "malId": 8277,
+     "title": "Samurai Girls",
+     "url": "https://anilist.co/anime/8277",
+     "format": "TV",
+     "episodes": 12
+    }
+   ],
+   "first": {
+    "id": 8277,
+    "malId": 8277,
+    "title": "Samurai Girls",
+    "url": "https://anilist.co/anime/8277",
+    "format": "TV",
+    "episodes": 12
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 9362,
+     "malId": 9362,
+     "title": "Hyakka Ryouran: Samurai Girls - Otome♥Ureshi Hazukashi Shoushi no Chigiri",
+     "url": "https://anilist.co/anime/9362",
+     "format": "SPECIAL",
+     "episodes": 6
+    },
+    {
+     "id": 13127,
+     "malId": null,
+     "title": "Samurai Girls Picture Drama",
+     "url": "https://anilist.co/anime/13127",
+     "format": "SPECIAL",
+     "episodes": 6
+    }
+   ],
    "est": false,
    "premiere": "2013-04-04",
    "time": "18:01",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -407,6 +628,8 @@
    "url": "https://anilist.co/anime/17505",
    "episodes": 26,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx17505-dfSZb4xZEOoQ.png",
+   "aired": 26,
    "services": [
     "cr",
     "hd"
@@ -417,6 +640,7 @@
    "premiere": "2013-04-08",
    "time": "03:01",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -427,6 +651,8 @@
    "url": "https://anilist.co/anime/12711",
    "episodes": 13,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx12711-L2zKL1kjYMio.png",
+   "aired": 13,
    "services": [
     "hd",
     "cr",
@@ -434,10 +660,30 @@
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 10321,
+     "malId": 10321,
+     "title": "Uta no Prince Sama",
+     "url": "https://anilist.co/anime/10321",
+     "format": "TV",
+     "episodes": 13
+    }
+   ],
+   "first": {
+    "id": 10321,
+    "malId": 10321,
+    "title": "Uta no Prince Sama",
+    "url": "https://anilist.co/anime/10321",
+    "format": "TV",
+    "episodes": 13
+   },
+   "related": "sequel",
    "est": false,
    "premiere": "2013-04-03",
    "time": "18:01",
    "weekday": 2,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -448,13 +694,77 @@
    "url": "https://anilist.co/anime/18097",
    "episodes": 43,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx18097-dAqYhaGafOqS.jpg",
+   "aired": 43,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 5231,
+     "malId": 5231,
+     "title": "Inazuma Eleven",
+     "url": "https://anilist.co/anime/5231",
+     "format": "TV",
+     "episodes": 127
+    },
+    {
+     "id": 10507,
+     "malId": 10507,
+     "title": "Inazuma Eleven GO",
+     "url": "https://anilist.co/anime/10507",
+     "format": "TV",
+     "episodes": 47
+    },
+    {
+     "id": 13261,
+     "malId": 13261,
+     "title": "Inazuma Eleven GO: Chrono Stone",
+     "url": "https://anilist.co/anime/13261",
+     "format": "TV",
+     "episodes": 51
+    }
+   ],
+   "first": {
+    "id": 5231,
+    "malId": 5231,
+    "title": "Inazuma Eleven",
+    "url": "https://anilist.co/anime/5231",
+    "format": "TV",
+    "episodes": 127
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 9032,
+     "malId": 9032,
+     "title": "Inazuma Eleven: Saikyou Gundan Ogre Shuurai",
+     "url": "https://anilist.co/anime/9032",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 10999,
+     "malId": 10999,
+     "title": "Inazuma Eleven GO the Movie: The Ultimate Bonds Gryphon",
+     "url": "https://anilist.co/anime/10999",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 15785,
+     "malId": 15785,
+     "title": "Inazuma Eleven GO vs Danball Senki W",
+     "url": "https://anilist.co/anime/15785",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
    "est": true,
    "premiere": "2013-05-07",
    "time": "18:00",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -465,15 +775,359 @@
    "url": "https://anilist.co/anime/17873",
    "episodes": 20,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx17873-okffpXavyuVm.jpg",
+   "aired": 20,
    "services": [
     "pv"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 527,
+     "malId": 527,
+     "title": "Pokémon",
+     "url": "https://anilist.co/anime/527",
+     "format": "TV",
+     "episodes": 276
+    },
+    {
+     "id": 1564,
+     "malId": 1564,
+     "title": "Pokémon the Series: Ruby and Sapphire",
+     "url": "https://anilist.co/anime/1564",
+     "format": "TV",
+     "episodes": 192
+    },
+    {
+     "id": 1565,
+     "malId": 1565,
+     "title": "Pokémon the Series: Diamond and Pearl",
+     "url": "https://anilist.co/anime/1565",
+     "format": "TV",
+     "episodes": 191
+    },
+    {
+     "id": 9107,
+     "malId": 9107,
+     "title": "Pokémon: Black & White",
+     "url": "https://anilist.co/anime/9107",
+     "format": "TV",
+     "episodes": 84
+    },
+    {
+     "id": 14093,
+     "malId": 14093,
+     "title": "Pokémon BW: Rival Destinies",
+     "url": "https://anilist.co/anime/14093",
+     "format": "TV",
+     "episodes": 24
+    },
+    {
+     "id": 17115,
+     "malId": 17115,
+     "title": "Pokémon BW: Adventures in Unova",
+     "url": "https://anilist.co/anime/17115",
+     "format": "TV",
+     "episodes": 14
+    }
+   ],
+   "first": {
+    "id": 527,
+    "malId": 527,
+    "title": "Pokémon",
+    "url": "https://anilist.co/anime/527",
+    "format": "TV",
+    "episodes": 276
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 528,
+     "malId": 528,
+     "title": "Pokémon: The First Movie",
+     "url": "https://anilist.co/anime/528",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 4874,
+     "malId": 4874,
+     "title": "Pokémon: Pikachu's Winter Vacation",
+     "url": "https://anilist.co/anime/4874",
+     "format": "OVA",
+     "episodes": 2
+    },
+    {
+     "id": 1117,
+     "malId": 1117,
+     "title": "Pokémon the Movie 2000",
+     "url": "https://anilist.co/anime/1117",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 10916,
+     "malId": 10916,
+     "title": "Pokémon: Pikachu's Winter Vacation 2",
+     "url": "https://anilist.co/anime/10916",
+     "format": "OVA",
+     "episodes": 2
+    },
+    {
+     "id": 1118,
+     "malId": 1118,
+     "title": "Pokémon 3: The Movie",
+     "url": "https://anilist.co/anime/1118",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 10917,
+     "malId": 10917,
+     "title": "Pokémon: Pikachu's Winter Vacation (2001)",
+     "url": "https://anilist.co/anime/10917",
+     "format": "OVA",
+     "episodes": 3
+    },
+    {
+     "id": 1709,
+     "malId": 1709,
+     "title": "Pokémon: Mewtwo Returns",
+     "url": "https://anilist.co/anime/1709",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 1119,
+     "malId": 1119,
+     "title": "Pokémon 4Ever",
+     "url": "https://anilist.co/anime/1119",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 1525,
+     "malId": 1525,
+     "title": "Pokémon: The Legend of Thunder!",
+     "url": "https://anilist.co/anime/1525",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 1120,
+     "malId": 1120,
+     "title": "Pokémon Heroes",
+     "url": "https://anilist.co/anime/1120",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 2363,
+     "malId": 2363,
+     "title": "Pokémon Chronicles",
+     "url": "https://anilist.co/anime/2363",
+     "format": "SPECIAL",
+     "episodes": 16
+    },
+    {
+     "id": 6877,
+     "malId": 6877,
+     "title": "Pokémon: Pichu Bros. in Party Panic",
+     "url": "https://anilist.co/anime/6877",
+     "format": "OVA",
+     "episodes": 1
+    },
+    {
+     "id": 1121,
+     "malId": 1121,
+     "title": "Pokémon: Jirachi Wish Maker",
+     "url": "https://anilist.co/anime/1121",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 1122,
+     "malId": 1122,
+     "title": "Pokémon: Destiny Deoxys",
+     "url": "https://anilist.co/anime/1122",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 5845,
+     "malId": 5845,
+     "title": "Pikachu no Natsumatsuri",
+     "url": "https://anilist.co/anime/5845",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 11019,
+     "malId": 11019,
+     "title": "Pokémon 3D Adventure: Mew wo Sagase!",
+     "url": "https://anilist.co/anime/11019",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 1526,
+     "malId": 1526,
+     "title": "Pokémon: Lucario and the Mystery of Mew",
+     "url": "https://anilist.co/anime/1526",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 5844,
+     "malId": 5844,
+     "title": "Pikachu no Obake Carnival",
+     "url": "https://anilist.co/anime/5844",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 1527,
+     "malId": 1527,
+     "title": "Pokémon: The Mastermind of Mirage Pokémon",
+     "url": "https://anilist.co/anime/1527",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 11009,
+     "malId": 11009,
+     "title": "Pokémon 4D: Pikachu's Ocean Adventure",
+     "url": "https://anilist.co/anime/11009",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 2201,
+     "malId": 2201,
+     "title": "Pokémon Ranger and the Temple of the Sea",
+     "url": "https://anilist.co/anime/2201",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 4910,
+     "malId": 4910,
+     "title": "Pokémon: Pikachu's Island Adventure",
+     "url": "https://anilist.co/anime/4910",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 2847,
+     "malId": 2847,
+     "title": "Pokémon: The Rise of Darkrai",
+     "url": "https://anilist.co/anime/2847",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 7550,
+     "malId": 7550,
+     "title": "Pikachu Tanken Club",
+     "url": "https://anilist.co/anime/7550",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 4026,
+     "malId": 4026,
+     "title": "Pokémon: Giratina and the Sky Warrior",
+     "url": "https://anilist.co/anime/4026",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 8709,
+     "malId": 8709,
+     "title": "Pikachu Koori no Daibouken",
+     "url": "https://anilist.co/anime/8709",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 6178,
+     "malId": 6178,
+     "title": "Pokémon: Arceus and the Jewel of Life",
+     "url": "https://anilist.co/anime/6178",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 6555,
+     "malId": 6555,
+     "title": "Pikachu no Kirakira Daisousaku!",
+     "url": "https://anilist.co/anime/6555",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 7695,
+     "malId": 7695,
+     "title": "Pokémon: Zoroark—Master of Illusions",
+     "url": "https://anilist.co/anime/7695",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 11069,
+     "malId": 11069,
+     "title": "Pikachu no Fushigi na Fushigi na Daibouken",
+     "url": "https://anilist.co/anime/11069",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 9917,
+     "malId": 9917,
+     "title": "Pokémon the Movie: White—Victini and Zekrom",
+     "url": "https://anilist.co/anime/9917",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 10740,
+     "malId": 10740,
+     "title": "Pokémon the Movie: Black—Victini and Reshiram",
+     "url": "https://anilist.co/anime/10740",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 11853,
+     "malId": 11853,
+     "title": "Pikachu no Summer Bridge Story",
+     "url": "https://anilist.co/anime/11853",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 14935,
+     "malId": 14935,
+     "title": "Utae Meloetta: Rinka no Mi wo Sagase!",
+     "url": "https://anilist.co/anime/14935",
+     "format": "OVA",
+     "episodes": 1
+    },
+    {
+     "id": 12671,
+     "malId": 12671,
+     "title": "Pokémon the Movie: Kyurem VS. The Sword of Justice",
+     "url": "https://anilist.co/anime/12671",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
    "est": false,
    "premiere": "2013-04-25",
    "time": "04:01",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -484,6 +1138,8 @@
    "url": "https://anilist.co/anime/16518",
    "episodes": 12,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16518-ncwLS26659Tf.jpg",
+   "aired": 12,
    "services": [
     "cr"
    ],
@@ -493,6 +1149,7 @@
    "premiere": "2013-04-08",
    "time": "11:06",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -503,6 +1160,8 @@
    "url": "https://anilist.co/anime/15863",
    "episodes": 24,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx15863-QskWXArq9Gqh.jpg",
+   "aired": 24,
    "services": [
     "hd",
     "cr"
@@ -513,6 +1172,7 @@
    "premiere": "2013-04-04",
    "time": "07:31",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -523,6 +1183,8 @@
    "url": "https://anilist.co/anime/17397",
    "episodes": 12,
    "length": 2,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/17397.jpg",
+   "aired": 12,
    "services": [],
    "dub": null,
    "note": null,
@@ -530,6 +1192,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -540,16 +1203,72 @@
    "url": "https://anilist.co/anime/16982",
    "episodes": 12,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16982-ZCoj55IoGd6Q.jpg",
+   "aired": 12,
    "services": [
     "cr",
     "hd"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 2026,
+     "malId": 2026,
+     "title": "Hayate the Combat Butler",
+     "url": "https://anilist.co/anime/2026",
+     "format": "TV",
+     "episodes": 52
+    },
+    {
+     "id": 4192,
+     "malId": 4192,
+     "title": "Hayate the Combat Butler!!",
+     "url": "https://anilist.co/anime/4192",
+     "format": "TV",
+     "episodes": 25
+    },
+    {
+     "id": 14653,
+     "malId": 14653,
+     "title": "Hayate the Combat Butler: Can't Take My Eyes Off You",
+     "url": "https://anilist.co/anime/14653",
+     "format": "TV",
+     "episodes": 12
+    }
+   ],
+   "first": {
+    "id": 2026,
+    "malId": 2026,
+    "title": "Hayate the Combat Butler",
+    "url": "https://anilist.co/anime/2026",
+    "format": "TV",
+    "episodes": 52
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 5521,
+     "malId": 5521,
+     "title": "Hayate no Gotoku!!: Atsu ga Natsuize - Mizugi-hen!",
+     "url": "https://anilist.co/anime/5521",
+     "format": "OVA",
+     "episodes": 1
+    },
+    {
+     "id": 9958,
+     "malId": 9958,
+     "title": "Hayate the Combat Butler: Heaven is a Place on Earth",
+     "url": "https://anilist.co/anime/9958",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
    "est": false,
    "premiere": "2013-04-08",
    "time": "10:36",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -560,13 +1279,45 @@
    "url": "https://anilist.co/anime/17637",
    "episodes": 10,
    "length": 4,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx17637-qgT06ZkpXpNK.jpg",
+   "aired": 10,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 1887,
+     "malId": 1887,
+     "title": "Lucky☆Star",
+     "url": "https://anilist.co/anime/1887",
+     "format": "TV",
+     "episodes": 24
+    }
+   ],
+   "first": {
+    "id": 1887,
+    "malId": 1887,
+    "title": "Lucky☆Star",
+    "url": "https://anilist.co/anime/1887",
+    "format": "TV",
+    "episodes": 24
+   },
+   "related": "spinoff",
+   "extras": [
+    {
+     "id": 4472,
+     "malId": 4472,
+     "title": "Lucky☆Star OVA",
+     "url": "https://anilist.co/anime/4472",
+     "format": "OVA",
+     "episodes": 1
+    }
+   ],
    "est": true,
    "premiere": "2013-04-28",
    "time": "18:00",
    "weekday": 6,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -577,6 +1328,8 @@
    "url": "https://anilist.co/anime/17681",
    "episodes": 13,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/17681.jpg",
+   "aired": 13,
    "services": [
     "hu",
     "cr"
@@ -587,6 +1340,7 @@
    "premiere": "2013-04-05",
    "time": "18:01",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -597,6 +1351,8 @@
    "url": "https://anilist.co/anime/17249",
    "episodes": 51,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx17249-FIqUTQWXkBWf.png",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
@@ -604,6 +1360,7 @@
    "premiere": "2013-04-05",
    "time": "19:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -614,13 +1371,35 @@
    "url": "https://anilist.co/anime/18413",
    "episodes": 13,
    "length": 1,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/18413.jpg",
+   "aired": 13,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 16524,
+     "malId": 16524,
+     "title": "Gargantia on the Verdurous Planet",
+     "url": "https://anilist.co/anime/16524",
+     "format": "TV",
+     "episodes": 13
+    }
+   ],
+   "first": {
+    "id": 16524,
+    "malId": 16524,
+    "title": "Gargantia on the Verdurous Planet",
+    "url": "https://anilist.co/anime/16524",
+    "format": "TV",
+    "episodes": 13
+   },
+   "related": "spinoff",
    "est": true,
    "premiere": "2013-04-09",
    "time": "18:00",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -631,13 +1410,53 @@
    "url": "https://anilist.co/anime/17917",
    "episodes": 37,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx17917-GbEBPto3bo9L.jpg",
+   "aired": 37,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 7081,
+     "malId": 7081,
+     "title": "LBX: Little Battlers eXperience",
+     "url": "https://anilist.co/anime/7081",
+     "format": "TV",
+     "episodes": 44
+    },
+    {
+     "id": 12651,
+     "malId": 12651,
+     "title": "Danball Senki W",
+     "url": "https://anilist.co/anime/12651",
+     "format": "TV",
+     "episodes": 58
+    }
+   ],
+   "first": {
+    "id": 7081,
+    "malId": 7081,
+    "title": "LBX: Little Battlers eXperience",
+    "url": "https://anilist.co/anime/7081",
+    "format": "TV",
+    "episodes": 44
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 15785,
+     "malId": 15785,
+     "title": "Inazuma Eleven GO vs Danball Senki W",
+     "url": "https://anilist.co/anime/15785",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
    "est": true,
    "premiere": "2013-04-02",
    "time": "18:00",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -648,6 +1467,8 @@
    "url": "https://anilist.co/anime/17497",
    "episodes": 52,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx17497-cnlpNKbtMIBC.jpg",
+   "aired": 52,
    "services": [],
    "dub": null,
    "note": null,
@@ -655,6 +1476,7 @@
    "premiere": "2013-04-05",
    "time": "18:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -665,6 +1487,8 @@
    "url": "https://anilist.co/anime/17705",
    "episodes": 13,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/17705.jpg",
+   "aired": 13,
    "services": [
     "cr",
     "hu"
@@ -675,6 +1499,7 @@
    "premiere": "2013-04-01",
    "time": "18:01",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -685,13 +1510,35 @@
    "url": "https://anilist.co/anime/19877",
    "episodes": 21,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/19877.jpg",
+   "aired": 21,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 14913,
+     "malId": 14913,
+     "title": "Battle Spirits: Sword Eyes",
+     "url": "https://anilist.co/anime/14913",
+     "format": "TV",
+     "episodes": 29
+    }
+   ],
+   "first": {
+    "id": 14913,
+    "malId": 14913,
+    "title": "Battle Spirits: Sword Eyes",
+    "url": "https://anilist.co/anime/14913",
+    "format": "TV",
+    "episodes": 29
+   },
+   "related": "sequel",
    "est": true,
    "premiere": "2013-04-06",
    "time": "18:00",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -702,13 +1549,35 @@
    "url": "https://anilist.co/anime/121754",
    "episodes": 3,
    "length": 1,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b121754-4zz3UlgoeZO8.jpg",
+   "aired": 3,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 20843,
+     "malId": 27441,
+     "title": "Show By Rock!!",
+     "url": "https://anilist.co/anime/20843",
+     "format": "TV",
+     "episodes": 12
+    }
+   ],
+   "first": {
+    "id": 20843,
+    "malId": 27441,
+    "title": "Show By Rock!!",
+    "url": "https://anilist.co/anime/20843",
+    "format": "TV",
+    "episodes": 12
+   },
+   "related": "spinoff",
    "est": true,
    "premiere": "2013-05-28",
    "time": "18:00",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -719,13 +1588,35 @@
    "url": "https://anilist.co/anime/121755",
    "episodes": 3,
    "length": 1,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b121755-hfhVCCTZzoSL.jpg",
+   "aired": 3,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 20843,
+     "malId": 27441,
+     "title": "Show By Rock!!",
+     "url": "https://anilist.co/anime/20843",
+     "format": "TV",
+     "episodes": 12
+    }
+   ],
+   "first": {
+    "id": 20843,
+    "malId": 27441,
+    "title": "Show By Rock!!",
+    "url": "https://anilist.co/anime/20843",
+    "format": "TV",
+    "episodes": 12
+   },
+   "related": "spinoff",
    "est": true,
    "premiere": "2013-05-28",
    "time": "18:00",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -736,13 +1627,35 @@
    "url": "https://anilist.co/anime/17969",
    "episodes": 51,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx17969-uAxnH1lqpEMZ.jpg",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 14333,
+     "malId": 14333,
+     "title": "Tanken Driland",
+     "url": "https://anilist.co/anime/14333",
+     "format": "TV",
+     "episodes": 37
+    }
+   ],
+   "first": {
+    "id": 14333,
+    "malId": 14333,
+    "title": "Tanken Driland",
+    "url": "https://anilist.co/anime/14333",
+    "format": "TV",
+    "episodes": 37
+   },
+   "related": "sequel",
    "est": true,
    "premiere": "2013-04-05",
    "time": "18:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -753,13 +1666,125 @@
    "url": "https://anilist.co/anime/21022",
    "episodes": 51,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx21022-TR9xhXgbSXNj.jpg",
+   "aired": 51,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 1685,
+     "malId": 1685,
+     "title": "Duel Masters",
+     "url": "https://anilist.co/anime/1685",
+     "format": "TV",
+     "episodes": 26
+    },
+    {
+     "id": 4443,
+     "malId": 4443,
+     "title": "Duel Masters Charge",
+     "url": "https://anilist.co/anime/4443",
+     "format": "TV",
+     "episodes": 52
+    },
+    {
+     "id": 4444,
+     "malId": 4444,
+     "title": "Zero Duel Masters",
+     "url": "https://anilist.co/anime/4444",
+     "format": "TV",
+     "episodes": 12
+    },
+    {
+     "id": 10526,
+     "malId": 10526,
+     "title": "Duel Masters Zero",
+     "url": "https://anilist.co/anime/10526",
+     "format": "TV_SHORT",
+     "episodes": 25
+    },
+    {
+     "id": 10527,
+     "malId": 10527,
+     "title": "Duel Masters Cross",
+     "url": "https://anilist.co/anime/10527",
+     "format": "TV_SHORT",
+     "episodes": 100
+    },
+    {
+     "id": 10528,
+     "malId": 10528,
+     "title": "Duel Masters Cross Shock",
+     "url": "https://anilist.co/anime/10528",
+     "format": "TV_SHORT",
+     "episodes": 50
+    },
+    {
+     "id": 10524,
+     "malId": 10524,
+     "title": "Duel Masters Victory",
+     "url": "https://anilist.co/anime/10524",
+     "format": "TV_SHORT",
+     "episodes": 52
+    },
+    {
+     "id": 21021,
+     "malId": 21997,
+     "title": "Duel Masters Victory V",
+     "url": "https://anilist.co/anime/21021",
+     "format": "TV_SHORT",
+     "episodes": 51
+    }
+   ],
+   "first": {
+    "id": 1685,
+    "malId": 1685,
+    "title": "Duel Masters",
+    "url": "https://anilist.co/anime/1685",
+    "format": "TV",
+    "episodes": 26
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 3669,
+     "malId": 3669,
+     "title": "Duel Masters Movie 1: Yami no Shiro no Maryuuou",
+     "url": "https://anilist.co/anime/3669",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 10525,
+     "malId": 10525,
+     "title": "Shinseiki Duel Masters Flash",
+     "url": "https://anilist.co/anime/10525",
+     "format": "TV",
+     "episodes": 24
+    },
+    {
+     "id": 6062,
+     "malId": 6062,
+     "title": "Duel Masters Movie 2: Lunatic God Saga",
+     "url": "https://anilist.co/anime/6062",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 9282,
+     "malId": 9282,
+     "title": "Duel Masters Movie 3: Honoo no Kizuna XX",
+     "url": "https://anilist.co/anime/9282",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
    "est": true,
    "premiere": "2013-04-05",
    "time": "18:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -770,6 +1795,8 @@
    "url": "https://anilist.co/anime/17703",
    "episodes": 78,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx17703-mEvfP0mEKmZc.jpg",
+   "aired": 78,
    "services": [],
    "dub": null,
    "note": null,
@@ -777,6 +1804,7 @@
    "premiere": "2013-04-05",
    "time": "18:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -787,6 +1815,8 @@
    "url": "https://anilist.co/anime/18205",
    "episodes": 6,
    "length": 8,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/18205.jpg",
+   "aired": 6,
    "services": [],
    "dub": null,
    "note": null,
@@ -794,6 +1824,7 @@
    "premiere": "2013-03-31",
    "time": "18:00",
    "weekday": 6,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -804,6 +1835,8 @@
    "url": "https://anilist.co/anime/18155",
    "episodes": 50,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/18155.jpg",
+   "aired": 50,
    "services": [],
    "dub": null,
    "note": null,
@@ -811,6 +1844,7 @@
    "premiere": "2013-04-02",
    "time": "18:00",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -821,6 +1855,8 @@
    "url": "https://anilist.co/anime/17141",
    "episodes": 5,
    "length": 27,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/17141.jpg",
+   "aired": 5,
    "services": [],
    "dub": null,
    "note": null,
@@ -828,6 +1864,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -838,6 +1875,8 @@
    "url": "https://anilist.co/anime/18137",
    "episodes": 26,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/18137.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -845,6 +1884,7 @@
    "premiere": "2013-04-01",
    "time": "18:00",
    "weekday": 0,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -855,13 +1895,35 @@
    "url": "https://anilist.co/anime/19337",
    "episodes": 4,
    "length": 5,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/19337.jpg",
+   "aired": 4,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 114472,
+     "malId": 22671,
+     "title": "Momoya × Peeping Life: Go en Desu yo! II",
+     "url": "https://anilist.co/anime/114472",
+     "format": "ONA",
+     "episodes": 5
+    }
+   ],
+   "first": {
+    "id": 114472,
+    "malId": 22671,
+    "title": "Momoya × Peeping Life: Go en Desu yo! II",
+    "url": "https://anilist.co/anime/114472",
+    "format": "ONA",
+    "episodes": 5
+   },
+   "related": "sequel",
    "est": true,
    "premiere": "2013-04-24",
    "time": "18:00",
    "weekday": 2,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -872,6 +1934,8 @@
    "url": "https://anilist.co/anime/18191",
    "episodes": 12,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx18191-iRnkI36qJwCC.jpg",
+   "aired": 12,
    "services": [],
    "dub": null,
    "note": null,
@@ -879,6 +1943,7 @@
    "premiere": "2013-04-05",
    "time": "18:00",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -889,13 +1954,35 @@
    "url": "https://anilist.co/anime/197976",
    "episodes": 26,
    "length": 22,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx197976-fsMlz6Qve99x.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 13185,
+     "malId": 13185,
+     "title": "Monsuno: World Master",
+     "url": "https://anilist.co/anime/13185",
+     "format": "TV",
+     "episodes": 26
+    }
+   ],
+   "first": {
+    "id": 13185,
+    "malId": 13185,
+    "title": "Monsuno: World Master",
+    "url": "https://anilist.co/anime/13185",
+    "format": "TV",
+    "episodes": 26
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -906,6 +1993,8 @@
    "url": "https://anilist.co/anime/18389",
    "episodes": 6,
    "length": 5,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/18389.jpg",
+   "aired": 6,
    "services": [],
    "dub": null,
    "note": null,
@@ -913,6 +2002,7 @@
    "premiere": "2013-04-10",
    "time": "18:00",
    "weekday": 2,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -923,6 +2013,8 @@
    "url": "https://anilist.co/anime/129869",
    "episodes": 24,
    "length": 2,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b129869-ex0MRQgHAd6p.png",
+   "aired": 24,
    "services": [],
    "dub": null,
    "note": null,
@@ -930,6 +2022,7 @@
    "premiere": "2013-04-23",
    "time": "18:00",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -940,6 +2033,8 @@
    "url": "https://anilist.co/anime/129845",
    "episodes": 14,
    "length": 12,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx129845-FoiZbXm19iwh.png",
+   "aired": 14,
    "services": [],
    "dub": null,
    "note": null,
@@ -947,6 +2042,7 @@
    "premiere": "2013-05-11",
    "time": "18:00",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -957,6 +2053,8 @@
    "url": "https://anilist.co/anime/183822",
    "episodes": 1,
    "length": 3,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx183822-i0SQ36HbtQY8.png",
+   "aired": 1,
    "services": [],
    "dub": null,
    "note": null,
@@ -964,6 +2062,7 @@
    "premiere": "2013-04-16",
    "time": "18:00",
    "weekday": 1,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -974,6 +2073,8 @@
    "url": "https://anilist.co/anime/183821",
    "episodes": 3,
    "length": 1,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx183821-oxYnkURPGV2i.png",
+   "aired": 3,
    "services": [],
    "dub": null,
    "note": null,
@@ -981,6 +2082,7 @@
    "premiere": "2013-05-30",
    "time": "18:00",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -990,6 +2092,7 @@
    "romaji": "Yondemasu yo, Azazel-san. Z",
    "url": "https://myanimelist.net/anime/16241",
    "episodes": 13,
+   "cover": "https://cdn.myanimelist.net/images/anime/3/48957.jpg",
    "length": 12,
    "services": [
     "cr"
@@ -1000,6 +2103,7 @@
    "premiere": "2013-04-06",
    "time": "18:01",
    "weekday": 5,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1009,6 +2113,7 @@
    "romaji": "Namiuchigiwa no Muromi-san",
    "url": "https://myanimelist.net/anime/16910",
    "episodes": 13,
+   "cover": "https://cdn.myanimelist.net/images/anime/2/74998.webp",
    "length": 14,
    "services": [
     "cr"
@@ -1019,6 +2124,7 @@
    "premiere": "2013-04-06",
    "time": "10:16",
    "weekday": 5,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1028,6 +2134,7 @@
    "romaji": "Balala Xiao Mo Xian: Qiji Wubu",
    "url": "https://myanimelist.net/anime/31965",
    "episodes": 52,
+   "cover": "https://cdn.myanimelist.net/images/anime/6/76897.jpg",
    "length": 24,
    "services": [],
    "dub": null,
@@ -1036,6 +2143,7 @@
    "premiere": "2013-04-18",
    "time": "18:00",
    "weekday": 3,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1045,6 +2153,7 @@
    "romaji": "Mask Masters",
    "url": "https://myanimelist.net/anime/33383",
    "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1292/109700.jpg",
    "length": 23,
    "services": [],
    "dub": null,
@@ -1053,6 +2162,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1062,6 +2172,7 @@
    "romaji": "Yi Kong Zhi Dian",
    "url": "https://myanimelist.net/anime/38069",
    "episodes": 40,
+   "cover": "https://cdn.myanimelist.net/images/anime/1278/93261.jpg",
    "length": 23,
    "services": [],
    "dub": null,
@@ -1070,6 +2181,7 @@
    "premiere": "2013-03-31",
    "time": "18:00",
    "weekday": 6,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1079,6 +2191,7 @@
    "romaji": "Hong Mao Lan Tu: Ao You Guo Lixian Ji",
    "url": "https://myanimelist.net/anime/39138",
    "episodes": 48,
+   "cover": "https://cdn.myanimelist.net/images/anime/1232/98709.jpg",
    "length": 17,
    "services": [],
    "dub": null,
@@ -1087,6 +2200,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1096,6 +2210,7 @@
    "romaji": "Shaonian Shiye: Xinyi Xiao Xiake",
    "url": "https://myanimelist.net/anime/44417",
    "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1875/123103.jpg",
    "length": 14,
    "services": [],
    "dub": null,
@@ -1104,6 +2219,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1113,6 +2229,7 @@
    "romaji": "Shaonian Shiye: Zhili Wanshitong",
    "url": "https://myanimelist.net/anime/44418",
    "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1503/123104.jpg",
    "length": 14,
    "services": [],
    "dub": null,
@@ -1121,6 +2238,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1130,6 +2248,7 @@
    "romaji": "Laoban de Nuren",
    "url": "https://myanimelist.net/anime/44830",
    "episodes": 1,
+   "cover": "https://cdn.myanimelist.net/images/anime/1276/128468.jpg",
    "length": 19,
    "services": [],
    "dub": null,
@@ -1138,6 +2257,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1147,6 +2267,7 @@
    "romaji": "Jingling Meng Yeluoli",
    "url": "https://myanimelist.net/anime/45133",
    "episodes": 312,
+   "cover": "https://cdn.myanimelist.net/images/anime/1533/160174.jpg",
    "length": 15,
    "services": [],
    "dub": null,
@@ -1155,6 +2276,7 @@
    "premiere": "2013-06-05",
    "time": "18:00",
    "weekday": 2,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1164,6 +2286,7 @@
    "romaji": "Ruyi Ku Bao: Qiyi Gou",
    "url": "https://myanimelist.net/anime/45506",
    "episodes": 52,
+   "cover": "https://cdn.myanimelist.net/images/anime/1319/131177.jpg",
    "length": 12,
    "services": [],
    "dub": null,
@@ -1172,6 +2295,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1181,6 +2305,7 @@
    "romaji": "Ruyi Ku Bao: Shanzhai Ji",
    "url": "https://myanimelist.net/anime/45507",
    "episodes": 52,
+   "cover": "https://cdn.myanimelist.net/images/anime/1484/154006.jpg",
    "length": 12,
    "services": [],
    "dub": null,
@@ -1189,6 +2314,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1198,6 +2324,7 @@
    "romaji": "Qicai Shijie",
    "url": "https://myanimelist.net/anime/46694",
    "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1740/115317.jpg",
    "length": 14,
    "services": [],
    "dub": null,
@@ -1206,6 +2333,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1215,6 +2343,7 @@
    "romaji": "Ba Min Jingling Duo Bao Ji",
    "url": "https://myanimelist.net/anime/46966",
    "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1607/130477.jpg",
    "length": 15,
    "services": [],
    "dub": null,
@@ -1223,6 +2352,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1232,6 +2362,7 @@
    "romaji": "Kkoma Sinlang Kung Dolyeong",
    "url": "https://myanimelist.net/anime/48143",
    "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1100/130356.jpg",
    "length": 24,
    "services": [],
    "dub": null,
@@ -1240,6 +2371,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": null
   },
   {
@@ -1250,16 +2382,38 @@
    "url": "https://anilist.co/anime/14397",
    "episodes": 25,
    "length": 22,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx14397-k2mzAGlUthAb.jpg",
+   "aired": 25,
    "services": [
     "cr",
     "hd"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 10800,
+     "malId": 10800,
+     "title": "Chihayafuru",
+     "url": "https://anilist.co/anime/10800",
+     "format": "TV",
+     "episodes": 25
+    }
+   ],
+   "first": {
+    "id": 10800,
+    "malId": 10800,
+    "title": "Chihayafuru",
+    "url": "https://anilist.co/anime/10800",
+    "format": "TV",
+    "episodes": 25
+   },
+   "related": "sequel",
    "est": false,
    "premiere": "2013-01-11",
    "time": "18:01",
    "weekday": 4,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 2013"
   },
@@ -1271,15 +2425,351 @@
    "url": "https://anilist.co/anime/17115",
    "episodes": 14,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx17115-FpxJtU5CkDK9.png",
+   "aired": 14,
    "services": [
     "pv"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 527,
+     "malId": 527,
+     "title": "Pokémon",
+     "url": "https://anilist.co/anime/527",
+     "format": "TV",
+     "episodes": 276
+    },
+    {
+     "id": 1564,
+     "malId": 1564,
+     "title": "Pokémon the Series: Ruby and Sapphire",
+     "url": "https://anilist.co/anime/1564",
+     "format": "TV",
+     "episodes": 192
+    },
+    {
+     "id": 1565,
+     "malId": 1565,
+     "title": "Pokémon the Series: Diamond and Pearl",
+     "url": "https://anilist.co/anime/1565",
+     "format": "TV",
+     "episodes": 191
+    },
+    {
+     "id": 9107,
+     "malId": 9107,
+     "title": "Pokémon: Black & White",
+     "url": "https://anilist.co/anime/9107",
+     "format": "TV",
+     "episodes": 84
+    },
+    {
+     "id": 14093,
+     "malId": 14093,
+     "title": "Pokémon BW: Rival Destinies",
+     "url": "https://anilist.co/anime/14093",
+     "format": "TV",
+     "episodes": 24
+    }
+   ],
+   "first": {
+    "id": 527,
+    "malId": 527,
+    "title": "Pokémon",
+    "url": "https://anilist.co/anime/527",
+    "format": "TV",
+    "episodes": 276
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 528,
+     "malId": 528,
+     "title": "Pokémon: The First Movie",
+     "url": "https://anilist.co/anime/528",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 4874,
+     "malId": 4874,
+     "title": "Pokémon: Pikachu's Winter Vacation",
+     "url": "https://anilist.co/anime/4874",
+     "format": "OVA",
+     "episodes": 2
+    },
+    {
+     "id": 1117,
+     "malId": 1117,
+     "title": "Pokémon the Movie 2000",
+     "url": "https://anilist.co/anime/1117",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 10916,
+     "malId": 10916,
+     "title": "Pokémon: Pikachu's Winter Vacation 2",
+     "url": "https://anilist.co/anime/10916",
+     "format": "OVA",
+     "episodes": 2
+    },
+    {
+     "id": 1118,
+     "malId": 1118,
+     "title": "Pokémon 3: The Movie",
+     "url": "https://anilist.co/anime/1118",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 10917,
+     "malId": 10917,
+     "title": "Pokémon: Pikachu's Winter Vacation (2001)",
+     "url": "https://anilist.co/anime/10917",
+     "format": "OVA",
+     "episodes": 3
+    },
+    {
+     "id": 1709,
+     "malId": 1709,
+     "title": "Pokémon: Mewtwo Returns",
+     "url": "https://anilist.co/anime/1709",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 1119,
+     "malId": 1119,
+     "title": "Pokémon 4Ever",
+     "url": "https://anilist.co/anime/1119",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 1525,
+     "malId": 1525,
+     "title": "Pokémon: The Legend of Thunder!",
+     "url": "https://anilist.co/anime/1525",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 1120,
+     "malId": 1120,
+     "title": "Pokémon Heroes",
+     "url": "https://anilist.co/anime/1120",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 2363,
+     "malId": 2363,
+     "title": "Pokémon Chronicles",
+     "url": "https://anilist.co/anime/2363",
+     "format": "SPECIAL",
+     "episodes": 16
+    },
+    {
+     "id": 6877,
+     "malId": 6877,
+     "title": "Pokémon: Pichu Bros. in Party Panic",
+     "url": "https://anilist.co/anime/6877",
+     "format": "OVA",
+     "episodes": 1
+    },
+    {
+     "id": 1121,
+     "malId": 1121,
+     "title": "Pokémon: Jirachi Wish Maker",
+     "url": "https://anilist.co/anime/1121",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 1122,
+     "malId": 1122,
+     "title": "Pokémon: Destiny Deoxys",
+     "url": "https://anilist.co/anime/1122",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 5845,
+     "malId": 5845,
+     "title": "Pikachu no Natsumatsuri",
+     "url": "https://anilist.co/anime/5845",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 11019,
+     "malId": 11019,
+     "title": "Pokémon 3D Adventure: Mew wo Sagase!",
+     "url": "https://anilist.co/anime/11019",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 1526,
+     "malId": 1526,
+     "title": "Pokémon: Lucario and the Mystery of Mew",
+     "url": "https://anilist.co/anime/1526",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 5844,
+     "malId": 5844,
+     "title": "Pikachu no Obake Carnival",
+     "url": "https://anilist.co/anime/5844",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 1527,
+     "malId": 1527,
+     "title": "Pokémon: The Mastermind of Mirage Pokémon",
+     "url": "https://anilist.co/anime/1527",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 11009,
+     "malId": 11009,
+     "title": "Pokémon 4D: Pikachu's Ocean Adventure",
+     "url": "https://anilist.co/anime/11009",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 2201,
+     "malId": 2201,
+     "title": "Pokémon Ranger and the Temple of the Sea",
+     "url": "https://anilist.co/anime/2201",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 4910,
+     "malId": 4910,
+     "title": "Pokémon: Pikachu's Island Adventure",
+     "url": "https://anilist.co/anime/4910",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 2847,
+     "malId": 2847,
+     "title": "Pokémon: The Rise of Darkrai",
+     "url": "https://anilist.co/anime/2847",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 7550,
+     "malId": 7550,
+     "title": "Pikachu Tanken Club",
+     "url": "https://anilist.co/anime/7550",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 4026,
+     "malId": 4026,
+     "title": "Pokémon: Giratina and the Sky Warrior",
+     "url": "https://anilist.co/anime/4026",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 8709,
+     "malId": 8709,
+     "title": "Pikachu Koori no Daibouken",
+     "url": "https://anilist.co/anime/8709",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 6178,
+     "malId": 6178,
+     "title": "Pokémon: Arceus and the Jewel of Life",
+     "url": "https://anilist.co/anime/6178",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 6555,
+     "malId": 6555,
+     "title": "Pikachu no Kirakira Daisousaku!",
+     "url": "https://anilist.co/anime/6555",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 7695,
+     "malId": 7695,
+     "title": "Pokémon: Zoroark—Master of Illusions",
+     "url": "https://anilist.co/anime/7695",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 11069,
+     "malId": 11069,
+     "title": "Pikachu no Fushigi na Fushigi na Daibouken",
+     "url": "https://anilist.co/anime/11069",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 9917,
+     "malId": 9917,
+     "title": "Pokémon the Movie: White—Victini and Zekrom",
+     "url": "https://anilist.co/anime/9917",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 10740,
+     "malId": 10740,
+     "title": "Pokémon the Movie: Black—Victini and Reshiram",
+     "url": "https://anilist.co/anime/10740",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 11853,
+     "malId": 11853,
+     "title": "Pikachu no Summer Bridge Story",
+     "url": "https://anilist.co/anime/11853",
+     "format": "SPECIAL",
+     "episodes": 1
+    },
+    {
+     "id": 14935,
+     "malId": 14935,
+     "title": "Utae Meloetta: Rinka no Mi wo Sagase!",
+     "url": "https://anilist.co/anime/14935",
+     "format": "OVA",
+     "episodes": 1
+    },
+    {
+     "id": 12671,
+     "malId": 12671,
+     "title": "Pokémon the Movie: Kyurem VS. The Sword of Justice",
+     "url": "https://anilist.co/anime/12671",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
    "est": false,
    "premiere": "2013-01-17",
    "time": "04:01",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 2013"
   },
@@ -1291,6 +2781,8 @@
    "url": "https://anilist.co/anime/15195",
    "episodes": 20,
    "length": 5,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/15195.jpg",
+   "aired": 20,
    "services": [
     "hu",
     "tb",
@@ -1298,10 +2790,64 @@
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 5060,
+     "malId": 5060,
+     "title": "Hetalia Axis Powers",
+     "url": "https://anilist.co/anime/5060",
+     "format": "ONA",
+     "episodes": 52
+    },
+    {
+     "id": 8479,
+     "malId": 8479,
+     "title": "Hetalia World Series",
+     "url": "https://anilist.co/anime/8479",
+     "format": "ONA",
+     "episodes": 48
+    }
+   ],
+   "first": {
+    "id": 5060,
+    "malId": 5060,
+    "title": "Hetalia Axis Powers",
+    "url": "https://anilist.co/anime/5060",
+    "format": "ONA",
+    "episodes": 52
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 9865,
+     "malId": 9865,
+     "title": "Hetalia Axis Powers Fan Disc",
+     "url": "https://anilist.co/anime/9865",
+     "format": "OVA",
+     "episodes": 3
+    },
+    {
+     "id": 7337,
+     "malId": 7337,
+     "title": "Hetalia Axis Powers: Paint it, White!",
+     "url": "https://anilist.co/anime/7337",
+     "format": "MOVIE",
+     "episodes": 1
+    },
+    {
+     "id": 10497,
+     "malId": 10497,
+     "title": "Hetalia World Series Extra Episodes",
+     "url": "https://anilist.co/anime/10497",
+     "format": "SPECIAL",
+     "episodes": 4
+    }
+   ],
    "est": false,
    "premiere": "2013-01-24",
    "time": "18:01",
    "weekday": 3,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 2013"
   },
@@ -1313,6 +2859,8 @@
    "url": "https://anilist.co/anime/16419",
    "episodes": 49,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx16419-rWEwkEDnKYQ0.jpg",
+   "aired": 49,
    "services": [
     "nf"
    ],
@@ -1322,6 +2870,7 @@
    "premiere": "2013-02-02",
    "time": "18:01",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 2013"
   },
@@ -1333,15 +2882,45 @@
    "url": "https://anilist.co/anime/15611",
    "episodes": 59,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx15611-gz8DLFwKLzpk.png",
+   "aired": 59,
    "services": [
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 9539,
+     "malId": 9539,
+     "title": "Cardfight Vanguard",
+     "url": "https://anilist.co/anime/9539",
+     "format": "TV",
+     "episodes": 65
+    },
+    {
+     "id": 13145,
+     "malId": 13145,
+     "title": "Cardfight!! Vanguard Asia Circuit",
+     "url": "https://anilist.co/anime/13145",
+     "format": "TV",
+     "episodes": 39
+    }
+   ],
+   "first": {
+    "id": 9539,
+    "malId": 9539,
+    "title": "Cardfight Vanguard",
+    "url": "https://anilist.co/anime/9539",
+    "format": "TV",
+    "episodes": 65
+   },
+   "related": "sequel",
    "est": false,
    "premiere": "2013-01-12",
    "time": "19:01",
    "weekday": 5,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 2013"
   },
@@ -1353,6 +2932,8 @@
    "url": "https://anilist.co/anime/111859",
    "episodes": 110,
    "length": 2,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b111859-njEsdORzo9S4.jpg",
+   "aired": 110,
    "services": [
     "hd"
    ],
@@ -1362,6 +2943,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 2013"
   },
@@ -1373,6 +2955,8 @@
    "url": "https://anilist.co/anime/119813",
    "episodes": 4,
    "length": 2,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx119813-KefC0toNBbWS.png",
+   "aired": 4,
    "services": [],
    "dub": null,
    "note": null,
@@ -1380,6 +2964,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Winter 2013"
   }

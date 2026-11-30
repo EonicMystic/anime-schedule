@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 1983,
  "label": "Winter 1983",
- "updated": "2026-11-29T05:30-0600",
+ "updated": "2026-11-30T01:08-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -27,6 +27,8 @@
    "url": "https://anilist.co/anime/929",
    "episodes": 49,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx929-JfJS6SsLNF4B.jpg",
+   "aired": 49,
    "services": [
     "hd"
    ],
@@ -36,6 +38,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -46,6 +49,8 @@
    "url": "https://anilist.co/anime/2546",
    "episodes": 48,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2546-wnryAvUfCAEq.png",
+   "aired": 48,
    "services": [],
    "dub": null,
    "note": null,
@@ -53,6 +58,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -63,6 +69,8 @@
    "url": "https://anilist.co/anime/2933",
    "episodes": 50,
    "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2933-yGgn0Udwm3fm.jpg",
+   "aired": 50,
    "services": [
     "hd"
    ],
@@ -72,6 +80,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -82,6 +91,8 @@
    "url": "https://anilist.co/anime/6452",
    "episodes": 53,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx6452-wilNb4hhTW5j.png",
+   "aired": 53,
    "services": [],
    "dub": null,
    "note": null,
@@ -89,6 +100,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -99,6 +111,8 @@
    "url": "https://anilist.co/anime/9905",
    "episodes": 26,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b9905-OuancermINlz.png",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -106,6 +120,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -116,15 +131,37 @@
    "url": "https://anilist.co/anime/1088",
    "episodes": 36,
    "length": 26,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1088-b2eAPvA5zmmi.png",
+   "aired": 36,
    "services": [
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 194,
+     "malId": 194,
+     "title": "Macross Zero",
+     "url": "https://anilist.co/anime/194",
+     "format": "OVA",
+     "episodes": 5
+    }
+   ],
+   "first": {
+    "id": 194,
+    "malId": 194,
+    "title": "Macross Zero",
+    "url": "https://anilist.co/anime/194",
+    "format": "OVA",
+    "episodes": 5
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1982"
   },
@@ -136,6 +173,8 @@
    "url": "https://anilist.co/anime/2451",
    "episodes": 31,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2451-nNs4TE6zKxjW.jpg",
+   "aired": 31,
    "services": [],
    "dub": null,
    "note": null,
@@ -143,6 +182,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1982"
   },
@@ -154,6 +194,8 @@
    "url": "https://anilist.co/anime/3125",
    "episodes": 34,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3125-WGdWNr44dg2E.png",
+   "aired": 34,
    "services": [],
    "dub": null,
    "note": null,
@@ -161,6 +203,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1982"
   },
@@ -172,16 +215,38 @@
    "url": "https://anilist.co/anime/2203",
    "episodes": 22,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2203-2SKplVCINxKb.jpg",
+   "aired": 22,
    "services": [
     "rc",
     "cr"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 2202,
+     "malId": 2202,
+     "title": "Captain Harlock: Arcadia of my Youth",
+     "url": "https://anilist.co/anime/2202",
+     "format": "MOVIE",
+     "episodes": 1
+    }
+   ],
+   "first": {
+    "id": 2202,
+    "malId": 2202,
+    "title": "Captain Harlock: Arcadia of my Youth",
+    "url": "https://anilist.co/anime/2202",
+    "format": "MOVIE",
+    "episodes": 1
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1982"
   },
@@ -193,13 +258,35 @@
    "url": "https://anilist.co/anime/8373",
    "episodes": 52,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/8373.jpg",
+   "aired": 52,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 2571,
+     "malId": 2571,
+     "title": "Maya the Bee",
+     "url": "https://anilist.co/anime/2571",
+     "format": "TV",
+     "episodes": 52
+    }
+   ],
+   "first": {
+    "id": 2571,
+    "malId": 2571,
+    "title": "Maya the Bee",
+    "url": "https://anilist.co/anime/2571",
+    "format": "TV",
+    "episodes": 52
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1982"
   },
@@ -211,6 +298,8 @@
    "url": "https://anilist.co/anime/3806",
    "episodes": 69,
    "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/3806.jpg",
+   "aired": 69,
    "services": [],
    "dub": null,
    "note": null,
@@ -218,6 +307,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1982"
   },
@@ -229,6 +319,8 @@
    "url": "https://anilist.co/anime/11307",
    "episodes": 26,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b11307-OeAQdGWqgXDa.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -236,6 +328,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1982"
   },
@@ -247,6 +340,8 @@
    "url": "https://anilist.co/anime/8285",
    "episodes": 22,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/8285.jpg",
+   "aired": 22,
    "services": [],
    "dub": null,
    "note": null,
@@ -254,6 +349,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1982"
   },
@@ -265,6 +361,8 @@
    "url": "https://anilist.co/anime/7956",
    "episodes": 39,
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/7956.jpg",
+   "aired": 39,
    "services": [],
    "dub": null,
    "note": null,
@@ -272,6 +370,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1982"
   },
@@ -283,6 +382,8 @@
    "url": "https://anilist.co/anime/126437",
    "episodes": 13,
    "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b126437-HVbAj2mgEOgq.jpg",
+   "aired": 13,
    "services": [],
    "dub": null,
    "note": null,
@@ -290,6 +391,7 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED",
    "continuing": "Fall 1982"
   }
