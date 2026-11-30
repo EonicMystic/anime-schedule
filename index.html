@@ -99,6 +99,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .fs a:hover{text-decoration:underline}
 .fs-add{border:1px solid var(--accent);background:none;color:var(--accent);font:600 12px var(--body);padding:2px 9px;border-radius:999px;cursor:pointer}
 .fs-ok{color:#1f8a4c;font-weight:600}
+.fs-more{font-size:12px;color:var(--muted)}
 .fs-in{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em}
 .trk{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:6px;font-size:12.5px;color:var(--muted)}
 .trk select{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:3px 8px;font:500 12.5px var(--body)}
@@ -235,9 +236,15 @@ function firstSeason(s){
   const i=chain.findIndex(f=>{const e=entryOf(f);return !e||e.status!=="COMPLETED"});
   if(i<0) return `<div class="fs"><span class="fs-ok">✓ Caught up</span> ${spin?`on ${link(chain[chain.length-1])}`:chain.length===1?`on ${link(chain[0])}`:"on the earlier seasons"}</div>`;
   const f=chain[i], e=entryOf(f);
-  const lead=i>0?"Next to watch:":spin?"Spin-off · start with":"First season:";
-  const act=e?`<span class="fs-in">In your ${esc(T.LABELS[e.status])}</span>`:`<button class="fs-add" data-first="${f.id}" aria-label="Add ${esc(f.title)} to your tracker Watchlist">+ Watchlist</button>`;
-  return `<div class="fs">${lead} ${link(f)} ${act}</div>`;
+  const lead=i>0||(e&&e.status!=="PLANNING")?"Next to watch:":spin?"Spin-off · start with":"First season:";
+  // Where that season is in your tracker, with progress once you've started it ("Watching 8/12").
+  let act;
+  if(!e) act=`<button class="fs-add" data-first="${f.id}" aria-label="Add ${esc(f.title)} to your tracker Watchlist">+ Watchlist</button>`;
+  else if(e.status==="PLANNING"&&!(e.progress>0)) act=`<span class="fs-in">In your ${esc(T.LABELS[e.status])}</span>`;
+  else act=`<span class="fs-in">${esc(T.LABELS[e.status])} ${e.progress||0}/${e.episodes||f.episodes||"?"}</span>`;
+  // Other earlier seasons still to finish after this one.
+  const left=chain.slice(i+1).filter(x=>{const y=entryOf(x);return !y||y.status!=="COMPLETED"}).length;
+  return `<div class="fs">${lead} ${link(f)} ${act}${left?`<span class="fs-more">+${left} more season${left===1?"":"s"} before this one</span>`:""}</div>`;
 }
 function cover(s){return s.cover?`<img class="cv" src="${esc(s.cover)}" alt="" loading="lazy" onerror="this.removeAttribute('src');this.onerror=null">`:`<div class="cv"></div>`}
 // Break or delay notice from AnimeSchedule, while it's current.
