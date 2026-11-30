@@ -98,6 +98,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .fs a{color:var(--ink);font-weight:600;text-decoration:none}
 .fs a:hover{text-decoration:underline}
 .fs-add{border:1px solid var(--accent);background:none;color:var(--accent);font:600 12px var(--body);padding:2px 9px;border-radius:999px;cursor:pointer}
+.fs-ok{color:#1f8a4c;font-weight:600}
 .fs-in{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em}
 .trk{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:6px;font-size:12.5px;color:var(--muted)}
 .trk select{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:3px 8px;font:500 12.5px var(--body)}
@@ -222,14 +223,21 @@ function trk(s){
     <span class="prog">Ep <select class="epsel" data-epset="${id}" aria-label="Watched through episode of ${esc(s.title)}">${(()=>{const p=e.progress||0,max=total||Math.max(p+25,out||0,12);let o="";for(let i=0;i<=max;i++)o+=`<option value="${i}"${i===p?" selected":""}>${i}</option>`;return o})()}</select>${total?"/"+total:""}</span>${behind?`<span class="newb">${behind} new</span>`:""}
     ${id<0?'<span title="Not on AniList yet; tracked in this browser only">Custom</span>':""}${canMark?`<button class="ep" data-ep="${id}" aria-label="Mark episode ${next} of ${esc(s.title)} watched">✓ Ep ${next}</button>`:""}</div>`;
 }
-// For sequels and spin-offs: the franchise's first season, with a button to put it on your tracker Watchlist.
+// For sequels and spin-offs: the oldest earlier season you haven't finished, with a button to put it on
+// your tracker Watchlist, or a caught-up note once you've finished them all.
+const chainOf=s=>s.chain||(s.first?[s.first]:[]);
 function firstSeason(s){
-  const f=s.first; if(!f||!f.id) return "";
-  const T=TR(), e=T&&T.entry?T.entry(f.id):null;
-  const name=`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.title)}</a>`;
-  const lead=s.related==="spinoff"?"Spin-off of":"First season:";
-  const act=!T?"":e?`<span class="fs-in">In your ${esc(T.LABELS[e.status])}</span>`:`<button class="fs-add" data-first="${f.id}" aria-label="Add ${esc(f.title)} to your tracker Watchlist">+ Watchlist</button>`;
-  return `<div class="fs">${lead} ${name} ${act}</div>`;
+  const chain=chainOf(s); if(!chain.length) return "";
+  const T=TR(), spin=s.related==="spinoff";
+  const link=f=>`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.title)}</a>`;
+  if(!T||!T.entry) return `<div class="fs">${spin?"Spin-off of":"First season:"} ${link(chain[0])}</div>`;
+  const entryOf=f=>T.entry(f.id)||(f.malId?T.entry(-f.malId):null);
+  const i=chain.findIndex(f=>{const e=entryOf(f);return !e||e.status!=="COMPLETED"});
+  if(i<0) return `<div class="fs"><span class="fs-ok">✓ Caught up</span> ${spin?`on ${link(chain[chain.length-1])}`:chain.length===1?`on ${link(chain[0])}`:"on the earlier seasons"}</div>`;
+  const f=chain[i], e=entryOf(f);
+  const lead=i>0?"Next to watch:":spin?"Spin-off · start with":"First season:";
+  const act=e?`<span class="fs-in">In your ${esc(T.LABELS[e.status])}</span>`:`<button class="fs-add" data-first="${f.id}" aria-label="Add ${esc(f.title)} to your tracker Watchlist">+ Watchlist</button>`;
+  return `<div class="fs">${lead} ${link(f)} ${act}</div>`;
 }
 function cover(s){return s.cover?`<img class="cv" src="${esc(s.cover)}" alt="" loading="lazy" onerror="this.removeAttribute('src');this.onerror=null">`:`<div class="cv"></div>`}
 // Break or delay notice from AnimeSchedule, while it's current.
@@ -331,7 +339,7 @@ document.getElementById("out").addEventListener("change",async e=>{
 document.getElementById("out").addEventListener("click",async e=>{
   const ep=e.target.closest("button[data-ep]"); const T=TR();
   const fa=e.target.closest("button[data-first]");
-  if(fa&&T){const fid=Number(fa.dataset.first), sh=shows.find(x=>x.first&&x.first.id===fid); if(!sh) return; const f=sh.first;
+  if(fa&&T){const fid=Number(fa.dataset.first), f=shows.flatMap(chainOf).find(x=>x.id===fid); if(!f) return;
     fa.disabled=true; await T.set(fid,{status:"PLANNING"},{title:f.title,cover:f.cover,url:f.url,format:f.format,episodes:f.episodes,malId:f.malId});
     if(T.refreshMedia) T.refreshMedia([fid]).catch(()=>{}); render(); return}
   if(ep&&T){const id=Number(ep.dataset.ep), en=T.entry(id); if(en) await T.set(id,{progress:(en.progress||0)+1}); return}
