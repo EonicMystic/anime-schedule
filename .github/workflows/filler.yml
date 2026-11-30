@@ -1,0 +1,56 @@
+name: Update filler guide
+
+# Saves which episodes of long-running anime are filler (from MyAnimeList, via Jikan) to data/filler.json,
+# for the anime tracker's filler guide.
+# - Daily (about 7:41 AM CST): new episodes of shows still airing, plus 20 minutes of anything not fetched yet.
+# - By hand from the Actions tab: run with more minutes to fill in everything at once (the first full run
+#   takes a few hours; if it stops, the next run continues where it left off).
+on:
+  schedule:
+    - cron: "41 13 * * *"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Minutes to spend fetching (the first full run needs a few hours)"
+        required: true
+        default: "240"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-schedule
+  cancel-in-progress: false
+
+jobs:
+  filler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch filler lists
+        run: python scripts/filler.py "${{ inputs.minutes || '20' }}"
+
+      # Runs even if the fetch stops partway, so finished shows are kept.
+      - name: Commit filler guide
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/filler.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update filler guide"
+            for i in 1 2 3 4 5; do
+              git pull --rebase -X theirs origin main && git push && exit 0
+              echo "Push didn't go through (attempt $i), trying again"
+              sleep $((i * 10))
+            done
+            exit 1
+          fi
