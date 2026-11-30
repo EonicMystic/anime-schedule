@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 1963,
  "label": "Winter 1963",
- "updated": "2026-11-29T05:30-0600",
+ "updated": "2026-11-30T01:06-0600",
  "services": {
   "rc": {
    "name": "RetroCrush",
@@ -19,15 +19,37 @@
    "url": "https://anilist.co/anime/2747",
    "episodes": 193,
    "length": 26,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2747.jpg",
+   "aired": 193,
    "services": [
     "rc"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 21830,
+     "malId": 33371,
+     "title": "Atom: The Beginning",
+     "url": "https://anilist.co/anime/21830",
+     "format": "TV",
+     "episodes": 12
+    }
+   ],
+   "first": {
+    "id": 21830,
+    "malId": 33371,
+    "title": "Atom: The Beginning",
+    "url": "https://anilist.co/anime/21830",
+    "format": "TV",
+    "episodes": 12
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
    "status": "FINISHED"
   }
  ]
