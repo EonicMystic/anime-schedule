@@ -232,6 +232,7 @@ query ($ids: [Int]) {
 """
 REL = {}  # AniList id -> info and prequel/parent links, shared across seasons in one run
 REL_PREF = ["TV", "ONA", "TV_SHORT", "MOVIE", "OVA", "SPECIAL"]
+MAIN = ("TV", "ONA", "TV_SHORT")  # seasons; movies, OVAs and specials go in the extras list
 
 
 def _start(d):
@@ -247,7 +248,7 @@ def fetch_rel(ids):
         if "errors" in data:
             raise RuntimeError(f"AniList error: {data['errors']}")
         for m in data["data"]["Page"]["media"]:
-            links = {"PREQUEL": [], "PARENT": [], "SPIN_OFF": []}
+            links = {"PREQUEL": [], "PARENT": [], "SPIN_OFF": [], "SIDE_STORY": []}
             for e in (m.get("relations") or {}).get("edges") or []:
                 n = e["node"]
                 if e["relationType"] in links and n.get("type") == "ANIME" and n.get("format") in REL_PREF:
@@ -301,17 +302,39 @@ def add_first_seasons(shows):
                     w["done"] = True
             if not moved:
                 break
+        # Extras: OVAs, movies and specials met on the way back, plus side stories and spin-offs of the
+        # earlier seasons, as long as they came out before this show.
+        extra_ids = {}
+        for sid_, w in walk.items():
+            own = REL.get(sid_)
+            before = own["start"] if own else (9999, 12, 31)
+            ids = set()
+            for x in w["path"]:
+                r = REL.get(x)
+                if not r:
+                    continue
+                for t in ("SIDE_STORY", "SPIN_OFF", "PREQUEL"):
+                    ids |= {c[0] for c in r["links"][t] if c[2] < before}
+            extra_ids[sid_] = ids - set(w["path"]) - {sid_}
+        fetch_rel([i for ids in extra_ids.values() for i in ids])
+        keep = ("id", "malId", "title", "url", "format", "episodes")
         n = 0
         for s in al:
             w = walk.get(s["id"])
-            # Earlier seasons, oldest first: the first season, then each one up to the season before this show
+            if not w:
+                continue
+            # Seasons, oldest first: the first season, then each one up to the season before this show
             # (for a spin-off, up to the show it comes from). The schedule offers the oldest one you haven't finished.
-            chain = [REL[x] for x in reversed(w["path"]) if REL.get(x)] if w else []
+            path = [REL[x] for x in reversed(w["path"]) if REL.get(x)]
+            chain = [r for r in path if r["format"] in MAIN] or path
+            extras = [r for r in path if r not in chain] + [REL[i] for i in extra_ids.get(s["id"], ()) if REL.get(i)]
+            extras = sorted({r["id"]: r for r in extras}.values(), key=lambda r: r["start"])
             if chain:
-                keep = ("id", "malId", "title", "url", "format", "episodes", "cover")
                 s["chain"] = [{k: r[k] for k in keep} for r in chain]
                 s["first"] = s["chain"][0]
                 s["related"] = w["kind"]
+                if extras:
+                    s["extras"] = [{k: r[k] for k in keep} for r in extras]
                 n += 1
         print(f"  First seasons: found for {n} sequels and spin-offs")
     except Exception as e:
