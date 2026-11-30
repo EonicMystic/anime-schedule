@@ -218,7 +218,7 @@ def build_show(m):
 
 
 # ---------- first seasons ----------
-# For a sequel, follow its prequels back to the start; for a spin-off, go to the show it comes from,
+# For a sequel, follow its prequels back to the start (keeping every season along the way); for a spin-off, go to the show it comes from,
 # then back to that show's start. Lets the schedule offer "add the first season to your Watchlist".
 REL_QUERY = """
 query ($ids: [Int]) {
@@ -286,7 +286,7 @@ def add_first_seasons(shows):
                 older = [c for c in r["links"]["SPIN_OFF"] if c[2] < r["start"]]
                 p, kind = _best(r["links"]["PARENT"] or older), "spinoff"
             if p:
-                walk[s["id"]] = {"cur": p, "seen": {s["id"], p}, "kind": kind, "done": False}
+                walk[s["id"]] = {"cur": p, "seen": {s["id"], p}, "path": [p], "kind": kind, "done": False}
         for _ in range(40):  # long franchises can be a dozen seasons deep
             fetch_rel([w["cur"] for w in walk.values() if not w["done"]])
             moved = False
@@ -296,7 +296,7 @@ def add_first_seasons(shows):
                 r = REL.get(w["cur"])
                 p = _best(r["links"]["PREQUEL"]) if r else None
                 if p and p not in w["seen"]:
-                    w["seen"].add(p); w["cur"] = p; moved = True
+                    w["seen"].add(p); w["path"].append(p); w["cur"] = p; moved = True
                 else:
                     w["done"] = True
             if not moved:
@@ -304,9 +304,13 @@ def add_first_seasons(shows):
         n = 0
         for s in al:
             w = walk.get(s["id"])
-            r = REL.get(w["cur"]) if w else None
-            if r:
-                s["first"] = {k: r[k] for k in ("id", "malId", "title", "url", "format", "episodes", "cover")}
+            # Earlier seasons, oldest first: the first season, then each one up to the season before this show
+            # (for a spin-off, up to the show it comes from). The schedule offers the oldest one you haven't finished.
+            chain = [REL[x] for x in reversed(w["path"]) if REL.get(x)] if w else []
+            if chain:
+                keep = ("id", "malId", "title", "url", "format", "episodes", "cover")
+                s["chain"] = [{k: r[k] for k in keep} for r in chain]
+                s["first"] = s["chain"][0]
                 s["related"] = w["kind"]
                 n += 1
         print(f"  First seasons: found for {n} sequels and spin-offs")
