@@ -13,6 +13,14 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://eonicmystic.github.io/anime-schedule/anime-preview.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Blake's Sites">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#f3f5f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e121c" media="(prefers-color-scheme: dark)">
+<script>if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {}));</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
 <style>
 html,body{margin:0}
@@ -35,6 +43,11 @@ html,body{margin:0}
   --cr:#ff8a3d; --nf:#ff5560; --hd:#4cc0f5; --pv:#4fb3e8; --hu:#4fd383; --dp:#7d95ff; --tba:#7f88a0; color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
+.appnav{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13px;font-weight:600}
+.appnav a{color:var(--muted);text-decoration:none}
+.appnav a:hover{color:var(--accent)}
+.appnav a[aria-current]{color:var(--accent)}
+.appnav .home{color:var(--ink);margin-right:auto}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
 .wrap{max-width:860px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:20px}
 header h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,6vw,44px);line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
@@ -147,6 +160,7 @@ footer a{color:var(--accent)}
 </head>
 <body>
 <div class="wrap">
+  <nav class="appnav" aria-label="Sites"><a class="home" href="/">← Blake's Sites</a><a href="/anime-schedule/" aria-current="page">Schedule</a><a href="/anime-tracker/">Tracker</a></nav>
   <header>
     <div class="eyebrow" id="eyebrow">CST · updated daily</div>
     <h1 id="h1">Anime Schedule</h1>
