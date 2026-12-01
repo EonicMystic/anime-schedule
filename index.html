@@ -165,7 +165,7 @@ footer a{color:var(--accent)}
 </head>
 <body>
 <div class="wrap">
-  <nav class="appnav" aria-label="Sites"><a class="home" href="/">← Blake's Sites</a><a href="/anime-schedule/" aria-current="page">Schedule</a><a href="/anime-tracker/">Tracker</a><a href="/anime-watch-order/">Watch Order</a></nav>
+  <nav class="appnav" aria-label="Sites"><a class="home" href="/">← Blake's Sites</a><a href="/anime-schedule/" aria-current="page">Schedule</a><a href="/anime-tracker/">Tracker</a><a href="/anime-watch-order/">Watch Order</a><a href="/anime-binge-calculator/">Binge</a></nav>
   <header>
     <div class="eyebrow" id="eyebrow">CST · updated daily</div>
     <h1 id="h1">Anime Schedule</h1>
@@ -254,6 +254,12 @@ function trk(s){
 }
 // For sequels and spin-offs: the oldest earlier season you haven't finished, with a button to put it on
 // your tracker Watchlist, or a caught-up note once you've finished them all.
+// Send shows to the Binge Calculator (same site, so it's handed over in this browser's storage).
+function planBinge(name, ids) {
+  try { localStorage.setItem("binge:incoming", JSON.stringify({ name, ids, at: Date.now() })); } catch (e) {}
+  location.href = "/anime-binge-calculator/#incoming";
+}
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-binge]");if(b){ev.preventDefault();planBinge(`Catch up: ${b.dataset.bname}`,b.dataset.binge.split(",").map(Number).filter(Boolean));}});
 const chainOf=s=>s.chain||(s.first?[s.first]:[]);
 const isSeq=s=>chainOf(s).length>0;
 const allOf=s=>[...chainOf(s),...(s.extras||[])];
@@ -289,7 +295,10 @@ function firstSeason(s){
   const act=fsStatus(T,f,e);
   // Other earlier seasons still to finish after this one.
   const left=chain.slice(i+1).filter(x=>{const y=entryOf(x);return !y||y.status!=="COMPLETED"}).length;
-  return `<div class="fs">${lead} ${link(f)} ${act}${left?`<span class="fs-more">+${left} more season${left===1?"":"s"} before this one</span>`:""}</div>${fsList(s,T)}`;
+  // Binge to catch up: every earlier season you haven't finished, then this one.
+  const todo=[...chain.slice(i).filter(x=>{const y=entryOf(x);return !y||y.status!=="COMPLETED"}).map(x=>x.id),s.id].filter(Boolean);
+  const binge=`<button class="fs-add" data-binge="${esc(todo.join(","))}" data-bname="${esc(s.title)}" aria-label="Plan a binge to catch up on ${esc(s.title)}">Plan a catch-up binge</button>`;
+  return `<div class="fs">${lead} ${link(f)} ${act}${left?`<span class="fs-more">+${left} more season${left===1?"":"s"} before this one</span>`:""} ${binge}</div>${fsList(s,T)}`;
 }
 function cover(s){return s.cover?`<img class="cv" src="${esc(s.cover)}" alt="" loading="lazy" onerror="this.removeAttribute('src');this.onerror=null">`:`<div class="cv"></div>`}
 // Break or delay notice from AnimeSchedule, while it's current.
