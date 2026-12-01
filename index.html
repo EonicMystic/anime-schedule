@@ -232,7 +232,10 @@ function timeCell(s){return `<div class="time ${s.time?"":"na"}">${s.time&&s.est
 function title(s){return s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}
 const done=s=>s.status==="FINISHED"||s.status==="CANCELLED";
 const short=d=>dt(d).toLocaleDateString("en-US",{month:"short",day:"numeric"});
-const dubTag=s=>s.dub?`<span class="dub">English dub${s.dub.premiere?` from ${short(s.dub.premiere)}${s.dub.time?`, ${fmtTime(s.dub.time)}`:""}`:""}</span>`:`<span class="nodub">No dub announced</span>`;
+// Dub from this schedule's data, or from the tracker's dub lists (MAL-Dubs and hand-checked ones) when the schedule has none.
+const dubOther=s=>{const T=window.Tracker;const st=T&&T.dubStatus?T.dubStatus(s.malId):null;return st==="dub"||st==="partial"};
+const hasDub=s=>!!s.dub||dubOther(s);
+const dubTag=s=>!s.dub&&dubOther(s)?`<span class="dub">English dub</span>`:s.dub?`<span class="dub">English dub${s.dub.premiere?` from ${short(s.dub.premiere)}${s.dub.time?`, ${fmtTime(s.dub.time)}`:""}`:""}</span>`:`<span class="nodub">No dub announced</span>`;
 const eps=s=>`<span>${s.episodes?`${s.episodes} episode${s.episodes===1?"":"s"}`:"Episodes TBA"}${s.length?` · ${s.length} min`:""}</span>`;
 // Anime Tracker (/anime-tracker/): shared list in this browser, synced to AniList when logged in there.
 const TR=()=>window.Tracker||null;
@@ -362,7 +365,7 @@ setInterval(()=>{const T=TR(); if(!T||!T.countdown) return; document.querySelect
 function render(){
   renderUpNext();
   const mine=isMine();
-  const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s)))&&(!dubOnly||s.dub)&&(!airingOnly||!done(s))&&(!kind||(kind==="seq")===isSeq(s)));
+  const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s)))&&(!dubOnly||hasDub(s))&&(!airingOnly||!done(s))&&(!kind||(kind==="seq")===isSeq(s)));
   const n=shows.filter(s=>watched.has(sid(s))).length;
   document.getElementById("c1").textContent=n?`(${n})`:"";
   document.getElementById("c2").textContent=n?`(${n})`:"";
@@ -512,12 +515,13 @@ fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.
   route();
 }).catch(()=>{$("note").innerHTML="<b>Couldn't load the schedule.</b> If the site was just set up, run the Update schedule action once, then refresh.";});
 </script>
-<script src="/anime-tracker/core.js?v=2026-11-30f" async onload="window.trackerReady&&trackerReady()"></script>
+<script src="/anime-tracker/core.js?v=2026-12-01a" async onload="window.trackerReady&&trackerReady()"></script>
 <script>
 // The tracker is optional: if it isn't deployed, the schedule works without it.
 function trackerReady(){
   const T=window.Tracker; if(!T) return;
   T.onChange(()=>{if(shows.length)render()});
+  if(T.loadDubs) T.loadDubs();
   if(shows.length) render();
   if(T.auth()) T.sync().catch(()=>{});  // pull changes made on other devices
 }
