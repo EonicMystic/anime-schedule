@@ -160,6 +160,11 @@ footer{font-size:12.5px;color:var(--muted)}
 footer a{color:var(--accent)}
 @media (max-width:560px){.seg{display:grid;grid-template-columns:1fr 1fr;width:100%}}
 @media (max-width:480px){.row{grid-template-columns:72px minmax(0,1fr) auto}.seasons{grid-template-columns:1fr 1fr}}
+.sumact{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:12px;font-size:13px;color:var(--muted)}
+.sumact span{flex:1;min-width:200px}
+.sumbtn{border:1px solid var(--accent);background:var(--accent);color:#fff;font:600 13.5px var(--body,inherit);padding:7px 12px;border-radius:999px;cursor:pointer}
+:root[data-theme="dark"] .sumbtn{color:#0e121c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sumbtn{color:#0e121c}}
 </style>
 
 </head>
@@ -259,6 +264,8 @@ function planBinge(name, ids, deadline) {
   try { localStorage.setItem("binge:incoming", JSON.stringify({ name, ids, deadline: deadline || "", at: Date.now() })); } catch (e) {}
   location.href = "/anime-binge-calculator/#incoming";
 }
+// Season calendar in the Binge Calculator, built from your followed shows on this schedule.
+document.addEventListener("click",ev=>{const c=ev.target.closest("[data-seasoncal]");if(!c)return;try{localStorage.setItem("binge:incoming",JSON.stringify({kind:"season",key:c.dataset.seasoncal,label:c.dataset.label,at:Date.now()}))}catch(e){}location.href="/anime-binge-calculator/#incoming"});
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-binge]");if(b){ev.preventDefault();planBinge(`Catch up: ${b.dataset.bname}`,b.dataset.binge.split(",").map(Number).filter(Boolean),b.dataset.deadline);}});
 function upcomingPrem(s){if(!s.premiere)return "";const [y,m,d]=s.premiere.split("-").map(Number),p=new Date(y,m-1,d),t=new Date();t.setHours(0,0,0,0);if(p<=t)return "";p.setDate(p.getDate()-1);return `${p.getFullYear()}-${String(p.getMonth()+1).padStart(2,"0")}-${String(p.getDate()).padStart(2,"0")}`}
 const chainOf=s=>s.chain||(s.first?[s.first]:[]);
@@ -427,7 +434,8 @@ function mySummary(list){
     ${tile(airing.length,"still airing")}
     ${weekly.length?tile(mins>=60?`${(mins/60).toFixed(1)} h`:`${mins} min`,"of new episodes a week"):""}
     ${top?tile(busy.length>2?`${busy.length} days`:busy.map(d=>d.slice(0,3)).join(" & "),`busiest (${top} show${top===1?"":"s"}${busy.length>1?" each":""})`):""}
-    ${eps?tile(`${eps}${unknown?"+":""}`,"episodes in total"):""}</div></section>`;
+    ${eps?tile(`${eps}${unknown?"+":""}`,"episodes in total"):""}</div>
+    <div class="sumact"><button class="sumbtn" type="button" data-seasoncal="${esc(season?season.key:"")}" data-label="${esc(season?season.label:"")}">Make a binge calendar of these shows</button><span>Every episode's US release on a calendar you can check off and add to your phone. It updates from this schedule every day.</span></div></section>`;
 }
 // Seasons: data/index.json says which is previous, current and next; older ones are archived.
 const NOTE="<b>About the times.</b> Every time is when the episode goes up on US streaming, in CST (UTC-6). Times stay on CST all year, so from March to early November they read an hour earlier than clocks on daylight time. Times marked ≈ est. are simulcasts where only the premiere time is known; the US upload is usually within an hour or so of it. Shows without any time yet are listed at the bottom. English dub status shows whether a dub has been announced. Shows still airing from the season before are marked Continuing. Short-form shows and films are left out.";
