@@ -214,6 +214,15 @@ def build_show(m):
     ed = m.get("endDate") or {}
     show["_end"] = date(ed["year"], ed["month"], ed["day"]) if ed.get("year") and ed.get("month") and ed.get("day") else None
     show["_status"] = m.get("status")
+    # Every episode on one day (a Netflix-style drop): the start and end dates are the same,
+    # or the first episodes on the airing schedule all share one release time.
+    sd, eps_n = m.get("startDate") or {}, m.get("episodes") or 0
+    same_day = bool(show["_end"]) and all(sd.get(k) for k in ("year", "month", "day")) and \
+        date(sd["year"], sd["month"], sd["day"]) == show["_end"]
+    same_time = len(nodes) >= min(3, eps_n) >= 2 and len({n["airingAt"] for n in nodes[:3]}) == 1
+    show["_drop"] = eps_n > 1 and (same_day or same_time)
+    if show["_drop"] and show["note"] == "2-episode premiere":
+        show["note"] = None  # it's every episode, not two
     return show
 
 
@@ -342,7 +351,7 @@ def add_first_seasons(shows):
 
 
 MAL_URL = "https://api.myanimelist.net/v2/anime/season/{year}/{season}"
-MAL_FIELDS = "alternative_titles,media_type,start_season,average_episode_duration,num_episodes,nsfw,main_picture,mean"
+MAL_FIELDS = "alternative_titles,media_type,start_season,start_date,end_date,average_episode_duration,num_episodes,nsfw,main_picture,mean"
 MAL_SCORES = {}  # MyAnimeList id -> MAL score, for every show seen this run (written to data/mal-scores.json)
 
 
@@ -358,6 +367,14 @@ def fetch_mal(season, year, client_id):
         url = (data.get("paging") or {}).get("next")
         time.sleep(1)
     return out
+
+
+def full_date(s):
+    """A MAL date only when it's a full YYYY-MM-DD (MAL also gives just a year or a month)."""
+    try:
+        return date.fromisoformat(s) if s and len(s) == 10 else None
+    except ValueError:
+        return None
 
 
 def merge_mal(shows, season, year, client_id):
@@ -379,11 +396,20 @@ def merge_mal(shows, season, year, client_id):
             continue  # short-form
         alt = n.get("alternative_titles") or {}
         en = (alt.get("en") or "").strip()
+        # Start and end dates: a fallback premiere when AniList and AnimeSchedule have none,
+        # and the same start and end with more than one episode means every episode comes out that day.
+        sd, ed = full_date(n.get("start_date")), full_date(n.get("end_date"))
+        drop = bool(sd and ed and sd == ed and (n.get("num_episodes") or 0) > 1)
         names = {norm(n.get("title")), norm(en)} | {norm(x) for x in alt.get("synonyms") or []}
         names.discard("")
         show = by_mal.get(n["id"])
         if show:
             show["_names"] |= names
+            if sd and not show.get("premiere"):
+                show["premiere"] = sd.isoformat()
+            if ed and not show.get("_end"):
+                show["_end"] = ed
+            show["_drop"] = show.get("_drop") or drop
             if not show.get("episodes") and n.get("num_episodes"):
                 show["episodes"] = n["num_episodes"]
             if not show.get("length") and n.get("average_episode_duration"):
@@ -399,8 +425,9 @@ def merge_mal(shows, season, year, client_id):
             "url": f"https://myanimelist.net/anime/{n['id']}", "episodes": n.get("num_episodes") or None,
             "cover": (n.get("main_picture") or {}).get("medium"),
             "length": round(n["average_episode_duration"] / 60) if n.get("average_episode_duration") else None,
-            "services": [], "premiere": None, "jpTime": None, "weekday": None,
+            "services": [], "premiere": sd.isoformat() if sd else None, "jpTime": None, "weekday": None,
             "usTime": None, "usWeekday": None, "dub": None, "note": None, "_names": names,
+            "_end": ed, "_drop": drop,
         })
         added += 1
     print(f"  MyAnimeList: {len(nodes)} listed, {added} shows added, {titled} English titles filled in")
@@ -658,7 +685,18 @@ def finish(s):
     out = {k: v for k, v in s.items() if not k.startswith("_") and k not in
            ("jpTime", "usPremiere", "usTime", "usWeekday", "premiere", "weekday")}
     out["premiere"] = s.get("usPremiere")
+    # No US date from AnimeSchedule: use the start date from AniList or MyAnimeList for shows that stream in the US,
+    # marked so the site can say the US date isn't confirmed.
+    if not out["premiere"] and s.get("premiere") and s.get("services"):
+        out["premiere"] = s["premiere"]
+        out["dateEst"] = True
     out["time"] = s.get("usTime")
+    if s.get("_drop"):
+        out["drop"] = True  # every episode comes out on the premiere day
+        # Streaming drops come out worldwide at once, so the release time AniList lists works as an estimate.
+        if not out["time"] and s.get("jpTime") and out.get("premiere") == s.get("premiere"):
+            out["time"] = s["jpTime"]
+            s["est"] = True
     out["weekday"] = s.get("usWeekday")
     out["est"] = bool(s.get("est"))
     # Upcoming US releases from the timetable, in CST, keeping ones from the last 12 hours
