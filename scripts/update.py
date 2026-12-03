@@ -378,6 +378,14 @@ def add_first_seasons(shows, mal_client_id=None):
             extra_ids[sid_] = ids - set(w["path"]) - {sid_}
         fetch_rel([i for ids in extra_ids.values() for i in ids])
         keep = ("id", "malId", "title", "url", "format", "episodes")
+        # With its release date (YYYY-MM-DD, or less when only the year or month is known), so the site can put
+        # seasons and extras (OVAs, movies, specials, spin-offs) together in release order.
+        def slim(r):
+            out = {k: r[k] for k in keep}
+            y, m, d = r.get("start") or (9999, 12, 31)
+            if y != 9999:
+                out["start"] = f"{y:04d}" + (f"-{m:02d}" if m != 12 or d != 31 else "") + (f"-{d:02d}" if d != 31 else "")
+            return out
         n = 0
         for s in targets:
             w = walk.get(key(s))
@@ -390,11 +398,11 @@ def add_first_seasons(shows, mal_client_id=None):
             extras = [r for r in path if r not in chain] + [REL[i] for i in extra_ids.get(key(s), ()) if REL.get(i)]
             extras = sorted({r["id"]: r for r in extras}.values(), key=lambda r: r["start"])
             if chain:
-                s["chain"] = [{k: r[k] for k in keep} for r in chain]
+                s["chain"] = [slim(r) for r in chain]
                 s["first"] = s["chain"][0]
                 s["related"] = w["kind"]
                 if extras:
-                    s["extras"] = [{k: r[k] for k in keep} for r in extras]
+                    s["extras"] = [slim(r) for r in extras]
                 n += 1
         print(f"  First seasons: found for {n} sequels and spin-offs")
     except Exception as e:
