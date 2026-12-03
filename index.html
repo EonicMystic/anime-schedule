@@ -93,7 +93,8 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .dub{font-weight:600;color:var(--ink)}
 .nodub{color:var(--muted)}
 .count{font-family:var(--mono);font-size:11px;margin-left:5px;opacity:.8}
-.seasons{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.seasons{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+@media (max-width:620px){.seasons{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .seasons button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 12px;border-radius:12px;cursor:pointer;font:600 15px var(--display);min-width:0}
 .seasons button small{font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .seasons button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
@@ -175,13 +176,14 @@ footer a{color:var(--accent)}
   <header>
     <div class="eyebrow" id="eyebrow">CST · updated daily</div>
     <h1 id="h1">Anime Schedule</h1>
-    <p>Anime by the day it starts streaming in the US, plus the weekly time each new episode goes up. Last season, this season and next, with older seasons in the archive.</p>
+    <p>Anime by the day it starts streaming in the US, plus the weekly time each new episode goes up. Last season, this season and the next two, with older seasons in the archive.</p>
   </header>
 
   <nav class="seasons" aria-label="Season">
     <button id="s-previous" aria-pressed="false" disabled><small>Previous</small><span>…</span></button>
     <button id="s-current" aria-pressed="false" disabled><small>Current</small><span>…</span></button>
     <button id="s-next" aria-pressed="false" disabled><small>Next</small><span>…</span></button>
+    <button id="s-later" aria-pressed="false" disabled><small>After that</small><span>…</span></button>
     <button id="s-archive" aria-pressed="false"><small>Archive</small><span>Past seasons</span></button>
   </nav>
 
@@ -244,7 +246,7 @@ const TR=()=>window.Tracker||null;
 // (current season and older only; AniList usually adds upcoming shows before they air).
 function tid(s){
   if(s.id>0) return s.id;
-  if(!s.malId||!TR()||!TR().addCustom||!season||slotOf(season.key)==="next") return null;
+  if(!s.malId||!TR()||!TR().addCustom||!season||["next","later"].includes(slotOf(season.key))) return null;
   return -s.malId;
 }
 function trk(s){
@@ -450,8 +452,8 @@ let index=null, season=null;
 const cache={};
 const $=id=>document.getElementById(id);
 function upd(d){const u=new Date(d.replace(/([+-]\d\d)(\d\d)$/,"$1:$2"));return u.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}
-function slotOf(key){for(const k of ["previous","current","next"]) if(index[k]&&index[k].key===key) return k; return index.archive.some(a=>a.key===key)?"archive":null}
-function markSeason(slot){["previous","current","next","archive"].forEach(k=>$("s-"+k).setAttribute("aria-pressed",k===slot))}
+function slotOf(key){for(const k of ["previous","current","next","later"]) if(index[k]&&index[k].key===key) return k; return index.archive.some(a=>a.key===key)?"archive":null}
+function markSeason(slot){["previous","current","next","later","archive"].forEach(k=>$("s-"+k).setAttribute("aria-pressed",k===slot))}
 function showArchive(){
   markSeason("archive");season=null;$("controls").hidden=true;$("upnext").hidden=true;
   $("h1").textContent="Anime Schedule Archive";document.title="Anime Schedule Archive";
@@ -512,14 +514,14 @@ function route(){
 }
 fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   index=d;
-  ["previous","current","next"].forEach(k=>{const b=$("s-"+k);if(d[k]){b.disabled=false;b.querySelector("span").textContent=d[k].label;b.onclick=()=>{location.hash=d[k].key}}else b.querySelector("span").textContent="Not built yet"});
+  ["previous","current","next","later"].forEach(k=>{const b=$("s-"+k);if(d[k]){b.disabled=false;b.querySelector("span").textContent=d[k].label;b.onclick=()=>{location.hash=d[k].key}}else b.querySelector("span").textContent="Not built yet"});
   $("s-archive").querySelector("span").textContent=d.archive.length?`${d.archive.length} season${d.archive.length===1?"":"s"}`:"Past seasons";
   $("s-archive").onclick=()=>{location.hash="archive"};
   window.addEventListener("hashchange",route);
   route();
 }).catch(()=>{$("note").innerHTML="<b>Couldn't load the schedule.</b> If the site was just set up, run the Update schedule action once, then refresh.";});
 </script>
-<script src="/anime-tracker/core.js?v=2026-12-01a" async onload="window.trackerReady&&trackerReady()"></script>
+<script src="/anime-tracker/core.js?v=2026-12-03a" async onload="window.trackerReady&&trackerReady()"></script>
 <script>
 // The tracker is optional: if it isn't deployed, the schedule works without it.
 function trackerReady(){
