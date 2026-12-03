@@ -220,6 +220,10 @@ function loadWatchlist(k){
   // One-time move of the old single watchlist into Winter 2027, the season it was made for.
   if(list==null&&k==="2027-winter"){list=store.get("watchlist",[]);if(list.length)store.set(wlKey(k),list)}
   watched=new Set(list||[]);
+  // A show followed while only MyAnimeList had it is saved as "mal…"; once AniList adds it, it's "al…". Keep following it.
+  let moved=false;
+  for(const s of shows||[]) if(s.id>0&&s.malId&&watched.has("mal"+s.malId)&&!watched.has("al"+s.id)){watched.delete("mal"+s.malId);watched.add("al"+s.id);moved=true}
+  if(moved) store.set(wlKey(k),[...watched]);
 }
 view=store.get("view","prem");
 const sid=s=>s.id>0?"al"+s.id:s.malId?"mal"+s.malId:"t:"+s.title;
