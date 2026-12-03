@@ -164,6 +164,8 @@ footer a{color:var(--accent)}
 @media (max-width:480px){.row{grid-template-columns:72px minmax(0,1fr) auto}.seasons{grid-template-columns:1fr 1fr}}
 .sumact{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:12px;font-size:13px;color:var(--muted)}
 .sumact span{flex:1;min-width:200px}
+.xtoggle{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink);cursor:pointer;flex-basis:100%}
+.xtoggle input{accent-color:var(--accent);width:16px;height:16px}
 .sumbtn{border:1px solid var(--accent);background:var(--accent);color:#fff;font:600 13.5px var(--body,inherit);padding:7px 12px;border-radius:999px;cursor:pointer}
 :root[data-theme="dark"] .sumbtn{color:#0e121c}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sumbtn{color:#0e121c}}
@@ -278,11 +280,11 @@ function planBinge(name, ids, deadline) {
 // for the shows in the list as filtered (all shows, or only yours in My Premieres and My Weekly).
 // Shows premiering soonest come first, each one's seasons oldest first; a season shared by two shows goes in once.
 function catchUp(list){
-  const T=TR(), entryOf=f=>T&&T.entry?(T.entry(f.id)||(f.malId?T.entry(-f.malId):null)):null;
+  const T=TR();
   const byDate=(a,b)=>(a.premiere||"9999")<(b.premiere||"9999")?-1:(a.premiere||"9999")>(b.premiere||"9999")?1:0;
   const ids=[], shows=[];
   for(const s of list.filter(isSeq).sort(byDate)){
-    const todo=chainOf(s).filter(f=>f.id>0&&!(entryOf(f)&&entryOf(f).status==="COMPLETED"));
+    const todo=catchTodo(s,T);
     if(!todo.length) continue;
     shows.push(s);
     for(const f of todo) if(!ids.includes(f.id)) ids.push(f.id);
@@ -293,8 +295,8 @@ function catchUpBar(list,mine){
   const {ids,shows:sh}=catchUp(list);
   if(!ids.length) return "";
   const names=sh.slice(0,3).map(s=>esc(s.title)).join(", ")+(sh.length>3?` and ${sh.length-3} more`:"");
-  return `<section class="mysum catchup" aria-label="Catch up on sequels"><div class="sumact" style="margin-top:0"><span><b>${sh.length} ${sh.length===1?"sequel or spin-off":"sequels and spin-offs"}</b> ${mine?"you follow ":""}${sh.length===1?"has":"have"} earlier seasons you haven't finished: ${ids.length} ${ids.length===1?"season":"seasons"} to watch (${names}).</span>
-    <button class="sumbtn" type="button" data-catchall="${esc(ids.join(","))}" data-bname="${esc(`Catch up: ${mine?"my ":""}${season?season.label:""} sequels`)}">Plan a catch-up binge</button></div></section>`;
+  return `<section class="mysum catchup" aria-label="Catch up on sequels"><div class="sumact" style="margin-top:0"><span><b>${sh.length} ${sh.length===1?"sequel or spin-off":"sequels and spin-offs"}</b> ${mine?"you follow ":""}${sh.length===1?"has":"have"} earlier seasons you haven't finished: ${ids.length} ${withExtras?(ids.length===1?"entry":"entries"):(ids.length===1?"season":"seasons")} to watch (${names}).</span>
+    ${list.some(s=>isSeq(s)&&(s.extras||[]).length)?extrasToggle():""}<button class="sumbtn" type="button" data-catchall="${esc(ids.join(","))}" data-bname="${esc(`Catch up: ${mine?"my ":""}${season?season.label:""} sequels`)}">Plan a catch-up binge</button></div></section>`;
 }
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-catchall]");if(b){ev.preventDefault();planBinge(b.dataset.bname,b.dataset.catchall.split(",").map(Number).filter(Boolean));}});
 // Season calendar in the Binge Calculator, built from your followed shows on this schedule.
@@ -304,6 +306,17 @@ function upcomingPrem(s){if(!s.premiere)return "";const [y,m,d]=s.premiere.split
 const chainOf=s=>s.chain||(s.first?[s.first]:[]);
 const isSeq=s=>chainOf(s).length>0;
 const allOf=s=>[...chainOf(s),...(s.extras||[])];
+// Catch-up binges can also take the OVAs, movies, specials and spin-offs that came out before the show (remembered).
+let withExtras=store.get("catchup:extras",false);
+// One show's catch-up list: earlier seasons you haven't finished (plus the extras if that's on), in release order.
+function catchTodo(s,T){
+  const entryOf=f=>T&&T.entry?(T.entry(f.id)||(f.malId?T.entry(-f.malId):null)):null;
+  const list=[...chainOf(s),...(withExtras?s.extras||[]:[])].filter(f=>f.id>0&&!(entryOf(f)&&entryOf(f).status==="COMPLETED"));
+  // Release order when the dates are known; otherwise seasons first, then extras, as listed.
+  return list.every(f=>f.start)?list.map((f,i)=>[f,i]).sort((a,b)=>a[0].start<b[0].start?-1:a[0].start>b[0].start?1:a[1]-b[1]).map(x=>x[0]):list;
+}
+const extrasToggle=()=>`<label class="xtoggle"><input type="checkbox" data-withextras ${withExtras?"checked":""}> Include OVAs, movies, specials and spin-offs</label>`;
+document.addEventListener("change",ev=>{if(ev.target.matches("[data-withextras]")){withExtras=ev.target.checked;store.set("catchup:extras",withExtras);render()}});
 const FMT={TV:"TV",TV_SHORT:"TV short",ONA:"ONA",OVA:"OVA",MOVIE:"Movie",SPECIAL:"Special"};
 const openFs=new Set();  // which "All seasons" dropdowns are open, kept across redraws
 function fsStatus(T,f,e){
@@ -320,7 +333,7 @@ function fsList(s,T){
   const item=f=>`<li>${link(f)} <span class="fs-fmt">${esc(FMT[f.format]||f.format||"")}${f.episodes?` · ${f.episodes} ep${f.episodes===1?"":"s"}`:""}</span> ${T?fsStatus(T,f,entryOf(f)):""}</li>`;
   const k=sid(s);
   return `<details class="fs-all" data-fs="${esc(k)}"${openFs.has(k)?" open":""}><summary>All seasons (${chain.length})${ex.length?` · ${ex.length} extra${ex.length===1?"":"s"}`:""}</summary>
-    <ol>${chain.map(item).join("")}</ol>${ex.length?`<div class="fs-h">OVAs, movies, specials &amp; spin-offs</div><ul>${ex.map(item).join("")}</ul>`:""}</details>`;
+    <ol>${chain.map(item).join("")}</ol>${ex.length?`<div class="fs-h">OVAs, movies, specials &amp; spin-offs</div><ul>${ex.map(item).join("")}</ul>${extrasToggle()}`:""}</details>`;
 }
 function firstSeason(s){
   const chain=chainOf(s); if(!chain.length) return "";
@@ -338,7 +351,7 @@ function firstSeason(s){
   const left=chain.slice(i+1).filter(x=>{const y=entryOf(x);return !y||y.status!=="COMPLETED"}).length;
   // Binge to catch up: every earlier season you haven't finished, then this one. For a show that hasn't premiered
   // yet, the binge is set to finish the day before it starts.
-  const todo=[...chain.slice(i).filter(x=>{const y=entryOf(x);return !y||y.status!=="COMPLETED"}).map(x=>x.id),s.id].filter(Boolean);
+  const todo=[...catchTodo(s,T).map(x=>x.id),s.id].filter(Boolean);
   const binge=`<button class="fs-add" data-binge="${esc(todo.join(","))}" data-bname="${esc(s.title)}"${upcomingPrem(s)?` data-deadline="${upcomingPrem(s)}"`:""} aria-label="Plan a binge to catch up on ${esc(s.title)}">Plan a catch-up binge</button>`;
   return `<div class="fs">${lead} ${link(f)} ${act}${left?`<span class="fs-more">+${left} more season${left===1?"":"s"} before this one</span>`:""} ${binge}</div>${fsList(s,T)}`;
 }
