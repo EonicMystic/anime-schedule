@@ -322,8 +322,11 @@ function brk(s){
   const u=short(s.delay.until);
   return s.delay.from&&s.delay.from>today?`<span class="brk">Delayed ${short(s.delay.from)} – ${u}</span>`:`<span class="brk">On break · back ${u}</span>`;
 }
+// Every episode out on the premiere day (Netflix-style), and premieres whose date isn't confirmed for the US yet.
+// Netflix releases worldwide at once, so its dates count as confirmed.
+function dropTag(s){return (s.drop?`<span class="flag">All ${s.episodes?s.episodes+" episodes":"episodes"} at once</span>`:"")+(s.dateEst&&s.premiere&&!(s.services||[]).includes("nf")?`<span class="flag">US date not confirmed</span>`:"")}
 function row(s,showDate){
-  const flags=s.note?`<span class="flag">${esc(s.note)}</span>`:"";
+  const flags=(s.note?`<span class="flag">${esc(s.note)}</span>`:"")+dropTag(s);
   const fin=done(s)?`<span class="cont">${s.status==="CANCELLED"?"Cancelled":"Finished"}</span>`:"";
   const date=s.continuing?`<span class="cont">Continuing</span>${s.weekday!=null&&!showDate?`<span>${DOW[s.weekday]}s</span>`:""}`:showDate&&s.premiere?`<span>Starts ${dt(s.premiere).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
   return `<div class="row">${timeCell(s)}<div class="sh">${cover(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${date}${brk(s)}${fin}${flags}</div>${trk(s)}${firstSeason(s)}</div></div>${watchBtn(s)}</div>`;
@@ -442,7 +445,7 @@ function mySummary(list){
     <div class="sumact"><button class="sumbtn" type="button" data-seasoncal="${esc(season?season.key:"")}" data-label="${esc(season?season.label:"")}">Make a binge calendar of these shows</button><span>Every episode's US release on a calendar you can check off and add to your phone. It updates from this schedule every day.</span></div></section>`;
 }
 // Seasons: data/index.json says which is previous, current and next; older ones are archived.
-const NOTE="<b>About the times.</b> Every time is when the episode goes up on US streaming, in CST (UTC-6). Times stay on CST all year, so from March to early November they read an hour earlier than clocks on daylight time. Times marked ≈ est. are simulcasts where only the premiere time is known; the US upload is usually within an hour or so of it. Shows without any time yet are listed at the bottom. English dub status shows whether a dub has been announced. Shows still airing from the season before are marked Continuing. Short-form shows and films are left out.";
+const NOTE="<b>About the times.</b> Every time is when the episode goes up on US streaming, in CST (UTC-6). Times stay on CST all year, so from March to early November they read an hour earlier than clocks on daylight time. Times marked ≈ est. are simulcasts where only the premiere time is known; the US upload is usually within an hour or so of it. Shows without any time yet are listed at the bottom. Shows that put out every episode at once (like many Netflix releases) are marked All episodes at once and listed on their release day. English dub status shows whether a dub has been announced. Shows still airing from the season before are marked Continuing. Short-form shows and films are left out.";
 let index=null, season=null;
 const cache={};
 const $=id=>document.getElementById(id);
