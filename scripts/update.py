@@ -740,9 +740,9 @@ def write_season(sy, shows, prev_shows, now):
 
 
 def write_index(now):
-    """data/index.json: previous, current and next season, and every older season as the archive."""
+    """data/index.json: previous, current, next and later season, and every older season as the archive."""
     cur = season_for(datetime.now(TZ).date())
-    slots = {"previous": shift(*cur, -1), "current": cur, "next": shift(*cur, 1)}
+    slots = {"previous": shift(*cur, -1), "current": cur, "next": shift(*cur, 1), "later": shift(*cur, 2)}
     prev = slots["previous"]
     archive = []
     if os.path.isdir(SEASONS_DIR):
@@ -767,6 +767,7 @@ def write_index(now):
         "previous": slot_info(prev),
         "current": slot_info(cur),
         "next": slot_info(slots["next"]),
+        "later": slot_info(slots["later"]),
         "archive": archive,
     })
     print(f"Index: previous {season_key(*prev)}, current {season_key(*cur)}, "
@@ -807,7 +808,8 @@ def main():
         print("No MAL_CLIENT_ID set; skipping the MyAnimeList cross-reference")
 
     cur = season_for(datetime.now(TZ).date())
-    slots = [shift(*cur, -1), cur, shift(*cur, 1)]
+    # Previous, current, next, and the season after next ("later") so far-off announcements show up early.
+    slots = [shift(*cur, -1), cur, shift(*cur, 1), shift(*cur, 2)]
     before = shift(*cur, -2)  # only used for shows continuing into the previous season
 
     built, any_ok = {}, False
