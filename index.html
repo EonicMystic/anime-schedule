@@ -272,8 +272,9 @@ function trk(s){
 // For sequels and spin-offs: the oldest earlier season you haven't finished, with a button to put it on
 // your tracker Watchlist, or a caught-up note once you've finished them all.
 // Send shows to the Binge Calculator (same site, so it's handed over in this browser's storage).
-function planBinge(name, ids, deadline) {
-  try { localStorage.setItem("binge:incoming", JSON.stringify({ name, ids, deadline: deadline || "", at: Date.now() })); } catch (e) {}
+// link: for catch-up binges, where the list came from, so the binge can pick up new seasons from this schedule later.
+function planBinge(name, ids, deadline, link) {
+  try { localStorage.setItem("binge:incoming", JSON.stringify({ name, ids, deadline: deadline || "", link: link || null, at: Date.now() })); } catch (e) {}
   location.href = "/anime-binge-calculator/#incoming";
 }
 // Catch up on a whole season's sequels and spin-offs at once: every earlier season you haven't finished,
@@ -296,12 +297,14 @@ function catchUpBar(list,mine){
   if(!ids.length) return "";
   const names=sh.slice(0,3).map(s=>esc(s.title)).join(", ")+(sh.length>3?` and ${sh.length-3} more`:"");
   return `<section class="mysum catchup" aria-label="Catch up on sequels"><div class="sumact" style="margin-top:0"><span><b>${sh.length} ${sh.length===1?"sequel or spin-off":"sequels and spin-offs"}</b> ${mine?"you follow ":""}${sh.length===1?"has":"have"} earlier seasons you haven't finished: ${ids.length} ${withExtras?(ids.length===1?"entry":"entries"):(ids.length===1?"season":"seasons")} to watch (${names}).</span>
-    ${list.some(s=>isSeq(s)&&(s.extras||[]).length)?extrasToggle():""}<button class="sumbtn" type="button" data-catchall="${esc(ids.join(","))}" data-bname="${esc(`Catch up: ${mine?"my ":""}${season?season.label:""} sequels`)}">Plan a catch-up binge</button></div></section>`;
+    ${list.some(s=>isSeq(s)&&(s.extras||[]).length)?extrasToggle():""}<button class="sumbtn" type="button" data-catchall="${esc(ids.join(","))}" data-mine="${mine?1:""}" data-bsids="${esc(sh.map(sid).join(","))}" data-bname="${esc(`Catch up: ${mine?"my ":""}${season?season.label:""} sequels`)}">Plan a catch-up binge</button></div></section>`;
 }
-document.addEventListener("click",ev=>{const b=ev.target.closest("[data-catchall]");if(b){ev.preventDefault();planBinge(b.dataset.bname,b.dataset.catchall.split(",").map(Number).filter(Boolean));}});
+// Linked: "your sequels" follows your follow list for this season; otherwise it keeps to the shows it started with.
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-catchall]");if(b){ev.preventDefault();planBinge(b.dataset.bname,b.dataset.catchall.split(",").map(Number).filter(Boolean),"",
+  season?{key:season.key,label:season.label,mine:!!b.dataset.mine,shows:b.dataset.mine?null:b.dataset.bsids.split(",").filter(Boolean),extras:withExtras}:null);}});
 // Season calendar in the Binge Calculator, built from your followed shows on this schedule.
 document.addEventListener("click",ev=>{const c=ev.target.closest("[data-seasoncal]");if(!c)return;try{localStorage.setItem("binge:incoming",JSON.stringify({kind:"season",key:c.dataset.seasoncal,label:c.dataset.label,at:Date.now()}))}catch(e){}location.href="/anime-binge-calculator/#incoming"});
-document.addEventListener("click",ev=>{const b=ev.target.closest("[data-binge]");if(b){ev.preventDefault();planBinge(`Catch up: ${b.dataset.bname}`,b.dataset.binge.split(",").map(Number).filter(Boolean),b.dataset.deadline);}});
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-binge]");if(b){ev.preventDefault();planBinge(`Catch up: ${b.dataset.bname}`,b.dataset.binge.split(",").map(Number).filter(Boolean),b.dataset.deadline,season?{key:season.key,label:season.label,shows:[b.dataset.bsid],extras:withExtras}:null);}});
 function upcomingPrem(s){if(!s.premiere)return "";const [y,m,d]=s.premiere.split("-").map(Number),p=new Date(y,m-1,d),t=new Date();t.setHours(0,0,0,0);if(p<=t)return "";p.setDate(p.getDate()-1);return `${p.getFullYear()}-${String(p.getMonth()+1).padStart(2,"0")}-${String(p.getDate()).padStart(2,"0")}`}
 const chainOf=s=>s.chain||(s.first?[s.first]:[]);
 const isSeq=s=>chainOf(s).length>0;
@@ -352,7 +355,7 @@ function firstSeason(s){
   // Binge to catch up: every earlier season you haven't finished, then this one. For a show that hasn't premiered
   // yet, the binge is set to finish the day before it starts.
   const todo=[...catchTodo(s,T).map(x=>x.id),s.id].filter(Boolean);
-  const binge=`<button class="fs-add" data-binge="${esc(todo.join(","))}" data-bname="${esc(s.title)}"${upcomingPrem(s)?` data-deadline="${upcomingPrem(s)}"`:""} aria-label="Plan a binge to catch up on ${esc(s.title)}">Plan a catch-up binge</button>`;
+  const binge=`<button class="fs-add" data-binge="${esc(todo.join(","))}" data-bsid="${esc(sid(s))}" data-bname="${esc(s.title)}"${upcomingPrem(s)?` data-deadline="${upcomingPrem(s)}"`:""} aria-label="Plan a binge to catch up on ${esc(s.title)}">Plan a catch-up binge</button>`;
   return `<div class="fs">${lead} ${link(f)} ${act}${left?`<span class="fs-more">+${left} more season${left===1?"":"s"} before this one</span>`:""} ${binge}</div>${fsList(s,T)}`;
 }
 function cover(s){return s.cover?`<img class="cv" src="${esc(s.cover)}" alt="" loading="lazy" onerror="this.removeAttribute('src');this.onerror=null">`:`<div class="cv"></div>`}
