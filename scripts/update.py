@@ -279,13 +279,64 @@ def _best(cands):
     return min(cands, key=lambda c: (REL_PREF.index(c[1]), c[2]))[0]
 
 
-def add_first_seasons(shows):
+MAL_DETAIL_URL = "https://api.myanimelist.net/v2/anime/{id}?fields=related_anime"
+
+
+def mal_prequels(shows, client_id):
+    """Shows only MyAnimeList has (AniList hasn't put them in a season yet): their prequel, or for a spin-off the
+    show it comes from, from MAL's own links, turned into AniList ids. {malId: ([AniList ids], kind)}"""
+    want = {}
+    for s in shows:
+        if (s.get("id") or 0) > 0 or not s.get("malId"):
+            continue
+        try:
+            d = get_json(MAL_DETAIL_URL.format(id=s["malId"]), {"X-MAL-CLIENT-ID": client_id})
+        except Exception as e:
+            print(f"  MyAnimeList links for {s['title']} failed: {e}")
+            continue
+        rel = d.get("related_anime") or []
+        pre = [r["node"]["id"] for r in rel if r.get("relation_type") == "prequel"]
+        par = [r["node"]["id"] for r in rel if r.get("relation_type") == "parent_story"]
+        if pre or par:
+            want[s["malId"]] = (pre or par, "sequel" if pre else "spinoff")
+        time.sleep(0.4)
+    ids = sorted({m for v in want.values() for m in v[0]})
+    to_al = {}
+    for i in range(0, len(ids), 50):
+        data = post_json(ANILIST_URL, {"query": "query($ids:[Int]){Page(perPage:50){media(idMal_in:$ids,type:ANIME){id idMal}}}",
+                                       "variables": {"ids": ids[i:i + 50]}})
+        for m in ((data.get("data") or {}).get("Page") or {}).get("media") or []:
+            to_al[m["idMal"]] = m["id"]
+        time.sleep(1)
+    out = {}
+    for mal, (cands, kind) in want.items():
+        al = [to_al[c] for c in cands if c in to_al]
+        if al:
+            out[mal] = (al, kind)
+    return out
+
+
+def add_first_seasons(shows, mal_client_id=None):
     al = [s for s in shows if (s.get("id") or 0) > 0]
-    if not al:
+    try:
+        from_mal = mal_prequels(shows, mal_client_id) if mal_client_id else {}
+    except Exception as e:
+        print(f"  MyAnimeList links skipped: {e}")
+        from_mal = {}
+    # MAL-only shows are keyed by minus their MAL id, so they can't clash with AniList ids.
+    key = lambda s: s["id"] if (s.get("id") or 0) > 0 else -s["malId"]
+    targets = al + [s for s in shows if (s.get("id") or 0) <= 0 and s.get("malId") in from_mal]
+    if not targets:
         return
     try:
-        fetch_rel([s["id"] for s in al])
+        fetch_rel([s["id"] for s in al] + [i for v in from_mal.values() for i in v[0]])
         walk = {}
+        for s in targets:
+            if key(s) < 0:
+                cands, kind = from_mal[s["malId"]]
+                p = _best([(i, REL[i]["format"], REL[i]["start"]) for i in cands if REL.get(i)])
+                if p:
+                    walk[key(s)] = {"cur": p, "seen": {p}, "path": [p], "kind": kind, "done": False}
         for s in al:
             r = REL.get(s["id"])
             if not r:
@@ -328,15 +379,15 @@ def add_first_seasons(shows):
         fetch_rel([i for ids in extra_ids.values() for i in ids])
         keep = ("id", "malId", "title", "url", "format", "episodes")
         n = 0
-        for s in al:
-            w = walk.get(s["id"])
+        for s in targets:
+            w = walk.get(key(s))
             if not w:
                 continue
             # Seasons, oldest first: the first season, then each one up to the season before this show
             # (for a spin-off, up to the show it comes from). The schedule offers the oldest one you haven't finished.
             path = [REL[x] for x in reversed(w["path"]) if REL.get(x)]
             chain = [r for r in path if r["format"] in MAIN] or path
-            extras = [r for r in path if r not in chain] + [REL[i] for i in extra_ids.get(s["id"], ()) if REL.get(i)]
+            extras = [r for r in path if r not in chain] + [REL[i] for i in extra_ids.get(key(s), ()) if REL.get(i)]
             extras = sorted({r["id"]: r for r in extras}.values(), key=lambda r: r["start"])
             if chain:
                 s["chain"] = [{k: r[k] for k in keep} for r in chain]
@@ -664,7 +715,7 @@ def build_season(season, year, mal_id, token):
         return None, False
     if mal_id:
         merge_mal(shows, season, year, mal_id)
-    add_first_seasons(shows)
+    add_first_seasons(shows, mal_id)
     ok = add_us_times(shows, season, year, token)
     time.sleep(1)
     return shows, ok
@@ -897,7 +948,7 @@ def build_season_no_times(season, year, mal_id):
     print(f"  AniList: {len(shows)} shows")
     if shows and mal_id:
         merge_mal(shows, season, year, mal_id)
-    add_first_seasons(shows)
+    add_first_seasons(shows, mal_id)
     return shows, False
 
 
