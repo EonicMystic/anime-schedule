@@ -274,6 +274,29 @@ function planBinge(name, ids, deadline) {
   try { localStorage.setItem("binge:incoming", JSON.stringify({ name, ids, deadline: deadline || "", at: Date.now() })); } catch (e) {}
   location.href = "/anime-binge-calculator/#incoming";
 }
+// Catch up on a whole season's sequels and spin-offs at once: every earlier season you haven't finished,
+// for the shows in the list as filtered (all shows, or only yours in My Premieres and My Weekly).
+// Shows premiering soonest come first, each one's seasons oldest first; a season shared by two shows goes in once.
+function catchUp(list){
+  const T=TR(), entryOf=f=>T&&T.entry?(T.entry(f.id)||(f.malId?T.entry(-f.malId):null)):null;
+  const byDate=(a,b)=>(a.premiere||"9999")<(b.premiere||"9999")?-1:(a.premiere||"9999")>(b.premiere||"9999")?1:0;
+  const ids=[], shows=[];
+  for(const s of list.filter(isSeq).sort(byDate)){
+    const todo=chainOf(s).filter(f=>f.id>0&&!(entryOf(f)&&entryOf(f).status==="COMPLETED"));
+    if(!todo.length) continue;
+    shows.push(s);
+    for(const f of todo) if(!ids.includes(f.id)) ids.push(f.id);
+  }
+  return {ids,shows};
+}
+function catchUpBar(list,mine){
+  const {ids,shows:sh}=catchUp(list);
+  if(!ids.length) return "";
+  const names=sh.slice(0,3).map(s=>esc(s.title)).join(", ")+(sh.length>3?` and ${sh.length-3} more`:"");
+  return `<section class="mysum catchup" aria-label="Catch up on sequels"><div class="sumact" style="margin-top:0"><span><b>${sh.length} ${sh.length===1?"sequel or spin-off":"sequels and spin-offs"}</b> ${mine?"you follow ":""}${sh.length===1?"has":"have"} earlier seasons you haven't finished: ${ids.length} ${ids.length===1?"season":"seasons"} to watch (${names}).</span>
+    <button class="sumbtn" type="button" data-catchall="${esc(ids.join(","))}" data-bname="${esc(`Catch up: ${mine?"my ":""}${season?season.label:""} sequels`)}">Plan a catch-up binge</button></div></section>`;
+}
+document.addEventListener("click",ev=>{const b=ev.target.closest("[data-catchall]");if(b){ev.preventDefault();planBinge(b.dataset.bname,b.dataset.catchall.split(",").map(Number).filter(Boolean));}});
 // Season calendar in the Binge Calculator, built from your followed shows on this schedule.
 document.addEventListener("click",ev=>{const c=ev.target.closest("[data-seasoncal]");if(!c)return;try{localStorage.setItem("binge:incoming",JSON.stringify({kind:"season",key:c.dataset.seasoncal,label:c.dataset.label,at:Date.now()}))}catch(e){}location.href="/anime-binge-calculator/#incoming"});
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-binge]");if(b){ev.preventDefault();planBinge(`Catch up: ${b.dataset.bname}`,b.dataset.binge.split(",").map(Number).filter(Boolean),b.dataset.deadline);}});
@@ -382,7 +405,7 @@ function render(){
   if(mine&&!n){document.getElementById("out").innerHTML=`<div class="note"><b>No shows picked for ${esc(season?season.label:"this season")} yet.</b> Tap <b>+ Follow</b> on any show in Premieres or Weekly, and it shows up here. Each season has its own list, saved in this browser.</div>`;return}
   const fresh=list.filter(s=>!s.continuing), cont=list.filter(s=>s.continuing);
   const dated=fresh.filter(s=>s.premiere), timed=list.filter(s=>s.time&&s.weekday!=null), undated=fresh.filter(s=>!s.premiere&&!s.time);
-  let h=mine?mySummary(list):"";
+  let h=(mine?mySummary(list):"")+catchUpBar(list,mine);
   if(view==="prem"||view==="myprem"){
     if(cont.length){
       const order=s=>(s.weekday??9)*10000+Number((s.time||"99:99").replace(":",""));
