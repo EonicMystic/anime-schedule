@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2027,
  "label": "Spring 2027",
- "updated": "2026-12-05T03:10-0600",
+ "updated": "2026-12-05T03:34-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -12,6 +12,10 @@
   "hd": {
    "name": "HIDIVE",
    "color": "#1a9ad6"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -727,7 +731,9 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx219243-o9iT7Rl7vB4k.png",
    "aired": null,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -1060,7 +1066,7 @@
    "romaji": "Kidou Senshi Gundam RG: XARX-ZERO",
    "url": "https://myanimelist.net/anime/64667",
    "episodes": null,
-   "cover": "https://cdn.myanimelist.net/images/anime/1473/159137.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1473/159137.jpg",
    "length": null,
    "services": [],
    "dub": null,

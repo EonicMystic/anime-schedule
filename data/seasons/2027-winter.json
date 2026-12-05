@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-05T03:10-0600",
+ "updated": "2026-12-05T03:34-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -94,6 +98,7 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx189323-gHXhqIOBUY8F.jpg",
    "aired": 0,
    "services": [
+    "yt",
     "cr"
    ],
    "dub": null,
@@ -728,6 +733,7 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213360-xNEWCLeQkXkI.jpg",
    "aired": 0,
    "services": [
+    "yt",
     "nf"
    ],
    "dub": null,
@@ -1350,6 +1356,26 @@
    "status": "NOT_YET_RELEASED"
   },
   {
+   "id": 194030,
+   "malId": 61756,
+   "title": "Gacha Girls Corps",
+   "romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
+   "url": "https://anilist.co/anime/194030",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx194030-pntX23odcXON.jpg",
+   "aired": 0,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2027-01-07",
+   "time": "06:25",
+   "weekday": 3,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
    "id": 202282,
    "malId": 60348,
    "title": "Disney Twisted-Wonderland: THE ANIMATION - Season 2: EPISODE of SAVANACLAW",
@@ -1389,26 +1415,6 @@
    "premiere": "2026-12-23",
    "time": "02:01",
    "weekday": 2,
-   "upcoming": [],
-   "status": "NOT_YET_RELEASED"
-  },
-  {
-   "id": 194030,
-   "malId": 61756,
-   "title": "Gacha Girls Corps",
-   "romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
-   "url": "https://anilist.co/anime/194030",
-   "episodes": null,
-   "length": null,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx194030-pntX23odcXON.jpg",
-   "aired": 0,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "est": false,
-   "premiere": "2027-01-07",
-   "time": "06:25",
-   "weekday": 3,
    "upcoming": [],
    "status": "NOT_YET_RELEASED"
   },
@@ -1635,26 +1641,6 @@
    "status": "NOT_YET_RELEASED"
   },
   {
-   "id": 211070,
-   "malId": 63970,
-   "title": "A Pen, Handcuffs, and a Common-Law Marriage",
-   "romaji": "Pen to Wappa to Jijitsukon",
-   "url": "https://anilist.co/anime/211070",
-   "episodes": null,
-   "length": null,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211070-tyvpjqxP1ctx.png",
-   "aired": 0,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "est": false,
-   "premiere": "2027-01-09",
-   "time": "10:00",
-   "weekday": 5,
-   "upcoming": [],
-   "status": "NOT_YET_RELEASED"
-  },
-  {
    "id": 211258,
    "malId": null,
    "title": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
@@ -1671,6 +1657,26 @@
    "premiere": "2027-01-04",
    "time": "06:30",
    "weekday": 0,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
+   "id": 211070,
+   "malId": 63970,
+   "title": "A Pen, Handcuffs, and a Common-Law Marriage",
+   "romaji": "Pen to Wappa to Jijitsukon",
+   "url": "https://anilist.co/anime/211070",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211070-tyvpjqxP1ctx.png",
+   "aired": 0,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2027-01-09",
+   "time": "10:00",
+   "weekday": 5,
    "upcoming": [],
    "status": "NOT_YET_RELEASED"
   },
@@ -2067,7 +2073,9 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216404-FnJwb9h3Bn0Y.jpg",
    "aired": null,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "premiere": null,
@@ -2087,7 +2095,9 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx217008-F5nigq5dj2hI.png",
    "aired": 0,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "est": false,
@@ -2219,7 +2229,9 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx219924-QcWVi4SqWsXm.jpg",
    "aired": 0,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -2252,7 +2264,8 @@
     "start": "2024-06-05"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "2027-01-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -2759,7 +2772,8 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191788-XC6F24LdX6a4.jpg",
    "aired": 9,
    "services": [
-    "cr"
+    "cr",
+    "yt"
    ],
    "dub": {
     "premiere": "2026-10-18",
@@ -2815,7 +2829,8 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204389-jCoFCeTthDMy.jpg",
    "aired": 10,
    "services": [
-    "cr"
+    "cr",
+    "yt"
    ],
    "dub": null,
    "note": null,
@@ -2903,7 +2918,8 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195571-fvj7u5GI7BRT.jpg",
    "aired": 9,
    "services": [
-    "cr"
+    "cr",
+    "yt"
    ],
    "dub": null,
    "note": null,
@@ -2963,6 +2979,7 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178868-mfp0HIHNJNAm.jpg",
    "aired": 9,
    "services": [
+    "yt",
     "cr"
    ],
    "dub": {
@@ -3068,6 +3085,7 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx187316-jucYCojVTjSY.jpg",
    "aired": 9,
    "services": [
+    "yt",
     "cr",
     "pv"
    ],
@@ -3095,7 +3113,7 @@
    "episodes": 20,
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212799-n7WDdic7IL1z.png",
-   "aired": 9,
+   "aired": 10,
    "services": [
     "pv"
    ],
@@ -3163,7 +3181,9 @@
    "length": 3,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx215835-B0seSw93V5qM.png",
    "aired": 10,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -3215,7 +3235,8 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx187990-tNyQPmr9TkYi.png",
    "aired": 9,
    "services": [
-    "cr"
+    "cr",
+    "yt"
    ],
    "dub": null,
    "note": null,
@@ -3247,6 +3268,7 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216557-b72dAqbVEDO7.jpg",
    "aired": 10,
    "services": [
+    "yt",
     "cr"
    ],
    "dub": null,
@@ -3278,7 +3300,9 @@
    "length": 2,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx218532-I1GCprJrJ5sm.png",
    "aired": 9,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -3311,7 +3335,8 @@
     "start": "2023-10-23"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "2026-10-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -3329,7 +3354,9 @@
    "length": 1,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx218938-i29Q90gbQcZQ.png",
    "aired": 8,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -3353,7 +3380,8 @@
     "start": "2026-10-09"
    },
    "related": "spinoff",
-   "premiere": null,
+   "premiere": "2026-10-12",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -3371,7 +3399,9 @@
    "length": 1,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209709-Wz8BKL1fm5MC.png",
    "aired": 10,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "est": false,
@@ -3392,7 +3422,9 @@
    "length": 1,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx217624-Cwkze5dZ5txL.jpg",
    "aired": 10,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "chain": [
