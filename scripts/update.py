@@ -84,13 +84,13 @@ def season_start(season, year):
     return date(year, SEASON_START_MONTH[season], 1)
 
 
-def post_json(url, payload, headers=None, tries=4):
+def post_json(url, payload, headers=None, tries=4, timeout=30):
     body = json.dumps(payload).encode()
     h = {"Content-Type": "application/json", "Accept": "application/json", **UA, **(headers or {})}
     for attempt in range(tries):
         req = urllib.request.Request(url, data=body, headers=h, method="POST")
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code == 429 and attempt < tries - 1:
@@ -101,9 +101,9 @@ def post_json(url, payload, headers=None, tries=4):
             raise
 
 
-def get_json(url, headers=None):
+def get_json(url, headers=None, timeout=30):
     req = urllib.request.Request(url, headers={"Accept": "application/json", **UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.load(r)
 
 
@@ -764,16 +764,33 @@ def apply_this_week(shows, token):
 JIKAN_STREAM_URL = "https://api.jikan.moe/v4/anime/{id}/streaming"
 
 
-def add_mal_streams(shows):
+def needs_lookup(s, season_begun):
+    """Only look up shows that have started or start within two weeks; later ones are just Service TBA for now."""
+    if s["services"]:
+        return False
+    d = s.get("usPremiere") or s.get("premiere")
+    if not d:
+        return season_begun
+    try:
+        return date.fromisoformat(d[:10]) <= datetime.now(TZ).date() + timedelta(days=14)
+    except ValueError:
+        return season_begun
+
+
+def add_mal_streams(shows, season_begun=True):
     """Shows no other source gave a service: use MyAnimeList's streaming list (through Jikan, no key needed)."""
-    found = 0
+    found = fails = 0
     for s in shows:
-        if s["services"] or not s.get("malId"):
+        if not s.get("malId") or not needs_lookup(s, season_begun):
             continue
         try:
-            d = get_json(JIKAN_STREAM_URL.format(id=s["malId"]))
+            d = get_json(JIKAN_STREAM_URL.format(id=s["malId"]), timeout=10)
         except Exception as e:
             print(f"  MyAnimeList streaming for {s['title']} failed: {e}")
+            fails += 1
+            if fails >= 3:
+                print("  MyAnimeList streaming isn't answering; skipping the rest")
+                return
             time.sleep(2)
             continue
         links = [{"site": x.get("name"), "type": "STREAMING", "url": x.get("url")} for x in d.get("data") or []]
@@ -809,7 +826,7 @@ def justwatch_services(title):
     if base and base != title:
         names.append(base)
     for name in names:
-        data = post_json(JUSTWATCH_URL, {"query": JUSTWATCH_QUERY, "variables": {
+        data = post_json(JUSTWATCH_URL, timeout=10, payload={"query": JUSTWATCH_QUERY, "variables": {
             "filter": {"searchQuery": name, "objectTypes": ["SHOW"]}, "country": "US", "language": "en"}}, tries=1)
         for e in (((data.get("data") or {}).get("popularTitles") or {}).get("edges") or []):
             node = e.get("node") or {}
@@ -829,11 +846,11 @@ def justwatch_services(title):
     return None
 
 
-def add_justwatch(shows):
+def add_justwatch(shows, season_begun=True):
     """Shows still without a service: look them up on JustWatch, which lists what streams in the US."""
     found = 0
     for s in shows:
-        if s["services"]:
+        if not needs_lookup(s, season_begun):
             continue
         try:
             hit = justwatch_services(s["title"])
@@ -850,12 +867,11 @@ def add_justwatch(shows):
 
 
 # Services you set by hand, for shows no source lists right. Keys are "al<AniList id>" or "mal<MyAnimeList id>".
-OVERRIDES_PATH = os.path.join(ROOT, "service-overrides.json")
-try:
-    with open(OVERRIDES_PATH, encoding="utf-8") as _f:
-        OVERRIDES = {k: v for k, v in json.load(_f).items() if not k.startswith("_")}
-except FileNotFoundError:
-    OVERRIDES = {}
+OVERRIDES = {}
+for _name in ("service-overrides.json", "services-overrides.json"):
+    if os.path.exists(os.path.join(ROOT, _name)):
+        with open(os.path.join(ROOT, _name), encoding="utf-8") as _f:
+            OVERRIDES.update({k: v for k, v in json.load(_f).items() if not k.startswith("_")})
 
 
 def apply_overrides(shows):
@@ -885,8 +901,9 @@ def build_season(season, year, mal_id, token):
     add_first_seasons(shows, mal_id)
     ok = add_us_times(shows, season, year, token)
     time.sleep(1)
-    add_mal_streams(shows)
-    add_justwatch(shows)
+    begun = season_start(season, year) <= datetime.now(TZ).date()
+    add_mal_streams(shows, begun)
+    add_justwatch(shows, begun)
     apply_overrides(shows)
     return shows, ok
 
