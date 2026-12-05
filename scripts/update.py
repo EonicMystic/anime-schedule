@@ -126,7 +126,7 @@ query ($season: MediaSeason, $year: Int, $page: Int) {
       endDate { year month day }
       nextAiringEpisode { airingAt episode }
       airingSchedule(perPage: 3) { nodes { airingAt episode } }
-      externalLinks { site type url }
+      externalLinks { site type url language notes }
     }
   }
 }
@@ -155,12 +155,25 @@ def norm(s):
     return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 
 
+# YouTube channels that only stream to Asia (blocked in the US).
+ASIA_ONLY = re.compile(r"muse ?asia|museasia|ani-?one|anione|aniplus|muse ?indonesia|muse ?thailand|muse ?vietnam|bilibili|iqiyi", re.I)
+ASIA_LANGS = {"chinese", "korean", "thai", "vietnamese", "indonesian", "malay", "tagalog", "hindi"}
+
+
+def asia_only(link):
+    """True for a YouTube link from a channel that's blocked in the US."""
+    text = " ".join(str(link.get(k) or "") for k in ("site", "url", "notes"))
+    return bool(ASIA_ONLY.search(text)) or (link.get("language") or "").lower() in ASIA_LANGS
+
+
 def services_from_links(links):
     keys = []
     for l in links or []:
         if (l.get("type") or "").upper() != "STREAMING":
             continue
         k = service_key(l.get("site"))
+        if k == "yt" and asia_only(l):
+            continue
         if k and k not in keys:
             keys.append(k)
     return keys
