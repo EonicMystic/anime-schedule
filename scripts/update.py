@@ -174,21 +174,21 @@ def asia_only(link):
 
 
 # YouTube channels that post whole series worldwide, not just a free first episode.
-YT_FULL = re.compile(r"bilibili|bushiroad|cardfight|bandai ?namco|gundam ?info|toei|tms|aniplex|pok[eé]mon|tezuka", re.I)
+YT_FULL = re.compile(r"bilibili|bushiroad|cardfight|bandai ?namco|gundam ?info|pok[eé]mon", re.I)
 # Services that post only a first episode or a trailer on their own YouTube channel.
 YT_PROMO = re.compile(r"crunchyroll|netflix|hidive|disney|hulu|prime ?video|amazon", re.I)
 
 
 def yt_full(links):
-    """True when AniList lists a YouTube link that carries the whole series (a channel or playlist, or a known channel)."""
+    """True when the show's YouTube link is from a channel known to post whole series worldwide."""
     for l in links or []:
         if (l.get("type") or "").upper() != "STREAMING" or service_key(l.get("site")) != "yt" or asia_only(l):
             continue
         text = " ".join(str(l.get(k) or "") for k in ("url", "notes"))
         if YT_PROMO.search(text):
             continue
-        if YT_FULL.search(text) or re.search(r"playlist\?list=|/@|/channel/|/c/|/user/", l.get("url") or ""):
-            return True
+        if YT_FULL.search(text):
+            return True  # only channels known to post whole series worldwide; others are trailers, first episodes or Japan-only
     return False
 
 
@@ -762,6 +762,13 @@ def apply_this_week(shows, token):
 
 
 JIKAN_STREAM_URL = "https://api.jikan.moe/v4/anime/{id}/streaming"
+JIKAN_EXTERNAL_URL = "https://api.jikan.moe/v4/anime/{id}/external"
+# Streaming sites by web address, for MyAnimeList links that aren't in its streaming list. YouTube is left out:
+# a bare YouTube playlist there doesn't say whose channel it is.
+SITE_BY_DOMAIN = {"iq.com": "iQIYI", "netflix.com": "Netflix", "crunchyroll.com": "Crunchyroll", "hidive.com": "HIDIVE",
+                  "tubitv.com": "Tubi", "hulu.com": "Hulu", "disneyplus.com": "Disney+", "primevideo.com": "Prime Video",
+                  "retrocrush.tv": "RetroCrush"}
+DOMAIN = re.compile(r"^https?://(?:[\w-]+\.)*(" + "|".join(re.escape(d) for d in SITE_BY_DOMAIN) + r")(?:[/:?#]|$)", re.I)
 
 
 def needs_lookup(s, season_begun):
@@ -794,6 +801,15 @@ def add_mal_streams(shows, season_begun=True):
             time.sleep(2)
             continue
         links = [{"site": x.get("name"), "type": "STREAMING", "url": x.get("url")} for x in d.get("data") or []]
+        if not links:
+            # Not in MyAnimeList's streaming list: a streaming site can still be under its other links ("Official Site" on iq.com).
+            time.sleep(1.2)
+            try:
+                ext = get_json(JIKAN_EXTERNAL_URL.format(id=s["malId"]), timeout=10)
+                links = [{"site": SITE_BY_DOMAIN[m.group(1)], "type": "STREAMING", "url": x.get("url")}
+                         for x in ext.get("data") or [] for m in [DOMAIN.search(x.get("url") or "")] if m]
+            except Exception as e:
+                print(f"  MyAnimeList links for {s['title']} failed: {e}")
         for k in services_from_links(links, s["title"]):
             if k not in s["services"]:
                 s["services"].append(k)
