@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2026,
  "label": "Summer 2026",
- "updated": "2026-12-05T03:53-0600",
+ "updated": "2026-12-05T05:10-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   },
   "yt": {
    "name": "YouTube",
@@ -3025,7 +3029,7 @@
    "romaji": "The Ribbon Hero",
    "url": "https://myanimelist.net/anime/64012",
    "episodes": 1,
-   "cover": "https://cdn.myanimelist.net/images/anime/1048/158218.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1048/158218.jpg",
    "length": 109,
    "services": [
     "nf"
@@ -3049,7 +3053,7 @@
    "romaji": "Wangu Zhizun: Li Yunxiao Zhuan",
    "url": "https://myanimelist.net/anime/62954",
    "episodes": 34,
-   "cover": "https://cdn.myanimelist.net/images/anime/1140/159119.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1140/159119.webp",
    "length": 11,
    "services": [
     "yt"
@@ -3205,7 +3209,7 @@
    "romaji": "Jiaonang Jihua: Qiji",
    "url": "https://myanimelist.net/anime/62948",
    "episodes": 8,
-   "cover": "https://cdn.myanimelist.net/images/anime/1035/153596.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1035/153596.webp",
    "length": 15,
    "services": [],
    "dub": null,
@@ -3371,7 +3375,7 @@
    "romaji": "Nano List",
    "url": "https://myanimelist.net/anime/64772",
    "episodes": 12,
-   "cover": "https://cdn.myanimelist.net/images/anime/1592/159414.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1592/159414.webp",
    "length": 25,
    "services": [],
    "dub": null,
@@ -3431,10 +3435,15 @@
    "episodes": 22,
    "cover": "https://cdn.myanimelist.net/images/anime/1798/161193.jpg",
    "length": 13,
-   "services": [],
+   "services": [
+    "nf",
+    "pv",
+    "tb"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "2026-07-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -4303,7 +4312,7 @@
    "romaji": "Jiang Ye",
    "url": "https://myanimelist.net/anime/60571",
    "episodes": 19,
-   "cover": "https://cdn.myanimelist.net/images/anime/1021/156293.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1021/156293.jpg",
    "length": 21,
    "services": [
     "yt"

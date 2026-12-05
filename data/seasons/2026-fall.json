@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-05T03:53-0600",
+ "updated": "2026-12-05T05:10-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   },
   "yt": {
    "name": "YouTube",
@@ -5544,7 +5548,7 @@
    "romaji": "Wangu Zhizun: Li Yunxiao Zhuan",
    "url": "https://myanimelist.net/anime/62954",
    "episodes": 34,
-   "cover": "https://cdn.myanimelist.net/images/anime/1140/159119.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1140/159119.webp",
    "length": 11,
    "services": [
     "yt"
@@ -5648,10 +5652,15 @@
    "episodes": 22,
    "cover": "https://cdn.myanimelist.net/images/anime/1798/161193.jpg",
    "length": 13,
-   "services": [],
+   "services": [
+    "nf",
+    "pv",
+    "tb"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "2026-07-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
