@@ -157,7 +157,7 @@ def norm(s):
 
 
 # YouTube channels that only stream to Asia (blocked in the US).
-ASIA_ONLY = re.compile(r"muse ?asia|museasia|ani-?one|anione|aniplus|muse ?indonesia|muse ?thailand|muse ?vietnam|iqiyi", re.I)
+ASIA_ONLY = re.compile(r"muse ?asia|museasia|ani-?one|anione|aniplus|muse ?indonesia|muse ?thailand|muse ?vietnam", re.I)
 ASIA_LANGS = {"chinese", "korean", "thai", "vietnamese", "indonesian", "malay", "tagalog", "hindi"}
 
 
@@ -195,6 +195,8 @@ def yt_full(links):
 def main_services(keys, full=False):
     """Keep YouTube next to another service only when it has the whole series; otherwise it's a free first episode or a trailer."""
     others = [k for k in keys if k != "yt"]
+    if "iq" in keys:
+        return others  # on iQIYI: show its website and app, not its YouTube channel
     return list(keys) if full or not others else others
 
 
@@ -204,6 +206,8 @@ def services_from_links(links, title=""):
         if (l.get("type") or "").upper() != "STREAMING":
             continue
         k = service_key(l.get("site"))
+        if k == "yt" and re.search(r"iqiyi", " ".join(str(l.get(x) or "") for x in ("url", "notes")), re.I):
+            k = "iq"  # iQIYI's YouTube channel: list iQIYI (its website and app) instead
         if k == "yt":
             if asia_only(l):
                 continue
@@ -757,6 +761,113 @@ def apply_this_week(shows, token):
     print(f"Timetable: {n} upcoming episodes matched")
 
 
+JIKAN_STREAM_URL = "https://api.jikan.moe/v4/anime/{id}/streaming"
+
+
+def add_mal_streams(shows):
+    """Shows no other source gave a service: use MyAnimeList's streaming list (through Jikan, no key needed)."""
+    found = 0
+    for s in shows:
+        if s["services"] or not s.get("malId"):
+            continue
+        try:
+            d = get_json(JIKAN_STREAM_URL.format(id=s["malId"]))
+        except Exception as e:
+            print(f"  MyAnimeList streaming for {s['title']} failed: {e}")
+            time.sleep(2)
+            continue
+        links = [{"site": x.get("name"), "type": "STREAMING", "url": x.get("url")} for x in d.get("data") or []]
+        for k in services_from_links(links, s["title"]):
+            if k not in s["services"]:
+                s["services"].append(k)
+        if s["services"]:
+            found += 1
+            s["_ytFull"] = s.get("_ytFull") or yt_full(links)
+        time.sleep(1.2)  # Jikan allows about one request a second
+    if found:
+        print(f"  MyAnimeList streaming lists: services for {found} more shows")
+
+
+JUSTWATCH_URL = "https://apis.justwatch.com/graphql"
+JUSTWATCH_QUERY = """
+query($filter: TitleFilter!, $country: Country!, $language: Language!) {
+  popularTitles(country: $country, filter: $filter, first: 5) {
+    edges { node { objectType
+      content(country: $country, language: $language) { title originalReleaseYear }
+      offers(country: $country, platform: WEB) { monetizationType package { clearName } }
+    } }
+  }
+}"""
+# Season words to drop when looking up the whole series ("Bread Barbershop 5" -> "Bread Barbershop").
+SEASON_TAIL = re.compile(r"(\s*[:\-]\s*.*)?\s+(season\s*\d+|\d+(st|nd|rd|th)\s+season|part\s*\d+|cour\s*\d+|\d+|ii|iii|iv|v)\s*$", re.I)
+
+
+def justwatch_services(title):
+    """US subscription and free services JustWatch lists for a show with this title. ([keys], JustWatch title) or None."""
+    names = [title]
+    base = SEASON_TAIL.sub("", title).strip()
+    if base and base != title:
+        names.append(base)
+    for name in names:
+        data = post_json(JUSTWATCH_URL, {"query": JUSTWATCH_QUERY, "variables": {
+            "filter": {"searchQuery": name, "objectTypes": ["SHOW"]}, "country": "US", "language": "en"}}, tries=1)
+        for e in (((data.get("data") or {}).get("popularTitles") or {}).get("edges") or []):
+            node = e.get("node") or {}
+            jw = (node.get("content") or {}).get("title") or ""
+            if norm(jw) not in (norm(title), norm(base)):
+                continue  # only an exact title match, so a different show never gets its services
+            keys = []
+            for o in node.get("offers") or []:
+                if o.get("monetizationType") not in ("FLATRATE", "FREE", "ADS"):
+                    continue  # buy or rent isn't streaming
+                k = service_key((o.get("package") or {}).get("clearName"))
+                if k and k not in keys:
+                    keys.append(k)
+            if keys:
+                return keys, jw
+        time.sleep(0.5)
+    return None
+
+
+def add_justwatch(shows):
+    """Shows still without a service: look them up on JustWatch, which lists what streams in the US."""
+    found = 0
+    for s in shows:
+        if s["services"]:
+            continue
+        try:
+            hit = justwatch_services(s["title"])
+        except Exception as e:
+            print(f"  JustWatch failed ({e}); skipping the rest")
+            return
+        if hit:
+            s["services"] = hit[0]
+            found += 1
+            print(f"  JustWatch: {s['title']} -> {hit[1]} ({', '.join(hit[0])})")
+        time.sleep(0.5)
+    if found:
+        print(f"  JustWatch: services for {found} more shows")
+
+
+# Services you set by hand, for shows no source lists right. Keys are "al<AniList id>" or "mal<MyAnimeList id>".
+OVERRIDES_PATH = os.path.join(ROOT, "service-overrides.json")
+try:
+    with open(OVERRIDES_PATH, encoding="utf-8") as _f:
+        OVERRIDES = {k: v for k, v in json.load(_f).items() if not k.startswith("_")}
+except FileNotFoundError:
+    OVERRIDES = {}
+
+
+def apply_overrides(shows):
+    for s in shows:
+        keys = [k for k in (f"al{s.get('id')}" if s.get("id") else None, f"mal{s.get('malId')}" if s.get("malId") else None) if k]
+        for k in keys:
+            if k in OVERRIDES:
+                s["services"] = list(OVERRIDES[k])
+                s["_ytFull"] = True  # trust what you set
+                break
+
+
 def build_season(season, year, mal_id, token):
     """Every show that starts in this season, with US times. None if AniList had nothing."""
     print(f"{season_label(season, year)}:")
@@ -774,6 +885,9 @@ def build_season(season, year, mal_id, token):
     add_first_seasons(shows, mal_id)
     ok = add_us_times(shows, season, year, token)
     time.sleep(1)
+    add_mal_streams(shows)
+    add_justwatch(shows)
+    apply_overrides(shows)
     return shows, ok
 
 
@@ -1013,6 +1127,7 @@ def build_season_no_times(season, year, mal_id):
     if shows and mal_id:
         merge_mal(shows, season, year, mal_id)
     add_first_seasons(shows, mal_id)
+    apply_overrides(shows)
     return shows, False
 
 
