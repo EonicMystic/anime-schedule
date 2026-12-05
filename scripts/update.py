@@ -42,6 +42,7 @@ SEASON_START_MONTH = {"WINTER": 1, "SPRING": 4, "SUMMER": 7, "FALL": 10}
 # US streaming services the page shows. Edit services.json to add one.
 with open(os.path.join(ROOT, "services.json"), encoding="utf-8") as _f:
     SERVICE_LIST = json.load(_f)
+YT_LOG = []  # YouTube links counted, printed in the run log
 UNLISTED = {}  # service name -> number of shows, for ones not in services.json
 
 
@@ -156,24 +157,57 @@ def norm(s):
 
 
 # YouTube channels that only stream to Asia (blocked in the US).
-ASIA_ONLY = re.compile(r"muse ?asia|museasia|ani-?one|anione|aniplus|muse ?indonesia|muse ?thailand|muse ?vietnam|bilibili|iqiyi", re.I)
+ASIA_ONLY = re.compile(r"muse ?asia|museasia|ani-?one|anione|aniplus|muse ?indonesia|muse ?thailand|muse ?vietnam|iqiyi", re.I)
 ASIA_LANGS = {"chinese", "korean", "thai", "vietnamese", "indonesian", "malay", "tagalog", "hindi"}
 
 
 def asia_only(link):
-    """True for a YouTube link from a channel that's blocked in the US."""
+    """True for a YouTube link from a channel that's blocked in the US.
+    AniList marks region-only links with a language: Japanese means a channel for Japan (no English subs, often blocked here)."""
     text = " ".join(str(link.get(k) or "") for k in ("site", "url", "notes"))
-    return bool(ASIA_ONLY.search(text)) or (link.get("language") or "").lower() in ASIA_LANGS
+    if ASIA_ONLY.search(text):
+        return True
+    lang = (link.get("language") or "").lower()
+    if lang == "japanese":
+        return not YT_FULL.search(text)  # a known worldwide channel still counts
+    return lang in ASIA_LANGS
 
 
-def services_from_links(links):
+# YouTube channels that post whole series worldwide, not just a free first episode.
+YT_FULL = re.compile(r"bilibili|bushiroad|cardfight|bandai ?namco|gundam ?info|toei|tms|aniplex|pok[eé]mon|tezuka", re.I)
+# Services that post only a first episode or a trailer on their own YouTube channel.
+YT_PROMO = re.compile(r"crunchyroll|netflix|hidive|disney|hulu|prime ?video|amazon", re.I)
+
+
+def yt_full(links):
+    """True when AniList lists a YouTube link that carries the whole series (a channel or playlist, or a known channel)."""
+    for l in links or []:
+        if (l.get("type") or "").upper() != "STREAMING" or service_key(l.get("site")) != "yt" or asia_only(l):
+            continue
+        text = " ".join(str(l.get(k) or "") for k in ("url", "notes"))
+        if YT_PROMO.search(text):
+            continue
+        if YT_FULL.search(text) or re.search(r"playlist\?list=|/@|/channel/|/c/|/user/", l.get("url") or ""):
+            return True
+    return False
+
+
+def main_services(keys, full=False):
+    """Keep YouTube next to another service only when it has the whole series; otherwise it's a free first episode or a trailer."""
+    others = [k for k in keys if k != "yt"]
+    return list(keys) if full or not others else others
+
+
+def services_from_links(links, title=""):
     keys = []
     for l in links or []:
         if (l.get("type") or "").upper() != "STREAMING":
             continue
         k = service_key(l.get("site"))
-        if k == "yt" and asia_only(l):
-            continue
+        if k == "yt":
+            if asia_only(l):
+                continue
+            YT_LOG.append(title + ": " + " ".join(str(l.get(x) or "") for x in ("url", "language", "notes")).strip())
         if k and k not in keys:
             keys.append(k)
     return keys
@@ -195,7 +229,8 @@ def build_show(m):
         # Episodes out so far (as of this run), for "new episode" badges on tracked shows.
         "aired": (m.get("episodes") if m.get("status") == "FINISHED"
                   else (m["nextAiringEpisode"]["episode"] - 1 if m.get("nextAiringEpisode") else None)),
-        "services": services_from_links(m.get("externalLinks")),
+        "services": services_from_links(m.get("externalLinks"), m["title"]["english"] or m["title"]["romaji"]),
+        "_ytFull": yt_full(m.get("externalLinks")),
         "premiere": None,      # YYYY-MM-DD in CST
         "jpTime": None,        # HH:MM CST, Japanese broadcast
         "weekday": None,       # 0=Monday ... 6=Sunday, in CST
@@ -790,14 +825,18 @@ def write_json(path, data):
 def write_season(sy, shows, prev_shows, now):
     """Write one season file: its own shows plus shows continuing from the season before."""
     out = [finish(s) for s in shows]
+    full = {id(o): bool(s.get("_ytFull")) for o, s in zip(out, shows)}
     prev = shift(*sy, -1)
     carried = 0
     for s in prev_shows or []:
         if continues_into(s, season_start(*sy)):
             c = finish(s)
             c["continuing"] = season_label(*prev)
+            full[id(c)] = bool(s.get("_ytFull"))
             out.append(c)
             carried += 1
+    for sh in out:
+        sh["services"] = main_services(sh["services"], full.get(id(sh)))
     used = {k for sh in out for k in sh["services"]}
     write_json(os.path.join(SEASONS_DIR, season_key(*sy) + ".json"), {
         "key": season_key(*sy),
@@ -867,6 +906,10 @@ def report_unlisted():
         print("Streaming services not in services.json (not shown on the page): " +
               ", ".join(f"{n} ({c})" for n, c in sorted(UNLISTED.items(), key=lambda x: -x[1])))
         print("To show one, add a line for it to services.json.")
+    if YT_LOG:
+        print("YouTube links from AniList (url, language, notes):")
+        for line in sorted(set(YT_LOG)):
+            print("  " + line)
 
 
 def main():
