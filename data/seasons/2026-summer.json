@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2026,
  "label": "Summer 2026",
- "updated": "2026-12-05T21:37-0600",
+ "updated": "2026-12-05T21:56-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -33,9 +33,17 @@
    "name": "Tubi",
    "color": "#7408ff"
   },
+  "ap": {
+   "name": "Apple TV",
+   "color": "#8e8e93"
+  },
   "yt": {
    "name": "YouTube",
    "color": "#ff0033"
+  },
+  "iq": {
+   "name": "iQIYI",
+   "color": "#00be06"
   },
   "ov": {
    "name": "OceanVeil",
@@ -2057,7 +2065,10 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195833-h7x6i3NQWROA.jpg",
    "aired": 12,
-   "services": [],
+   "services": [
+    "pv",
+    "hu"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -2186,7 +2197,7 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx196223-IGxBuIsascyV.jpg",
    "aired": 3,
    "services": [
-    "pv"
+    "hu"
    ],
    "dub": null,
    "note": null,
@@ -2670,7 +2681,7 @@
    "romaji": "Yi Nian Yong Heng: Wanjie Ji",
    "url": "https://myanimelist.net/anime/62248",
    "episodes": 46,
-   "cover": "https://cdn.myanimelist.net/images/anime/1339/158619.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1339/158619.webp",
    "length": 20,
    "services": [
     "yt"
@@ -2862,7 +2873,8 @@
    "cover": "https://cdn.myanimelist.net/images/anime/1591/157071.jpg",
    "length": 12,
    "services": [
-    "cr"
+    "cr",
+    "pv"
    ],
    "dub": {
     "premiere": "2026-07-16",
@@ -2928,7 +2940,7 @@
    "cover": "https://cdn.myanimelist.net/images/anime/1307/160213.jpg",
    "length": 20,
    "services": [
-    "yt"
+    "iq"
    ],
    "dub": null,
    "note": null,
@@ -2949,7 +2961,7 @@
    "cover": "https://cdn.myanimelist.net/images/anime/1862/159050.jpg",
    "length": 20,
    "services": [
-    "yt"
+    "iq"
    ],
    "dub": null,
    "note": null,
@@ -2986,10 +2998,10 @@
    "romaji": "Cheng Ye Xiao He",
    "url": "https://myanimelist.net/anime/61634",
    "episodes": 16,
-   "cover": "https://cdn.myanimelist.net/images/anime/1524/156917.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1524/156917.webp",
    "length": 20,
    "services": [
-    "yt"
+    "iq"
    ],
    "dub": null,
    "note": null,
@@ -3010,7 +3022,11 @@
    "cover": "https://cdn.myanimelist.net/images/anime/1910/158471.jpg",
    "length": 23,
    "services": [
-    "cr"
+    "cr",
+    "ap",
+    "nf",
+    "pv",
+    "hu"
    ],
    "dub": {
     "premiere": "2026-07-22",
@@ -3078,10 +3094,13 @@
    "episodes": 16,
    "cover": "https://cdn.myanimelist.net/images/anime/1454/156919.jpg",
    "length": 24,
-   "services": [],
+   "services": [
+    "iq"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "2026-08-16",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -3177,10 +3196,13 @@
    "episodes": 1,
    "cover": "https://cdn.myanimelist.net/images/anime/1619/159591.jpg",
    "length": 95,
-   "services": [],
+   "services": [
+    "iq"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "2026-08-25",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -3343,10 +3365,13 @@
    "episodes": 40,
    "cover": "https://cdn.myanimelist.net/images/anime/1040/159237.jpg",
    "length": 10,
-   "services": [],
+   "services": [
+    "iq"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "2026-07-30",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -4138,7 +4163,10 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206523-2IaJCk4R7i63.jpg",
    "aired": 36,
-   "services": [],
+   "services": [
+    "pv",
+    "hu"
+   ],
    "dub": null,
    "note": null,
    "est": false,
@@ -4363,7 +4391,7 @@
    "cover": "https://cdn.myanimelist.net/images/anime/1130/149661.jpg",
    "length": 25,
    "services": [
-    "yt"
+    "iq"
    ],
    "dub": null,
    "note": null,
@@ -4402,7 +4430,7 @@
    "romaji": "Dadao Duxing: Die Long Bian",
    "url": "https://myanimelist.net/anime/60592",
    "episodes": 16,
-   "cover": "https://cdn.myanimelist.net/images/anime/1648/156622.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1648/156622.webp",
    "length": 19,
    "services": [
     "yt"
@@ -4543,7 +4571,7 @@
    "cover": "https://cdn.myanimelist.net/images/anime/1863/158444.jpg",
    "length": 10,
    "services": [
-    "yt"
+    "pv"
    ],
    "dub": null,
    "note": null,
