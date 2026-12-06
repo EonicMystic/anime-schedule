@@ -400,6 +400,8 @@ def services_from_links(links, title="", minutes=None, check=True, urls=None):
             YT_LOG.append(f"{title}: {v} - " + " ".join(str(l.get(x) or "") for x in ("url", "language", "notes")).strip())
             if v in ("blocked", "promo"):
                 continue  # doesn't play in the US, or it's only trailers or another service's free episode
+            if v == "unknown" and not check and "list=" not in (l.get("url") or ""):
+                continue  # a show weeks from starting: its official channel only has trailers so far
         if k and k not in keys:
             keys.append(k)
         if k and urls is not None and l.get("url") and k not in urls and re.match(r"https?://", l["url"]):
@@ -514,7 +516,7 @@ def fetch_rel(ids):
         if "errors" in data:
             raise RuntimeError(f"AniList error: {data['errors']}")
         for m in data["data"]["Page"]["media"]:
-            links = {"PREQUEL": [], "PARENT": [], "SPIN_OFF": [], "SIDE_STORY": []}
+            links = {"PREQUEL": [], "SEQUEL": [], "PARENT": [], "SPIN_OFF": [], "SIDE_STORY": []}
             for e in (m.get("relations") or {}).get("edges") or []:
                 n = e["node"]
                 if e["relationType"] in links and n.get("type") == "ANIME" and n.get("format") in REL_PREF:
@@ -619,6 +621,28 @@ def add_first_seasons(shows, mal_client_id=None):
                     w["done"] = True
             if not moved:
                 break
+        # A spin-off points at one season of the show it comes from (Clayman REVENGE at Slime's Season 1), but to
+        # catch up you need that show as far as it had got when the spin-off starts: follow its sequels forward
+        # from there, up to the last one that started before the spin-off.
+        for _ in range(40):
+            todo = [w for w in walk.values() if w["kind"] == "spinoff" and not w.get("fwd_done")]
+            if not todo:
+                break
+            for w in todo:
+                w.setdefault("fwd", [])
+                w.setdefault("fwd_cur", w["path"][0])
+            fetch_rel([w["fwd_cur"] for w in todo])
+            for sid_, w in walk.items():
+                if w["kind"] != "spinoff" or w.get("fwd_done"):
+                    continue
+                own = REL.get(sid_)
+                before = own["start"] if own and own["start"][0] != 9999 else date.today().timetuple()[:3]
+                r = REL.get(w["fwd_cur"])
+                nxt = _best([c for c in (r["links"]["SEQUEL"] if r else []) if c[2] < tuple(before) and c[0] not in w["seen"] and c[0] != sid_])
+                if nxt:
+                    w["seen"].add(nxt); w["fwd"].append(nxt); w["fwd_cur"] = nxt
+                else:
+                    w["fwd_done"] = True
         # Extras: OVAs, movies and specials met on the way back, plus side stories and spin-offs of the
         # earlier seasons, as long as they came out before this show.
         extra_ids = {}
@@ -626,13 +650,13 @@ def add_first_seasons(shows, mal_client_id=None):
             own = REL.get(sid_)
             before = own["start"] if own else (9999, 12, 31)
             ids = set()
-            for x in w["path"]:
+            for x in w["path"] + w.get("fwd", []):
                 r = REL.get(x)
                 if not r:
                     continue
                 for t in ("SIDE_STORY", "SPIN_OFF", "PREQUEL"):
                     ids |= {c[0] for c in r["links"][t] if c[2] < before}
-            extra_ids[sid_] = ids - set(w["path"]) - {sid_}
+            extra_ids[sid_] = ids - set(w["path"]) - set(w.get("fwd", [])) - {sid_}
         fetch_rel([i for ids in extra_ids.values() for i in ids])
         keep = ("id", "malId", "title", "url", "format", "episodes")
         # With its release date (YYYY-MM-DD, or less when only the year or month is known), so the site can put
@@ -650,7 +674,7 @@ def add_first_seasons(shows, mal_client_id=None):
                 continue
             # Seasons, oldest first: the first season, then each one up to the season before this show
             # (for a spin-off, up to the show it comes from). The schedule offers the oldest one you haven't finished.
-            path = [REL[x] for x in reversed(w["path"]) if REL.get(x)]
+            path = [REL[x] for x in list(reversed(w["path"])) + w.get("fwd", []) if REL.get(x)]
             chain = [r for r in path if r["format"] in MAIN] or path
             extras = [r for r in path if r not in chain] + [REL[i] for i in extra_ids.get(key(s), ()) if REL.get(i)]
             extras = sorted({r["id"]: r for r in extras}.values(), key=lambda r: r["start"])
