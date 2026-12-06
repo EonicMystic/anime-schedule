@@ -1379,16 +1379,30 @@ def write_index(now):
         exists = os.path.exists(os.path.join(SEASONS_DIR, season_key(*sy) + ".json"))
         return {"key": season_key(*sy), "label": season_label(*sy)} if exists else None
 
+    # The Future tab: every season from the one after next that has a file with at least one show, soonest first.
+    future = []
+    for i in range(2, 2 + FUTURE_SEASONS):
+        sy = shift(*cur, i)
+        path = os.path.join(SEASONS_DIR, season_key(*sy) + ".json")
+        try:
+            with open(path, encoding="utf-8") as f:
+                n = len(json.load(f).get("shows") or [])
+        except (OSError, ValueError):
+            continue
+        if n:
+            future.append({"key": season_key(*sy), "label": season_label(*sy), "count": n})
+
     write_json(os.path.join(DATA_DIR, "index.json"), {
         "updated": now,
         "previous": slot_info(prev),
         "current": slot_info(cur),
         "next": slot_info(slots["next"]),
-        "later": slot_info(slots["later"]),
+        "later": slot_info(slots["later"]),  # the season after next (the first future one); other sites use it
+        "future": future,
         "archive": archive,
     })
     print(f"Index: previous {season_key(*prev)}, current {season_key(*cur)}, "
-          f"next {season_key(*slots['next'])}, {len(archive)} archived")
+          f"next {season_key(*slots['next'])}, {len(future)} future, {len(archive)} archived")
 
 
 def write_mal_scores():
@@ -1418,6 +1432,9 @@ def report_unlisted():
             print("  " + line)
 
 
+FUTURE_SEASONS = 12  # how many seasons past the next one to look for announcements (three years)
+
+
 def main():
     token = os.environ.get("ANIMESCHEDULE_TOKEN", "").strip()
     if not token:
@@ -1429,8 +1446,9 @@ def main():
         print("No MAL_CLIENT_ID set; skipping the MyAnimeList cross-reference")
 
     cur = season_for(datetime.now(TZ).date())
-    # Previous, current, next, and the season after next ("later") so far-off announcements show up early.
-    slots = [shift(*cur, -1), cur, shift(*cur, 1), shift(*cur, 2)]
+    # Previous, current, next, and the future: every season from the one after next, three years out, that has at
+    # least one show announced (the Future tab).
+    slots = [shift(*cur, -1), cur, shift(*cur, 1)] + [shift(*cur, i) for i in range(2, 2 + FUTURE_SEASONS)]
     before = shift(*cur, -2)  # only used for shows continuing into the previous season
 
     built, any_ok = {}, False
@@ -1447,7 +1465,8 @@ def main():
     now = datetime.now(TZ).strftime("%Y-%m-%dT%H:%M%z")
     for sy in slots:
         if not built.get(sy):
-            print(f"{season_label(*sy)}: nothing from AniList, keeping the existing file")
+            if slots.index(sy) < 4:
+                print(f"{season_label(*sy)}: nothing from AniList, keeping the existing file")
             continue
         write_season(sy, built[sy], built.get(shift(*sy, -1)), now)
     write_index(now)
