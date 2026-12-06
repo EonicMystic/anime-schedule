@@ -81,6 +81,9 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .sub{display:block;white-space:nowrap;font-size:11px;color:var(--muted);margin-top:2px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:3px;font-size:12.5px;color:var(--muted);align-items:center}
 .plat{display:inline-flex;align-items:center;gap:5px;font-weight:600}
+a.plat{color:inherit;text-decoration:none}
+a.plat:hover .pn,a.plat:focus-visible .pn{text-decoration:underline}
+.plat .ext{font-size:.8em;opacity:.6;font-weight:400}
 .flag{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;background:var(--accent-soft);color:var(--accent);padding:1px 6px;border-radius:4px}
 .empty{padding:14px 16px;color:var(--muted);font-size:13.5px}
 .row{grid-template-columns:86px minmax(0,1fr) auto}
@@ -205,7 +208,7 @@ footer a{color:var(--accent)}
 
   <main id="out"></main>
 
-  <footer id="foot">Data from <a href="https://anilist.co" target="_blank" rel="noopener">AniList</a> and <a href="https://animeschedule.net" target="_blank" rel="noopener">AnimeSchedule.net</a>. Vibe coded with Claude; check the streaming service if something looks off.</footer>
+  <footer id="foot">Data from <a href="https://anilist.co" target="_blank" rel="noopener">AniList</a>, <a href="https://animeschedule.net" target="_blank" rel="noopener">AnimeSchedule.net</a>, <a href="https://myanimelist.net" target="_blank" rel="noopener">MyAnimeList</a>, <a href="https://www.justwatch.com/us" target="_blank" rel="noopener">JustWatch</a> and <a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a>. Vibe coded with Claude; check the streaming service if something looks off.</footer>
 </div>
 
 <script>
@@ -237,7 +240,10 @@ function fmtTime(t){if(!t)return "TBA";let[h,m]=t.split(":").map(Number);const a
 // No service once a show has started means nothing in the US carries it (rather than one not announced yet).
 const started=s=>!!s.continuing||s.status==="RELEASING"||s.status==="FINISHED"||(!!s.premiere&&dt(s.premiere)<=new Date());
 const svc=s=>s.services.length?s.services:[started(s)?"none":"tba"];
-function plats(s){return svc(s).map(p=>{const[n,c]=P[p]||[p,"var(--tba)"];return `<span class="plat"><span class="dot" style="background:${c}"></span>${esc(n)}</span>`}).join("")}
+// Each service links to the show on that service when a source gave its address.
+function plats(s){return svc(s).map(p=>{const[n,c]=P[p]||[p,"var(--tba)"],u=(s.links||{})[p];
+  return u&&/^https?:\/\//.test(u)?`<a class="plat" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Watch ${esc(s.title)} on ${esc(n)}"><span class="dot" style="background:${c}"></span><span class="pn">${esc(n)}</span><span class="ext" aria-hidden="true">↗</span></a>`
+    :`<span class="plat"><span class="dot" style="background:${c}"></span>${esc(n)}</span>`}).join("")}
 // All times are US streaming release times in CST (UTC-6) all year.
 function timeCell(s){return `<div class="time ${s.time?"":"na"}">${s.time&&s.est?"≈ ":""}${fmtTime(s.time)}${s.time&&s.est?'<span class="sub" title="Estimated from the premiere time; the US upload may be up to an hour or so later">est.</span>':""}</div>`}
 function title(s){return s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}
@@ -517,16 +523,19 @@ function loadSeason(key){
   markSeason(slot);$("controls").hidden=false;
   const go=d=>{
     season=d;shows=d.shows;loadWatchlist(d.key);
-    P={};Object.entries(d.services||{}).forEach(([k,v])=>P[k]=[v.name,v.color]);P.tba=["Service TBA","var(--tba)"];P.none=["No US stream","var(--tba)"];active=new Set(Object.keys(P));
+    P={};Object.entries(d.services||{}).forEach(([k,v])=>P[k]=[v.name,v.color]);P.tba=["Service TBA","var(--tba)"];P.none=["No US stream","var(--tba)"];
+    // Services you've turned off stay off (saved in this browser), e.g. hiding shows with no US stream.
+    const off=new Set(store.get("svc:off",[]));active=new Set(Object.keys(P).filter(k=>!off.has(k)));
     $("h1").textContent=`${d.label} Anime Schedule`;document.title=`${d.label} Anime Schedule`;
     $("eyebrow").textContent=`CST · ${slot==="archive"?"archived, last updated":"updated"} ${upd(d.updated)}`;
     $("note").innerHTML=(slot==="archive"?`<div class="crumb"><a href="#archive">← All archived seasons</a></div>`:"")+NOTE;
     const used=new Set(shows.flatMap(svc));
     const F=$("filters");F.innerHTML="";
     Object.entries(P).filter(([k])=>used.has(k)).forEach(([k,[n,v]])=>{
-      const b=document.createElement("button");b.id="f-"+k;b.setAttribute("aria-pressed","true");
+      const b=document.createElement("button");b.id="f-"+k;b.setAttribute("aria-pressed",active.has(k));
       b.innerHTML=`<span class="dot" style="background:${v}"></span>${esc(n)}`;
-      b.onclick=()=>{active.has(k)?active.delete(k):active.add(k);b.setAttribute("aria-pressed",active.has(k));render()};
+      b.onclick=()=>{active.has(k)?active.delete(k):active.add(k);b.setAttribute("aria-pressed",active.has(k));
+        const o=new Set(store.get("svc:off",[]));active.has(k)?o.delete(k):o.add(k);store.set("svc:off",[...o]);render()};
       F.appendChild(b);
     });
     const db=document.createElement("button");db.id="f-dub";db.setAttribute("aria-pressed",dubOnly);db.textContent="Dubbed only";
