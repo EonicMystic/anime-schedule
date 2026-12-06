@@ -174,22 +174,15 @@ def asia_only(link):
 
 
 # YouTube channels that post whole series worldwide, not just a free first episode.
-YT_FULL = re.compile(r"bilibili|bushiroad|cardfight|bandai ?namco|gundam ?info|pok[eé]mon", re.I)
+YT_FULL = re.compile(r"bilibili|bushiroad|cardfight|bandai ?namco|gundam ?info|pok[eé]mon|duel ?masters|takara ?tomy", re.I)
 # Services that post only a first episode or a trailer on their own YouTube channel.
 YT_PROMO = re.compile(r"crunchyroll|netflix|hidive|disney|hulu|prime ?video|amazon", re.I)
 
 
-def yt_full(links):
-    """True when the show's YouTube link is from a channel known to post whole series worldwide."""
-    for l in links or []:
-        if (l.get("type") or "").upper() != "STREAMING" or service_key(l.get("site")) != "yt" or asia_only(l):
-            continue
-        text = " ".join(str(l.get(k) or "") for k in ("url", "notes"))
-        if YT_PROMO.search(text):
-            continue
-        if YT_FULL.search(text):
-            return True  # only channels known to post whole series worldwide; others are trailers, first episodes or Japan-only
-    return False
+def yt_full(links, minutes=None, check=True):
+    """True when one of the show's YouTube links carries the whole series and plays in the US."""
+    return any((l.get("type") or "").upper() == "STREAMING" and service_key_quiet(l.get("site")) == "yt"
+               and yt_verdict(l, minutes, check) == "full" for l in links or [])
 
 
 def main_services(keys, full=False):
@@ -200,7 +193,118 @@ def main_services(keys, full=False):
     return list(keys) if full or not others else others
 
 
-def services_from_links(links, title=""):
+# ---- YouTube check: open the link the way a US viewer would (the update runs on US servers) ----
+# A YouTube link counts as "the whole series on YouTube" only when its videos play in the US, run episode length,
+# and aren't posted by one of the other services in services.json (Crunchyroll's free first episodes, say).
+YT_CACHE = {}
+YT_BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+              "Accept-Language": "en-US,en;q=0.9", "Cookie": "CONSENT=YES+1"}
+YT_DOWN = [0]  # failures in a row; after a few, stop trying for this run
+
+
+def get_text(url, timeout=10):
+    req = urllib.request.Request(url, headers=YT_BROWSER)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def yt_video(vid):
+    """{'ok': plays in the US, 'secs': length, 'owner': channel name} for one video, or None if the page couldn't be read."""
+    html = get_text(f"https://www.youtube.com/watch?v={vid}&hl=en&gl=US")
+    st = re.search(r'"playabilityStatus":\{"status":"(\w+)"', html)
+    if not st or st.group(1) == "LOGIN_REQUIRED":
+        return None  # page not readable, or YouTube asked to sign in (age check or a bot check), so it says nothing
+    secs = re.search(r'"lengthSeconds":"(\d+)"', html)
+    owner = re.search(r'"ownerChannelName":"((?:[^"\\]|\\.)*)"', html)
+    return {"ok": st.group(1) == "OK", "secs": int(secs.group(1)) if secs else 0, "owner": owner.group(1) if owner else ""}
+
+
+def yt_videos(url):
+    """(video ids, single video?) for a YouTube link, or None for a link this can't read."""
+    u = url or ""
+    one = re.search(r"(?:v=|youtu\.be/|/shorts/|/embed/|/live/)([\w-]{11})", u)
+    if one and "list=" not in u:
+        return [one.group(1)], True
+    lst = re.search(r"list=([\w-]+)", u)
+    if lst:
+        page = f"https://www.youtube.com/playlist?list={lst.group(1)}&hl=en&gl=US"
+    elif re.search(r"youtube\.com/(@|channel/|c/|user/)", u):
+        page = re.sub(r"[?#].*$", "", u).rstrip("/")
+        page = re.sub(r"/(videos|featured|playlists|streams|shorts)$", "", page) + "/videos?hl=en&gl=US"
+    else:
+        return None
+    ids = []
+    for v in re.findall(r'"videoId":"([\w-]{11})"', get_text(page)):
+        if v not in ids:
+            ids.append(v)
+    return ids[:6], False
+
+
+def yt_check(url, minutes=None):
+    """"full" (episodes that play in the US), "episode" (one episode, usually a free first one), "promo" (another service's
+    channel, or only trailers), "blocked" (doesn't play in the US), or None when YouTube couldn't be read."""
+    if url in YT_CACHE:
+        return YT_CACHE[url]
+    if YT_DOWN[0] >= 4:
+        return None
+    result = None
+    try:
+        got = yt_videos(url)
+        if got and got[0]:
+            ids, single = got
+            # Shortest video that counts as an episode: most of the show's own episode length, so a 2-minute short
+            # still counts; 5 minutes when the length isn't known (trailers and clips are shorter).
+            need = max(60, int(minutes * 60 * 0.6)) if minutes else 5 * 60
+            infos = []
+            for vid in ids[:4]:
+                info = yt_video(vid)
+                time.sleep(0.3)
+                if info:
+                    infos.append(info)
+                    if info["ok"] and info["secs"] >= need:
+                        break
+            if infos:
+                owner = next((i["owner"] for i in infos if i["owner"]), "")
+                if owner and service_key_quiet(owner) not in (None, "yt"):
+                    result = "promo"
+                elif any(i["ok"] and i["secs"] >= need for i in infos):
+                    result = "episode" if single else "full"
+                elif not any(i["ok"] for i in infos):
+                    result = "blocked"
+                else:
+                    result = "promo"
+        YT_DOWN[0] = 0
+    except Exception as e:
+        YT_DOWN[0] += 1
+        print(f"  YouTube check failed for {url}: {e}")
+    YT_CACHE[url] = result
+    return result
+
+
+def service_key_quiet(name):
+    """service_key without counting the name as an unlisted service."""
+    n = (name or "").strip().lower()
+    for svc in SERVICE_LIST:
+        if any(re.search(r"\b" + re.escape(m.lower()) + r"\b", n) for m in svc["match"]):
+            return svc["key"]
+    return None
+
+
+def yt_verdict(link, minutes=None, check=True):
+    """The YouTube check for a link, falling back to the channel-name rules when YouTube couldn't be read
+    (or isn't checked: shows more than two weeks from starting only have trailers so far)."""
+    v = yt_check(link.get("url"), minutes) if check and link.get("url") else None
+    if v is None:
+        if asia_only(link):
+            return "blocked"
+        text = " ".join(str(link.get(k) or "") for k in ("url", "notes"))
+        if YT_PROMO.search(text):
+            return "promo"
+        return "full" if YT_FULL.search(text) else "unknown"
+    return v
+
+
+def services_from_links(links, title="", minutes=None, check=True):
     keys = []
     for l in links or []:
         if (l.get("type") or "").upper() != "STREAMING":
@@ -209,16 +313,29 @@ def services_from_links(links, title=""):
         if k == "yt" and re.search(r"iqiyi", " ".join(str(l.get(x) or "") for x in ("url", "notes")), re.I):
             k = "iq"  # iQIYI's YouTube channel: list iQIYI (its website and app) instead
         if k == "yt":
-            if asia_only(l):
-                continue
-            YT_LOG.append(title + ": " + " ".join(str(l.get(x) or "") for x in ("url", "language", "notes")).strip())
+            v = yt_verdict(l, minutes, check)
+            YT_LOG.append(f"{title}: {v} - " + " ".join(str(l.get(x) or "") for x in ("url", "language", "notes")).strip())
+            if v in ("blocked", "promo"):
+                continue  # doesn't play in the US, or it's only trailers or another service's free episode
         if k and k not in keys:
             keys.append(k)
     return keys
 
 
+def started_soon(sd):
+    """True if an AniList startDate is known and within two weeks (or past): only then are YouTube links worth checking."""
+    if not (sd or {}).get("year"):
+        return False
+    try:
+        d = date(sd["year"], sd.get("month") or 12, sd.get("day") or 28)
+    except ValueError:
+        return False
+    return d <= datetime.now(TZ).date() + timedelta(days=14)
+
+
 def build_show(m):
     title = m["title"]["english"] or m["title"]["romaji"]
+    soon = started_soon(m.get("startDate"))
     nodes = sorted((m.get("airingSchedule") or {}).get("nodes") or [], key=lambda n: n["episode"])
     first = next((n for n in nodes if n["episode"] == 1), None)
     show = {
@@ -233,8 +350,8 @@ def build_show(m):
         # Episodes out so far (as of this run), for "new episode" badges on tracked shows.
         "aired": (m.get("episodes") if m.get("status") == "FINISHED"
                   else (m["nextAiringEpisode"]["episode"] - 1 if m.get("nextAiringEpisode") else None)),
-        "services": services_from_links(m.get("externalLinks"), m["title"]["english"] or m["title"]["romaji"]),
-        "_ytFull": yt_full(m.get("externalLinks")),
+        "services": services_from_links(m.get("externalLinks"), m["title"]["english"] or m["title"]["romaji"], m.get("duration"), soon),
+        "_ytFull": yt_full(m.get("externalLinks"), m.get("duration"), soon),
         "premiere": None,      # YYYY-MM-DD in CST
         "jpTime": None,        # HH:MM CST, Japanese broadcast
         "weekday": None,       # 0=Monday ... 6=Sunday, in CST
@@ -801,21 +918,27 @@ def add_mal_streams(shows, season_begun=True):
             time.sleep(2)
             continue
         links = [{"site": x.get("name"), "type": "STREAMING", "url": x.get("url")} for x in d.get("data") or []]
-        if not links:
+        listed = ", ".join(l["site"] or "?" for l in links) or "nothing"
+        if not services_from_links(links, s["title"], s.get("length")):
             # Not in MyAnimeList's streaming list: a streaming site can still be under its other links ("Official Site" on iq.com).
             time.sleep(1.2)
             try:
                 ext = get_json(JIKAN_EXTERNAL_URL.format(id=s["malId"]), timeout=10)
-                links = [{"site": SITE_BY_DOMAIN[m.group(1)], "type": "STREAMING", "url": x.get("url")}
-                         for x in ext.get("data") or [] for m in [DOMAIN.search(x.get("url") or "")] if m]
+                links += [{"site": SITE_BY_DOMAIN[m.group(1).lower()], "type": "STREAMING", "url": x.get("url")}
+                          for x in ext.get("data") or [] for m in [DOMAIN.search(x.get("url") or "")] if m]
+                # YouTube links there count only when the check finds the series playing in the US.
+                links += [{"site": "YouTube", "type": "STREAMING", "url": x.get("url")} for x in ext.get("data") or []
+                          if re.search(r"youtube\.com|youtu\.be", x.get("url") or "")
+                          and yt_check(x.get("url"), s.get("length")) == "full"]
             except Exception as e:
                 print(f"  MyAnimeList links for {s['title']} failed: {e}")
-        for k in services_from_links(links, s["title"]):
+        for k in services_from_links(links, s["title"], s.get("length")):
             if k not in s["services"]:
                 s["services"].append(k)
+        print(f"  MyAnimeList: {s['title']} -> {', '.join(s['services']) or 'no service'} (streaming list: {listed})")
         if s["services"]:
             found += 1
-            s["_ytFull"] = s.get("_ytFull") or yt_full(links)
+            s["_ytFull"] = s.get("_ytFull") or yt_full(links, s.get("length"))
         time.sleep(1.2)  # Jikan allows about one request a second
     if found:
         print(f"  MyAnimeList streaming lists: services for {found} more shows")
@@ -841,13 +964,17 @@ def justwatch_services(title):
     base = SEASON_TAIL.sub("", title).strip()
     if base and base != title:
         names.append(base)
+    # "Series: Episode of X" or "Series - Arc": the series name before the subtitle.
+    head = re.split(r"\s*:\s+|\s+-\s+", title)[0].strip()
+    if head and head not in names and len(head) >= 4:
+        names.append(head)
     for name in names:
         data = post_json(JUSTWATCH_URL, timeout=10, payload={"query": JUSTWATCH_QUERY, "variables": {
             "filter": {"searchQuery": name, "objectTypes": ["SHOW"]}, "country": "US", "language": "en"}}, tries=1)
         for e in (((data.get("data") or {}).get("popularTitles") or {}).get("edges") or []):
             node = e.get("node") or {}
             jw = (node.get("content") or {}).get("title") or ""
-            if norm(jw) not in (norm(title), norm(base)):
+            if norm(jw) not in {norm(n) for n in names}:
                 continue  # only an exact title match, so a different show never gets its services
             keys = []
             for o in node.get("offers") or []:
@@ -1054,7 +1181,7 @@ def report_unlisted():
               ", ".join(f"{n} ({c})" for n, c in sorted(UNLISTED.items(), key=lambda x: -x[1])))
         print("To show one, add a line for it to services.json.")
     if YT_LOG:
-        print("YouTube links from AniList (url, language, notes):")
+        print("YouTube links (check result - url, language, notes):")
         for line in sorted(set(YT_LOG)):
             print("  " + line)
 
