@@ -103,6 +103,10 @@ a.plat:hover .pn,a.plat:focus-visible .pn{text-decoration:underline}
 .seasons button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
 .seasons button[aria-pressed="true"] small{color:var(--accent)}
 .seasons button:disabled{opacity:.45;cursor:default}
+.futs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;padding:12px 16px 16px}
+.fut{display:flex;flex-direction:column;gap:2px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;color:var(--ink);background:var(--surface)}
+.fut:hover,.fut:focus-visible{border-color:var(--accent)}
+.fut span{font:500 12px var(--mono);color:var(--muted)}
 .yr{display:grid;grid-template-columns:52px repeat(4,minmax(0,1fr));gap:6px;align-items:center;padding:8px 16px;border-top:1px solid var(--line)}
 .yr:first-of-type{border-top:0}
 .yr b{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -181,14 +185,14 @@ footer a{color:var(--accent)}
   <header>
     <div class="eyebrow" id="eyebrow">CST · updated daily</div>
     <h1 id="h1">Anime Schedule</h1>
-    <p>Anime by the day it starts streaming in the US, plus the weekly time each new episode goes up. Last season, this season and the next two, with older seasons in the archive.</p>
+    <p>Anime by the day it starts streaming in the US, plus the weekly time each new episode goes up. Last season, this season and next season, every future season with anime announced, and older seasons in the archive.</p>
   </header>
 
   <nav class="seasons" aria-label="Season">
     <button id="s-previous" aria-pressed="false" disabled><small>Previous</small><span>…</span></button>
     <button id="s-current" aria-pressed="false" disabled><small>Current</small><span>…</span></button>
     <button id="s-next" aria-pressed="false" disabled><small>Next</small><span>…</span></button>
-    <button id="s-later" aria-pressed="false" disabled><small>After that</small><span>…</span></button>
+    <button id="s-future" aria-pressed="false" disabled><small>Future</small><span>…</span></button>
     <button id="s-archive" aria-pressed="false"><small>Archive</small><span>Past seasons</span></button>
   </nav>
 
@@ -260,7 +264,7 @@ const TR=()=>window.Tracker||null;
 // (current season and older only; AniList usually adds upcoming shows before they air).
 function tid(s){
   if(s.id>0) return s.id;
-  if(!s.malId||!TR()||!TR().addCustom||!season||["next","later"].includes(slotOf(season.key))) return null;
+  if(!s.malId||!TR()||!TR().addCustom||!season||["next","future"].includes(slotOf(season.key))) return null;
   return -s.malId;
 }
 function trk(s){
@@ -503,8 +507,23 @@ let index=null, season=null;
 const cache={};
 const $=id=>document.getElementById(id);
 function upd(d){const u=new Date(d.replace(/([+-]\d\d)(\d\d)$/,"$1:$2"));return u.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}
-function slotOf(key){for(const k of ["previous","current","next","later"]) if(index[k]&&index[k].key===key) return k; return index.archive.some(a=>a.key===key)?"archive":null}
-function markSeason(slot){["previous","current","next","later","archive"].forEach(k=>$("s-"+k).setAttribute("aria-pressed",k===slot))}
+// The Future tab: every season after next with at least one show announced (index.future). Older index files
+// only have "later" (the season after next), so that stands in for the list.
+function futureList(){return index.future||(index.later?[index.later]:[])}
+function slotOf(key){for(const k of ["previous","current","next"]) if(index[k]&&index[k].key===key) return k;
+  if(futureList().some(f=>f.key===key)) return "future"; return index.archive.some(a=>a.key===key)?"archive":null}
+function markSeason(slot){["previous","current","next","future","archive"].forEach(k=>$("s-"+k).setAttribute("aria-pressed",k===slot))}
+function showFuture(){
+  markSeason("future");season=null;$("controls").hidden=true;$("upnext").hidden=true;
+  $("h1").textContent="Future Seasons";document.title="Future Anime Seasons";
+  const f=futureList();
+  $("note").innerHTML="<b>Future seasons.</b> Every season after next that has at least one anime announced, soonest first. Dates, services and times fill in as they're announced, so far-off seasons are mostly titles for now.";
+  // Group by year, one card per season.
+  const years={};f.forEach(x=>(years[x.key.split("-")[0]]??=[]).push(x));
+  $("out").innerHTML=f.length
+    ?`<div style="display:grid;gap:14px">${Object.keys(years).sort().map(y=>`<section class="day"><h2>${y}<small>${(t=>`${t} ${t===1?"show":"shows"} announced`)(years[y].reduce((n,x)=>n+(x.count||0),0))}</small></h2><div class="futs">${years[y].map(x=>`<a class="fut" href="#${esc(x.key)}"><b>${esc(x.label)}</b><span>${x.count!=null?`${x.count} ${x.count===1?"show":"shows"}`:"Open"}</span></a>`).join("")}</div></section>`).join("")}</div>`
+    :`<div class="note"><b>Nothing announced yet</b> past ${esc(index.next?index.next.label:"next season")}.</div>`;
+}
 function showArchive(){
   markSeason("archive");season=null;$("controls").hidden=true;$("upnext").hidden=true;
   $("h1").textContent="Anime Schedule Archive";document.title="Anime Schedule Archive";
@@ -528,7 +547,7 @@ function loadSeason(key){
     const off=new Set(store.get("svc:off",[]));active=new Set(Object.keys(P).filter(k=>!off.has(k)));
     $("h1").textContent=`${d.label} Anime Schedule`;document.title=`${d.label} Anime Schedule`;
     $("eyebrow").textContent=`CST · ${slot==="archive"?"archived, last updated":"updated"} ${upd(d.updated)}`;
-    $("note").innerHTML=(slot==="archive"?`<div class="crumb"><a href="#archive">← All archived seasons</a></div>`:"")+NOTE;
+    $("note").innerHTML=(slot==="archive"?`<div class="crumb"><a href="#archive">← All archived seasons</a></div>`:slot==="future"?`<div class="crumb"><a href="#future">← All future seasons</a></div>`:"")+NOTE;
     const used=new Set(shows.flatMap(svc));
     const F=$("filters");F.innerHTML="";
     Object.entries(P).filter(([k])=>used.has(k)).forEach(([k,[n,v]])=>{
@@ -563,12 +582,14 @@ function loadSeason(key){
 function route(){
   const h=location.hash.slice(1);
   if(h==="archive") return showArchive();
+  if(h==="future") return showFuture();
   const def=(index.current||index.next||index.previous||{}).key;
   loadSeason(h&&slotOf(h)?h:def);
 }
 fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   index=d;
-  ["previous","current","next","later"].forEach(k=>{const b=$("s-"+k);if(d[k]){b.disabled=false;b.querySelector("span").textContent=d[k].label;b.onclick=()=>{location.hash=d[k].key}}else b.querySelector("span").textContent="Not built yet"});
+  ["previous","current","next"].forEach(k=>{const b=$("s-"+k);if(d[k]){b.disabled=false;b.querySelector("span").textContent=d[k].label;b.onclick=()=>{location.hash=d[k].key}}else b.querySelector("span").textContent="Not built yet"});
+  {const f=futureList(),b=$("s-future");b.disabled=!f.length;b.querySelector("span").textContent=f.length?(f.length===1?f[0].label:`${f.length} seasons`):"None yet";b.onclick=()=>{location.hash="future"}}
   $("s-archive").querySelector("span").textContent=d.archive.length?`${d.archive.length} season${d.archive.length===1?"":"s"}`:"Past seasons";
   $("s-archive").onclick=()=>{location.hash="archive"};
   window.addEventListener("hashchange",route);
