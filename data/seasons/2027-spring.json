@@ -3,15 +3,31 @@
  "season": "Spring",
  "year": 2027,
  "label": "Spring 2027",
- "updated": "2026-12-05T22:46-0600",
+ "updated": "2026-12-06T04:30-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
   },
+  "nf": {
+   "name": "Netflix",
+   "color": "#e50914"
+  },
   "hd": {
    "name": "HIDIVE",
    "color": "#1a9ad6"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
+  },
+  "pc": {
+   "name": "Peacock",
+   "color": "#e8b10b"
   },
   "yt": {
    "name": "YouTube",
@@ -32,6 +48,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://crunchyroll.com"
+   },
    "dub": null,
    "note": null,
    "premiere": null,
@@ -54,6 +73,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/G9VHN9185/skip-and-loafer"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -97,6 +119,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/G3KHEVDJ7/the-apothecary-diaries"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -196,6 +221,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/the-dangers-in-my-heart/season-3"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -259,6 +287,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/G1XHJV05V/berserk-of-gluttony"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -330,7 +361,12 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx184072-moOrAranX6vj.png",
    "aired": null,
-   "services": [],
+   "services": [
+    "pc"
+   ],
+   "links": {
+    "pc": "https://www.peacocktv.com/watch/asset/tv/laid/8568714747501460112/seasons/1/episodes/brandon-from-college-episode-1/dc97c51d-05c8-3bd3-8230-23771a28bf57"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -556,7 +592,12 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx184141-nJr4zaAVefgS.jpg",
    "aired": null,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGG1U2JW39&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -670,6 +711,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/"
+   },
    "dub": null,
    "note": null,
    "premiere": null,
@@ -692,6 +736,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/"
+   },
    "dub": null,
    "note": null,
    "premiere": null,
@@ -722,6 +769,26 @@
    "status": "NOT_YET_RELEASED"
   },
   {
+   "id": 215791,
+   "malId": 64844,
+   "title": "Maiden Blood",
+   "romaji": "Maiden Blood",
+   "url": "https://anilist.co/anime/215791",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx215791-VYBlCVJV5P94.jpg",
+   "aired": null,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
    "id": 219243,
    "malId": 65298,
    "title": "Romelia War Chronicle Part 2",
@@ -734,6 +801,9 @@
    "services": [
     "yt"
    ],
+   "links": {
+    "yt": "https://www.youtube.com/@anime.romeliasenki"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1007,7 +1077,7 @@
    "romaji": "Eleceed",
    "url": "https://myanimelist.net/anime/61944",
    "episodes": null,
-   "cover": "https://cdn.myanimelist.net/images/anime/1273/158725.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1273/158725.webp",
    "length": null,
    "services": [],
    "dub": null,
@@ -1028,7 +1098,9 @@
    "episodes": null,
    "cover": "https://cdn.myanimelist.net/images/anime/1360/156303.jpg",
    "length": null,
-   "services": [],
+   "services": [
+    "cr"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -1052,6 +1124,9 @@
     "start": "2026-10-10"
    },
    "related": "sequel",
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00384363THTH&subId3=justappsvod"
+   },
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -1389,7 +1464,12 @@
    "episodes": 12,
    "cover": "https://cdn.myanimelist.net/images/anime/1155/161190.jpg",
    "length": null,
-   "services": [],
+   "services": [
+    "nf",
+    "pv",
+    "cr",
+    "tb"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -1433,6 +1513,12 @@
      "start": "2025-06-21"
     }
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/81969861",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FG50UMZ757&subId3=justappsvod",
+    "tb": "https://tubitv.com/series/300019230/tougen-anki"
+   },
    "premiere": null,
    "time": null,
    "weekday": null,
