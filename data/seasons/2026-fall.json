@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-05T21:24-0600",
+ "updated": "2026-12-05T21:37-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -36,6 +36,10 @@
   "yt": {
    "name": "YouTube",
    "color": "#ff0033"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -288,7 +292,9 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191656-xFHtxM8SUTdU.png",
    "aired": 9,
-   "services": [],
+   "services": [
+    "ov"
+   ],
    "dub": {
     "premiere": "2026-10-31",
     "time": "12:00"
@@ -2364,7 +2370,7 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx160803-Rcr3IvhE7q9c.png",
    "aired": 9,
    "services": [
-    "yt"
+    "ov"
    ],
    "dub": null,
    "note": null,

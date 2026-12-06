@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-05T21:24-0600",
+ "updated": "2026-12-05T21:37-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,10 @@
   "yt": {
    "name": "YouTube",
    "color": "#ff0033"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -1911,7 +1915,9 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx219621-1Knelst55abX.jpg",
    "aired": 0,
-   "services": [],
+   "services": [
+    "ov"
+   ],
    "dub": null,
    "note": null,
    "est": false,

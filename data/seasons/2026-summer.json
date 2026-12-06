@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2026,
  "label": "Summer 2026",
- "updated": "2026-12-05T21:24-0600",
+ "updated": "2026-12-05T21:37-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -36,6 +36,10 @@
   "yt": {
    "name": "YouTube",
    "color": "#ff0033"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -366,7 +370,8 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx207141-h5q5KJPd6vaX.jpg",
    "aired": 12,
    "services": [
-    "nf"
+    "nf",
+    "ov"
    ],
    "dub": {
     "premiere": "2026-07-16",
@@ -2006,7 +2011,7 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213666-nnKcumRblZi1.jpg",
    "aired": 12,
    "services": [
-    "yt"
+    "ov"
    ],
    "dub": null,
    "note": null,
@@ -2754,7 +2759,7 @@
    "romaji": "Wanmei Shijie Movie: Jiu Jie Fen Tian",
    "url": "https://myanimelist.net/anime/62723",
    "episodes": 1,
-   "cover": "https://cdn.myanimelist.net/images/anime/1161/159390.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1161/159390.webp",
    "length": 99,
    "services": [],
    "dub": null,
@@ -3113,7 +3118,9 @@
    "episodes": 12,
    "cover": "https://cdn.myanimelist.net/images/anime/1327/158851.jpg",
    "length": 12,
-   "services": [],
+   "services": [
+    "ov"
+   ],
    "dub": null,
    "note": null,
    "est": false,
@@ -3372,7 +3379,7 @@
    "romaji": "Nano List",
    "url": "https://myanimelist.net/anime/64772",
    "episodes": 12,
-   "cover": "https://cdn.myanimelist.net/images/anime/1592/159414.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1592/159414.webp",
    "length": 25,
    "services": [],
    "dub": null,
@@ -4417,7 +4424,7 @@
    "romaji": "Cheongchun Blossom: Uliui Bom",
    "url": "https://myanimelist.net/anime/63964",
    "episodes": 12,
-   "cover": "https://cdn.myanimelist.net/images/anime/1318/156822.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1318/156822.jpg",
    "length": 14,
    "services": [],
    "dub": null,
