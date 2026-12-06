@@ -18,6 +18,7 @@ Sources
 Only US streaming release times are written, all in CST (UTC-6) year-round.
 """
 
+import glob
 import json
 import os
 import re
@@ -383,7 +384,8 @@ def yt_verdict(link, minutes=None, check=True):
     return v
 
 
-def services_from_links(links, title="", minutes=None, check=True):
+def services_from_links(links, title="", minutes=None, check=True, urls=None):
+    """Service keys from streaming links. With urls (a dict), also keeps each service's link to the show."""
     keys = []
     for l in links or []:
         if (l.get("type") or "").upper() != "STREAMING":
@@ -398,6 +400,9 @@ def services_from_links(links, title="", minutes=None, check=True):
                 continue  # doesn't play in the US, or it's only trailers or another service's free episode
         if k and k not in keys:
             keys.append(k)
+        if k and urls is not None and l.get("url") and k not in urls and re.match(r"https?://", l["url"]):
+            if not (k == "iq" and "youtu" in l["url"]):  # iQIYI found through its YouTube channel: no iQIYI address
+                urls[k] = l["url"]
     return keys
 
 
@@ -415,6 +420,7 @@ def started_soon(sd):
 def build_show(m):
     title = m["title"]["english"] or m["title"]["romaji"]
     soon = started_soon(m.get("startDate"))
+    links = {}
     nodes = sorted((m.get("airingSchedule") or {}).get("nodes") or [], key=lambda n: n["episode"])
     first = next((n for n in nodes if n["episode"] == 1), None)
     show = {
@@ -429,7 +435,8 @@ def build_show(m):
         # Episodes out so far (as of this run), for "new episode" badges on tracked shows.
         "aired": (m.get("episodes") if m.get("status") == "FINISHED"
                   else (m["nextAiringEpisode"]["episode"] - 1 if m.get("nextAiringEpisode") else None)),
-        "services": services_from_links(m.get("externalLinks"), m["title"]["english"] or m["title"]["romaji"], m.get("duration"), soon),
+        "services": services_from_links(m.get("externalLinks"), m["title"]["english"] or m["title"]["romaji"], m.get("duration"), soon, urls=links),
+        "links": links,        # service key -> the show's page on that service, when a source gives one
         "_ytFull": yt_full(m.get("externalLinks"), m.get("duration"), soon),
         "premiere": None,      # YYYY-MM-DD in CST
         "jpTime": None,        # HH:MM CST, Japanese broadcast
@@ -806,10 +813,14 @@ def id_from(v):
 
 
 def add_services(show, platforms):
+    """platforms: service names, or (name, link) pairs."""
     for p in platforms:
-        k = service_key(p)
+        name, url = p if isinstance(p, tuple) else (p, None)
+        k = service_key(name)
         if k and k not in show["services"]:
             show["services"].append(k)
+        if k and url and re.match(r"https?://", url):
+            show.setdefault("links", {}).setdefault(k, url)
 
 
 def match_show(shows, by_name, al, mal, names):
@@ -859,7 +870,7 @@ def add_us_times(shows, season, year, token):
         found += 1
         if as_dt(e.get("subPremier")):
             with_date += 1
-        add_services(show, [x.get("platform") or x.get("name") for x in web.get("streams") or [] if isinstance(x, dict)])
+        add_services(show, [(x.get("platform") or x.get("name"), x.get("url") or x.get("link")) for x in web.get("streams") or [] if isinstance(x, dict)])
         if not show.get("episodes") and e.get("episodes"):
             show["episodes"] = e["episodes"]
         if not show.get("length") and e.get("lengthMin"):
@@ -1065,7 +1076,7 @@ def add_mal_streams(shows, season_begun=True):
         # A YouTube link from "Available At" counts only when the check finds the series playing in the US.
         links = [l for l in links if not (l["site"] == "YouTube" and l["_from"] == "Available At"
                                           and yt_check(l["url"], s.get("length")) != "full")]
-        for k in services_from_links(links, s["title"], s.get("length")):
+        for k in services_from_links(links, s["title"], s.get("length"), urls=s.setdefault("links", {})):
             if k not in s["services"]:
                 s["services"].append(k)
         listed = ", ".join(sorted({l["site"] or "?" for l in links})) or "nothing"
@@ -1079,7 +1090,19 @@ def add_mal_streams(shows, season_begun=True):
 
 
 JUSTWATCH_URL = "https://apis.justwatch.com/graphql"
-JUSTWATCH_QUERY = """
+# The full query also asks for each offer's web address (to link to the show) and announced US release dates
+# (coming soon). JustWatch's API isn't documented, so if it rejects those fields the basic query is used instead.
+JUSTWATCH_FULL = """
+query($filter: TitleFilter!, $country: Country!, $language: Language!) {
+  popularTitles(country: $country, filter: $filter, first: 5) {
+    edges { node { objectType
+      content(country: $country, language: $language) { title originalReleaseYear
+        upcomingReleases { releaseDate package { clearName } } }
+      offers(country: $country, platform: WEB) { monetizationType standardWebURL package { clearName } }
+    } }
+  }
+}"""
+JUSTWATCH_BASIC = """
 query($filter: TitleFilter!, $country: Country!, $language: Language!) {
   popularTitles(country: $country, filter: $filter, first: 5) {
     edges { node { objectType
@@ -1088,12 +1111,25 @@ query($filter: TitleFilter!, $country: Country!, $language: Language!) {
     } }
   }
 }"""
+JW_FULL_OK = [True]
 # Season words to drop when looking up the whole series ("Bread Barbershop 5" -> "Bread Barbershop").
 SEASON_TAIL = re.compile(r"(\s*[:\-]\s*.*)?\s+(season\s*\d+|\d+(st|nd|rd|th)\s+season|part\s*\d+|cour\s*\d+|\d+|ii|iii|iv|v)\s*$", re.I)
 
 
-def justwatch_services(title):
-    """US subscription and free services JustWatch lists for a show with this title. ([keys], JustWatch title) or None."""
+def jw_query(name):
+    payload = {"variables": {"filter": {"searchQuery": name, "objectTypes": ["SHOW"]}, "country": "US", "language": "en"}}
+    if JW_FULL_OK[0]:
+        data = post_json(JUSTWATCH_URL, timeout=10, payload={**payload, "query": JUSTWATCH_FULL}, tries=1)
+        if not data.get("errors"):
+            return data
+        JW_FULL_OK[0] = False
+        note("  JustWatch didn't accept the links/dates query; using the basic one: " + str(data["errors"])[:200])
+    return post_json(JUSTWATCH_URL, timeout=10, payload={**payload, "query": JUSTWATCH_BASIC}, tries=1)
+
+
+def justwatch_lookup(title):
+    """What JustWatch lists in the US for a show with this title:
+    {"keys": services, "links": {key: url}, "upcoming": [(date, key)], "title": JustWatch's title}, or None."""
     names = [title]
     base = SEASON_TAIL.sub("", title).strip()
     if base and base != title:
@@ -1103,44 +1139,74 @@ def justwatch_services(title):
     if head and head not in names and len(head) >= 4:
         names.append(head)
     for name in names:
-        data = post_json(JUSTWATCH_URL, timeout=10, payload={"query": JUSTWATCH_QUERY, "variables": {
-            "filter": {"searchQuery": name, "objectTypes": ["SHOW"]}, "country": "US", "language": "en"}}, tries=1)
+        data = jw_query(name)
         for e in (((data.get("data") or {}).get("popularTitles") or {}).get("edges") or []):
             node = e.get("node") or {}
-            jw = (node.get("content") or {}).get("title") or ""
+            content = node.get("content") or {}
+            jw = content.get("title") or ""
             if norm(jw) not in {norm(n) for n in names}:
                 continue  # only an exact title match, so a different show never gets its services
-            keys = []
+            keys, links, upcoming = [], {}, []
             for o in node.get("offers") or []:
                 if o.get("monetizationType") not in ("FLATRATE", "FREE", "ADS"):
                     continue  # buy or rent isn't streaming
                 k = service_key((o.get("package") or {}).get("clearName"))
                 if k and k not in keys:
                     keys.append(k)
-            if keys:
-                return keys, jw
+                if k and o.get("standardWebURL") and k not in links:
+                    links[k] = o["standardWebURL"]
+            for r in content.get("upcomingReleases") or []:
+                k = service_key((r.get("package") or {}).get("clearName"))
+                if k and r.get("releaseDate"):
+                    upcoming.append((r["releaseDate"][:10], k))
+            if keys or upcoming:
+                return {"keys": keys, "links": links, "upcoming": sorted(upcoming), "title": jw}
         time.sleep(0.5)
     return None
 
 
-def add_justwatch(shows, season_begun=True):
-    """Shows still without a service: look them up on JustWatch, which lists what streams in the US."""
-    found = 0
+def season_window(season, year):
+    start = season_start(season, year)
+    return start - timedelta(days=31), season_start(*shift(season, year, 1)) + timedelta(days=31)
+
+
+def add_justwatch(shows, season_begun=True, season=None, year=None):
+    """Look up on JustWatch, which lists what streams in the US: services for shows that still have none, and an
+    announced US release date (coming soon to Disney+ on Dec 23, say) for shows with no date yet."""
+    found = dated = 0
+    win = season_window(season, year) if season else None
     for s in shows:
-        if not needs_lookup(s, season_begun):
+        no_date = not (s.get("usPremiere") or s.get("premiere"))
+        if not needs_lookup(s, season_begun) and not (no_date and win):
             continue
         try:
-            hit = justwatch_services(s["title"])
+            hit = justwatch_lookup(s["title"])
         except Exception as e:
             note(f"  JustWatch failed ({e}); skipping the rest")
             return
         if hit:
-            s["services"] = hit[0]
-            found += 1
-            note(f"  JustWatch: {s['title']} -> {hit[1]} ({', '.join(hit[0])})")
+            msg = []
+            if not s["services"] and hit["keys"]:
+                s["services"] = list(hit["keys"])
+                found += 1
+                msg.append(", ".join(hit["keys"]))
+            for k, u in hit["links"].items():
+                if k in s["services"]:
+                    s.setdefault("links", {}).setdefault(k, u)
+            # A coming-soon date counts only if it falls in this show's season (so a later season's date isn't used).
+            soon = [(d, k) for d, k in hit["upcoming"] if win and win[0].isoformat() <= d <= win[1].isoformat()]
+            if no_date and soon:
+                d, k = soon[0]
+                s["usPremiere"] = d
+                if k not in s["services"]:
+                    s["services"].append(k)
+                dated += 1
+                msg.append(f"US date {d} on {k}")
+            if msg:
+                note(f"  JustWatch: {s['title']} -> {hit['title']} ({'; '.join(msg)})")
         time.sleep(0.5)
-    if found:
-        note(f"  JustWatch: services for {found} more shows")
+    if found or dated:
+        note(f"  JustWatch: services for {found} more shows, US dates for {dated}")
 
 
 # Services you set by hand, for shows no source lists right. Keys are "al<AniList id>" or "mal<MyAnimeList id>".
@@ -1181,7 +1247,7 @@ def build_season(season, year, mal_id, token):
     time.sleep(1)
     begun = season_start(season, year) <= datetime.now(TZ).date()
     add_mal_streams(shows, begun)
-    add_justwatch(shows, begun)
+    add_justwatch(shows, begun, season, year)
     apply_overrides(shows)
     return shows, ok
 
@@ -1246,6 +1312,11 @@ def write_season(sy, shows, prev_shows, now):
             carried += 1
     for sh in out:
         sh["services"] = main_services(sh["services"], full.get(id(sh)))
+        links = {k: u for k, u in (sh.get("links") or {}).items() if k in sh["services"]}
+        if links:
+            sh["links"] = links
+        else:
+            sh.pop("links", None)
     used = {k for sh in out for k in sh["services"]}
     write_json(os.path.join(SEASONS_DIR, season_key(*sy) + ".json"), {
         "key": season_key(*sy),
@@ -1355,8 +1426,48 @@ def main():
         write_season(sy, built[sy], built.get(shift(*sy, -1)), now)
     write_index(now)
     write_mal_scores()
+    write_streaming_index()
     report_unlisted()
     write_lookup_log(now)
+
+
+def write_streaming_index():
+    """data/streaming.json: the US services (and links to the show on them) for every show in every season file,
+    by AniList id ("123") or MyAnimeList id ("m456"), for the Watch Order site's "Watch on" lines.
+    The newest season file wins for a show listed in several."""
+    shows, links = {}, {}
+    # Links only from the four seasons the schedule shows (the archive goes back to 1963; Watch Order has AniList's
+    # links for older shows), to keep the file small.
+    try:
+        with open(os.path.join(ROOT, "data", "index.json"), encoding="utf-8") as f:
+            idx = json.load(f)
+        recent = {idx[k]["key"] for k in ("previous", "current", "next", "later") if idx.get(k)}
+    except (OSError, ValueError, KeyError):
+        recent = set()
+    def order(path):
+        y, _, se = os.path.basename(path)[:-5].partition("-")
+        return (int(y) if y.isdigit() else 0, ["winter", "spring", "summer", "fall"].index(se) if se in ("winter", "spring", "summer", "fall") else 0)
+    for path in sorted(glob.glob(os.path.join(SEASONS_DIR, "*.json")), key=order):  # oldest first, so the newest wins
+        is_recent = os.path.basename(path)[:-5] in recent
+        try:
+            with open(path, encoding="utf-8") as f:
+                d = json.load(f)
+        except (OSError, ValueError):
+            continue
+        for sh in d.get("shows") or []:
+            key = str(sh["id"]) if (sh.get("id") or 0) > 0 else ("m" + str(sh["malId"]) if sh.get("malId") else None)
+            if not key:
+                continue
+            shows[key] = sh.get("services") or []
+            if sh.get("links") and is_recent:
+                links[key] = sh["links"]
+            else:
+                links.pop(key, None)
+    out = {"services": {v["key"]: {"name": v["name"], "color": v["color"]} for v in SERVICE_LIST},
+           "shows": {k: v for k, v in shows.items()}, "links": links}
+    with open(os.path.join(ROOT, "data", "streaming.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"Streaming index: {len(shows)} shows, {len(links)} with links")
 
 
 def write_lookup_log(now):
