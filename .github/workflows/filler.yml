@@ -1,6 +1,6 @@
 name: Update filler guide
 
-# Saves which episodes of long-running anime are filler (from MyAnimeList, via Jikan) to data/filler.json,
+# Saves which episodes of long-running anime are filler (read from MyAnimeList's episode lists) to data/filler.json,
 # for the anime tracker's filler guide.
 # - Daily (about 7:41 AM CST): new episodes of shows still airing, plus 20 minutes of anything not fetched yet.
 # - By hand from the Actions tab: run with more minutes to fill in everything at once (the first full run
