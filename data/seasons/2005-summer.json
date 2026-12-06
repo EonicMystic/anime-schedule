@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2005,
  "label": "Summer 2005",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -45,6 +49,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/shuffle",
+    "cr": "https://www.crunchyroll.com/shuffle"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -69,6 +77,10 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/full-metal-panic-the-second-raid",
+    "cr": "https://www.crunchyroll.com/full-metal-panic-the-second-raid"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -78,7 +90,8 @@
      "title": "Full Metal Panic!",
      "url": "https://anilist.co/anime/71",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2002-01-08"
     }
    ],
    "first": {
@@ -87,7 +100,8 @@
     "title": "Full Metal Panic!",
     "url": "https://anilist.co/anime/71",
     "format": "TV",
-    "episodes": 24
+    "episodes": 24,
+    "start": "2002-01-08"
    },
    "related": "sequel",
    "extras": [
@@ -97,7 +111,8 @@
      "title": "Full Metal Panic? Fumoffu",
      "url": "https://anilist.co/anime/72",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2003-08-26"
     }
    ],
    "est": false,
@@ -143,6 +158,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/suzuka",
+    "cr": "https://www.crunchyroll.com/suzuka"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -186,6 +205,9 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/pani-poni-dash"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -209,6 +231,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/gun-x-sword",
+    "cr": "https://www.crunchyroll.com/gun-x-sword"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -228,7 +254,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1642-PE1QcCczThw5.jpg",
    "aired": 51,
-   "services": [],
+   "services": [
+    "tb"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300016070/sugar-sugar-rune/season-1"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -251,6 +282,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/ah-my-buddha"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -280,7 +314,8 @@
      "title": "D.C.~Da Capo~",
      "url": "https://anilist.co/anime/62",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2003-07-05"
     }
    ],
    "first": {
@@ -289,7 +324,8 @@
     "title": "D.C.~Da Capo~",
     "url": "https://anilist.co/anime/62",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2003-07-05"
    },
    "related": "sequel",
    "est": true,
@@ -333,6 +369,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/guyver-the-bioboosted-armor",
+    "cr": "https://www.crunchyroll.com/guyver-the-bioboosted-armor/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -376,6 +416,10 @@
     "hu",
     "tb"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/tide-line-blue",
+    "tb": "https://tubitv.com/series/2045/tide_line_blue"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -439,6 +483,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/moeyo-ken",
+    "cr": "https://www.crunchyroll.com/moeyo-ken"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -458,7 +506,12 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3768-zQ0UhfLUN4fd.jpg",
    "aired": 13,
-   "services": [],
+   "services": [
+    "tb"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300000598/play-ball"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -468,7 +521,8 @@
      "title": "Captain (TV)",
      "url": "https://anilist.co/anime/9905",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1983-01-10"
     }
    ],
    "first": {
@@ -477,7 +531,8 @@
     "title": "Captain (TV)",
     "url": "https://anilist.co/anime/9905",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1983-01-10"
    },
    "related": "sequel",
    "est": true,
@@ -558,6 +613,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/eureka-seven"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -601,7 +659,12 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx177-tU0wjdXRw5u8.png",
    "aired": 26,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/series-280230"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -626,6 +689,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/basilisk",
+    "cr": "https://www.crunchyroll.com/basilisk"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -649,6 +716,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/eyeshield-21"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -674,6 +744,10 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/trinity-blood",
+    "cr": "https://www.crunchyroll.com/trinity-blood"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -699,6 +773,10 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/speed-grapher",
+    "cr": "https://www.crunchyroll.com/speed-grapher"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -723,6 +801,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/the-law-of-ueki",
+    "rc": "https://www.retrocrush.tv/series/021102s/the-law-of-ueki"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -748,6 +830,10 @@
     "tb",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/aquarion",
+    "tb": "https://tubitv.com/series/2049/aquarion"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -771,6 +857,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/elemental-gelade"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -795,6 +884,9 @@
     "hd",
     "cr"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/season/19451"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -840,6 +932,9 @@
     "cr",
     "hd"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/glass-mask"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -859,8 +954,13 @@
    "episodes": null,
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b8687-bBnJMGnih4PT.jpg",
-   "aired": 943,
-   "services": [],
+   "aired": 944,
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://youtube.com/@Doraemon_F_Channel"
+   },
    "dub": null,
    "note": "Starts at episode 816",
    "chain": [
@@ -870,7 +970,8 @@
      "title": "Doraemon",
      "url": "https://anilist.co/anime/501",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1973-04-01"
     },
     {
      "id": 2471,
@@ -878,7 +979,8 @@
      "title": "Doraemon",
      "url": "https://anilist.co/anime/2471",
      "format": "TV_SHORT",
-     "episodes": 1787
+     "episodes": 1787,
+     "start": "1979-04-02"
     }
    ],
    "first": {
@@ -887,7 +989,8 @@
     "title": "Doraemon",
     "url": "https://anilist.co/anime/501",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1973-04-01"
    },
    "related": "sequel",
    "extras": [
@@ -897,7 +1000,8 @@
      "title": "Doraemon Norainu \"Ichi\" no Kuni",
      "url": "https://anilist.co/anime/2629",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1979-01-16"
     },
     {
      "id": 2630,
@@ -905,7 +1009,8 @@
      "title": "82 Oshougatsuda yo! Doraemon, Kaibutsu-kun, Ninja Hattori-kun",
      "url": "https://anilist.co/anime/2630",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1979-01-16"
     },
     {
      "id": 2632,
@@ -913,7 +1018,8 @@
      "title": "Doraemon: Time Machine de Oshougatsu",
      "url": "https://anilist.co/anime/2632",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1979-01-16"
     },
     {
      "id": 2634,
@@ -921,7 +1027,8 @@
      "title": "Kaettekita Doraemon",
      "url": "https://anilist.co/anime/2634",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1979-01-16"
     },
     {
      "id": 2635,
@@ -929,7 +1036,8 @@
      "title": "Doraemon: Haari no Yukue",
      "url": "https://anilist.co/anime/2635",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1979-01-16"
     },
     {
      "id": 3727,
@@ -937,7 +1045,8 @@
      "title": "Doraemon: Nobita's Dinosaur",
      "url": "https://anilist.co/anime/3727",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1980-03-15"
     },
     {
      "id": 2662,
@@ -945,7 +1054,8 @@
      "title": "Doraemon: Nobita no Uchuu Kaitakushi",
      "url": "https://anilist.co/anime/2662",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1981-03-14"
     },
     {
      "id": 2671,
@@ -953,7 +1063,8 @@
      "title": "Doraemon: Nobita and the Haunts of Evil",
      "url": "https://anilist.co/anime/2671",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1982-03-13"
     },
     {
      "id": 2667,
@@ -961,7 +1072,8 @@
      "title": "Doraemon: Nobita's Undersea Fortress",
      "url": "https://anilist.co/anime/2667",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1983-03-12"
     },
     {
      "id": 2672,
@@ -969,7 +1081,8 @@
      "title": "Doraemon: Nobita's Great Adventure in the World of Magic",
      "url": "https://anilist.co/anime/2672",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1984-03-17"
     },
     {
      "id": 2669,
@@ -977,7 +1090,8 @@
      "title": "Doraemon: Nobita's Little Star Wars",
      "url": "https://anilist.co/anime/2669",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1985-03-15"
     },
     {
      "id": 2665,
@@ -985,7 +1099,8 @@
      "title": "Doraemon: Nobita and the Platoon of Iron Men",
      "url": "https://anilist.co/anime/2665",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-03-15"
     },
     {
      "id": 2643,
@@ -993,7 +1108,8 @@
      "title": "Doraemon: Summer Holiday",
      "url": "https://anilist.co/anime/2643",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-04-04"
     },
     {
      "id": 2644,
@@ -1001,7 +1117,8 @@
      "title": "Doraemon: Treasure of the Shinugumi Mountain",
      "url": "https://anilist.co/anime/2644",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-04-04"
     },
     {
      "id": 2657,
@@ -1009,7 +1126,8 @@
      "title": "Doraemon: Nobita and the Dragon Rider",
      "url": "https://anilist.co/anime/2657",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1987-03-14"
     },
     {
      "id": 2658,
@@ -1017,7 +1135,8 @@
      "title": "Doraemon: Nobita no Parallel Saiyuuki",
      "url": "https://anilist.co/anime/2658",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1988-03-12"
     },
     {
      "id": 2666,
@@ -1025,7 +1144,8 @@
      "title": "Doraemon: Nobita at the Birth of Japan",
      "url": "https://anilist.co/anime/2666",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1989-03-11"
     },
     {
      "id": 2677,
@@ -1033,7 +1153,8 @@
      "title": "Doraemon: Nobita's Animal Planet",
      "url": "https://anilist.co/anime/2677",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1990-03-10"
     },
     {
      "id": 2670,
@@ -1041,7 +1162,8 @@
      "title": "Doraemon: Nobita in Dorabian Nights",
      "url": "https://anilist.co/anime/2670",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1991-03-09"
     },
     {
      "id": 2661,
@@ -1049,7 +1171,8 @@
      "title": "Doraemon: Nobita and the Kingdom of Clouds",
      "url": "https://anilist.co/anime/2661",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1992-03-07"
     },
     {
      "id": 2659,
@@ -1057,7 +1180,8 @@
      "title": "Doraemon: Nobita to Buriki no Meikyuu",
      "url": "https://anilist.co/anime/2659",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1993-03-06"
     },
     {
      "id": 2676,
@@ -1065,7 +1189,8 @@
      "title": "Doraemon: Nobita's Fantastical Three Musketeers",
      "url": "https://anilist.co/anime/2676",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1994-03-12"
     },
     {
      "id": 16702,
@@ -1073,7 +1198,8 @@
      "title": "Doraemon: Nobita to Mirai Noto",
      "url": "https://anilist.co/anime/16702",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1994"
     },
     {
      "id": 2648,
@@ -1081,7 +1207,8 @@
      "title": "Doraemon: 2112-nen Doraemon Tanjou",
      "url": "https://anilist.co/anime/2648",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-03-04"
     },
     {
      "id": 2674,
@@ -1089,7 +1216,8 @@
      "title": "Doraemon: Nobita no Sousei Nikki",
      "url": "https://anilist.co/anime/2674",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-03-04"
     },
     {
      "id": 2675,
@@ -1097,7 +1225,8 @@
      "title": "Doraemon: Nobita's Galactic Express",
      "url": "https://anilist.co/anime/2675",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1996-03-02"
     },
     {
      "id": 2678,
@@ -1105,7 +1234,8 @@
      "title": "Doraemon: Nobita's Adventure in Clockwork City",
      "url": "https://anilist.co/anime/2678",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1997-03-08"
     },
     {
      "id": 2664,
@@ -1113,7 +1243,8 @@
      "title": "Doraemon: Nobita's South Sea Adventure",
      "url": "https://anilist.co/anime/2664",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1998-03-07"
     },
     {
      "id": 2668,
@@ -1121,7 +1252,8 @@
      "title": "Doraemon: Nobita Gets Lost in Space",
      "url": "https://anilist.co/anime/2668",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1999-03-06"
     },
     {
      "id": 7045,
@@ -1129,7 +1261,8 @@
      "title": "Doraemon: Nobita and the Legend of the Sun King",
      "url": "https://anilist.co/anime/7045",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-03-04"
     },
     {
      "id": 2654,
@@ -1137,7 +1270,8 @@
      "title": "Doraemon: Nobita's Winged Heroes",
      "url": "https://anilist.co/anime/2654",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-03-10"
     },
     {
      "id": 2655,
@@ -1145,7 +1279,8 @@
      "title": "Doraemon: Nobita to Robot Oukoku",
      "url": "https://anilist.co/anime/2655",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-03-09"
     },
     {
      "id": 2393,
@@ -1153,7 +1288,8 @@
      "title": "Doraemon: Nobita and the Strange Wind Rider",
      "url": "https://anilist.co/anime/2393",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2003-03-08"
     },
     {
      "id": 2656,
@@ -1161,7 +1297,8 @@
      "title": "Doraemon: Nobita's Wannyan Space-Time Legend",
      "url": "https://anilist.co/anime/2656",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2004-03-06"
     }
    ],
    "est": false,
@@ -1276,7 +1413,8 @@
      "title": "Zoids New Century/Zero",
      "url": "https://anilist.co/anime/764",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2001-01-06"
     },
     {
      "id": 1746,
@@ -1284,7 +1422,8 @@
      "title": "Zoids Fuzors",
      "url": "https://anilist.co/anime/1746",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2004-10-03"
     }
    ],
    "first": {
@@ -1293,7 +1432,8 @@
     "title": "Zoids New Century/Zero",
     "url": "https://anilist.co/anime/764",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2001-01-06"
    },
    "related": "sequel",
    "est": true,
@@ -1366,7 +1506,8 @@
      "title": "Shinshaku Sengoku Eiyuu Densetsu: Sanada Juu Yuushi",
      "url": "https://anilist.co/anime/989",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2005-01-29"
     }
    ],
    "first": {
@@ -1375,7 +1516,8 @@
     "title": "Shinshaku Sengoku Eiyuu Densetsu: Sanada Juu Yuushi",
     "url": "https://anilist.co/anime/989",
     "format": "SPECIAL",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2005-01-29"
    },
    "related": "sequel",
    "est": true,
@@ -1406,7 +1548,8 @@
      "title": "Mirmo Zibang!",
      "url": "https://anilist.co/anime/1744",
      "format": "TV",
-     "episodes": 78
+     "episodes": 78,
+     "start": "2002-04-06"
     },
     {
      "id": 170426,
@@ -1414,7 +1557,8 @@
      "title": "Wagamama☆Fairy Mirumo de Pon! Golden",
      "url": "https://anilist.co/anime/170426",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2003-10-07"
     },
     {
      "id": 170427,
@@ -1422,7 +1566,8 @@
      "title": "Wagamama☆Fairy Mirumo de Pon! Wonderful",
      "url": "https://anilist.co/anime/170427",
      "format": "TV",
-     "episodes": 48
+     "episodes": 48,
+     "start": "2004-04-06"
     }
    ],
    "first": {
@@ -1431,7 +1576,8 @@
     "title": "Mirmo Zibang!",
     "url": "https://anilist.co/anime/1744",
     "format": "TV",
-    "episodes": 78
+    "episodes": 78,
+    "start": "2002-04-06"
    },
    "related": "sequel",
    "premiere": null,

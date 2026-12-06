@@ -3,8 +3,20 @@
  "season": "Fall",
  "year": 1965,
  "label": "Fall 1965",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
+  "cr": {
+   "name": "Crunchyroll",
+   "color": "#f47521"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
+  },
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
@@ -24,9 +36,13 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/021797s/kimba-the-white-lion"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1965-10-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -63,7 +79,18 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx145563-nAeylCSNqcOM.png",
    "aired": 13,
-   "services": [],
+   "services": [
+    "pv",
+    "cr",
+    "rc",
+    "tb"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b0baa53e-dd0d-6a87-d4c4-79d262f0cd99",
+    "cr": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b0baa53e-dd0d-6a87-d4c4-79d262f0cd99",
+    "rc": "https://www.retrocrush.tv/watch/DMR00015195/the-resurrection-of-shotaro",
+    "tb": "https://tubitv.com/series/300008544/tetsujin-28"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -73,7 +100,8 @@
      "title": "Gigantor",
      "url": "https://anilist.co/anime/2686",
      "format": "TV",
-     "episodes": 83
+     "episodes": 83,
+     "start": "1963-10-20"
     }
    ],
    "first": {
@@ -82,10 +110,12 @@
     "title": "Gigantor",
     "url": "https://anilist.co/anime/2686",
     "format": "TV",
-    "episodes": 83
+    "episodes": 83,
+    "start": "1963-10-20"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1965-09-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

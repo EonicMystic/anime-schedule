@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2000,
  "label": "Spring 2000",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -52,6 +56,13 @@
     "pv",
     "tb"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/yu-gi-oh",
+    "hu": "http://www.hulu.com/yu-gi-oh",
+    "nf": "http://www.netflix.com/title/70177034",
+    "pv": "https://www.amazon.com/dp/B0793SKX65/",
+    "tb": "https://tubitv.com/series/2067/yu_gi_oh"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -71,7 +82,12 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx189-ybxKAazvr7cH.png",
    "aired": 24,
-   "services": [],
+   "services": [
+    "ov"
+   ],
+   "links": {
+    "ov": "https://oceanveil.net/anime_titles/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -95,6 +111,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "https://www.hulu.com/series/digimon-adventure-02-8205a09a-1ba8-40fc-a641-d8514b2f5595",
+    "cr": "https://www.crunchyroll.com/digimon-adventure-02"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -104,7 +124,8 @@
      "title": "Digimon: Digital Monsters",
      "url": "https://anilist.co/anime/552",
      "format": "TV",
-     "episodes": 54
+     "episodes": 54,
+     "start": "1999-03-07"
     }
    ],
    "first": {
@@ -113,7 +134,8 @@
     "title": "Digimon: Digital Monsters",
     "url": "https://anilist.co/anime/552",
     "format": "TV",
-    "episodes": 54
+    "episodes": 54,
+    "start": "1999-03-07"
    },
    "related": "sequel",
    "extras": [
@@ -123,7 +145,8 @@
      "title": "Digimon Adventure (Movie)",
      "url": "https://anilist.co/anime/2961",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1999-03-06"
     },
     {
      "id": 2397,
@@ -131,7 +154,8 @@
      "title": "Digimon: Our War Game",
      "url": "https://anilist.co/anime/2397",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-03-04"
     }
    ],
    "est": false,
@@ -171,7 +195,14 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx129-YjyAZNbmTGxE.png",
    "aired": 50,
-   "services": [],
+   "services": [
+    "hd",
+    "nf"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/saiyuki",
+    "nf": "https://www.netflix.com/"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -181,7 +212,8 @@
      "title": "Saiyuuki Gaiden",
      "url": "https://anilist.co/anime/9088",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2011-03-25"
     },
     {
      "id": 17137,
@@ -189,7 +221,8 @@
      "title": "Saiyuuki Gaiden: Kouge no Shou",
      "url": "https://anilist.co/anime/17137",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2013-04-26"
     },
     {
      "id": 2143,
@@ -197,7 +230,8 @@
      "title": "Saiyuuki RELOAD: burial",
      "url": "https://anilist.co/anime/2143",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2007-04-28"
     }
    ],
    "first": {
@@ -206,7 +240,8 @@
     "title": "Saiyuuki Gaiden",
     "url": "https://anilist.co/anime/9088",
     "format": "OVA",
-    "episodes": 3
+    "episodes": 3,
+    "start": "2011-03-25"
    },
    "related": "sequel",
    "est": false,
@@ -232,6 +267,12 @@
     "rc",
     "tb"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/ceres-celestial-legend",
+    "pv": "https://www.amazon.com/gp/video/detail/B07XG2L61H/",
+    "rc": "https://www.retrocrush.tv/series/010934s/ceres%2C-celestial-legend",
+    "tb": "https://tubitv.com/series/300005518/ceres-celestial-legend?start=true"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -263,7 +304,8 @@
      "title": "Crest of the Stars",
      "url": "https://anilist.co/anime/290",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "1999-01-02"
     }
    ],
    "first": {
@@ -272,7 +314,8 @@
     "title": "Crest of the Stars",
     "url": "https://anilist.co/anime/290",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "1999-01-02"
    },
    "related": "sequel",
    "extras": [
@@ -282,7 +325,8 @@
      "title": "Passage of the Stars: Birth",
      "url": "https://anilist.co/anime/1124",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-04-07"
     }
    ],
    "est": false,
@@ -305,6 +349,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/sakura-wars"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -347,6 +394,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/gate-keepers"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -390,6 +440,10 @@
     "pv",
     "tb"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/gp/video/detail/B07YQCFBG3/",
+    "tb": "https://tubitv.com/series/2099/monster-rancher"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -399,7 +453,8 @@
      "title": "Monster Rancher",
      "url": "https://anilist.co/anime/1469",
      "format": "TV",
-     "episodes": 48
+     "episodes": 48,
+     "start": "1999-04-17"
     }
    ],
    "first": {
@@ -408,7 +463,8 @@
     "title": "Monster Rancher",
     "url": "https://anilist.co/anime/1469",
     "format": "TV",
-    "episodes": 48
+    "episodes": 48,
+    "start": "1999-04-17"
    },
    "related": "sequel",
    "est": false,
@@ -468,7 +524,14 @@
    "length": 21,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2284.jpg",
    "aired": 39,
-   "services": [],
+   "services": [
+    "tb",
+    "pv"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300014202/transformers-robots-in-disguise",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8ea4afd3-d63a-4385-a2df-27b14a90f6c1"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -488,7 +551,12 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx332-3SfpF3Hqv4fe.png",
    "aired": 38,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGR2P9438R&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -498,7 +566,8 @@
      "title": "Magical Circle Guru Guru",
      "url": "https://anilist.co/anime/331",
      "format": "TV",
-     "episodes": 45
+     "episodes": 45,
+     "start": "1994-10-13"
     }
    ],
    "first": {
@@ -507,7 +576,8 @@
     "title": "Magical Circle Guru Guru",
     "url": "https://anilist.co/anime/331",
     "format": "TV",
-    "episodes": 45
+    "episodes": 45,
+    "start": "1994-10-13"
    },
    "related": "sequel",
    "extras": [
@@ -517,7 +587,8 @@
      "title": "Magical Circle Guru Guru Movie",
      "url": "https://anilist.co/anime/796",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1996-04-20"
     }
    ],
    "est": false,
@@ -547,7 +618,8 @@
      "title": "Corrector Yui",
      "url": "https://anilist.co/anime/111",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1999-04-09"
     }
    ],
    "first": {
@@ -556,7 +628,8 @@
     "title": "Corrector Yui",
     "url": "https://anilist.co/anime/111",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1999-04-09"
    },
    "related": "sequel",
    "premiere": null,
@@ -586,7 +659,8 @@
      "title": "Time Fighters",
      "url": "https://anilist.co/anime/3915",
      "format": "TV",
-     "episodes": 61
+     "episodes": 61,
+     "start": "1975-10-04"
     }
    ],
    "first": {
@@ -595,7 +669,8 @@
     "title": "Time Fighters",
     "url": "https://anilist.co/anime/3915",
     "format": "TV",
-    "episodes": 61
+    "episodes": 61,
+    "start": "1975-10-04"
    },
    "related": "spinoff",
    "extras": [
@@ -605,7 +680,8 @@
      "title": "Time Bokan Series: Yatterman",
      "url": "https://anilist.co/anime/3008",
      "format": "TV",
-     "episodes": 108
+     "episodes": 108,
+     "start": "1977-01-01"
     },
     {
      "id": 6889,
@@ -613,7 +689,8 @@
      "title": "Time Bokan Series: Zenderman",
      "url": "https://anilist.co/anime/6889",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "1979-02-03"
     },
     {
      "id": 8553,
@@ -621,7 +698,8 @@
      "title": "Time Bokan Series: Time Patrol-Tai Otasukeman",
      "url": "https://anilist.co/anime/8553",
      "format": "TV",
-     "episodes": 53
+     "episodes": 53,
+     "start": "1980-02-02"
     },
     {
      "id": 4154,
@@ -629,7 +707,8 @@
      "title": "Firebird",
      "url": "https://anilist.co/anime/4154",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "1981-02-07"
     },
     {
      "id": 8011,
@@ -637,7 +716,8 @@
      "title": "Time Bokan Series: Gyakuten Ippatsu-man",
      "url": "https://anilist.co/anime/8011",
      "format": "TV",
-     "episodes": 58
+     "episodes": 58,
+     "start": "1982-02-13"
     },
     {
      "id": 5344,
@@ -645,7 +725,8 @@
      "title": "Time Bokan Series: Itadakiman",
      "url": "https://anilist.co/anime/5344",
      "format": "TV",
-     "episodes": 20
+     "episodes": 20,
+     "start": "1983-04-09"
     }
    ],
    "est": true,
@@ -735,7 +816,8 @@
      "title": "Magical DoReMi",
      "url": "https://anilist.co/anime/350",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1999-02-07"
     }
    ],
    "first": {
@@ -744,7 +826,8 @@
     "title": "Magical DoReMi",
     "url": "https://anilist.co/anime/350",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1999-02-07"
    },
    "related": "sequel",
    "est": false,
@@ -769,6 +852,10 @@
     "hu",
     "tb"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/carried-by-the-wind-tsukikage-ran",
+    "tb": "https://tubitv.com/series/1998/carried_by_the_wind_tsukikage_ran"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -834,6 +921,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/super-milk-chan-flash"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -843,7 +933,8 @@
      "title": "Super Milk-Chan",
      "url": "https://anilist.co/anime/1743",
      "format": "TV_SHORT",
-     "episodes": 14
+     "episodes": 14,
+     "start": "1998-06-17"
     }
    ],
    "first": {
@@ -852,7 +943,8 @@
     "title": "Super Milk-Chan",
     "url": "https://anilist.co/anime/1743",
     "format": "TV_SHORT",
-    "episodes": 14
+    "episodes": 14,
+    "start": "1998-06-17"
    },
    "related": "sequel",
    "est": false,
@@ -876,6 +968,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/mon-colle-knights"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -905,6 +1000,26 @@
    "weekday": 5,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Winter 2000"
+  },
+  {
+   "id": null,
+   "malId": 12361,
+   "title": "Track City",
+   "romaji": "Track City",
+   "url": "https://myanimelist.net/anime/12361",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/6/34761.jpg",
+   "length": 24,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2000-01-04",
+   "time": "18:00",
+   "weekday": 1,
+   "upcoming": [],
+   "status": null,
    "continuing": "Winter 2000"
   }
  ]

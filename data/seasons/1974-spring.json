@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1974,
  "label": "Spring 1974",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "pv": {
    "name": "Prime Video",
@@ -91,7 +91,8 @@
      "title": "The Adventures of Hutch the Honeybee",
      "url": "https://anilist.co/anime/3858",
      "format": "TV",
-     "episodes": 91
+     "episodes": 91,
+     "start": "1970-04-07"
     }
    ],
    "first": {
@@ -100,7 +101,8 @@
     "title": "The Adventures of Hutch the Honeybee",
     "url": "https://anilist.co/anime/3858",
     "format": "TV",
-    "episodes": 91
+    "episodes": 91,
+    "start": "1970-04-07"
    },
    "related": "sequel",
    "premiere": null,
@@ -157,7 +159,7 @@
    "romaji": "Dame Oyaji",
    "url": "https://myanimelist.net/anime/10887",
    "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/11/30065.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/11/30065.jpg",
    "length": 25,
    "services": [],
    "dub": null,
@@ -182,9 +184,13 @@
    "services": [
     "pv"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/Heidi/dp/B0B63B3BB7/"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1974-01-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

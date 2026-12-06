@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 1999,
  "label": "Winter 1999",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -20,6 +20,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -56,9 +60,13 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/pet-shop-of-horrors"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-03-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -78,6 +86,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/crest-of-the-stars"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -87,7 +98,8 @@
      "title": "Passage of the Stars: Birth",
      "url": "https://anilist.co/anime/1124",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-04-07"
     }
    ],
    "first": {
@@ -96,10 +108,12 @@
     "title": "Passage of the Stars: Birth",
     "url": "https://anilist.co/anime/1124",
     "format": "SPECIAL",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2000-04-07"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-01-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -179,9 +193,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/space-pirate-mito"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-01-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -208,7 +226,8 @@
      "title": "Beast Wars Second Chou Seimeitai Transformers",
      "url": "https://anilist.co/anime/5070",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1998-04-01"
     }
    ],
    "first": {
@@ -217,7 +236,8 @@
     "title": "Beast Wars Second Chou Seimeitai Transformers",
     "url": "https://anilist.co/anime/5070",
     "format": "TV",
-    "episodes": 43
+    "episodes": 43,
+    "start": "1998-04-01"
    },
    "related": "sequel",
    "extras": [
@@ -227,7 +247,8 @@
      "title": "Beast Wars II: Chou Seimeitai Transformers - Lio Convoy Kiki Ippatsu!",
      "url": "https://anilist.co/anime/5289",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1998-12-19"
     }
    ],
    "premiere": null,
@@ -257,7 +278,8 @@
      "title": "Bomber Man & Marbleman's Explosive Side Story",
      "url": "https://anilist.co/anime/1672",
      "format": "TV",
-     "episodes": 48
+     "episodes": 48,
+     "start": "1998-02-07"
     }
    ],
    "first": {
@@ -266,7 +288,8 @@
     "title": "Bomber Man & Marbleman's Explosive Side Story",
     "url": "https://anilist.co/anime/1672",
     "format": "TV",
-    "episodes": 48
+    "episodes": 48,
+    "start": "1998-02-07"
    },
    "related": "sequel",
    "premiere": null,
@@ -336,7 +359,8 @@
      "title": "Hatsumei BOY Kanipan",
      "url": "https://anilist.co/anime/3689",
      "format": "TV",
-     "episodes": 31
+     "episodes": 31,
+     "start": "1998-07-03"
     }
    ],
    "first": {
@@ -345,7 +369,8 @@
     "title": "Hatsumei BOY Kanipan",
     "url": "https://anilist.co/anime/3689",
     "format": "TV",
-    "episodes": 31
+    "episodes": 31,
+    "start": "1998-07-03"
    },
    "related": "sequel",
    "premiere": null,
@@ -403,10 +428,16 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx145-vcSv07afgy6c.png",
    "aired": 26,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl2hfl5u1q08bqKaeLVJi_Gd"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1998-10-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -427,9 +458,13 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/sorcerous-stabber-orphen"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1998-10-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -472,9 +507,13 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/bubble-gum-crisis-tokyo-2040"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1998-10-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -496,9 +535,14 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/gasaraki",
+    "cr": "https://www.crunchyroll.com/gasaraki"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1998-10-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -519,9 +563,13 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/009787s/the-devil-lady"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1998-10-10",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -570,7 +618,8 @@
      "title": "Saber Marionette J",
      "url": "https://anilist.co/anime/573",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "1996-10-01"
     }
    ],
    "first": {
@@ -579,7 +628,8 @@
     "title": "Saber Marionette J",
     "url": "https://anilist.co/anime/573",
     "format": "TV",
-    "episodes": 25
+    "episodes": 25,
+    "start": "1996-10-01"
    },
    "related": "sequel",
    "extras": [
@@ -589,7 +639,8 @@
      "title": "Saber Marionette J Again",
      "url": "https://anilist.co/anime/1191",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1997-11-25"
     }
    ],
    "premiere": null,
@@ -808,6 +859,26 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Fall 1998"
+  },
+  {
+   "id": null,
+   "malId": 4591,
+   "title": "Yoiko",
+   "romaji": "Yoiko",
+   "url": "https://myanimelist.net/anime/4591",
+   "episodes": 20,
+   "cover": "https://cdn.myanimelist.net/images/anime/11/47727.webp",
+   "length": 12,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Fall 1998"
   }
  ]

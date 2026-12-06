@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2004,
  "label": "Spring 2004",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -40,6 +40,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -58,6 +62,11 @@
     "nf",
     "pv"
    ],
+   "links": {
+    "hu": "https://www.hulu.jp/naoki-urasawas-monster/",
+    "nf": "https://www.netflix.com/title/81409869",
+    "pv": "https://www.amazon.com/gp/video/detail/B003BM4IFM/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -83,6 +92,12 @@
     "pv",
     "cr"
    ],
+   "links": {
+    "nf": "http://movies.netflix.com/WiMovie/Samurai_Champloo/70213065",
+    "hu": "http://www.hulu.com/samurai-champloo",
+    "pv": "https://www.amazon.com/gp/video/detail/B00C14TZFE/",
+    "cr": "https://crunchyroll.com/series/G6WEK0026/samurai-champloo"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -106,6 +121,10 @@
     "nf",
     "cr"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/80133769",
+    "cr": "http://www.crunchyroll.com/gantz"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -129,6 +148,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/initial-d",
+    "cr": "https://www.crunchyroll.com/initial-d"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -138,7 +161,8 @@
      "title": "Initial D 1st Stage",
      "url": "https://anilist.co/anime/185",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1998-04-19"
     },
     {
      "id": 186,
@@ -146,7 +170,8 @@
      "title": "Initial D 2nd Stage",
      "url": "https://anilist.co/anime/186",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "1999-10-15"
     }
    ],
    "first": {
@@ -155,7 +180,8 @@
     "title": "Initial D 1st Stage",
     "url": "https://anilist.co/anime/185",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1998-04-19"
    },
    "related": "sequel",
    "extras": [
@@ -165,7 +191,8 @@
      "title": "Initial D Extra Stage",
      "url": "https://anilist.co/anime/822",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2000-11-10"
     },
     {
      "id": 187,
@@ -173,7 +200,8 @@
      "title": "Initial D 3rd Stage",
      "url": "https://anilist.co/anime/187",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-01-13"
     }
    ],
    "est": false,
@@ -196,6 +224,9 @@
    "services": [
     "tb"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/2058/midori_days_subbed"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -219,6 +250,10 @@
     "pv",
     "cr"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/gp/video/detail/B07ZG6852H/",
+    "cr": "https://www.crunchyroll.com/tenjho-tenge"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -263,6 +298,10 @@
     "rc",
     "pv"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/kyo-kara-maoh",
+    "rc": "https://www.retrocrush.tv/series/020771s/kyo-kara-maoh!"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -286,6 +325,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/sgt-frog",
+    "cr": "https://www.crunchyroll.com/sgt-frog"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -308,6 +351,9 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/027322s/aishiteruze-baby-(i-love-you,-baby)"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -331,6 +377,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/burst-angel",
+    "cr": "https://www.crunchyroll.com/burst-angel"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -340,7 +390,8 @@
      "title": "Burst Angel: Infinity",
      "url": "https://anilist.co/anime/2205",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2007-03-23"
     }
    ],
    "first": {
@@ -349,7 +400,8 @@
     "title": "Burst Angel: Infinity",
     "url": "https://anilist.co/anime/2205",
     "format": "OVA",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2007-03-23"
    },
    "related": "sequel",
    "est": false,
@@ -392,6 +444,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/this-ugly-yet-beautiful-world"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -421,7 +476,8 @@
      "title": "Mermaid Melody: Pichi Pichi Pitch",
      "url": "https://anilist.co/anime/521",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2003-04-05"
     }
    ],
    "first": {
@@ -430,7 +486,8 @@
     "title": "Mermaid Melody: Pichi Pichi Pitch",
     "url": "https://anilist.co/anime/521",
     "format": "TV",
-    "episodes": 52
+    "episodes": 52,
+    "start": "2003-04-05"
    },
    "related": "sequel",
    "est": true,
@@ -454,6 +511,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/ragnarok",
+    "cr": "https://www.crunchyroll.com/ragnarok-the-animation"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -476,6 +537,9 @@
    "services": [
     "tb"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/1970/mars_daybreak"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -549,7 +613,8 @@
      "title": "Saiyuki",
      "url": "https://anilist.co/anime/129",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2000-04-04"
     },
     {
      "id": 130,
@@ -557,7 +622,8 @@
      "title": "Saiyuki Reload",
      "url": "https://anilist.co/anime/130",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2003-10-02"
     }
    ],
    "first": {
@@ -566,7 +632,8 @@
     "title": "Saiyuki",
     "url": "https://anilist.co/anime/129",
     "format": "TV",
-    "episodes": 50
+    "episodes": 50,
+    "start": "2000-04-04"
    },
    "related": "sequel",
    "extras": [
@@ -576,7 +643,8 @@
      "title": "Saiyuuki",
      "url": "https://anilist.co/anime/3218",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1999-04-23"
     },
     {
      "id": 484,
@@ -584,7 +652,8 @@
      "title": "Saiyuki Requiem",
      "url": "https://anilist.co/anime/484",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-08-18"
     },
     {
      "id": 4476,
@@ -592,7 +661,8 @@
      "title": "Saiyuki Interactive",
      "url": "https://anilist.co/anime/4476",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-09-19"
     },
     {
      "id": 6434,
@@ -600,7 +670,8 @@
      "title": "Saiyuki RELOAD Urasai",
      "url": "https://anilist.co/anime/6434",
      "format": "SPECIAL",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2003-12-25"
     },
     {
      "id": 2143,
@@ -608,7 +679,8 @@
      "title": "Saiyuuki RELOAD: burial",
      "url": "https://anilist.co/anime/2143",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2007-04-28"
     },
     {
      "id": 9088,
@@ -616,7 +688,8 @@
      "title": "Saiyuuki Gaiden",
      "url": "https://anilist.co/anime/9088",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2011-03-25"
     },
     {
      "id": 17137,
@@ -624,7 +697,8 @@
      "title": "Saiyuuki Gaiden: Kouge no Shou",
      "url": "https://anilist.co/anime/17137",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2013-04-26"
     }
    ],
    "est": false,
@@ -647,6 +721,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/the-melody-of-oblivion"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -670,6 +747,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/tetsujin-28",
+    "rc": "https://www.retrocrush.tv/series/023137s/tetsujin-28"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -692,6 +773,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/phoenix"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -715,6 +799,9 @@
     "hd",
     "hu"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/season/18905"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -724,7 +811,8 @@
      "title": "Marriage of God & Soul Godannar!!",
      "url": "https://anilist.co/anime/1103",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2003-10-01"
     }
    ],
    "first": {
@@ -733,7 +821,8 @@
     "title": "Marriage of God & Soul Godannar!!",
     "url": "https://anilist.co/anime/1103",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2003-10-01"
    },
    "related": "sequel",
    "est": false,
@@ -783,7 +872,8 @@
      "title": "Kinnikuman",
      "url": "https://anilist.co/anime/3272",
      "format": "TV",
-     "episodes": 137
+     "episodes": 137,
+     "start": "1983-04-03"
     },
     {
      "id": 3281,
@@ -791,7 +881,8 @@
      "title": "Kinnikuman: Kinnikusei Oui Soudatsu-hen",
      "url": "https://anilist.co/anime/3281",
      "format": "TV",
-     "episodes": 46
+     "episodes": 46,
+     "start": "1991-10-06"
     },
     {
      "id": 1707,
@@ -799,7 +890,8 @@
      "title": "Ultimate Muscle",
      "url": "https://anilist.co/anime/1707",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2002-01-09"
     }
    ],
    "first": {
@@ -808,7 +900,8 @@
     "title": "Kinnikuman",
     "url": "https://anilist.co/anime/3272",
     "format": "TV",
-    "episodes": 137
+    "episodes": 137,
+    "start": "1983-04-03"
    },
    "related": "sequel",
    "extras": [
@@ -818,7 +911,8 @@
      "title": "Kinnikuman: Kessen! Shichinin no Seigi Choujin vs. Uchuu Nobushi",
      "url": "https://anilist.co/anime/3280",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1984-07-04"
     },
     {
      "id": 3273,
@@ -826,7 +920,8 @@
      "title": "Kinnikuman: Ubawareta Championship Belt",
      "url": "https://anilist.co/anime/3273",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1984-07-14"
     },
     {
      "id": 3274,
@@ -834,7 +929,8 @@
      "title": "Kinnikuman: Daiabare! Segi Choujin",
      "url": "https://anilist.co/anime/3274",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1984-12-22"
     },
     {
      "id": 3275,
@@ -842,7 +938,8 @@
      "title": "Kinnikuman: Seigi Choujin vs. Kodai Choujin",
      "url": "https://anilist.co/anime/3275",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1985-03-16"
     },
     {
      "id": 3276,
@@ -850,7 +947,8 @@
      "title": "Kinnikuman: Gyakushuu! Uchuu Kakure Choujin",
      "url": "https://anilist.co/anime/3276",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1985-07-13"
     },
     {
      "id": 3277,
@@ -858,7 +956,8 @@
      "title": "Kinnikuman: Haresugata! Seigi Choujin",
      "url": "https://anilist.co/anime/3277",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1985-12-21"
     },
     {
      "id": 3278,
@@ -866,7 +965,8 @@
      "title": "Kinnikuman: New York Kikiippatsu!",
      "url": "https://anilist.co/anime/3278",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-03-15"
     },
     {
      "id": 3279,
@@ -874,7 +974,8 @@
      "title": "Kinnikuman: Seigi Choujin vs. Senshi Choujin",
      "url": "https://anilist.co/anime/3279",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-12-20"
     },
     {
      "id": 6310,
@@ -882,7 +983,8 @@
      "title": "Kinnikuman II Sei",
      "url": "https://anilist.co/anime/6310",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-07-14"
     },
     {
      "id": 12279,
@@ -890,7 +992,8 @@
      "title": "Kinnikuman II Sei Muscle: Ninjin Soudatsu sen! Choujin Daisensou",
      "url": "https://anilist.co/anime/12279",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-07-20"
     }
    ],
    "est": true,
@@ -930,7 +1033,12 @@
    "length": 21,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx4443-n6I7pxFYCMtx.jpg",
    "aired": 52,
-   "services": [],
+   "services": [
+    "tb"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/7/duel-masters/season-2"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -940,7 +1048,8 @@
      "title": "Duel Masters",
      "url": "https://anilist.co/anime/1685",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2002-10-21"
     }
    ],
    "first": {
@@ -949,7 +1058,8 @@
     "title": "Duel Masters",
     "url": "https://anilist.co/anime/1685",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2002-10-21"
    },
    "related": "sequel",
    "est": true,
@@ -1002,7 +1112,8 @@
      "title": "Go Forward",
      "url": "https://anilist.co/anime/1617",
      "format": "TV",
-     "episodes": 4
+     "episodes": 4,
+     "start": "2003-08-18"
     }
    ],
    "first": {
@@ -1011,7 +1122,8 @@
     "title": "Go Forward",
     "url": "https://anilist.co/anime/1617",
     "format": "TV",
-    "episodes": 4
+    "episodes": 4,
+    "start": "2003-08-18"
    },
    "related": "sequel",
    "est": false,
@@ -1071,7 +1183,12 @@
    "length": 5,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/8701.jpg",
    "aired": 1,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/watch?v=XYa6v7uBrH4"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -1101,7 +1218,8 @@
      "title": "Hamtaro",
      "url": "https://anilist.co/anime/508",
      "format": "TV",
-     "episodes": 193
+     "episodes": 193,
+     "start": "2000-07-07"
     }
    ],
    "first": {
@@ -1110,7 +1228,8 @@
     "title": "Hamtaro",
     "url": "https://anilist.co/anime/508",
     "format": "TV",
-    "episodes": 193
+    "episodes": 193,
+    "start": "2000-07-07"
    },
    "related": "sequel",
    "extras": [
@@ -1120,7 +1239,8 @@
      "title": "Hamtaro Movie 1: Ham Ham Land Big Adventure",
      "url": "https://anilist.co/anime/7329",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-12-15"
     },
     {
      "id": 2399,
@@ -1128,7 +1248,8 @@
      "title": "Hamtaro: Hamtaro's Birthday! - 3000 Hammy Steps in Search of Mommy",
      "url": "https://anilist.co/anime/2399",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-11-21"
     },
     {
      "id": 7330,
@@ -1136,7 +1257,8 @@
      "title": "Tottoko Hamtaro Movie 2: Ham Ham Ham~Jya! Maboroshi no Princess",
      "url": "https://anilist.co/anime/7330",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-12-14"
     },
     {
      "id": 8949,
@@ -1144,7 +1266,8 @@
      "title": "Hamtaro: Ham-Hams Ahoy!",
      "url": "https://anilist.co/anime/8949",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2003-03-01"
     },
     {
      "id": 8108,
@@ -1152,7 +1275,8 @@
      "title": "Ham Ham Grand Prix - The Miracle of Aurora Valley ~Ribon-chan's Close Call~",
      "url": "https://anilist.co/anime/8108",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2003-12-13"
     },
     {
      "id": 8965,
@@ -1160,7 +1284,8 @@
      "title": "Tottoko Hamtaro OVA 3: Hamuchanzu to Niji no Kuni no Oujisama - Sekai de Ichiban no Takaramono",
      "url": "https://anilist.co/anime/8965",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2004-03-24"
     }
    ],
    "premiere": null,
@@ -1190,7 +1315,8 @@
      "title": "Mirmo Zibang!",
      "url": "https://anilist.co/anime/1744",
      "format": "TV",
-     "episodes": 78
+     "episodes": 78,
+     "start": "2002-04-06"
     },
     {
      "id": 170426,
@@ -1198,7 +1324,8 @@
      "title": "Wagamama☆Fairy Mirumo de Pon! Golden",
      "url": "https://anilist.co/anime/170426",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2003-10-07"
     }
    ],
    "first": {
@@ -1207,7 +1334,8 @@
     "title": "Mirmo Zibang!",
     "url": "https://anilist.co/anime/1744",
     "format": "TV",
-    "episodes": 78
+    "episodes": 78,
+    "start": "2002-04-06"
    },
    "related": "sequel",
    "premiere": null,
@@ -1257,7 +1385,8 @@
      "title": "Ganbare!! Tabuchi-kun!!",
      "url": "https://anilist.co/anime/116016",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1979-11-10"
     }
    ],
    "first": {
@@ -1266,12 +1395,14 @@
     "title": "Ganbare!! Tabuchi-kun!!",
     "url": "https://anilist.co/anime/116016",
     "format": "MOVIE",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1979-11-10"
    },
    "related": "spinoff",
    "est": true,
    "premiere": "2004-05-20",
    "time": "18:00",
+   "drop": true,
    "weekday": 3,
    "upcoming": [],
    "status": "FINISHED"
@@ -1283,7 +1414,7 @@
    "romaji": "Love♥Love?",
    "url": "https://myanimelist.net/anime/275",
    "episodes": 9,
-   "cover": "https://cdn.myanimelist.net/images/anime/1064/149848.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1064/149848.jpg",
    "length": 15,
    "services": [
     "hd"
@@ -1291,6 +1422,9 @@
    "dub": null,
    "note": null,
    "est": false,
+   "links": {
+    "hd": "https://www.hidive.com/tv/love-love"
+   },
    "premiere": "2004-05-03",
    "time": "09:36",
    "weekday": 0,
@@ -1304,7 +1438,7 @@
    "romaji": "Hit wo Nerae!",
    "url": "https://myanimelist.net/anime/964",
    "episodes": 8,
-   "cover": "https://cdn.myanimelist.net/images/anime/10/75237.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/10/75237.jpg",
    "length": 15,
    "services": [],
    "dub": null,
@@ -1368,6 +1502,10 @@
     "cr",
     "nf"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/paranoia-agent",
+    "nf": "https://www.netflix.com/title/70014551"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1392,6 +1530,10 @@
     "as",
     "nf"
    ],
+   "links": {
+    "as": "https://www.adultswim.com/videos/ghost-in-the-shell",
+    "nf": "https://www.netflix.com/title/70213091"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1401,7 +1543,8 @@
      "title": "Ghost in the Shell: Stand Alone Complex",
      "url": "https://anilist.co/anime/467",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2002-10-01"
     }
    ],
    "first": {
@@ -1410,7 +1553,8 @@
     "title": "Ghost in the Shell: Stand Alone Complex",
     "url": "https://anilist.co/anime/467",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2002-10-01"
    },
    "related": "sequel",
    "extras": [
@@ -1420,7 +1564,8 @@
      "title": "Ghost in the Shell: Stand Alone Complex: Tachikomatic Days",
      "url": "https://anilist.co/anime/1335",
      "format": "SPECIAL",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2002-12-21"
     }
    ],
    "est": false,
@@ -1446,6 +1591,11 @@
     "tb",
     "dp"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/pretty-cure",
+    "tb": "https://tubitv.com/series/1855/precure",
+    "dp": "https://www.disneyplus.com/browse/entity-1d36fbbe-0a91-468e-ac73-8d51337195fa"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1469,6 +1619,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/maria-watches-over-us"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1489,7 +1642,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1082-ScQYVPPpUNZZ.png",
    "aired": 24,
-   "services": [],
+   "services": [
+    "hd"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/movies/daphne-in-the-brilliant-blue-ova"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1585,7 +1743,8 @@
      "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
      "url": "https://anilist.co/anime/108039",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2019-04-29"
     },
     {
      "id": 80,
@@ -1593,7 +1752,8 @@
      "title": "Mobile Suit Gundam",
      "url": "https://anilist.co/anime/80",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1979-04-07"
     }
    ],
    "first": {
@@ -1602,7 +1762,8 @@
     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
     "url": "https://anilist.co/anime/108039",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2019-04-29"
    },
    "related": "spinoff",
    "extras": [
@@ -1612,7 +1773,8 @@
      "title": "Kidou Senshi SD Gundam",
      "url": "https://anilist.co/anime/2302",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1988-03-12"
     },
     {
      "id": 82,
@@ -1620,7 +1782,8 @@
      "title": "Mobile Suit Gundam 0080: War in the Pocket",
      "url": "https://anilist.co/anime/82",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1989-03-25"
     },
     {
      "id": 96,
@@ -1628,7 +1791,8 @@
      "title": "Mobile Fighter G Gundam",
      "url": "https://anilist.co/anime/96",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1994-04-22"
     },
     {
      "id": 90,
@@ -1636,7 +1800,8 @@
      "title": "Mobile Suit Gundam Wing",
      "url": "https://anilist.co/anime/90",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1995-04-07"
     },
     {
      "id": 81,
@@ -1644,7 +1809,8 @@
      "title": "Mobile Suit Gundam: The 08th MS Team",
      "url": "https://anilist.co/anime/81",
      "format": "OVA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "1996-01-25"
     },
     {
      "id": 92,
@@ -1652,7 +1818,8 @@
      "title": "After War Gundam X",
      "url": "https://anilist.co/anime/92",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "1996-04-05"
     },
     {
      "id": 4540,
@@ -1660,7 +1827,8 @@
      "title": "Gundam: Mission To The Rise",
      "url": "https://anilist.co/anime/4540",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1998-08-01"
     },
     {
      "id": 95,
@@ -1668,7 +1836,8 @@
      "title": "Turn A Gundam",
      "url": "https://anilist.co/anime/95",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "1999-04-09"
     },
     {
      "id": 3288,
@@ -1676,7 +1845,8 @@
      "title": "Gundam Evolve",
      "url": "https://anilist.co/anime/3288",
      "format": "OVA",
-     "episodes": 15
+     "episodes": 15,
+     "start": "2001-05-17"
     },
     {
      "id": 93,
@@ -1684,7 +1854,8 @@
      "title": "Mobile Suit Gundam Seed",
      "url": "https://anilist.co/anime/93",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2002-10-05"
     }
    ],
    "est": false,
@@ -1705,7 +1876,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx927-WpXdNDRbB7E6.png",
    "aired": 51,
-   "services": [],
+   "services": [
+    "tb"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/5/transformers-energon/season-1"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1715,7 +1891,8 @@
      "title": "Transformers: Armada",
      "url": "https://anilist.co/anime/1675",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2003-01-10"
     }
    ],
    "first": {
@@ -1724,7 +1901,8 @@
     "title": "Transformers: Armada",
     "url": "https://anilist.co/anime/1675",
     "format": "TV",
-    "episodes": 52
+    "episodes": 52,
+    "start": "2003-01-10"
    },
    "related": "sequel",
    "est": true,

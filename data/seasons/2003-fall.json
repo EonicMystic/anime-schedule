@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2003,
  "label": "Fall 2003",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -29,9 +29,17 @@
    "name": "Tubi",
    "color": "#7408ff"
   },
+  "pc": {
+   "name": "Peacock",
+   "color": "#e8b10b"
+  },
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -48,6 +56,9 @@
    "services": [
     "nf"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/70204980"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -70,6 +81,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/G9VHN9Q14/planetes?utm_source=editorial_cr&utm_medium=news&utm_campaign=article_driven&referrer=editorial_cr_news_article_driven"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -92,6 +106,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/gunslinger-girl"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -115,6 +132,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/gungrave",
+    "cr": "https://www.crunchyroll.com/gungrave"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -137,6 +158,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/lunar-legend-tsukihime"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -159,6 +183,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/chrono-crusade"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -182,6 +209,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/rumbling-hearts",
+    "cr": "https://www.crunchyroll.com/rumbling-hearts"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -201,7 +232,12 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1050-qQAPEPu1kNKP.jpg",
    "aired": 76,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/series-283890"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -225,6 +261,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/rod-the-tv",
+    "cr": "http://www.crunchyroll.com/rod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -234,7 +274,8 @@
      "title": "R.O.D - READ OR DIE",
      "url": "https://anilist.co/anime/208",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2001-05-23"
     }
    ],
    "first": {
@@ -243,10 +284,12 @@
     "title": "R.O.D - READ OR DIE",
     "url": "https://anilist.co/anime/208",
     "format": "OVA",
-    "episodes": 3
+    "episodes": 3,
+    "start": "2001-05-23"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "2003-09-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -266,6 +309,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/maburaho"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -328,6 +374,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/peacemaker"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -350,6 +399,9 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/017135s/requiem-from-the-darkness"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -381,7 +433,8 @@
      "title": "Ai Yori Aoshi",
      "url": "https://anilist.co/anime/53",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2002-04-11"
     }
    ],
    "first": {
@@ -390,7 +443,8 @@
     "title": "Ai Yori Aoshi",
     "url": "https://anilist.co/anime/53",
     "format": "TV",
-    "episodes": 24
+    "episodes": 24,
+    "start": "2002-04-11"
    },
    "related": "sequel",
    "extras": [
@@ -400,7 +454,8 @@
      "title": "Ai Yori Aoshi: Yumegatari",
      "url": "https://anilist.co/anime/6709",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-04-01"
     }
    ],
    "est": false,
@@ -423,6 +478,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/season/18905"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -442,7 +500,14 @@
    "length": 6,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx1055-k99fJWHZoKy3.png",
    "aired": 6,
-   "services": [],
+   "services": [
+    "nf",
+    "pv"
+   ],
+   "links": {
+    "nf": "https://www.netflix.com/",
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02bc0944-c75a-e44d-78f0-b3276f1cfda3"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -452,7 +517,8 @@
      "title": "BLAME! PROLOGUE",
      "url": "https://anilist.co/anime/3430",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2007-09-07"
     }
    ],
    "first": {
@@ -461,12 +527,14 @@
     "title": "BLAME! PROLOGUE",
     "url": "https://anilist.co/anime/3430",
     "format": "OVA",
-    "episodes": 2
+    "episodes": 2,
+    "start": "2007-09-07"
    },
    "related": "sequel",
    "est": true,
    "premiere": "2003-10-23",
    "time": "18:00",
+   "drop": true,
    "weekday": 3,
    "upcoming": [],
    "status": "FINISHED"
@@ -484,8 +552,15 @@
    "services": [
     "cr",
     "tb",
-    "rc"
+    "rc",
+    "ov"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/yamibo-darkness-the-hat-and-travelers-of-the-books",
+    "tb": "https://tubitv.com/series/4687/yamibo-darkness-the-hat-and-the-travelers-of-the-books",
+    "rc": "https://www.retrocrush.tv/series/017350s/yamibo%3A-darkness%2C-the-hat-and-the-travelers-of-the-books",
+    "ov": "https://oceanveil.net/anime_titles/311"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -495,7 +570,8 @@
      "title": "Toka Gettan, The Moonlight Lady Returns",
      "url": "https://anilist.co/anime/2105",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2007-04-03"
     }
    ],
    "first": {
@@ -504,7 +580,8 @@
     "title": "Toka Gettan, The Moonlight Lady Returns",
     "url": "https://anilist.co/anime/2105",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2007-04-03"
    },
    "related": "spinoff",
    "est": false,
@@ -534,7 +611,8 @@
      "title": "Takahashi Rumiko Anthology",
      "url": "https://anilist.co/anime/2486",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2003-07-06"
     }
    ],
    "first": {
@@ -543,7 +621,8 @@
     "title": "Takahashi Rumiko Anthology",
     "url": "https://anilist.co/anime/2486",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2003-07-06"
    },
    "related": "sequel",
    "est": true,
@@ -575,7 +654,8 @@
      "title": "Saiyuki",
      "url": "https://anilist.co/anime/129",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2000-04-04"
     }
    ],
    "first": {
@@ -584,7 +664,8 @@
     "title": "Saiyuki",
     "url": "https://anilist.co/anime/129",
     "format": "TV",
-    "episodes": 50
+    "episodes": 50,
+    "start": "2000-04-04"
    },
    "related": "sequel",
    "extras": [
@@ -594,7 +675,8 @@
      "title": "Saiyuuki",
      "url": "https://anilist.co/anime/3218",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1999-04-23"
     },
     {
      "id": 484,
@@ -602,7 +684,8 @@
      "title": "Saiyuki Requiem",
      "url": "https://anilist.co/anime/484",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-08-18"
     },
     {
      "id": 4476,
@@ -610,7 +693,8 @@
      "title": "Saiyuki Interactive",
      "url": "https://anilist.co/anime/4476",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-09-19"
     },
     {
      "id": 2143,
@@ -618,7 +702,8 @@
      "title": "Saiyuuki RELOAD: burial",
      "url": "https://anilist.co/anime/2143",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2007-04-28"
     },
     {
      "id": 9088,
@@ -626,7 +711,8 @@
      "title": "Saiyuuki Gaiden",
      "url": "https://anilist.co/anime/9088",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2011-03-25"
     },
     {
      "id": 17137,
@@ -634,7 +720,8 @@
      "title": "Saiyuuki Gaiden: Kouge no Shou",
      "url": "https://anilist.co/anime/17137",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2013-04-26"
     }
    ],
    "est": false,
@@ -664,7 +751,8 @@
      "title": "MegaMan NT Warrior",
      "url": "https://anilist.co/anime/1710",
      "format": "TV",
-     "episodes": 56
+     "episodes": 56,
+     "start": "2002-03-04"
     }
    ],
    "first": {
@@ -673,7 +761,8 @@
     "title": "MegaMan NT Warrior",
     "url": "https://anilist.co/anime/1710",
     "format": "TV",
-    "episodes": 56
+    "episodes": 56,
+    "start": "2002-03-04"
    },
    "related": "sequel",
    "est": true,
@@ -693,7 +782,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b56-u0q9CHIgtbQG.jpg",
    "aired": 13,
-   "services": [],
+   "services": [
+    "tb"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300006488/avenger-subbed/season-1"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -716,6 +810,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/the-galaxy-railways"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -785,7 +882,8 @@
      "title": "UFO Ultramaiden Valkyrie",
      "url": "https://anilist.co/anime/1127",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2002-07-04"
     }
    ],
    "first": {
@@ -794,7 +892,8 @@
     "title": "UFO Ultramaiden Valkyrie",
     "url": "https://anilist.co/anime/1127",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2002-07-04"
    },
    "related": "sequel",
    "est": false,
@@ -817,6 +916,9 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/015010s/black-jack"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -826,7 +928,8 @@
      "title": "Black Jack (TV): Hizouban Specials",
      "url": "https://anilist.co/anime/4071",
      "format": "SPECIAL",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2006-07-17"
     }
    ],
    "first": {
@@ -835,11 +938,14 @@
     "title": "Black Jack (TV): Hizouban Specials",
     "url": "https://anilist.co/anime/4071",
     "format": "SPECIAL",
-    "episodes": 2
+    "episodes": 2,
+    "start": "2006-07-17"
    },
    "related": "spinoff",
-   "premiere": null,
+   "premiere": "2003-12-22",
+   "dateEst": true,
    "time": null,
+   "drop": true,
    "weekday": null,
    "est": false,
    "upcoming": [],
@@ -865,7 +971,8 @@
      "title": "Popolocrois Monogatari",
      "url": "https://anilist.co/anime/4191",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "1998-10-04"
     }
    ],
    "first": {
@@ -874,7 +981,8 @@
     "title": "Popolocrois Monogatari",
     "url": "https://anilist.co/anime/4191",
     "format": "TV",
-    "episodes": 25
+    "episodes": 25,
+    "start": "1998-10-04"
    },
    "related": "sequel",
    "est": true,
@@ -904,7 +1012,8 @@
      "title": "Nangoku Shounen Papuwa-kun",
      "url": "https://anilist.co/anime/2503",
      "format": "TV",
-     "episodes": 42
+     "episodes": 42,
+     "start": "1992-10-10"
     }
    ],
    "first": {
@@ -913,7 +1022,8 @@
     "title": "Nangoku Shounen Papuwa-kun",
     "url": "https://anilist.co/anime/2503",
     "format": "TV",
-    "episodes": 42
+    "episodes": 42,
+    "start": "1992-10-10"
    },
    "related": "sequel",
    "est": false,
@@ -983,7 +1093,8 @@
      "title": "Mirmo Zibang!",
      "url": "https://anilist.co/anime/1744",
      "format": "TV",
-     "episodes": 78
+     "episodes": 78,
+     "start": "2002-04-06"
     }
    ],
    "first": {
@@ -992,7 +1103,8 @@
     "title": "Mirmo Zibang!",
     "url": "https://anilist.co/anime/1744",
     "format": "TV",
-    "episodes": 78
+    "episodes": 78,
+    "start": "2002-04-06"
    },
    "related": "sequel",
    "premiere": null,
@@ -1013,11 +1125,20 @@
    "length": 12,
    "services": [
     "cr",
-    "pv"
+    "pv",
+    "tb",
+    "rc",
+    "pc"
    ],
    "dub": null,
    "note": null,
    "est": false,
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.fab1744d-c60a-432b-8dda-d4a082ea1c31",
+    "tb": "https://tubitv.com/series/300005225/cromartie-high-school/season-1",
+    "rc": "https://www.retrocrush.tv/watch/DMR00003145/i-used-to-be-a-bad-boy-bragging-contest",
+    "pc": "https://www.peacocktv.com/watch/asset/tv/cromartie-high-school/5296036645860338112/seasons/1/episodes/i-used-to-be-a-bad-boy-bragging-contest-episode-1/0ca46b4a-22de-3f8e-8983-5ad42eaf7d90"
+   },
    "premiere": "2003-10-03",
    "time": "09:01",
    "weekday": 4,
@@ -1031,7 +1152,7 @@
    "romaji": "Battle Programmer Shirase",
    "url": "https://myanimelist.net/anime/579",
    "episodes": 15,
-   "cover": "https://cdn.myanimelist.net/images/anime/1561/152505.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1561/152505.jpg",
    "length": 12,
    "services": [
     "hd"
@@ -1039,6 +1160,9 @@
    "dub": null,
    "note": null,
    "est": false,
+   "links": {
+    "hd": "https://www.hidive.com/tv/bps-battle-programmer-shirase"
+   },
    "premiere": "2003-10-03",
    "time": "18:01",
    "weekday": 4,
@@ -1099,6 +1223,11 @@
     "tb",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/full-metal-panic-fumoffu",
+    "cr": "https://www.crunchyroll.com/full-metal-panic-fumoffu",
+    "tb": "https://tubitv.com/series/2377/full_metal_panic_fumoffu"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1108,7 +1237,8 @@
      "title": "Full Metal Panic!",
      "url": "https://anilist.co/anime/71",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2002-01-08"
     },
     {
      "id": 73,
@@ -1116,7 +1246,8 @@
      "title": "Full Metal Panic! The Second Raid",
      "url": "https://anilist.co/anime/73",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2005-07-14"
     }
    ],
    "first": {
@@ -1125,7 +1256,8 @@
     "title": "Full Metal Panic!",
     "url": "https://anilist.co/anime/71",
     "format": "TV",
-    "episodes": 24
+    "episodes": 24,
+    "start": "2002-01-08"
    },
    "related": "spinoff",
    "est": false,
@@ -1171,6 +1303,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/please-twins",
+    "cr": "https://www.crunchyroll.com/please-twins"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1180,7 +1316,8 @@
      "title": "Please☆Teacher!",
      "url": "https://anilist.co/anime/195",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2002-01-10"
     }
    ],
    "first": {
@@ -1189,7 +1326,8 @@
     "title": "Please☆Teacher!",
     "url": "https://anilist.co/anime/195",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2002-01-10"
    },
    "related": "spinoff",
    "extras": [
@@ -1199,7 +1337,8 @@
      "title": "Please☆Teacher: Marie Love Theater",
      "url": "https://anilist.co/anime/7474",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-10-25"
     }
    ],
    "est": false,
@@ -1245,6 +1384,31 @@
     "hu",
     "hd"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/popotan",
+    "hd": "https://www.hidive.com/tv/popotan"
+   },
+   "dub": null,
+   "note": null,
+   "premiere": "2003-07-18",
+   "dateEst": true,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "FINISHED",
+   "continuing": "Summer 2003"
+  },
+  {
+   "id": null,
+   "malId": 4801,
+   "title": "Michel",
+   "romaji": "Suhoyojeong Michel",
+   "url": "https://myanimelist.net/anime/4801",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/8/9197.webp",
+   "length": 25,
+   "services": [],
    "dub": null,
    "note": null,
    "premiere": null,
@@ -1252,7 +1416,27 @@
    "weekday": null,
    "est": false,
    "upcoming": [],
-   "status": "FINISHED",
+   "status": null,
+   "continuing": "Summer 2003"
+  },
+  {
+   "id": null,
+   "malId": 15479,
+   "title": "My Little Fox",
+   "romaji": "Hey Yo Yorang",
+   "url": "https://myanimelist.net/anime/15479",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/7/42931.jpg",
+   "length": 24,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2003-07-22",
+   "time": "18:00",
+   "weekday": 1,
+   "upcoming": [],
+   "status": null,
    "continuing": "Summer 2003"
   }
  ]

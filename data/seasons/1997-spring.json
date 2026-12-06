@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1997,
  "label": "Spring 1997",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -25,6 +25,10 @@
    "name": "Hulu",
    "color": "#1ce783"
   },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
+  },
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
@@ -45,9 +49,14 @@
     "nf",
     "pv"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/70297439",
+    "pv": "https://www.primevideo.com/detail/0GWVS8NQ60JX2JW01AJ7FZZFIH"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1997-04-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -67,9 +76,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/revolutionary-girl-utena"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1997-04-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -90,6 +103,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/slayers-try",
+    "cr": "https://www.crunchyroll.com/the-slayers"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -99,7 +116,8 @@
      "title": "The Slayers",
      "url": "https://anilist.co/anime/534",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1995-04-07"
     },
     {
      "id": 535,
@@ -107,7 +125,8 @@
      "title": "The Slayers Next",
      "url": "https://anilist.co/anime/535",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1996-04-05"
     }
    ],
    "first": {
@@ -116,7 +135,8 @@
     "title": "The Slayers",
     "url": "https://anilist.co/anime/534",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1995-04-07"
    },
    "related": "sequel",
    "extras": [
@@ -126,7 +146,8 @@
      "title": "Slayers: The Motion Picture",
      "url": "https://anilist.co/anime/536",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-07-29"
     },
     {
      "id": 1170,
@@ -134,7 +155,8 @@
      "title": "Slayers: The Book of Spells",
      "url": "https://anilist.co/anime/1170",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1996-07-25"
     },
     {
      "id": 1171,
@@ -142,10 +164,12 @@
      "title": "Slayers Excellent",
      "url": "https://anilist.co/anime/1171",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1998-10-25"
     }
    ],
-   "premiere": null,
+   "premiere": "1997-04-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -186,9 +210,13 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/tenchi-in-tokyo"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1997-04-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -205,10 +233,18 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx110-KB2VJ8Qp3WD6.jpg",
    "aired": 52,
-   "services": [],
+   "services": [
+    "cr",
+    "tb"
+   ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/series-278651",
+    "tb": "https://tubitv.com/series/300014595/true-cooking-master-boy/season-1"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1997-04-27",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -230,7 +266,8 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1997-05-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -271,9 +308,14 @@
     "rc",
     "pv"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/019745s/hakugei%3A-legend-of-the-moby-dick",
+    "pv": "https://www.amazon.com/gp/video/detail/B09K9HNWX2/ref=atv_wl_hom_7_c_unkc_1_1"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1997-04-09",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -373,9 +415,13 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/hareluya-ii-boy"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1997-04-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -455,9 +501,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GDKHZEJEK/the-king-of-braves-gaogaigar"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1997-02-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -506,7 +556,8 @@
      "title": "Bakusou Kyoudai Let's & Go!!",
      "url": "https://anilist.co/anime/2705",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1996-01-08"
     }
    ],
    "first": {
@@ -515,7 +566,8 @@
     "title": "Bakusou Kyoudai Let's & Go!!",
     "url": "https://anilist.co/anime/2705",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1996-01-08"
    },
    "related": "sequel",
    "extras": [
@@ -525,7 +577,8 @@
      "title": "Bakusou Kyoudai Let's & Go!! Special",
      "url": "https://anilist.co/anime/9857",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1996-12-30"
     }
    ],
    "premiere": null,

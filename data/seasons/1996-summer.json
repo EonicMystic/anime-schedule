@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 1996,
  "label": "Summer 1996",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -20,6 +20,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -33,10 +37,13 @@
    "length": 26,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3545-rhUDPxf7DsBQ.png",
    "aired": 344,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1996-06-16",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -117,7 +124,8 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1996-04-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -138,6 +146,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "https://www.hulu.com/sailor-moon"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -147,7 +158,8 @@
      "title": "Sailor Moon",
      "url": "https://anilist.co/anime/530",
      "format": "TV",
-     "episodes": 46
+     "episodes": 46,
+     "start": "1992-03-07"
     },
     {
      "id": 740,
@@ -155,7 +167,8 @@
      "title": "Sailor Moon R",
      "url": "https://anilist.co/anime/740",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1993-03-06"
     },
     {
      "id": 532,
@@ -163,7 +176,8 @@
      "title": "Sailor Moon S",
      "url": "https://anilist.co/anime/532",
      "format": "TV",
-     "episodes": 38
+     "episodes": 38,
+     "start": "1994-03-19"
     },
     {
      "id": 1239,
@@ -171,7 +185,8 @@
      "title": "Sailor Moon SuperS",
      "url": "https://anilist.co/anime/1239",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "1995-03-04"
     }
    ],
    "first": {
@@ -180,7 +195,8 @@
     "title": "Sailor Moon",
     "url": "https://anilist.co/anime/530",
     "format": "TV",
-    "episodes": 46
+    "episodes": 46,
+    "start": "1992-03-07"
    },
    "related": "sequel",
    "extras": [
@@ -190,7 +206,8 @@
      "title": "Sailor Moon R: The Movie",
      "url": "https://anilist.co/anime/531",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1993-12-05"
     },
     {
      "id": 997,
@@ -198,7 +215,8 @@
      "title": "Sailor Moon S Movie: Hearts in Ice",
      "url": "https://anilist.co/anime/997",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1994-12-04"
     },
     {
      "id": 3076,
@@ -206,7 +224,8 @@
      "title": "Bishoujo Senshi Sailor Moon SuperS Special",
      "url": "https://anilist.co/anime/3076",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1995-04-08"
     },
     {
      "id": 1240,
@@ -214,7 +233,8 @@
      "title": "Sailor Moon SuperS the Movie: Black Dream Hole",
      "url": "https://anilist.co/anime/1240",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-12-23"
     },
     {
      "id": 1278,
@@ -222,10 +242,12 @@
      "title": "Sailor Moon SuperS Plus: Ami's First Love",
      "url": "https://anilist.co/anime/1278",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-12-23"
     }
    ],
-   "premiere": null,
+   "premiere": "1996-03-09",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -246,9 +268,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://crunchyroll.com/series/G8DHV78G9/kodocha"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1996-04-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -270,6 +296,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/the-slayers-next",
+    "cr": "https://www.crunchyroll.com/the-slayers"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -279,7 +309,8 @@
      "title": "The Slayers",
      "url": "https://anilist.co/anime/534",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1995-04-07"
     }
    ],
    "first": {
@@ -288,7 +319,8 @@
     "title": "The Slayers",
     "url": "https://anilist.co/anime/534",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1995-04-07"
    },
    "related": "sequel",
    "extras": [
@@ -298,7 +330,8 @@
      "title": "Slayers: The Motion Picture",
      "url": "https://anilist.co/anime/536",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-07-29"
     },
     {
      "id": 1170,
@@ -306,7 +339,8 @@
      "title": "Slayers: The Book of Spells",
      "url": "https://anilist.co/anime/1170",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1996-07-25"
     },
     {
      "id": 1171,
@@ -314,10 +348,12 @@
      "title": "Slayers Excellent",
      "url": "https://anilist.co/anime/1171",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1998-10-25"
     }
    ],
-   "premiere": null,
+   "premiere": "1996-04-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -338,6 +374,9 @@
    "services": [
     "tb"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/300014179/after-war-gundam-x"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -347,7 +386,8 @@
      "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
      "url": "https://anilist.co/anime/108039",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2019-04-29"
     },
     {
      "id": 80,
@@ -355,7 +395,8 @@
      "title": "Mobile Suit Gundam",
      "url": "https://anilist.co/anime/80",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1979-04-07"
     }
    ],
    "first": {
@@ -364,7 +405,8 @@
     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
     "url": "https://anilist.co/anime/108039",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2019-04-29"
    },
    "related": "spinoff",
    "extras": [
@@ -374,7 +416,8 @@
      "title": "Kidou Senshi SD Gundam",
      "url": "https://anilist.co/anime/2302",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1988-03-12"
     },
     {
      "id": 82,
@@ -382,7 +425,8 @@
      "title": "Mobile Suit Gundam 0080: War in the Pocket",
      "url": "https://anilist.co/anime/82",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1989-03-25"
     },
     {
      "id": 96,
@@ -390,7 +434,8 @@
      "title": "Mobile Fighter G Gundam",
      "url": "https://anilist.co/anime/96",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1994-04-22"
     },
     {
      "id": 90,
@@ -398,7 +443,8 @@
      "title": "Mobile Suit Gundam Wing",
      "url": "https://anilist.co/anime/90",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1995-04-07"
     },
     {
      "id": 81,
@@ -406,10 +452,12 @@
      "title": "Mobile Suit Gundam: The 08th MS Team",
      "url": "https://anilist.co/anime/81",
      "format": "OVA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "1996-01-25"
     }
    ],
-   "premiere": null,
+   "premiere": "1996-04-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -448,10 +496,13 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/3010.jpg",
    "aired": 52,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1996-04-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -469,10 +520,16 @@
    "length": 22,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx286-F7VBU6hw5Sfn.png",
    "aired": 25,
-   "services": [],
+   "services": [
+    "tb"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300022256/bt-x-doblado/season-1"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1996-04-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -490,10 +547,13 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2817-mB2pQYkCZQt1.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1996-04-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -536,6 +596,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/vs-knight-lamune-40-fire",
+    "rc": "https://www.retrocrush.tv/series/021404s/vs-knight-lamune-40-fire"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -545,7 +609,8 @@
      "title": "NG Knight Lamune & 40",
      "url": "https://anilist.co/anime/2084",
      "format": "TV",
-     "episodes": 38
+     "episodes": 38,
+     "start": "1990-04-06"
     }
    ],
    "first": {
@@ -554,7 +619,8 @@
     "title": "NG Knight Lamune & 40",
     "url": "https://anilist.co/anime/2084",
     "format": "TV",
-    "episodes": 38
+    "episodes": 38,
+    "start": "1990-04-06"
    },
    "related": "sequel",
    "extras": [
@@ -564,7 +630,8 @@
      "title": "NG Knight Lamune & 40 EX",
      "url": "https://anilist.co/anime/2085",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1991-07-21"
     },
     {
      "id": 2086,
@@ -572,10 +639,12 @@
      "title": "NG Knight Lamune & 40 DX",
      "url": "https://anilist.co/anime/2086",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1993-06-23"
     }
    ],
-   "premiere": null,
+   "premiere": "1996-04-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -666,7 +735,8 @@
      "title": "Ijiwaru Baa-san",
      "url": "https://anilist.co/anime/20079",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "1970-09-03"
     }
    ],
    "first": {
@@ -675,7 +745,8 @@
     "title": "Ijiwaru Baa-san",
     "url": "https://anilist.co/anime/20079",
     "format": "TV",
-    "episodes": 39
+    "episodes": 39,
+    "start": "1970-09-03"
    },
    "related": "sequel",
    "premiere": null,

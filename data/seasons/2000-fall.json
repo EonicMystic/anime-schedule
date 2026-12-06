@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2000,
  "label": "Fall 2000",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -47,6 +47,11 @@
     "pv",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/inuyasha",
+    "nf": "http://www.netflix.com/title/70204995",
+    "pv": "https://www.amazon.com/gp/video/detail/B0B5W1QLLZ/ref=atv_dp_season_select_s1"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -71,6 +76,11 @@
     "nf",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/hajime-no-ippo-the-fighting",
+    "nf": "https://www.netflix.com/title/80995578",
+    "rc": "https://www.retrocrush.tv/details/DMR00006769/Hajime-no-Ippo-(Original-Japanese)"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -96,6 +106,12 @@
     "rc",
     "tb"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/ghost-stories",
+    "pv": "https://www.amazon.com/gp/video/detail/B08MBFRYHR/",
+    "rc": "https://www.retrocrush.tv/details/DMR00006238/Ghost-Stories-(Original-Japanese)",
+    "tb": "https://tubitv.com/series/300016333/ghost-stories-dubbed"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -119,6 +135,10 @@
     "rc",
     "cr"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/details/DMR00021032",
+    "cr": "https://www.crunchyroll.com/series/G9VHN9DXX/gravitation"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -143,6 +163,11 @@
     "tb",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/vandread",
+    "tb": "https://tubitv.com/series/2373/vandread",
+    "cr": "https://www.crunchyroll.com/vandread"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -172,7 +197,8 @@
      "title": "Azumanga Daioh",
      "url": "https://anilist.co/anime/66",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2002-04-09"
     }
    ],
    "first": {
@@ -181,7 +207,8 @@
     "title": "Azumanga Daioh",
     "url": "https://anilist.co/anime/66",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2002-04-09"
    },
    "related": "spinoff",
    "premiere": null,
@@ -364,6 +391,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/G0XHWM1PX/hiwou-war-chronicles"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -432,7 +462,8 @@
      "title": "Tottoko Hamtarou (2012)",
      "url": "https://anilist.co/anime/118641",
      "format": "TV",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2012-04-07"
     }
    ],
    "first": {
@@ -441,7 +472,8 @@
     "title": "Tottoko Hamtarou (2012)",
     "url": "https://anilist.co/anime/118641",
     "format": "TV",
-    "episodes": 2
+    "episodes": 2,
+    "start": "2012-04-07"
    },
    "related": "spinoff",
    "est": false,
@@ -493,7 +525,8 @@
      "title": "Medabots",
      "url": "https://anilist.co/anime/1138",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "1999-07-02"
     }
    ],
    "first": {
@@ -502,7 +535,8 @@
     "title": "Medabots",
     "url": "https://anilist.co/anime/1138",
     "format": "TV",
-    "episodes": 52
+    "episodes": 52,
+    "start": "1999-07-02"
    },
    "related": "sequel",
    "est": false,
@@ -553,6 +587,26 @@
    "weekday": 1,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Summer 2000"
+  },
+  {
+   "id": null,
+   "malId": 48347,
+   "title": "King of Taekwondo Kang Taepoong",
+   "romaji": "Taekwon-wang Gang Taepung",
+   "url": "https://myanimelist.net/anime/48347",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1214/114454.jpg",
+   "length": 22,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Summer 2000"
   }
  ]

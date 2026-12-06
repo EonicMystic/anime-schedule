@@ -3,11 +3,19 @@
  "season": "Winter",
  "year": 1984,
  "label": "Winter 1984",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   }
  },
  "shows": [
@@ -158,12 +166,20 @@
    "romaji": "Anime 80-nichikan Sekai Isshuu",
    "url": "https://myanimelist.net/anime/2579",
    "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/12/69559.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/12/69559.jpg",
    "length": 25,
-   "services": [],
+   "services": [
+    "tb",
+    "pv"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "tb": "https://tubitv.com/series/300012906/around-the-world-with-willy-fog/season-1",
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e74bd200-6069-4910-91fb-1d19fff2b90a"
+   },
+   "premiere": "1984-01-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -204,7 +220,8 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1983-10-13",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -225,9 +242,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/robotech"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1983-10-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -287,10 +308,16 @@
    "length": 26,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2572.jpg",
    "aired": 52,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.6c45fba6-03a5-46d3-8b13-2c3318dda50b"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1983-10-10",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

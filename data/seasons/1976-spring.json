@@ -3,8 +3,13 @@
  "season": "Spring",
  "year": 1976,
  "label": "Spring 1976",
- "updated": "2026-12-01T04:56-0600",
- "services": {},
+ "updated": "2026-12-06T05:21-0600",
+ "services": {
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  }
+ },
  "shows": [
   {
    "id": 1068,
@@ -166,7 +171,8 @@
      "title": "Don Chuck Stories",
      "url": "https://anilist.co/anime/2575",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1975-04-05"
     }
    ],
    "first": {
@@ -175,7 +181,8 @@
     "title": "Don Chuck Stories",
     "url": "https://anilist.co/anime/2575",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1975-04-05"
    },
    "related": "sequel",
    "premiere": null,
@@ -214,10 +221,16 @@
    "length": 26,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1663-XhVJImkgFSOE.png",
    "aired": 52,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ad3138c8-4bf2-4bea-8fed-3487c26c07d0"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1976-01-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -287,7 +300,8 @@
      "title": "Manga Nippon Mukashibanashi",
      "url": "https://anilist.co/anime/10282",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "1975-01-07"
     }
    ],
    "first": {
@@ -296,7 +310,8 @@
     "title": "Manga Nippon Mukashibanashi",
     "url": "https://anilist.co/anime/10282",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "1975-01-07"
    },
    "related": "sequel",
    "premiere": null,

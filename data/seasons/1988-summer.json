@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 1988,
  "label": "Summer 1988",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -20,6 +20,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -95,6 +99,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/city-hunter",
+    "rc": "https://www.retrocrush.tv/series/018865s/city-hunter"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -104,7 +112,8 @@
      "title": "City Hunter",
      "url": "https://anilist.co/anime/1470",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1987-04-06"
     }
    ],
    "first": {
@@ -113,10 +122,12 @@
     "title": "City Hunter",
     "url": "https://anilist.co/anime/1470",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1987-04-06"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1988-04-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -140,9 +151,16 @@
     "tb",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/samurai-troopers",
+    "pv": "https://www.amazon.com/dp/B07RSSZCLW/",
+    "tb": "https://tubitv.com/series/4444/legendary_armor_samurai_troopers",
+    "rc": "https://www.retrocrush.tv/series/012811s/samurai-troopers-(ronin-warriors)"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1988-04-30",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -223,10 +241,16 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3837-ndUUnFPysgM3.jpg",
    "aired": 45,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLZxqqBY932ILUztJ6I5qMqOhkGbkxB55I"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1988-04-15",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -254,7 +278,8 @@
      "title": "Transformers The Headmasters",
      "url": "https://anilist.co/anime/925",
      "format": "TV",
-     "episodes": 35
+     "episodes": 35,
+     "start": "1987-07-03"
     }
    ],
    "first": {
@@ -263,7 +288,8 @@
     "title": "Transformers The Headmasters",
     "url": "https://anilist.co/anime/925",
     "format": "TV",
-    "episodes": 35
+    "episodes": 35,
+    "start": "1987-07-03"
    },
    "related": "sequel",
    "premiere": null,
@@ -294,7 +320,8 @@
      "title": "Lady Lady!!",
      "url": "https://anilist.co/anime/2227",
      "format": "TV",
-     "episodes": 21
+     "episodes": 21,
+     "start": "1987-10-21"
     }
    ],
    "first": {
@@ -303,7 +330,8 @@
     "title": "Lady Lady!!",
     "url": "https://anilist.co/anime/2227",
     "format": "TV",
-    "episodes": 21
+    "episodes": 21,
+    "start": "1987-10-21"
    },
    "related": "sequel",
    "premiere": null,
@@ -438,6 +466,65 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Spring 1988"
+  },
+  {
+   "id": null,
+   "malId": 37714,
+   "title": "Shin Manga Naruhodo Monogatari",
+   "romaji": "Shin Manga Naruhodo Monogatari",
+   "url": "https://myanimelist.net/anime/37714",
+   "episodes": 40,
+   "cover": "https://cdn.myanimelist.net/images/anime/1129/91822.jpg",
+   "length": 20,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 10135,
+     "malId": 10135,
+     "title": "Manga Hajimete Monogatari",
+     "url": "https://anilist.co/anime/10135",
+     "format": "TV",
+     "episodes": 305,
+     "start": "1978-05-06"
+    },
+    {
+     "id": 10136,
+     "malId": 10136,
+     "title": "Manga Doushite Monogatari",
+     "url": "https://anilist.co/anime/10136",
+     "format": "TV",
+     "episodes": 100,
+     "start": "1984-04-07"
+    },
+    {
+     "id": 10137,
+     "malId": 10137,
+     "title": "Manga Naruhodo Monogatari",
+     "url": "https://anilist.co/anime/10137",
+     "format": "TV",
+     "episodes": 102,
+     "start": "1986-04-05"
+    }
+   ],
+   "first": {
+    "id": 10135,
+    "malId": 10135,
+    "title": "Manga Hajimete Monogatari",
+    "url": "https://anilist.co/anime/10135",
+    "format": "TV",
+    "episodes": 305,
+    "start": "1978-05-06"
+   },
+   "related": "sequel",
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Spring 1988"
   }
  ]

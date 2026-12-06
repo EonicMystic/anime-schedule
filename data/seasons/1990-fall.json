@@ -3,8 +3,13 @@
  "season": "Fall",
  "year": 1990,
  "label": "Fall 1990",
- "updated": "2026-12-01T04:56-0600",
- "services": {},
+ "updated": "2026-12-06T05:21-0600",
+ "services": {
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
+  }
+ },
  "shows": [
   {
    "id": 5274,
@@ -166,7 +171,8 @@
      "title": "Momotaro Densetsu",
      "url": "https://anilist.co/anime/11533",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1989-10-02"
     }
    ],
    "first": {
@@ -175,7 +181,8 @@
     "title": "Momotaro Densetsu",
     "url": "https://anilist.co/anime/11533",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1989-10-02"
    },
    "related": "sequel",
    "premiere": null,
@@ -192,7 +199,7 @@
    "romaji": "Happyakuyachou Hyouri Kewaishi",
    "url": "https://myanimelist.net/anime/11545",
    "episodes": 16,
-   "cover": "https://cdn.myanimelist.net/images/anime/1985/148051.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1985/148051.webp",
    "length": 11,
    "services": [],
    "dub": null,
@@ -214,10 +221,13 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2543-60SVluvBkiC8.jpg",
    "aired": 52,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1990-07-29",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -244,6 +254,26 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Summer 1990"
+  },
+  {
+   "id": null,
+   "malId": 32136,
+   "title": "The Flying Superboard",
+   "romaji": "Narara Superboard",
+   "url": "https://myanimelist.net/anime/32136",
+   "episodes": 54,
+   "cover": "https://cdn.myanimelist.net/images/anime/7/77220.webp",
+   "length": 22,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Summer 1990"
   }
  ]

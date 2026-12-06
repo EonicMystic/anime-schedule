@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 1987,
  "label": "Summer 1987",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -55,7 +55,8 @@
      "title": "Machine Robo: Revenge of Chronos",
      "url": "https://anilist.co/anime/3676",
      "format": "TV",
-     "episodes": 47
+     "episodes": 47,
+     "start": "1986-07-03"
     }
    ],
    "first": {
@@ -64,7 +65,8 @@
     "title": "Machine Robo: Revenge of Chronos",
     "url": "https://anilist.co/anime/3676",
     "format": "TV",
-    "episodes": 47
+    "episodes": 47,
+    "start": "1986-07-03"
    },
    "related": "sequel",
    "premiere": null,
@@ -107,9 +109,14 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/city-hunter",
+    "rc": "https://www.retrocrush.tv/series/018865s/city-hunter"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1987-04-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -131,9 +138,14 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/kimagure-orange-road",
+    "rc": "https://www.retrocrush.tv/details/DMR00000056/Kimagure-Orange-Road"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1987-04-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -154,6 +166,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/fist-of-the-north-star"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -163,7 +178,8 @@
      "title": "Fist of the Blue Sky",
      "url": "https://anilist.co/anime/1541",
      "format": "TV",
-     "episodes": 22
+     "episodes": 22,
+     "start": "2006-10-05"
     },
     {
      "id": 967,
@@ -171,7 +187,8 @@
      "title": "Fist of the North Star",
      "url": "https://anilist.co/anime/967",
      "format": "TV",
-     "episodes": 109
+     "episodes": 109,
+     "start": "1984-10-04"
     }
    ],
    "first": {
@@ -180,10 +197,12 @@
     "title": "Fist of the Blue Sky",
     "url": "https://anilist.co/anime/1541",
     "format": "TV",
-    "episodes": 22
+    "episodes": 22,
+    "start": "2006-10-05"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1987-03-12",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

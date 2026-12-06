@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2017,
  "label": "Summer 2017",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,26 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
+  },
+  "ap": {
+   "name": "Apple TV",
+   "color": "#8e8e93"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
+  },
+  "iq": {
+   "name": "iQIYI",
+   "color": "#00be06"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -44,6 +64,9 @@
    "services": [
     "nf"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/80175351"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -68,6 +91,10 @@
     "nf",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/classroom-of-the-elite",
+    "nf": "https://www.netflix.com/title/80193178"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -92,6 +119,11 @@
     "nf",
     "hd"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B073S2612X",
+    "nf": "https://www.netflix.com/title/80193163",
+    "hd": "https://www.hidive.com/season/20003"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -114,6 +146,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/gamers"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -138,6 +173,10 @@
     "nf",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/in-another-world-with-my-smartphone",
+    "nf": "https://www.netflix.com/title/80196595"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -160,6 +199,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/my-first-girlfriend-is-a-gal"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -182,6 +224,9 @@
    "services": [
     "nf"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/80180849"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -204,6 +249,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/owarimonogatari"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -213,7 +261,8 @@
      "title": "Nekomonogatari Black",
      "url": "https://anilist.co/anime/15689",
      "format": "TV",
-     "episodes": 4
+     "episodes": 4,
+     "start": "2012"
     },
     {
      "id": 5081,
@@ -221,7 +270,8 @@
      "title": "Bakemonogatari",
      "url": "https://anilist.co/anime/5081",
      "format": "TV",
-     "episodes": 15
+     "episodes": 15,
+     "start": "2009-07-03"
     },
     {
      "id": 11597,
@@ -229,7 +279,8 @@
      "title": "Nisemonogatari",
      "url": "https://anilist.co/anime/11597",
      "format": "TV",
-     "episodes": 11
+     "episodes": 11,
+     "start": "2012-01-08"
     },
     {
      "id": 17074,
@@ -237,7 +288,8 @@
      "title": "Monogatari Series Second Season",
      "url": "https://anilist.co/anime/17074",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2013-07-07"
     },
     {
      "id": 21262,
@@ -245,7 +297,8 @@
      "title": "Owarimonogatari",
      "url": "https://anilist.co/anime/21262",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2015-10-04"
     },
     {
      "id": 20918,
@@ -253,7 +306,8 @@
      "title": "Tsukimonogatari",
      "url": "https://anilist.co/anime/20918",
      "format": "TV",
-     "episodes": 4
+     "episodes": 4,
+     "start": "2014"
     }
    ],
    "first": {
@@ -262,7 +316,8 @@
     "title": "Nekomonogatari Black",
     "url": "https://anilist.co/anime/15689",
     "format": "TV",
-    "episodes": 4
+    "episodes": 4,
+    "start": "2012"
    },
    "related": "sequel",
    "extras": [
@@ -272,7 +327,8 @@
      "title": "Kizumonogatari Part 1: Tekketsu",
      "url": "https://anilist.co/anime/9260",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-01-08"
     },
     {
      "id": 21520,
@@ -280,7 +336,8 @@
      "title": "Koyomimonogatari",
      "url": "https://anilist.co/anime/21520",
      "format": "ONA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2016-01-09"
     },
     {
      "id": 21399,
@@ -288,7 +345,8 @@
      "title": "Kizumonogatari Part 2: Nekketsu",
      "url": "https://anilist.co/anime/21399",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-08-19"
     },
     {
      "id": 104434,
@@ -296,7 +354,8 @@
      "title": "Koyomi History",
      "url": "https://anilist.co/anime/104434",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-09-22"
     },
     {
      "id": 21400,
@@ -304,7 +363,8 @@
      "title": "Kizumonogatari Part 3: Reiketsu",
      "url": "https://anilist.co/anime/21400",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2017-01-06"
     }
    ],
    "est": false,
@@ -328,6 +388,9 @@
     "pv",
     "hd"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B073PC1SL6"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -351,6 +414,10 @@
     "pv",
     "cr"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/gp/video/detail/B073R61J5N",
+    "cr": "https://www.crunchyroll.com/series/GMEHMEZ7J/welcome-to-the-ballroom"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -375,12 +442,42 @@
     "pv",
     "nf"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/restaurant-to-another-world",
+    "pv": "https://www.amazon.com/dp/B07Z9XZ16P/",
+    "nf": "https://www.netflix.com/title/80993368"
+   },
    "dub": null,
    "note": null,
    "est": false,
    "premiere": "2017-07-03",
    "time": "10:36",
    "weekday": 0,
+   "upcoming": [],
+   "status": "FINISHED"
+  },
+  {
+   "id": 97663,
+   "malId": 34104,
+   "title": "Knight's & Magic",
+   "romaji": "Knight's & Magic",
+   "url": "https://anilist.co/anime/97663",
+   "episodes": 13,
+   "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx97663-4TMJDIpm3toz.png",
+   "aired": 13,
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/knights-magic"
+   },
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2017-07-02",
+   "time": "06:01",
+   "weekday": 6,
    "upcoming": [],
    "status": "FINISHED"
   },
@@ -398,6 +495,9 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/new-game"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -407,7 +507,8 @@
      "title": "NEW GAME!",
      "url": "https://anilist.co/anime/21455",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2016-07-04"
     }
    ],
    "first": {
@@ -416,7 +517,8 @@
     "title": "NEW GAME!",
     "url": "https://anilist.co/anime/21455",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2016-07-04"
    },
    "related": "sequel",
    "extras": [
@@ -426,35 +528,14 @@
      "title": "NEW GAME!: Watashi, Shainryokoutte Hajimete na no de...",
      "url": "https://anilist.co/anime/97637",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2017-05-08"
     }
    ],
    "est": false,
    "premiere": "2017-07-11",
    "time": "06:31",
    "weekday": 1,
-   "upcoming": [],
-   "status": "FINISHED"
-  },
-  {
-   "id": 97663,
-   "malId": 34104,
-   "title": "Knight's & Magic",
-   "romaji": "Knight's & Magic",
-   "url": "https://anilist.co/anime/97663",
-   "episodes": 13,
-   "length": 25,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx97663-4TMJDIpm3toz.png",
-   "aired": 13,
-   "services": [
-    "cr"
-   ],
-   "dub": null,
-   "note": null,
-   "est": false,
-   "premiere": "2017-07-02",
-   "time": "06:01",
-   "weekday": 6,
    "upcoming": [],
    "status": "FINISHED"
   },
@@ -472,6 +553,9 @@
     "pv",
     "hd"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/gp/video/detail/B073SFK4ZW/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -494,6 +578,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/clean-freak-aoyama-kun"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -517,6 +604,9 @@
     "pv",
     "hd"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B073SG8WVN"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -542,6 +632,12 @@
     "pv",
     "nf"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/katsugeki-touken-ranbu",
+    "hu": "https://www.hulu.com/katsugekitouken-ranbu",
+    "pv": "https://www.amazon.com/dp/B073LSX9Q5/",
+    "nf": "https://www.netflix.com/title/80232868"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -551,7 +647,8 @@
      "title": "TOUKEN RANBU KAI KYODEN",
      "url": "https://anilist.co/anime/150085",
      "format": "TV",
-     "episodes": 8
+     "episodes": 8,
+     "start": "2024-04-02"
     }
    ],
    "first": {
@@ -560,7 +657,8 @@
     "title": "TOUKEN RANBU KAI KYODEN",
     "url": "https://anilist.co/anime/150085",
     "format": "TV",
-    "episodes": 8
+    "episodes": 8,
+    "start": "2024-04-02"
    },
    "related": "spinoff",
    "extras": [
@@ -570,7 +668,8 @@
      "title": "TOUKEN RANBU KAI DOUDEN",
      "url": "https://anilist.co/anime/177680",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2024-08-16"
     }
    ],
    "est": false,
@@ -593,6 +692,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/convenience-store-boy-friends"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -615,34 +717,15 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/a-centaurs-life"
+   },
    "dub": null,
    "note": null,
    "est": false,
    "premiere": "2017-07-09",
    "time": "09:30",
    "weekday": 6,
-   "upcoming": [],
-   "status": "FINISHED"
-  },
-  {
-   "id": 97979,
-   "malId": 34580,
-   "title": "Fastest Finger First",
-   "romaji": "Nana Maru San Batsu",
-   "url": "https://anilist.co/anime/97979",
-   "episodes": 12,
-   "length": 23,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx97979-H318A31npNCh.png",
-   "aired": 12,
-   "services": [
-    "cr"
-   ],
-   "dub": null,
-   "note": null,
-   "est": false,
-   "premiere": "2017-07-04",
-   "time": "11:00",
-   "weekday": 1,
    "upcoming": [],
    "status": "FINISHED"
   },
@@ -659,12 +742,40 @@
    "services": [
     "pv"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B073R5VNHB"
+   },
    "dub": null,
    "note": null,
    "est": false,
    "premiere": "2017-07-07",
    "time": "11:25",
    "weekday": 4,
+   "upcoming": [],
+   "status": "FINISHED"
+  },
+  {
+   "id": 97979,
+   "malId": 34580,
+   "title": "Fastest Finger First",
+   "romaji": "Nana Maru San Batsu",
+   "url": "https://anilist.co/anime/97979",
+   "episodes": 12,
+   "length": 23,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx97979-H318A31npNCh.png",
+   "aired": 12,
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/fastest-finger-first"
+   },
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2017-07-04",
+   "time": "11:00",
+   "weekday": 1,
    "upcoming": [],
    "status": "FINISHED"
   },
@@ -681,6 +792,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/angels-3piece"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -703,6 +817,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/symphogear"
+   },
    "dub": null,
    "note": "Starts at episode 11",
    "chain": [
@@ -712,7 +829,8 @@
      "title": "Symphogear",
      "url": "https://anilist.co/anime/11751",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2012-01-07"
     },
     {
      "id": 15793,
@@ -720,7 +838,8 @@
      "title": "Symphogear G",
      "url": "https://anilist.co/anime/15793",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2013-06-24"
     },
     {
      "id": 20560,
@@ -728,7 +847,8 @@
      "title": "Symphogear GX",
      "url": "https://anilist.co/anime/20560",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2015-07-04"
     }
    ],
    "first": {
@@ -737,7 +857,8 @@
     "title": "Symphogear",
     "url": "https://anilist.co/anime/11751",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2012-01-07"
    },
    "related": "sequel",
    "extras": [
@@ -747,7 +868,8 @@
      "title": "Symphogear G: Non-Songs of the Valkyries",
      "url": "https://anilist.co/anime/20452",
      "format": "SPECIAL",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2014-02-05"
     },
     {
      "id": 21508,
@@ -755,7 +877,8 @@
      "title": "Symphogear GX Omake",
      "url": "https://anilist.co/anime/21508",
      "format": "SPECIAL",
-     "episodes": 4
+     "episodes": 4,
+     "start": "2015-11-25"
     }
    ],
    "est": false,
@@ -778,6 +901,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/18if"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -801,6 +927,10 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/hell-girl-fourth-twilight",
+    "pv": "https://www.amazon.com/dp/B073XRG653"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -810,7 +940,8 @@
      "title": "Hell Girl",
      "url": "https://anilist.co/anime/228",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2005-10-05"
     },
     {
      "id": 1594,
@@ -818,7 +949,8 @@
      "title": "Hell Girl: Two Mirrors",
      "url": "https://anilist.co/anime/1594",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2006-10-06"
     },
     {
      "id": 3713,
@@ -826,7 +958,8 @@
      "title": "Hell Girl: Three Vessels",
      "url": "https://anilist.co/anime/3713",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2008-10-04"
     }
    ],
    "first": {
@@ -835,7 +968,8 @@
     "title": "Hell Girl",
     "url": "https://anilist.co/anime/228",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2005-10-05"
    },
    "related": "sequel",
    "est": false,
@@ -858,6 +992,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/elegant-yokai-apartment-life"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -881,6 +1018,10 @@
     "cr",
     "hu"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/chronos-ruler",
+    "hu": "https://www.hulu.com/chronos-ruler"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -903,6 +1044,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/blade-runner-black-out-2022/blade-runner-black-out-2022-blade-runner-black-out-2022-748417"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -912,7 +1056,8 @@
      "title": "Blade Runner: Black Lotus",
      "url": "https://anilist.co/anime/105931",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2021-11-13"
     }
    ],
    "first": {
@@ -921,10 +1066,12 @@
     "title": "Blade Runner: Black Lotus",
     "url": "https://anilist.co/anime/105931",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2021-11-13"
    },
    "related": "spinoff",
-   "premiere": null,
+   "premiere": "2017-09-26",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -943,8 +1090,14 @@
    "aired": 12,
    "services": [
     "pv",
-    "hd"
+    "hd",
+    "ov"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/gp/video/detail/B073QLXTT6",
+    "hd": "https://www.hidive.com/tv/dive",
+    "ov": "https://oceanveil.net/anime_titles/278"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -968,6 +1121,9 @@
     "pv",
     "hd"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B073S2RC7N"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -990,6 +1146,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/magical-circle-guru-guru"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1012,6 +1171,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/hina-logic-from-luck-logic"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1021,7 +1183,8 @@
      "title": "Luck & Logic",
      "url": "https://anilist.co/anime/21482",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2016-01-09"
     }
    ],
    "first": {
@@ -1030,7 +1193,8 @@
     "title": "Luck & Logic",
     "url": "https://anilist.co/anime/21482",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2016-01-09"
    },
    "related": "spinoff",
    "extras": [
@@ -1040,7 +1204,8 @@
      "title": "Watashitachi, Luck Logic-bu!",
      "url": "https://anilist.co/anime/21598",
      "format": "TV_SHORT",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2016-01-09"
     }
    ],
    "est": false,
@@ -1063,6 +1228,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/saiyuki-reload-blast"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1072,7 +1240,8 @@
      "title": "Saiyuki",
      "url": "https://anilist.co/anime/129",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2000-04-04"
     },
     {
      "id": 130,
@@ -1080,7 +1249,8 @@
      "title": "Saiyuki Reload",
      "url": "https://anilist.co/anime/130",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2003-10-02"
     },
     {
      "id": 131,
@@ -1088,7 +1258,8 @@
      "title": "Saiyuki Gunlock",
      "url": "https://anilist.co/anime/131",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2004-04-02"
     }
    ],
    "first": {
@@ -1097,7 +1268,8 @@
     "title": "Saiyuki",
     "url": "https://anilist.co/anime/129",
     "format": "TV",
-    "episodes": 50
+    "episodes": 50,
+    "start": "2000-04-04"
    },
    "related": "sequel",
    "extras": [
@@ -1107,7 +1279,8 @@
      "title": "Saiyuuki",
      "url": "https://anilist.co/anime/3218",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1999-04-23"
     },
     {
      "id": 484,
@@ -1115,7 +1288,8 @@
      "title": "Saiyuki Requiem",
      "url": "https://anilist.co/anime/484",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-08-18"
     },
     {
      "id": 4476,
@@ -1123,7 +1297,8 @@
      "title": "Saiyuki Interactive",
      "url": "https://anilist.co/anime/4476",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-09-19"
     },
     {
      "id": 6434,
@@ -1131,7 +1306,8 @@
      "title": "Saiyuki RELOAD Urasai",
      "url": "https://anilist.co/anime/6434",
      "format": "SPECIAL",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2003-12-25"
     },
     {
      "id": 2143,
@@ -1139,7 +1315,8 @@
      "title": "Saiyuuki RELOAD: burial",
      "url": "https://anilist.co/anime/2143",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2007-04-28"
     },
     {
      "id": 9088,
@@ -1147,7 +1324,8 @@
      "title": "Saiyuuki Gaiden",
      "url": "https://anilist.co/anime/9088",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2011-03-25"
     },
     {
      "id": 17137,
@@ -1155,7 +1333,8 @@
      "title": "Saiyuuki Gaiden: Kouge no Shou",
      "url": "https://anilist.co/anime/17137",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2013-04-26"
     }
    ],
    "est": false,
@@ -1178,6 +1357,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/the-reflection"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1243,7 +1425,12 @@
    "length": 3,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx98504-eCNvVvSJK0cg.png",
    "aired": 6,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGVWU0VDPQ&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1253,7 +1440,8 @@
      "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
      "url": "https://anilist.co/anime/108039",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2019-04-29"
     },
     {
      "id": 80,
@@ -1261,7 +1449,8 @@
      "title": "Mobile Suit Gundam",
      "url": "https://anilist.co/anime/80",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1979-04-07"
     },
     {
      "id": 85,
@@ -1269,7 +1458,8 @@
      "title": "Mobile Suit Zeta Gundam",
      "url": "https://anilist.co/anime/85",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "1985-03-02"
     },
     {
      "id": 86,
@@ -1277,7 +1467,8 @@
      "title": "Mobile Suit Gundam ZZ",
      "url": "https://anilist.co/anime/86",
      "format": "TV",
-     "episodes": 47
+     "episodes": 47,
+     "start": "1986-03-08"
     },
     {
      "id": 21658,
@@ -1285,7 +1476,8 @@
      "title": "MOBILE SUIT GUNDAM UNICORN RE:0096",
      "url": "https://anilist.co/anime/21658",
      "format": "TV",
-     "episodes": 22
+     "episodes": 22,
+     "start": "2016-04-03"
     }
    ],
    "first": {
@@ -1294,7 +1486,8 @@
     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
     "url": "https://anilist.co/anime/108039",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2019-04-29"
    },
    "related": "sequel",
    "extras": [
@@ -1304,7 +1497,8 @@
      "title": "Mobile Suit Gundam III: Encounters in Space",
      "url": "https://anilist.co/anime/1092",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1982-03-13"
     },
     {
      "id": 87,
@@ -1312,7 +1506,8 @@
      "title": "Mobile Suit Gundam: Char's Counterattack",
      "url": "https://anilist.co/anime/87",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1988-03-12"
     },
     {
      "id": 2302,
@@ -1320,7 +1515,8 @@
      "title": "Kidou Senshi SD Gundam",
      "url": "https://anilist.co/anime/2302",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1988-03-12"
     },
     {
      "id": 82,
@@ -1328,7 +1524,8 @@
      "title": "Mobile Suit Gundam 0080: War in the Pocket",
      "url": "https://anilist.co/anime/82",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1989-03-25"
     },
     {
      "id": 84,
@@ -1336,7 +1533,8 @@
      "title": "Mobile Suit Gundam 0083: Stardust Memory",
      "url": "https://anilist.co/anime/84",
      "format": "OVA",
-     "episodes": 13
+     "episodes": 13,
+     "start": "1991-05-23"
     },
     {
      "id": 96,
@@ -1344,7 +1542,8 @@
      "title": "Mobile Fighter G Gundam",
      "url": "https://anilist.co/anime/96",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1994-04-22"
     },
     {
      "id": 90,
@@ -1352,7 +1551,8 @@
      "title": "Mobile Suit Gundam Wing",
      "url": "https://anilist.co/anime/90",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1995-04-07"
     },
     {
      "id": 81,
@@ -1360,7 +1560,8 @@
      "title": "Mobile Suit Gundam: The 08th MS Team",
      "url": "https://anilist.co/anime/81",
      "format": "OVA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "1996-01-25"
     },
     {
      "id": 92,
@@ -1368,7 +1569,8 @@
      "title": "After War Gundam X",
      "url": "https://anilist.co/anime/92",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "1996-04-05"
     },
     {
      "id": 4540,
@@ -1376,7 +1578,8 @@
      "title": "Gundam: Mission To The Rise",
      "url": "https://anilist.co/anime/4540",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1998-08-01"
     },
     {
      "id": 95,
@@ -1384,7 +1587,8 @@
      "title": "Turn A Gundam",
      "url": "https://anilist.co/anime/95",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "1999-04-09"
     },
     {
      "id": 3288,
@@ -1392,7 +1596,8 @@
      "title": "Gundam Evolve",
      "url": "https://anilist.co/anime/3288",
      "format": "OVA",
-     "episodes": 15
+     "episodes": 15,
+     "start": "2001-05-17"
     },
     {
      "id": 8839,
@@ -1400,7 +1605,8 @@
      "title": "Gundam Neo Experience 0087: Green Divers",
      "url": "https://anilist.co/anime/8839",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-08-10"
     },
     {
      "id": 93,
@@ -1408,7 +1614,8 @@
      "title": "Mobile Suit Gundam Seed",
      "url": "https://anilist.co/anime/93",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2002-10-05"
     },
     {
      "id": 2391,
@@ -1416,7 +1623,8 @@
      "title": "SD Gundam Force",
      "url": "https://anilist.co/anime/2391",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2004-01-07"
     },
     {
      "id": 1917,
@@ -1424,7 +1632,8 @@
      "title": "Mobile Suit Gundam MS IGLOO: The Hidden One Year War",
      "url": "https://anilist.co/anime/1917",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2004-07-19"
     },
     {
      "id": 2581,
@@ -1432,7 +1641,8 @@
      "title": "Mobile Suit Gundam 00",
      "url": "https://anilist.co/anime/2581",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2007-10-06"
     },
     {
      "id": 18449,
@@ -1440,7 +1650,8 @@
      "title": "Kidou Senshi Gundam Battlefield Record: Avant-Title",
      "url": "https://anilist.co/anime/18449",
      "format": "ONA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2009-09-03"
     },
     {
      "id": 9708,
@@ -1448,7 +1659,8 @@
      "title": "Mobile Suit Gundam ZZ: Gundam Frag.",
      "url": "https://anilist.co/anime/9708",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2009-09-25"
     },
     {
      "id": 8287,
@@ -1456,7 +1668,8 @@
      "title": "SD Gundam Sangokuden Brave Battle Warriors",
      "url": "https://anilist.co/anime/8287",
      "format": "TV_SHORT",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2010-04-03"
     },
     {
      "id": 14007,
@@ -1464,7 +1677,8 @@
      "title": "Portrait of the Red",
      "url": "https://anilist.co/anime/14007",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2010-08-13"
     },
     {
      "id": 9040,
@@ -1472,7 +1686,8 @@
      "title": "Mokei Senshi Gunpla Builders Beginning G",
      "url": "https://anilist.co/anime/9040",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2010-08-15"
     },
     {
      "id": 10808,
@@ -1480,7 +1695,8 @@
      "title": "Mobile Suit Gundam AGE",
      "url": "https://anilist.co/anime/10808",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "2011-10-09"
     },
     {
      "id": 19319,
@@ -1488,7 +1704,8 @@
      "title": "Gundam Build Fighters",
      "url": "https://anilist.co/anime/19319",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2013-10-07"
     },
     {
      "id": 20658,
@@ -1496,7 +1713,8 @@
      "title": "Gundam: Reconguista in G",
      "url": "https://anilist.co/anime/20658",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2014-10-03"
     },
     {
      "id": 10937,
@@ -1504,7 +1722,8 @@
      "title": "Mobile Suit Gundam: The Origin",
      "url": "https://anilist.co/anime/10937",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "2015-02-28"
     },
     {
      "id": 21268,
@@ -1512,7 +1731,8 @@
      "title": "Mobile Suit GUNDAM Iron Blooded Orphans",
      "url": "https://anilist.co/anime/21268",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2015-10-04"
     },
     {
      "id": 21458,
@@ -1520,7 +1740,8 @@
      "title": "Mobile Suit Gundam Thunderbolt",
      "url": "https://anilist.co/anime/21458",
      "format": "ONA",
-     "episodes": 4
+     "episodes": 4,
+     "start": "2015-12-25"
     },
     {
      "id": 21893,
@@ -1528,7 +1749,8 @@
      "title": "Mobile Suit Gundam Thunderbolt: December Sky",
      "url": "https://anilist.co/anime/21893",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-06-25"
     }
    ],
    "est": true,
@@ -1548,7 +1770,12 @@
    "length": 32,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx99732-acHUbWeYBRKB.jpg",
    "aired": 1,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/watch?v=yaKxzLFfNW4"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1558,7 +1785,8 @@
      "title": "Gundam Build Fighters",
      "url": "https://anilist.co/anime/19319",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2013-10-07"
     }
    ],
    "first": {
@@ -1567,7 +1795,8 @@
     "title": "Gundam Build Fighters",
     "url": "https://anilist.co/anime/19319",
     "format": "TV",
-    "episodes": 25
+    "episodes": 25,
+    "start": "2013-10-07"
    },
    "related": "sequel",
    "extras": [
@@ -1577,7 +1806,8 @@
      "title": "GUNDAM BUILD FIGHTERS: SD Kishi Fighters",
      "url": "https://anilist.co/anime/20925",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2014-03-26"
     }
    ],
    "est": true,
@@ -1597,7 +1827,12 @@
    "length": 11,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx99731-oYBnVFDHHJsd.jpg",
    "aired": 5,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.4be6a251-63d5-40dd-a70b-b0e40fe12773"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1607,7 +1842,8 @@
      "title": "Gundam Build Fighters",
      "url": "https://anilist.co/anime/19319",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2013-10-07"
     }
    ],
    "first": {
@@ -1616,7 +1852,8 @@
     "title": "Gundam Build Fighters",
     "url": "https://anilist.co/anime/19319",
     "format": "TV",
-    "episodes": 25
+    "episodes": 25,
+    "start": "2013-10-07"
    },
    "related": "spinoff",
    "extras": [
@@ -1626,7 +1863,8 @@
      "title": "GUNDAM BUILD FIGHTERS: SD Kishi Fighters",
      "url": "https://anilist.co/anime/20925",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2014-03-26"
     }
    ],
    "est": true,
@@ -1649,6 +1887,9 @@
    "services": [
     "dp"
    ],
+   "links": {
+    "dp": "https://www.disneyplus.com/series/future-avengers/4chIo0amCXOO"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1731,6 +1972,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/dream-festival"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1740,7 +1984,8 @@
      "title": "Dream Festival!",
      "url": "https://anilist.co/anime/87530",
      "format": "ONA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2016-09-24"
     }
    ],
    "first": {
@@ -1749,7 +1994,8 @@
     "title": "Dream Festival!",
     "url": "https://anilist.co/anime/87530",
     "format": "ONA",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2016-09-24"
    },
    "related": "sequel",
    "est": false,
@@ -1792,6 +2038,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/monster-strike"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1801,7 +2050,8 @@
      "title": "Monster Strike 2: A Rhapsody Called Lucy -The Very First Song-",
      "url": "https://anilist.co/anime/98791",
      "format": "ONA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2017-05-03"
     }
    ],
    "first": {
@@ -1810,10 +2060,12 @@
     "title": "Monster Strike 2: A Rhapsody Called Lucy -The Very First Song-",
     "url": "https://anilist.co/anime/98791",
     "format": "ONA",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2017-05-03"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "2017-06-14",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -1830,7 +2082,12 @@
    "length": 1,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/100328-mOIZ9lSaP9Ry.png",
    "aired": 1,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/channel/UC_Mqb6toM3tO8aAD6Q5HXvA"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1840,7 +2097,8 @@
      "title": "Kemono Friends",
      "url": "https://anilist.co/anime/87496",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2017-01-11"
     }
    ],
    "first": {
@@ -1849,7 +2107,8 @@
     "title": "Kemono Friends",
     "url": "https://anilist.co/anime/87496",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2017-01-11"
    },
    "related": "spinoff",
    "extras": [
@@ -1859,10 +2118,12 @@
      "title": "Kemono Friends: Basuteki",
      "url": "https://anilist.co/anime/98697",
      "format": "ONA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2017-04-04"
     }
    ],
-   "premiere": null,
+   "premiere": "2017-09-19",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -1899,7 +2160,9 @@
    "length": 5,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx99945-0DykHJDG9Wli.jpg",
    "aired": 1,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -1909,7 +2172,8 @@
      "title": "Kemono Friends",
      "url": "https://anilist.co/anime/87496",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2017-01-11"
     }
    ],
    "first": {
@@ -1918,7 +2182,8 @@
     "title": "Kemono Friends",
     "url": "https://anilist.co/anime/87496",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2017-01-11"
    },
    "related": "spinoff",
    "extras": [
@@ -1928,7 +2193,8 @@
      "title": "Kemono Friends: Basuteki",
      "url": "https://anilist.co/anime/98697",
      "format": "ONA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2017-04-04"
     }
    ],
    "est": true,
@@ -1948,7 +2214,12 @@
    "length": 5,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/101084-GwtxU6NbVISV.jpg",
    "aired": 18,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGRJ0EGWDY&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1958,7 +2229,8 @@
      "title": "Dies irae",
      "url": "https://anilist.co/anime/21555",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2017-10-07"
     }
    ],
    "first": {
@@ -1967,7 +2239,8 @@
     "title": "Dies irae",
     "url": "https://anilist.co/anime/21555",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2017-10-07"
    },
    "related": "spinoff",
    "est": true,
@@ -2010,6 +2283,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/pikotaros-lullaby-la-la-by"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -2029,7 +2305,12 @@
    "length": 1,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b117960-qbbfuaCyTDOo.jpg",
    "aired": 24,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/@cogimyun"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -2059,7 +2340,8 @@
      "title": "MAGICAL CIRCLE GURU-GURU",
      "url": "https://anilist.co/anime/98144",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2017-07-12"
     }
    ],
    "first": {
@@ -2068,7 +2350,8 @@
     "title": "MAGICAL CIRCLE GURU-GURU",
     "url": "https://anilist.co/anime/98144",
     "format": "TV",
-    "episodes": 24
+    "episodes": 24,
+    "start": "2017-07-12"
    },
    "related": "spinoff",
    "est": true,
@@ -2088,7 +2371,12 @@
    "length": 1,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx99966-Z3SMkIqxRTCg.png",
    "aired": 24,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/@sirotan"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -2168,7 +2456,12 @@
    "length": 6,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b188037-M0Ri6Gg1I2tO.png",
    "aired": 1,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/watch?v=WFdhkvLX72c"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -2178,7 +2471,8 @@
      "title": "Oshiri Dandy the Young",
      "url": "https://anilist.co/anime/201910",
      "format": "TV",
-     "episodes": null
+     "episodes": null,
+     "start": "2026-04-04"
     },
     {
      "id": 100790,
@@ -2186,7 +2480,8 @@
      "title": "Oshiri Tantei",
      "url": "https://anilist.co/anime/100790",
      "format": "TV",
-     "episodes": 10
+     "episodes": 10,
+     "start": "2018-05-03"
     }
    ],
    "first": {
@@ -2195,7 +2490,8 @@
     "title": "Oshiri Dandy the Young",
     "url": "https://anilist.co/anime/201910",
     "format": "TV",
-    "episodes": null
+    "episodes": null,
+    "start": "2026-04-04"
    },
    "related": "spinoff",
    "est": true,
@@ -2212,11 +2508,61 @@
    "romaji": "Doupo Cangqiong Special 1",
    "url": "https://myanimelist.net/anime/36561",
    "episodes": 2,
-   "cover": "https://cdn.myanimelist.net/images/anime/1868/156204.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1868/156204.webp",
    "length": 26,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 102464,
+     "malId": 36491,
+     "title": "Fights Break Sphere S1",
+     "url": "https://anilist.co/anime/102464",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2017-01-07"
+    },
+    {
+     "id": 102463,
+     "malId": 37176,
+     "title": "Fights Break Sphere S2",
+     "url": "https://anilist.co/anime/102463",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2018-03-03"
+    }
+   ],
+   "first": {
+    "id": 102464,
+    "malId": 36491,
+    "title": "Fights Break Sphere S1",
+    "url": "https://anilist.co/anime/102464",
+    "format": "ONA",
+    "episodes": 12,
+    "start": "2017-01-07"
+   },
+   "related": "spinoff",
+   "extras": [
+    {
+     "id": 102462,
+     "malId": 36561,
+     "title": "Dou Po Cangqiong Specials",
+     "url": "https://anilist.co/anime/102462",
+     "format": "ONA",
+     "episodes": 2,
+     "start": "2017-09-30"
+    },
+    {
+     "id": 109484,
+     "malId": 39178,
+     "title": "Dou Po Cangqiong Specials 2: Sha Zhi Lan Ge",
+     "url": "https://anilist.co/anime/109484",
+     "format": "ONA",
+     "episodes": 3,
+     "start": "2019-04-14"
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -2231,7 +2577,7 @@
    "romaji": "Tsurezure Children",
    "url": "https://myanimelist.net/anime/34902",
    "episodes": 12,
-   "cover": "https://cdn.myanimelist.net/images/anime/12/86676.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/12/86676.webp",
    "length": 12,
    "services": [
     "cr",
@@ -2258,6 +2604,27 @@
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 98862,
+     "malId": 29089,
+     "title": "Yaoguai Mingdan",
+     "url": "https://anilist.co/anime/98862",
+     "format": "ONA",
+     "episodes": 18,
+     "start": "2014-12-12"
+    }
+   ],
+   "first": {
+    "id": 98862,
+    "malId": 29089,
+    "title": "Yaoguai Mingdan",
+    "url": "https://anilist.co/anime/98862",
+    "format": "ONA",
+    "episodes": 18,
+    "start": "2014-12-12"
+   },
+   "related": "sequel",
    "est": true,
    "premiere": "2017-08-02",
    "time": "18:00",
@@ -2274,10 +2641,45 @@
    "episodes": 12,
    "cover": "https://cdn.myanimelist.net/images/anime/1425/159124.jpg",
    "length": 20,
-   "services": [],
+   "services": [
+    "pv"
+   ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 101409,
+     "malId": 31838,
+     "title": "Fighter of the Destiny SS1",
+     "url": "https://anilist.co/anime/101409",
+     "format": "ONA",
+     "episodes": 13,
+     "start": "2015-07-15"
+    },
+    {
+     "id": 102165,
+     "malId": 37184,
+     "title": "Fighter of the Destiny SS2",
+     "url": "https://anilist.co/anime/102165",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2016-07-20"
+    }
+   ],
+   "first": {
+    "id": 101409,
+    "malId": 31838,
+    "title": "Fighter of the Destiny SS1",
+    "url": "https://anilist.co/anime/101409",
+    "format": "ONA",
+    "episodes": 13,
+    "start": "2015-07-15"
+   },
+   "related": "sequel",
    "est": true,
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.8eb4bc0d-6a54-310c-226c-37d7fef7e5fe"
+   },
    "premiere": "2017-07-25",
    "time": "18:00",
    "weekday": 1,
@@ -2296,6 +2698,27 @@
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 99200,
+     "malId": 34300,
+     "title": "Full-Time Magister",
+     "url": "https://anilist.co/anime/99200",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2016-09-02"
+    }
+   ],
+   "first": {
+    "id": 99200,
+    "malId": 34300,
+    "title": "Full-Time Magister",
+    "url": "https://anilist.co/anime/99200",
+    "format": "ONA",
+    "episodes": 12,
+    "start": "2016-09-02"
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -2313,11 +2736,15 @@
    "cover": "https://cdn.myanimelist.net/images/anime/7/86665.jpg",
    "length": 12,
    "services": [
-    "cr"
+    "cr",
+    "nf"
    ],
    "dub": null,
    "note": null,
    "est": false,
+   "links": {
+    "nf": "https://www.netflix.com/"
+   },
    "premiere": "2017-07-04",
    "time": "08:01",
    "weekday": 1,
@@ -2333,9 +2760,59 @@
    "episodes": 12,
    "cover": "https://cdn.myanimelist.net/images/anime/1070/92961.jpg",
    "length": 13,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 100297,
+     "malId": 36291,
+     "title": "Ling Yu",
+     "url": "https://anilist.co/anime/100297",
+     "format": "ONA",
+     "episodes": 10,
+     "start": "2015-10-22"
+    },
+    {
+     "id": 101877,
+     "malId": 36790,
+     "title": "Ling Yu 2",
+     "url": "https://anilist.co/anime/101877",
+     "format": "ONA",
+     "episodes": 10,
+     "start": "2016-02-18"
+    },
+    {
+     "id": 101878,
+     "malId": 36791,
+     "title": "Ling Yu 3",
+     "url": "https://anilist.co/anime/101878",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2016-07-21"
+    },
+    {
+     "id": 101879,
+     "malId": 37894,
+     "title": "Ling Yu 4",
+     "url": "https://anilist.co/anime/101879",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2016-12-08"
+    }
+   ],
+   "first": {
+    "id": 100297,
+    "malId": 36291,
+    "title": "Ling Yu",
+    "url": "https://anilist.co/anime/100297",
+    "format": "ONA",
+    "episodes": 10,
+    "start": "2015-10-22"
+   },
+   "related": "sequel",
    "est": true,
    "premiere": "2017-07-19",
    "time": "18:00",
@@ -2352,7 +2829,9 @@
    "episodes": 24,
    "cover": "https://cdn.myanimelist.net/images/anime/1238/110960.jpg",
    "length": 16,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "est": true,
@@ -2371,13 +2850,45 @@
    "episodes": 1,
    "cover": "https://cdn.myanimelist.net/images/anime/10/87902.jpg",
    "length": 24,
-   "services": [],
+   "services": [
+    "hd"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "hd": "https://www.hidive.com/interstitial/561334"
+   },
+   "premiere": "2017-09-16",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
+   "status": null
+  },
+  {
+   "id": null,
+   "malId": 41667,
+   "title": "MONKART",
+   "romaji": "Monkateu",
+   "url": "https://myanimelist.net/anime/41667",
+   "episodes": 52,
+   "cover": "https://cdn.myanimelist.net/images/anime/1070/107052.jpg",
+   "length": 11,
+   "services": [
+    "tb",
+    "pv"
+   ],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "links": {
+    "tb": "https://tubitv.com/series/300014182/monkart/season-1",
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3ab77ffd-7d68-ff25-e56f-fb6b317d3a43"
+   },
+   "premiere": "2017-08-27",
+   "time": "18:00",
+   "weekday": 6,
    "upcoming": [],
    "status": null
   },
@@ -2412,29 +2923,60 @@
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 102775,
+     "malId": 33266,
+     "title": "Nami Hexin",
+     "url": "https://anilist.co/anime/102775",
+     "format": "ONA",
+     "episodes": 10,
+     "start": "2014-02-14"
+    },
+    {
+     "id": 102776,
+     "malId": 33271,
+     "title": "Nami Hexin: Jueze Pian",
+     "url": "https://anilist.co/anime/102776",
+     "format": "ONA",
+     "episodes": 10,
+     "start": "2016-04-08"
+    }
+   ],
+   "first": {
+    "id": 102775,
+    "malId": 33266,
+    "title": "Nami Hexin",
+    "url": "https://anilist.co/anime/102775",
+    "format": "ONA",
+    "episodes": 10,
+    "start": "2014-02-14"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 102779,
+     "malId": 33279,
+     "title": "Nami Hexin - NG Scenes - Nano's Daily Life",
+     "url": "https://anilist.co/anime/102779",
+     "format": "ONA",
+     "episodes": 2,
+     "start": "2015-02-08"
+    },
+    {
+     "id": 129671,
+     "malId": null,
+     "title": "Nami Xueyuan",
+     "url": "https://anilist.co/anime/129671",
+     "format": "ONA",
+     "episodes": 13,
+     "start": "2018-07-16"
+    }
+   ],
    "est": true,
    "premiere": "2017-08-01",
    "time": "18:00",
    "weekday": 1,
-   "upcoming": [],
-   "status": null
-  },
-  {
-   "id": null,
-   "malId": 41667,
-   "title": "MONKART",
-   "romaji": "Monkateu",
-   "url": "https://myanimelist.net/anime/41667",
-   "episodes": 52,
-   "cover": "https://cdn.myanimelist.net/images/anime/1070/107052.jpg",
-   "length": 11,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "est": true,
-   "premiere": "2017-08-27",
-   "time": "18:00",
-   "weekday": 6,
    "upcoming": [],
    "status": null
   },
@@ -2445,7 +2987,7 @@
    "romaji": "Wo de Tian Jie Nu You",
    "url": "https://myanimelist.net/anime/36455",
    "episodes": 15,
-   "cover": "https://cdn.myanimelist.net/images/anime/11/88003.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/11/88003.jpg",
    "length": 15,
    "services": [],
    "dub": null,
@@ -2485,9 +3027,32 @@
    "episodes": 12,
    "cover": "https://cdn.myanimelist.net/images/anime/1890/157022.jpg",
    "length": 15,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 99654,
+     "malId": 33562,
+     "title": "The Unparalleled Black & White",
+     "url": "https://anilist.co/anime/99654",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2015-07-09"
+    }
+   ],
+   "first": {
+    "id": 99654,
+    "malId": 33562,
+    "title": "The Unparalleled Black & White",
+    "url": "https://anilist.co/anime/99654",
+    "format": "ONA",
+    "episodes": 12,
+    "start": "2015-07-09"
+   },
+   "related": "sequel",
    "est": true,
    "premiere": "2017-08-04",
    "time": "18:00",
@@ -2599,10 +3164,16 @@
    "episodes": 48,
    "cover": "https://cdn.myanimelist.net/images/anime/1162/156296.jpg",
    "length": 14,
-   "services": [],
+   "services": [
+    "pv"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.17f0a509-4d85-482b-9271-02747778fbf7"
+   },
+   "premiere": "2017-07-29",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -2661,6 +3232,38 @@
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 102678,
+     "malId": 33630,
+     "title": "Rainbow Sea",
+     "url": "https://anilist.co/anime/102678",
+     "format": "TV_SHORT",
+     "episodes": 26,
+     "start": "2011-10-30"
+    }
+   ],
+   "first": {
+    "id": 102678,
+    "malId": 33630,
+    "title": "Rainbow Sea",
+    "url": "https://anilist.co/anime/102678",
+    "format": "TV_SHORT",
+    "episodes": 26,
+    "start": "2011-10-30"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 137602,
+     "malId": 52265,
+     "title": "Chong Chu Diqiu",
+     "url": "https://anilist.co/anime/137602",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2022-07-16"
+    }
+   ],
    "est": true,
    "premiere": "2017-08-10",
    "time": "18:00",
@@ -2718,6 +3321,27 @@
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 121197,
+     "malId": 42033,
+     "title": "Jing-Ju Cats Part 1",
+     "url": "https://anilist.co/anime/121197",
+     "format": "ONA",
+     "episodes": 20,
+     "start": "2015-12-28"
+    }
+   ],
+   "first": {
+    "id": 121197,
+    "malId": 42033,
+    "title": "Jing-Ju Cats Part 1",
+    "url": "https://anilist.co/anime/121197",
+    "format": "ONA",
+    "episodes": 20,
+    "start": "2015-12-28"
+   },
+   "related": "sequel",
    "est": true,
    "premiere": "2017-07-09",
    "time": "18:00",
@@ -2794,6 +3418,38 @@
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 139727,
+     "malId": 47218,
+     "title": "Congming De Shunliu",
+     "url": "https://anilist.co/anime/139727",
+     "format": "TV_SHORT",
+     "episodes": 52,
+     "start": "2016-03-07"
+    }
+   ],
+   "first": {
+    "id": 139727,
+    "malId": 47218,
+    "title": "Congming De Shunliu",
+    "url": "https://anilist.co/anime/139727",
+    "format": "TV_SHORT",
+    "episodes": 52,
+    "start": "2016-03-07"
+   },
+   "related": "spinoff",
+   "extras": [
+    {
+     "id": 139729,
+     "malId": 47438,
+     "title": "Congming De Shunliu: Reshu Renwu",
+     "url": "https://anilist.co/anime/139729",
+     "format": "ONA",
+     "episodes": 10,
+     "start": "2017-08-01"
+    }
+   ],
    "est": true,
    "premiere": "2017-07-31",
    "time": "18:00",
@@ -2846,7 +3502,7 @@
    "romaji": "Long Qi Shi Episode 0",
    "url": "https://myanimelist.net/anime/47579",
    "episodes": 1,
-   "cover": "https://cdn.myanimelist.net/images/anime/1020/123203.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1020/123203.jpg",
    "length": 13,
    "services": [],
    "dub": null,
@@ -2889,6 +3545,27 @@
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 102316,
+     "malId": 36644,
+     "title": "Shaonian Jinyiwei",
+     "url": "https://anilist.co/anime/102316",
+     "format": "ONA",
+     "episodes": 13,
+     "start": "2017-02-09"
+    }
+   ],
+   "first": {
+    "id": 102316,
+    "malId": 36644,
+    "title": "Shaonian Jinyiwei",
+    "url": "https://anilist.co/anime/102316",
+    "format": "ONA",
+    "episodes": 13,
+    "start": "2017-02-09"
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -2905,10 +3582,21 @@
    "episodes": 13,
    "cover": "https://cdn.myanimelist.net/images/anime/1367/128700.jpg",
    "length": 13,
-   "services": [],
+   "services": [
+    "dp",
+    "ap",
+    "tb",
+    "pv"
+   ],
    "dub": null,
    "note": null,
    "est": true,
+   "links": {
+    "dp": "https://www.disneyplus.com/browse/entity-d402c688-b989-475c-9ef0-4c695fe22a0d",
+    "ap": "https://tv.apple.com/us",
+    "tb": "https://tubitv.com/series/300001667/growing-up",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7b8234f8-05b2-4ff1-9ed2-b2546c60a60d"
+   },
    "premiere": "2017-07-27",
    "time": "18:00",
    "weekday": 3,
@@ -2931,6 +3619,11 @@
     "nf",
     "pv"
    ],
+   "links": {
+    "hu": "https://www.hulu.com/my-hero-academia",
+    "cr": "http://www.crunchyroll.com/my-hero-academia",
+    "nf": "https://www.netflix.com/title/80135674"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -2940,7 +3633,8 @@
      "title": "My Hero Academia",
      "url": "https://anilist.co/anime/21459",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2016-04-03"
     }
    ],
    "first": {
@@ -2949,7 +3643,8 @@
     "title": "My Hero Academia",
     "url": "https://anilist.co/anime/21459",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2016-04-03"
    },
    "related": "sequel",
    "est": false,
@@ -2975,6 +3670,11 @@
     "hu",
     "nf"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/boruto-naruto-next-generations",
+    "hu": "https://www.hulu.com/boruto-naruto-next-generations",
+    "nf": "https://www.netflix.com/title/81080523"
+   },
    "dub": null,
    "note": "Starts at episode 180",
    "chain": [
@@ -2984,7 +3684,8 @@
      "title": "Naruto",
      "url": "https://anilist.co/anime/20",
      "format": "TV",
-     "episodes": 220
+     "episodes": 220,
+     "start": "2002-10-03"
     },
     {
      "id": 1735,
@@ -2992,7 +3693,8 @@
      "title": "Naruto: Shippuden",
      "url": "https://anilist.co/anime/1735",
      "format": "TV",
-     "episodes": 500
+     "episodes": 500,
+     "start": "2007-02-15"
     }
    ],
    "first": {
@@ -3001,7 +3703,8 @@
     "title": "Naruto",
     "url": "https://anilist.co/anime/20",
     "format": "TV",
-    "episodes": 220
+    "episodes": 220,
+    "start": "2002-10-03"
    },
    "related": "sequel",
    "extras": [
@@ -3011,7 +3714,8 @@
      "title": "NARUTO: Akaki Yotsuba no Clover wo Sagase",
      "url": "https://anilist.co/anime/761",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2003-05-24"
     },
     {
      "id": 594,
@@ -3019,7 +3723,8 @@
      "title": "Naruto: The Lost Story - Mission: Protect the Waterfall Village",
      "url": "https://anilist.co/anime/594",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2003-12-20"
     },
     {
      "id": 442,
@@ -3027,7 +3732,8 @@
      "title": "Naruto the Movie: Ninja Clash in the Land of Snow",
      "url": "https://anilist.co/anime/442",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2004-08-21"
     },
     {
      "id": 936,
@@ -3035,7 +3741,8 @@
      "title": "Naruto the Movie: Legend of the Stone of Gelel",
      "url": "https://anilist.co/anime/936",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2005-08-06"
     },
     {
      "id": 1074,
@@ -3043,7 +3750,8 @@
      "title": "NARUTO: Narutimate Hero 3: Tsui ni Gekitotsu! Jounin VS Genin!! Musabetsu Dairansen Taikai Kaisai!!",
      "url": "https://anilist.co/anime/1074",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2005-12-22"
     },
     {
      "id": 2144,
@@ -3051,7 +3759,8 @@
      "title": "Naruto the Movie: Guardians of the Crescent Moon Kingdom",
      "url": "https://anilist.co/anime/2144",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2006-08-05"
     },
     {
      "id": 2472,
@@ -3059,7 +3768,8 @@
      "title": "Naruto Shippuden the Movie",
      "url": "https://anilist.co/anime/2472",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2007-08-04"
     },
     {
      "id": 4437,
@@ -3067,7 +3777,8 @@
      "title": "Naruto Shippuden the Movie: Bonds",
      "url": "https://anilist.co/anime/4437",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2008-08-02"
     },
     {
      "id": 6325,
@@ -3075,7 +3786,8 @@
      "title": "Naruto Shippuden the Movie: The Will of Fire",
      "url": "https://anilist.co/anime/6325",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2009-08-01"
     },
     {
      "id": 7367,
@@ -3083,7 +3795,8 @@
      "title": "NARUTO: THE CROSS ROADS",
      "url": "https://anilist.co/anime/7367",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2009-10-12"
     },
     {
      "id": 10659,
@@ -3091,7 +3804,8 @@
      "title": "Naruto, the Genie, and the Three Wishes, Believe It!",
      "url": "https://anilist.co/anime/10659",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2010-07"
     },
     {
      "id": 8246,
@@ -3099,7 +3813,8 @@
      "title": "Naruto Shippuden the Movie: The Lost Tower",
      "url": "https://anilist.co/anime/8246",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2010-07"
     },
     {
      "id": 10589,
@@ -3107,7 +3822,8 @@
      "title": "Naruto Shippuden the Movie: Blood Prison",
      "url": "https://anilist.co/anime/10589",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2011-07-30"
     },
     {
      "id": 10686,
@@ -3115,7 +3831,8 @@
      "title": "NARUTO: Honoo no Chuunin Shiken! Naruto vs Konohamaru!!",
      "url": "https://anilist.co/anime/10686",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2011-07-30"
     },
     {
      "id": 13667,
@@ -3123,7 +3840,8 @@
      "title": "Road to Ninja: Naruto the Movie",
      "url": "https://anilist.co/anime/13667",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2012-07-28"
     },
     {
      "id": 16870,
@@ -3131,7 +3849,8 @@
      "title": "The Last: Naruto the Movie",
      "url": "https://anilist.co/anime/16870",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2014-12-06"
     }
    ],
    "est": false,
@@ -3155,6 +3874,9 @@
    "services": [
     "pv"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B06Y3KGYR3"
+   },
    "dub": null,
    "note": "Starts at episode 13",
    "est": false,
@@ -3180,6 +3902,11 @@
     "nf",
     "hd"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B06ZZS9FK9",
+    "nf": "https://www.netflix.com/title/80187572",
+    "hd": "https://www.hidive.com/season/19907"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -3189,7 +3916,8 @@
      "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
      "url": "https://anilist.co/anime/20920",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2015-04-04"
     }
    ],
    "first": {
@@ -3198,7 +3926,8 @@
     "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
     "url": "https://anilist.co/anime/20920",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2015-04-04"
    },
    "related": "spinoff",
    "extras": [
@@ -3208,7 +3937,8 @@
      "title": "Is It Wrong to Try to Pick Up Girls in a Dungeon?: Is It Wrong to Expect a Hot Spring in a Dungeon?",
      "url": "https://anilist.co/anime/21660",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-12-07"
     }
    ],
    "est": false,
@@ -3232,6 +3962,9 @@
    "services": [
     "pv"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B06Y3LMLGW"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -3241,7 +3974,8 @@
      "title": "Rage of Bahamut: Genesis",
      "url": "https://anilist.co/anime/20590",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2014-10-06"
     },
     {
      "id": 98629,
@@ -3249,7 +3983,8 @@
      "title": "Rage of Bahamut: Genesis - Short Story",
      "url": "https://anilist.co/anime/98629",
      "format": "ONA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2016-12-28"
     }
    ],
    "first": {
@@ -3258,7 +3993,8 @@
     "title": "Rage of Bahamut: Genesis",
     "url": "https://anilist.co/anime/20590",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2014-10-06"
    },
    "related": "sequel",
    "est": false,
@@ -3282,6 +4018,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/sakura-quest"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -3305,6 +4044,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/seven-mortal-sins"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -3330,6 +4072,9 @@
     "cr",
     "hd"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B06Y1R8D86"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -3355,6 +4100,10 @@
     "hu",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/yu-gi-oh-vrains",
+    "hu": "https://www.hulu.com/series/4e975506-14b4-4d03-9fd6-2c911e983224"
+   },
    "dub": null,
    "note": "Starts at episode 84",
    "est": false,
@@ -3375,7 +4124,12 @@
    "length": 1,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx98579-oRJ9uG6r9fop.jpg",
    "aired": 5,
-   "services": [],
+   "services": [
+    "ov"
+   ],
+   "links": {
+    "ov": "https://oceanveil.net/anime_titles/371"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -3427,7 +4181,8 @@
      "title": "Mobile Suit Gundam Thunderbolt",
      "url": "https://anilist.co/anime/21458",
      "format": "ONA",
-     "episodes": 4
+     "episodes": 4,
+     "start": "2015-12-25"
     }
    ],
    "first": {
@@ -3436,7 +4191,8 @@
     "title": "Mobile Suit Gundam Thunderbolt",
     "url": "https://anilist.co/anime/21458",
     "format": "ONA",
-    "episodes": 4
+    "episodes": 4,
+    "start": "2015-12-25"
    },
    "related": "sequel",
    "est": true,
@@ -3461,6 +4217,9 @@
     "pv",
     "hd"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/Atom-the-Beginning/dp/B071XRHDJY/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -3485,6 +4244,10 @@
     "pv",
     "nf"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/gp/video/detail/B07Y5LSTKR/",
+    "nf": "https://www.netflix.com/title/81018295"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -3494,7 +4257,8 @@
      "title": "Beyblade Burst",
      "url": "https://anilist.co/anime/21236",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2016-04-04"
     }
    ],
    "first": {
@@ -3503,7 +4267,8 @@
     "title": "Beyblade Burst",
     "url": "https://anilist.co/anime/21236",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "2016-04-04"
    },
    "related": "sequel",
    "est": false,
@@ -3537,7 +4302,8 @@
      "title": "Rin-ne",
      "url": "https://anilist.co/anime/20953",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2015-04-04"
     },
     {
      "id": 21357,
@@ -3545,7 +4311,8 @@
      "title": "Rin-ne 2",
      "url": "https://anilist.co/anime/21357",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2016-04-09"
     }
    ],
    "first": {
@@ -3554,7 +4321,8 @@
     "title": "Rin-ne",
     "url": "https://anilist.co/anime/20953",
     "format": "TV",
-    "episodes": 25
+    "episodes": 25,
+    "start": "2015-04-04"
    },
    "related": "sequel",
    "est": false,
@@ -3578,6 +4346,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/idol-time-pripara"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -3587,7 +4358,8 @@
      "title": "PriPara",
      "url": "https://anilist.co/anime/20742",
      "format": "TV",
-     "episodes": 38
+     "episodes": 38,
+     "start": "2014-07-05"
     },
     {
      "id": 20985,
@@ -3595,7 +4367,8 @@
      "title": "PriPara 2nd Season",
      "url": "https://anilist.co/anime/20985",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2015-04-04"
     },
     {
      "id": 21559,
@@ -3603,7 +4376,8 @@
      "title": "PriPara 3rd Season",
      "url": "https://anilist.co/anime/21559",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2016-04-05"
     }
    ],
    "first": {
@@ -3612,7 +4386,8 @@
     "title": "PriPara",
     "url": "https://anilist.co/anime/20742",
     "format": "TV",
-    "episodes": 38
+    "episodes": 38,
+    "start": "2014-07-05"
    },
    "related": "sequel",
    "est": false,
@@ -3643,7 +4418,8 @@
      "title": "Aikatsu Stars!",
      "url": "https://anilist.co/anime/21648",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2016-04-07"
     }
    ],
    "first": {
@@ -3652,7 +4428,8 @@
     "title": "Aikatsu Stars!",
     "url": "https://anilist.co/anime/21648",
     "format": "TV",
-    "episodes": 50
+    "episodes": 50,
+    "start": "2016-04-07"
    },
    "related": "sequel",
    "extras": [
@@ -3662,7 +4439,8 @@
      "title": "Aikatsu Stars! The Movie",
      "url": "https://anilist.co/anime/21697",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-08-13"
     }
    ],
    "premiere": null,
@@ -3686,6 +4464,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/monster-strike"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -3695,7 +4476,8 @@
      "title": "Monster Strike: Winter Special - Rain of Memories",
      "url": "https://anilist.co/anime/98095",
      "format": "ONA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-12-03"
     },
     {
      "id": 21288,
@@ -3703,7 +4485,8 @@
      "title": "Monster Strike the Animation",
      "url": "https://anilist.co/anime/21288",
      "format": "ONA",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2015-10-10"
     },
     {
      "id": 98096,
@@ -3711,7 +4494,8 @@
      "title": "Monster Strike the Animation: An Encore and Continuance - Pandora's Box",
      "url": "https://anilist.co/anime/98096",
      "format": "ONA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016"
     }
    ],
    "first": {
@@ -3720,7 +4504,8 @@
     "title": "Monster Strike: Winter Special - Rain of Memories",
     "url": "https://anilist.co/anime/98095",
     "format": "ONA",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2016-12-03"
    },
    "related": "sequel",
    "extras": [
@@ -3730,7 +4515,8 @@
      "title": "Monster Strike the Animation: Summer Special - Mermaid Rhapsody",
      "url": "https://anilist.co/anime/98094",
      "format": "ONA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-08-16"
     },
     {
      "id": 87499,
@@ -3738,7 +4524,8 @@
      "title": "Monster Strike The Movie",
      "url": "https://anilist.co/anime/87499",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-12-10"
     }
    ],
    "est": false,
@@ -3763,6 +4550,9 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/future-card-buddyfight"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -3772,7 +4562,8 @@
      "title": "Future Card Buddyfight",
      "url": "https://anilist.co/anime/19067",
      "format": "TV",
-     "episodes": 64
+     "episodes": 64,
+     "start": "2014-01-04"
     },
     {
      "id": 21157,
@@ -3780,7 +4571,8 @@
      "title": "Future Card Buddyfight Hundred",
      "url": "https://anilist.co/anime/21157",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2015-04-11"
     },
     {
      "id": 21652,
@@ -3788,7 +4580,8 @@
      "title": "Future Card Buddyfight Triple D",
      "url": "https://anilist.co/anime/21652",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2016-04-02"
     }
    ],
    "first": {
@@ -3797,7 +4590,8 @@
     "title": "Future Card Buddyfight",
     "url": "https://anilist.co/anime/19067",
     "format": "TV",
-    "episodes": 64
+    "episodes": 64,
+    "start": "2014-01-04"
    },
    "related": "sequel",
    "est": false,
@@ -3849,7 +4643,8 @@
      "title": "Rilu Rilu Fairilu: Yousei no Door",
      "url": "https://anilist.co/anime/21553",
      "format": "TV",
-     "episodes": 59
+     "episodes": 59,
+     "start": "2016-02-06"
     }
    ],
    "first": {
@@ -3858,7 +4653,8 @@
     "title": "Rilu Rilu Fairilu: Yousei no Door",
     "url": "https://anilist.co/anime/21553",
     "format": "TV",
-    "episodes": 59
+    "episodes": 59,
+    "start": "2016-02-06"
    },
    "related": "sequel",
    "est": false,
@@ -3879,7 +4675,12 @@
    "length": 16,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx115087-a49UTiJMvVB3.jpg",
    "aired": 3,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/channel/UC_oFxC2DJN9Ge5FuOZb5Tww"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -3910,7 +4711,8 @@
      "title": "Duel Masters",
      "url": "https://anilist.co/anime/1685",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2002-10-21"
     },
     {
      "id": 4443,
@@ -3918,7 +4720,8 @@
      "title": "Duel Masters Charge",
      "url": "https://anilist.co/anime/4443",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2004-04-19"
     },
     {
      "id": 4444,
@@ -3926,7 +4729,8 @@
      "title": "Zero Duel Masters",
      "url": "https://anilist.co/anime/4444",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2007-04-09"
     },
     {
      "id": 10526,
@@ -3934,7 +4738,8 @@
      "title": "Duel Masters Zero",
      "url": "https://anilist.co/anime/10526",
      "format": "TV_SHORT",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2007-10-06"
     },
     {
      "id": 10527,
@@ -3942,7 +4747,8 @@
      "title": "Duel Masters Cross",
      "url": "https://anilist.co/anime/10527",
      "format": "TV_SHORT",
-     "episodes": 100
+     "episodes": 100,
+     "start": "2008-04-05"
     },
     {
      "id": 10528,
@@ -3950,7 +4756,8 @@
      "title": "Duel Masters Cross Shock",
      "url": "https://anilist.co/anime/10528",
      "format": "TV_SHORT",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2010-04-03"
     },
     {
      "id": 10524,
@@ -3958,7 +4765,8 @@
      "title": "Duel Masters Victory",
      "url": "https://anilist.co/anime/10524",
      "format": "TV_SHORT",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2011-04-02"
     },
     {
      "id": 21021,
@@ -3966,7 +4774,8 @@
      "title": "Duel Masters Victory V",
      "url": "https://anilist.co/anime/21021",
      "format": "TV_SHORT",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2012-04-07"
     },
     {
      "id": 21022,
@@ -3974,7 +4783,8 @@
      "title": "Duel Masters Victory V3",
      "url": "https://anilist.co/anime/21022",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2013-04-06"
     },
     {
      "id": 21023,
@@ -3982,7 +4792,8 @@
      "title": "Duel Masters VS",
      "url": "https://anilist.co/anime/21023",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "2014-04-05"
     },
     {
      "id": 21024,
@@ -3990,7 +4801,8 @@
      "title": "Duel Masters VSR",
      "url": "https://anilist.co/anime/21024",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2015-04-05"
     },
     {
      "id": 21603,
@@ -3998,7 +4810,8 @@
      "title": "Duel Masters VSRF",
      "url": "https://anilist.co/anime/21603",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2016-04-03"
     }
    ],
    "first": {
@@ -4007,7 +4820,8 @@
     "title": "Duel Masters",
     "url": "https://anilist.co/anime/1685",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2002-10-21"
    },
    "related": "sequel",
    "extras": [
@@ -4017,7 +4831,8 @@
      "title": "Duel Masters Movie 1: Yami no Shiro no Maryuuou",
      "url": "https://anilist.co/anime/3669",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2005-03-12"
     },
     {
      "id": 10525,
@@ -4025,7 +4840,8 @@
      "title": "Shinseiki Duel Masters Flash",
      "url": "https://anilist.co/anime/10525",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2006-04-10"
     },
     {
      "id": 6062,
@@ -4033,7 +4849,8 @@
      "title": "Duel Masters Movie 2: Lunatic God Saga",
      "url": "https://anilist.co/anime/6062",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2009-09-19"
     },
     {
      "id": 9282,
@@ -4041,7 +4858,8 @@
      "title": "Duel Masters Movie 3: Honoo no Kizuna XX",
      "url": "https://anilist.co/anime/9282",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2010-08-21"
     }
    ],
    "est": false,
@@ -4072,7 +4890,8 @@
      "title": "Koisuru Shirokuma",
      "url": "https://anilist.co/anime/97920",
      "format": "MOVIE",
-     "episodes": 9
+     "episodes": 9,
+     "start": "2017-03-04"
     }
    ],
    "first": {
@@ -4081,7 +4900,8 @@
     "title": "Koisuru Shirokuma",
     "url": "https://anilist.co/anime/97920",
     "format": "MOVIE",
-    "episodes": 9
+    "episodes": 9,
+    "start": "2017-03-04"
    },
    "related": "spinoff",
    "premiere": null,
@@ -4168,6 +4988,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/snack-world"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -4177,7 +5000,8 @@
      "title": "The Snack World: Hitogirai no Lenny",
      "url": "https://anilist.co/anime/145492",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-12-17"
     }
    ],
    "first": {
@@ -4186,7 +5010,8 @@
     "title": "The Snack World: Hitogirai no Lenny",
     "url": "https://anilist.co/anime/145492",
     "format": "MOVIE",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2016-12-17"
    },
    "related": "sequel",
    "est": false,
@@ -4210,6 +5035,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/folktales-from-japan"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -4219,7 +5047,8 @@
      "title": "Folktales from Japan",
      "url": "https://anilist.co/anime/13163",
      "format": "TV",
-     "episodes": 258
+     "episodes": 258,
+     "start": "2012-04-01"
     }
    ],
    "first": {
@@ -4228,7 +5057,8 @@
     "title": "Folktales from Japan",
     "url": "https://anilist.co/anime/13163",
     "format": "TV",
-    "episodes": 258
+    "episodes": 258,
+    "start": "2012-04-01"
    },
    "related": "sequel",
    "est": false,
@@ -4301,7 +5131,8 @@
      "title": "Ponkotsu Quest: Maou to Haken no Mamono-tachi",
      "url": "https://anilist.co/anime/121961",
      "format": "ONA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2013-08-22"
     },
     {
      "id": 177225,
@@ -4309,7 +5140,8 @@
      "title": "Ponkotsu Quest: Maou to Haken no Mamono-tachi Season 2",
      "url": "https://anilist.co/anime/177225",
      "format": "ONA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2014-10-01"
     },
     {
      "id": 177226,
@@ -4317,7 +5149,8 @@
      "title": "Ponkotsu Quest: Maou to Haken no Mamono-tachi Season 3",
      "url": "https://anilist.co/anime/177226",
      "format": "ONA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2016-01-25"
     }
    ],
    "first": {
@@ -4326,7 +5159,8 @@
     "title": "Ponkotsu Quest: Maou to Haken no Mamono-tachi",
     "url": "https://anilist.co/anime/121961",
     "format": "ONA",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2013-08-22"
    },
    "related": "sequel",
    "premiere": null,
@@ -4335,6 +5169,998 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 36148,
+   "title": "The Ancient Welkin",
+   "romaji": "Wangu Xian Qiong",
+   "url": "https://myanimelist.net/anime/36148",
+   "episodes": 12,
+   "cover": "https://cdn.myanimelist.net/images/anime/1254/158985.jpg",
+   "length": 15,
+   "services": [
+    "iq"
+   ],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "links": {
+    "iq": "https://www.iq.com/album/the-ancient-welkin-2017-19rrh8i545"
+   },
+   "premiere": "2017-05-17",
+   "time": "18:00",
+   "weekday": 2,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 34799,
+   "title": "PriPri Chi-chan!!",
+   "romaji": "PriPri Chii-chan!!",
+   "url": "https://myanimelist.net/anime/34799",
+   "episodes": 36,
+   "cover": "https://cdn.myanimelist.net/images/anime/1315/154145.jpg",
+   "length": 12,
+   "services": [
+    "cr"
+   ],
+   "dub": null,
+   "note": null,
+   "est": false,
+   "links": {
+    "cr": "http://www.crunchyroll.com/series-272979"
+   },
+   "premiere": "2017-04-14",
+   "time": "15:31",
+   "weekday": 4,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 37928,
+   "title": "Great King of the Tomb: Cold Iron Fight",
+   "romaji": "Mu Wang Zhi Wang: Han Tie Dou",
+   "url": "https://myanimelist.net/anime/37928",
+   "episodes": 21,
+   "cover": "https://cdn.myanimelist.net/images/anime/1871/154676.jpg",
+   "length": 19,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 102054,
+     "malId": 37737,
+     "title": "Mu Wang Zhi Wang: Qi Lin Jue",
+     "url": "https://anilist.co/anime/102054",
+     "format": "ONA",
+     "episodes": 20,
+     "start": "2016-07-21"
+    }
+   ],
+   "first": {
+    "id": 102054,
+    "malId": 37737,
+    "title": "Mu Wang Zhi Wang: Qi Lin Jue",
+    "url": "https://anilist.co/anime/102054",
+    "format": "ONA",
+    "episodes": 20,
+    "start": "2016-07-21"
+   },
+   "related": "sequel",
+   "est": true,
+   "premiere": "2017-05-10",
+   "time": "18:00",
+   "weekday": 2,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 37044,
+   "title": "National Husband Bring Home 2",
+   "romaji": "Guomin Laogong Dai Huijia 2nd season",
+   "url": "https://myanimelist.net/anime/37044",
+   "episodes": 12,
+   "cover": "https://cdn.myanimelist.net/images/anime/1838/90259.jpg",
+   "length": 12,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 99548,
+     "malId": 34602,
+     "title": "National Husband Bring Home SS1",
+     "url": "https://anilist.co/anime/99548",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2016-10-03"
+    }
+   ],
+   "first": {
+    "id": 99548,
+    "malId": 34602,
+    "title": "National Husband Bring Home SS1",
+    "url": "https://anilist.co/anime/99548",
+    "format": "ONA",
+    "episodes": 12,
+    "start": "2016-10-03"
+   },
+   "related": "sequel",
+   "est": true,
+   "premiere": "2017-04-30",
+   "time": "18:00",
+   "weekday": 6,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 37643,
+   "title": "The Black Troop",
+   "romaji": "Xiong Bing Lian",
+   "url": "https://myanimelist.net/anime/37643",
+   "episodes": 33,
+   "cover": "https://cdn.myanimelist.net/images/anime/1652/154662.jpg",
+   "length": 21,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 130745,
+     "malId": 48751,
+     "title": "Chao Shen Xueyuan",
+     "url": "https://anilist.co/anime/130745",
+     "format": "ONA",
+     "episodes": 10,
+     "start": "2013-12-06"
+    },
+    {
+     "id": 130759,
+     "malId": null,
+     "title": "Chao Shen Xueyuan 2",
+     "url": "https://anilist.co/anime/130759",
+     "format": "ONA",
+     "episodes": 10,
+     "start": "2014-06-06"
+    },
+    {
+     "id": 130761,
+     "malId": 48749,
+     "title": "Chao Shen Xueyuan 3: Shen Yu Shen",
+     "url": "https://anilist.co/anime/130761",
+     "format": "ONA",
+     "episodes": 10,
+     "start": "2015-01-30"
+    },
+    {
+     "id": 130762,
+     "malId": 48750,
+     "title": "Chao Shen Xueyuan: Zhi Hei Jia",
+     "url": "https://anilist.co/anime/130762",
+     "format": "ONA",
+     "episodes": 10,
+     "start": "2016-04-22"
+    }
+   ],
+   "first": {
+    "id": 130745,
+    "malId": 48751,
+    "title": "Chao Shen Xueyuan",
+    "url": "https://anilist.co/anime/130745",
+    "format": "ONA",
+    "episodes": 10,
+    "start": "2013-12-06"
+   },
+   "related": "sequel",
+   "est": true,
+   "premiere": "2017-05-31",
+   "time": "18:00",
+   "weekday": 2,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 36226,
+   "title": "Kaifeng Strange Tales: This Lord Bao is Not That Great",
+   "romaji": "Kai Feng Qitan: Zhege Baogong Bu Taixing",
+   "url": "https://myanimelist.net/anime/36226",
+   "episodes": 10,
+   "cover": "https://cdn.myanimelist.net/images/anime/7/87504.webp",
+   "length": 12,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 38413,
+   "title": "The Fate of Arad",
+   "romaji": "Arad: Suming Zhi Men",
+   "url": "https://myanimelist.net/anime/38413",
+   "episodes": 20,
+   "cover": "https://cdn.myanimelist.net/images/anime/1143/94976.jpg",
+   "length": 15,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2017-04-27",
+   "time": "18:00",
+   "weekday": 3,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 36618,
+   "title": "Flowering Heart 2",
+   "romaji": "Flowering Heart 2",
+   "url": "https://myanimelist.net/anime/36618",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/12/88483.jpg",
+   "length": 12,
+   "services": [
+    "yt"
+   ],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 99657,
+     "malId": 32691,
+     "title": "Flowering Heart",
+     "url": "https://anilist.co/anime/99657",
+     "format": "TV_SHORT",
+     "episodes": 26,
+     "start": "2016-02-29"
+    }
+   ],
+   "first": {
+    "id": 99657,
+    "malId": 32691,
+    "title": "Flowering Heart",
+    "url": "https://anilist.co/anime/99657",
+    "format": "TV_SHORT",
+    "episodes": 26,
+    "start": "2016-02-29"
+   },
+   "related": "sequel",
+   "est": false,
+   "premiere": "2017-05-28",
+   "time": "17:30",
+   "weekday": 6,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 35543,
+   "title": "Turning Mecard W Season 2",
+   "romaji": "Turning Mecard W Season 2",
+   "url": "https://myanimelist.net/anime/35543",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/3/85661.jpg",
+   "length": 28,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 109870,
+     "malId": 35541,
+     "title": "Turning Mecard",
+     "url": "https://anilist.co/anime/109870",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2015-02-03"
+    },
+    {
+     "id": 109871,
+     "malId": 35542,
+     "title": "Turning Mecard W",
+     "url": "https://anilist.co/anime/109871",
+     "format": "TV",
+     "episodes": 26,
+     "start": "2016-05-19"
+    }
+   ],
+   "first": {
+    "id": 109870,
+    "malId": 35541,
+    "title": "Turning Mecard",
+    "url": "https://anilist.co/anime/109870",
+    "format": "TV",
+    "episodes": 52,
+    "start": "2015-02-03"
+   },
+   "related": "sequel",
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 34052,
+   "title": "100% Teacher Pascal",
+   "romaji": "100% Pascal-sensei (TV)",
+   "url": "https://myanimelist.net/anime/34052",
+   "episodes": 36,
+   "cover": "https://cdn.myanimelist.net/images/anime/10/86858.jpg",
+   "length": 12,
+   "services": [
+    "cr"
+   ],
+   "dub": null,
+   "note": null,
+   "est": false,
+   "links": {
+    "cr": "http://www.crunchyroll.com/series-272977"
+   },
+   "premiere": "2017-04-14",
+   "time": "15:31",
+   "weekday": 4,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 37888,
+   "title": "Revelation",
+   "romaji": "Tian Yu",
+   "url": "https://myanimelist.net/anime/37888",
+   "episodes": 13,
+   "cover": "https://cdn.myanimelist.net/images/anime/1888/92934.jpg",
+   "length": 20,
+   "services": [
+    "ap",
+    "pv"
+   ],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "links": {
+    "ap": "https://tv.apple.com/us",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.fd898e71-4fdf-4dc3-805c-5c46653c993a"
+   },
+   "premiere": "2017-04-25",
+   "time": "18:00",
+   "weekday": 1,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 38526,
+   "title": "Super Wings 2",
+   "romaji": "Chuldong! Super Wings 2",
+   "url": "https://myanimelist.net/anime/38526",
+   "episodes": 52,
+   "cover": "https://cdn.myanimelist.net/images/anime/1048/155328.jpg",
+   "length": 12,
+   "services": [
+    "pv",
+    "tb"
+   ],
+   "dub": null,
+   "note": null,
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.2ab667dd-8dcd-83f0-237c-ed6e7c1c5dcf",
+    "tb": "https://tubitv.com/series/300005157/super-wings/season-2"
+   },
+   "premiere": "2017-04-01",
+   "dateEst": true,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 35635,
+   "title": "Monster Sonic! D'Artagnyan's Rise to Fame",
+   "romaji": "Monster Sonic! D'Artagnan no Idol Sengen",
+   "url": "https://myanimelist.net/anime/35635",
+   "episodes": 5,
+   "cover": "https://cdn.myanimelist.net/images/anime/8/85906.jpg",
+   "length": 14,
+   "services": [
+    "cr"
+   ],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 98791,
+     "malId": 35465,
+     "title": "Monster Strike 2: A Rhapsody Called Lucy -The Very First Song-",
+     "url": "https://anilist.co/anime/98791",
+     "format": "ONA",
+     "episodes": 1,
+     "start": "2017-05-03"
+    }
+   ],
+   "first": {
+    "id": 98791,
+    "malId": 35465,
+    "title": "Monster Strike 2: A Rhapsody Called Lucy -The Very First Song-",
+    "url": "https://anilist.co/anime/98791",
+    "format": "ONA",
+    "episodes": 1,
+    "start": "2017-05-03"
+   },
+   "related": "sequel",
+   "est": false,
+   "links": {
+    "cr": "http://www.crunchyroll.com/series-271995"
+   },
+   "premiere": "2017-06-13",
+   "time": "18:01",
+   "weekday": 1,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 36996,
+   "title": "Sword Dynasty",
+   "romaji": "Jian Wangchao",
+   "url": "https://myanimelist.net/anime/36996",
+   "episodes": 12,
+   "cover": "https://cdn.myanimelist.net/images/anime/9/89662.jpg",
+   "length": 14,
+   "services": [
+    "yt"
+   ],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2017-04-25",
+   "time": "18:00",
+   "weekday": 1,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 35295,
+   "title": "Washimo 5th Season",
+   "romaji": "Washimo 5th Season",
+   "url": "https://myanimelist.net/anime/35295",
+   "episodes": 44,
+   "cover": "https://cdn.myanimelist.net/images/anime/1297/119067.jpg",
+   "length": 10,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 21047,
+     "malId": 22503,
+     "title": "wasimo",
+     "url": "https://anilist.co/anime/21047",
+     "format": "TV_SHORT",
+     "episodes": 10,
+     "start": "2014-03-10"
+    },
+    {
+     "id": 21048,
+     "malId": 29099,
+     "title": "wasimo 2",
+     "url": "https://anilist.co/anime/21048",
+     "format": "TV_SHORT",
+     "episodes": 24,
+     "start": "2015-01-05"
+    },
+    {
+     "id": 98763,
+     "malId": 30875,
+     "title": "wasimo 3",
+     "url": "https://anilist.co/anime/98763",
+     "format": "TV_SHORT",
+     "episodes": 44,
+     "start": "2015-03-30"
+    },
+    {
+     "id": 98764,
+     "malId": 33099,
+     "title": "wasimo 4",
+     "url": "https://anilist.co/anime/98764",
+     "format": "TV_SHORT",
+     "episodes": 44,
+     "start": "2016-04-04"
+    }
+   ],
+   "first": {
+    "id": 21047,
+    "malId": 22503,
+    "title": "wasimo",
+    "url": "https://anilist.co/anime/21047",
+    "format": "TV_SHORT",
+    "episodes": 10,
+    "start": "2014-03-10"
+   },
+   "related": "sequel",
+   "est": true,
+   "premiere": "2017-04-02",
+   "time": "18:00",
+   "weekday": 6,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 38131,
+   "title": "GG Bond Season 13: Agent G",
+   "romaji": "Zhu Zhu Xia: Chao Xing Meng Chong",
+   "url": "https://myanimelist.net/anime/38131",
+   "episodes": 124,
+   "cover": "https://cdn.myanimelist.net/images/anime/1127/93358.jpg",
+   "length": 15,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 103974,
+     "malId": 38117,
+     "title": "Zhuzhu Xia: Danao Huanggong",
+     "url": "https://anilist.co/anime/103974",
+     "format": "TV_SHORT",
+     "episodes": 4,
+     "start": "2005"
+    },
+    {
+     "id": 103973,
+     "malId": 38118,
+     "title": "GG Bond Season 1: Magic Jurassic",
+     "url": "https://anilist.co/anime/103973",
+     "format": "TV",
+     "episodes": 20,
+     "start": "2006"
+    },
+    {
+     "id": 103972,
+     "malId": 38119,
+     "title": "Zhu Zhu Xia: Wuxia 2008",
+     "url": "https://anilist.co/anime/103972",
+     "format": "TV",
+     "episodes": 20,
+     "start": "2007"
+    },
+    {
+     "id": 103971,
+     "malId": 38120,
+     "title": "Zhuzhu Xia: Yong Chuang Weilai Cheng",
+     "url": "https://anilist.co/anime/103971",
+     "format": "TV",
+     "episodes": 40,
+     "start": "2008-04-01"
+    },
+    {
+     "id": 103970,
+     "malId": 38121,
+     "title": "Bai Bian Zhuzhu Xia",
+     "url": "https://anilist.co/anime/103970",
+     "format": "TV_SHORT",
+     "episodes": 80,
+     "start": "2009-08-13"
+    },
+    {
+     "id": 103969,
+     "malId": 38122,
+     "title": "Zhuzhu Xia: Jimu Shijie De Tong Hua",
+     "url": "https://anilist.co/anime/103969",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2010"
+    },
+    {
+     "id": 103967,
+     "malId": 38123,
+     "title": "Zhuzhu Xia: Xingfu Jiuyuandui",
+     "url": "https://anilist.co/anime/103967",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2013-06-07"
+    },
+    {
+     "id": 103966,
+     "malId": 38124,
+     "title": "Zhuzhu Xia: Bian Shen Xiao Yingxiong",
+     "url": "https://anilist.co/anime/103966",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2013"
+    },
+    {
+     "id": 103964,
+     "malId": 38125,
+     "title": "Zhuzhu Xia: Bian Shen Zhandu",
+     "url": "https://anilist.co/anime/103964",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2014-08-10"
+    },
+    {
+     "id": 103963,
+     "malId": 38126,
+     "title": "Zhuzhu Xia: Bai Bian Lianmeng",
+     "url": "https://anilist.co/anime/103963",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2015-01-27"
+    },
+    {
+     "id": 103960,
+     "malId": 38127,
+     "title": "Zhuzhu Xia: Wu Ling Shouweizhe",
+     "url": "https://anilist.co/anime/103960",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2015-09-18"
+    },
+    {
+     "id": 103959,
+     "malId": 38128,
+     "title": "Zhuzhu Xia: Guangming Shouweizhe",
+     "url": "https://anilist.co/anime/103959",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2016-04-29"
+    },
+    {
+     "id": 103992,
+     "malId": 38129,
+     "title": "Zhuzhu Xia: Mengxiang Shouweizhe",
+     "url": "https://anilist.co/anime/103992",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2016-10-28"
+    }
+   ],
+   "first": {
+    "id": 103974,
+    "malId": 38117,
+    "title": "Zhuzhu Xia: Danao Huanggong",
+    "url": "https://anilist.co/anime/103974",
+    "format": "TV_SHORT",
+    "episodes": 4,
+    "start": "2005"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 103968,
+     "malId": 38132,
+     "title": "Zhuzhu Xia: Jiong Jiong Wei Ji",
+     "url": "https://anilist.co/anime/103968",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2012-06-28"
+    },
+    {
+     "id": 103965,
+     "malId": 38133,
+     "title": "Zhuzhu Xia: Yong Chuang Juren Dao",
+     "url": "https://anilist.co/anime/103965",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2014-05"
+    },
+    {
+     "id": 103962,
+     "malId": 38136,
+     "title": "Zhuzhu Xia: Zhong Ji Jue Zhan - Qian Ye Pian",
+     "url": "https://anilist.co/anime/103962",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2015-06-10"
+    },
+    {
+     "id": 103991,
+     "malId": 38135,
+     "title": "Zhuzhu Xia: Fan Wai - Pin Zhuang Tegong Dui",
+     "url": "https://anilist.co/anime/103991",
+     "format": "ONA",
+     "episodes": 26,
+     "start": "2016-12-29"
+    },
+    {
+     "id": 103989,
+     "malId": 38134,
+     "title": "GG Bond: Guarding",
+     "url": "https://anilist.co/anime/103989",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2017-01-07"
+    }
+   ],
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 39140,
+   "title": "Hong Mao Lan Tu: Qi Xia Waizhuan",
+   "romaji": "Hong Mao Lan Tu: Qi Xia Waizhuan",
+   "url": "https://myanimelist.net/anime/39140",
+   "episodes": 52,
+   "cover": "https://cdn.myanimelist.net/images/anime/1040/98711.jpg",
+   "length": 12,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 40092,
+   "title": "Flower Fairy 3",
+   "romaji": "Xiao Hua Xian 3rd Season: Shou Hu Tian Shi",
+   "url": "https://myanimelist.net/anime/40092",
+   "episodes": 40,
+   "cover": "https://cdn.myanimelist.net/images/anime/1967/102006.jpg",
+   "length": 16,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 104184,
+     "malId": 37225,
+     "title": "Xiao Hua Xian",
+     "url": "https://anilist.co/anime/104184",
+     "format": "TV_SHORT",
+     "episodes": 52,
+     "start": "2014-02-14"
+    },
+    {
+     "id": 107300,
+     "malId": 40091,
+     "title": "Xiao Hua Xian 2",
+     "url": "https://anilist.co/anime/107300",
+     "format": "TV_SHORT",
+     "episodes": 52,
+     "start": "2015-08-07"
+    }
+   ],
+   "first": {
+    "id": 104184,
+    "malId": 37225,
+    "title": "Xiao Hua Xian",
+    "url": "https://anilist.co/anime/104184",
+    "format": "TV_SHORT",
+    "episodes": 52,
+    "start": "2014-02-14"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 136397,
+     "malId": null,
+     "title": "Xiao Hua Da Dianying: Qiji Shaonü",
+     "url": "https://anilist.co/anime/136397",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2021-08-21"
+    }
+   ],
+   "est": true,
+   "premiere": "2017-04-06",
+   "time": "18:00",
+   "weekday": 3,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 41277,
+   "title": "Rainbow Ruby",
+   "romaji": "Rainbow Ruby",
+   "url": "https://myanimelist.net/anime/41277",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1050/105963.jpg",
+   "length": 24,
+   "services": [
+    "tb"
+   ],
+   "dub": null,
+   "note": null,
+   "links": {
+    "tb": "https://tubitv.com/series/300009171/rubi/season-1"
+   },
+   "premiere": "2017-03-02",
+   "dateEst": true,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 44613,
+   "title": "Na Nian Na Tu Naxie Shi Er 4th Season",
+   "romaji": "Na Nian Na Tu Naxie Shi Er 4th Season",
+   "url": "https://myanimelist.net/anime/44613",
+   "episodes": 12,
+   "cover": "https://cdn.myanimelist.net/images/anime/1934/123041.jpg",
+   "length": 11,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 119399,
+     "malId": 44609,
+     "title": "Na Nian Na Tu Naxie Shir 1",
+     "url": "https://anilist.co/anime/119399",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2015-03-05"
+    },
+    {
+     "id": 119400,
+     "malId": null,
+     "title": "Na Nian Na Tu Naxie Shir 2",
+     "url": "https://anilist.co/anime/119400",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2015-10-09"
+    },
+    {
+     "id": 119401,
+     "malId": 44612,
+     "title": "Na Nian Na Tu Naxie Shir 3",
+     "url": "https://anilist.co/anime/119401",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2016-09-30"
+    }
+   ],
+   "first": {
+    "id": 119399,
+    "malId": 44609,
+    "title": "Na Nian Na Tu Naxie Shir 1",
+    "url": "https://anilist.co/anime/119399",
+    "format": "ONA",
+    "episodes": 12,
+    "start": "2015-03-05"
+   },
+   "related": "sequel",
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 44634,
+   "title": "Magical Legend: Rise to Immortality 2nd Season",
+   "romaji": "Tai Yi Xian Mo Lu: Ling Fei Ji II",
+   "url": "https://myanimelist.net/anime/44634",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1487/110779.jpg",
+   "length": 17,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 129219,
+     "malId": 44615,
+     "title": "Tai Yi Xian Mo Lu: Ling Fei Ji",
+     "url": "https://anilist.co/anime/129219",
+     "format": "ONA",
+     "episodes": 26,
+     "start": "2016-03-08"
+    }
+   ],
+   "first": {
+    "id": 129219,
+    "malId": 44615,
+    "title": "Tai Yi Xian Mo Lu: Ling Fei Ji",
+    "url": "https://anilist.co/anime/129219",
+    "format": "ONA",
+    "episodes": 26,
+    "start": "2016-03-08"
+   },
+   "related": "sequel",
+   "est": true,
+   "premiere": "2017-04-24",
+   "time": "18:00",
+   "weekday": 0,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 45187,
+   "title": "Zuqiu Jianghu",
+   "romaji": "Zuqiu Jianghu",
+   "url": "https://myanimelist.net/anime/45187",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1281/129044.jpg",
+   "length": 14,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2017"
+  },
+  {
+   "id": null,
+   "malId": 47465,
+   "title": "Shi Shenhun",
+   "romaji": "Shi Shenhun",
+   "url": "https://myanimelist.net/anime/47465",
+   "episodes": 12,
+   "cover": "https://cdn.myanimelist.net/images/anime/1883/127772.jpg",
+   "length": 11,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Spring 2017"
   }
  ]

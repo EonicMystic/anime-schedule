@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2010,
  "label": "Spring 2010",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,14 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -47,8 +55,14 @@
    "aired": 13,
    "services": [
     "cr",
-    "nf"
+    "nf",
+    "ov"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/angel-beats",
+    "nf": "https://www.netflix.com/title/70201870",
+    "ov": "https://oceanveil.net/anime_titles/434"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -75,6 +89,11 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/maid-sama",
+    "hd": "https://www.hidive.com/tv/maid-sama",
+    "nf": "https://www.netflix.com/title/81104406"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -107,7 +126,8 @@
      "title": "K-ON!",
      "url": "https://anilist.co/anime/5680",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2009-04-03"
     }
    ],
    "first": {
@@ -116,7 +136,8 @@
     "title": "K-ON!",
     "url": "https://anilist.co/anime/5680",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2009-04-03"
    },
    "related": "sequel",
    "extras": [
@@ -126,7 +147,8 @@
      "title": "K-ON! Season 1 Shorts",
      "url": "https://anilist.co/anime/7017",
      "format": "SPECIAL",
-     "episodes": 7
+     "episodes": 7,
+     "start": "2009-07-29"
     },
     {
      "id": 6862,
@@ -134,7 +156,8 @@
      "title": "K-ON!: Live House!",
      "url": "https://anilist.co/anime/6862",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2010-01-19"
     }
    ],
    "est": false,
@@ -158,6 +181,10 @@
     "nf",
     "cr"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/80169679",
+    "cr": "https://www.crunchyroll.com/the-tatami-galaxy"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -187,7 +214,8 @@
      "title": "Kiss x Sis",
      "url": "https://anilist.co/anime/5042",
      "format": "OVA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2008-12-22"
     }
    ],
    "first": {
@@ -196,7 +224,8 @@
     "title": "Kiss x Sis",
     "url": "https://anilist.co/anime/5042",
     "format": "OVA",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2008-12-22"
    },
    "related": "spinoff",
    "est": false,
@@ -221,6 +250,10 @@
     "nf",
     "hd"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/demon-king-daimao",
+    "nf": "https://www.netflix.com/title/70201871"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -265,6 +298,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/G8DHV78Q4/rainbow"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -289,6 +325,10 @@
     "hu",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/arakawa-under-the-bridge",
+    "hu": "http://www.hulu.com/arakawa-under-the-bridge"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -311,6 +351,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/yamadas-first-time-b-gata-h-kei"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -351,8 +394,13 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx7588-iXCwrmgHGJbd.jpg",
    "aired": 12,
    "services": [
-    "rc"
+    "rc",
+    "ov"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/027229s/house-of-five-leaves",
+    "ov": "https://oceanveil.net/anime_titles/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -376,6 +424,10 @@
     "pv",
     "cr"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/Hakuoki-Demon-Fleeting-Blossom-Season/dp/B00VH0E5J4",
+    "cr": "https://www.crunchyroll.com/series/GDKHZE2Q7/hakuoki-demon-of-the-fleeting-blossom"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -385,7 +437,8 @@
      "title": "Hakuoki ~Demon of the Fleeting Blossom~ Dawn of the Shinsengumi",
      "url": "https://anilist.co/anime/13115",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2012-07-09"
     }
    ],
    "first": {
@@ -394,7 +447,8 @@
     "title": "Hakuoki ~Demon of the Fleeting Blossom~ Dawn of the Shinsengumi",
     "url": "https://anilist.co/anime/13115",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2012-07-09"
    },
    "related": "sequel",
    "est": false,
@@ -426,7 +480,8 @@
      "title": "Beyblade: Metal Fusion",
      "url": "https://anilist.co/anime/5962",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2009-04-05"
     }
    ],
    "first": {
@@ -435,7 +490,8 @@
     "title": "Beyblade: Metal Fusion",
     "url": "https://anilist.co/anime/5962",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "2009-04-05"
    },
    "related": "sequel",
    "est": false,
@@ -460,6 +516,11 @@
     "tb",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/hetalia-world-series",
+    "tb": "https://tubitv.com/series/2239/hetalia",
+    "cr": "https://www.crunchyroll.com/hetalia"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -469,7 +530,8 @@
      "title": "Hetalia Axis Powers",
      "url": "https://anilist.co/anime/5060",
      "format": "ONA",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2009-01-24"
     }
    ],
    "first": {
@@ -478,7 +540,8 @@
     "title": "Hetalia Axis Powers",
     "url": "https://anilist.co/anime/5060",
     "format": "ONA",
-    "episodes": 52
+    "episodes": 52,
+    "start": "2009-01-24"
    },
    "related": "sequel",
    "est": false,
@@ -501,6 +564,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/the-betrayal-knows-my-name"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -550,7 +616,8 @@
      "title": "Major S1",
      "url": "https://anilist.co/anime/627",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2004-11-13"
     },
     {
      "id": 558,
@@ -558,7 +625,8 @@
      "title": "Major S2",
      "url": "https://anilist.co/anime/558",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2005-12-10"
     },
     {
      "id": 1842,
@@ -566,7 +634,8 @@
      "title": "Major S3",
      "url": "https://anilist.co/anime/1842",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2007-01-06"
     },
     {
      "id": 3226,
@@ -574,7 +643,8 @@
      "title": "Major S4",
      "url": "https://anilist.co/anime/3226",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2008-01-05"
     },
     {
      "id": 5028,
@@ -582,7 +652,8 @@
      "title": "Major S5",
      "url": "https://anilist.co/anime/5028",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2009-01-10"
     }
    ],
    "first": {
@@ -591,7 +662,8 @@
     "title": "Major S1",
     "url": "https://anilist.co/anime/627",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2004-11-13"
    },
    "related": "sequel",
    "extras": [
@@ -601,7 +673,8 @@
      "title": "Major: Yuujou no Ikkyuu",
      "url": "https://anilist.co/anime/5029",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2008-12-13"
     }
    ],
    "est": true,
@@ -633,7 +706,8 @@
      "title": "Bakugan Battle Brawlers",
      "url": "https://anilist.co/anime/2156",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2007-04-05"
     },
     {
      "id": 5337,
@@ -641,7 +715,8 @@
      "title": "Bakugan: New Vestroia",
      "url": "https://anilist.co/anime/5337",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2009-04-12"
     }
    ],
    "first": {
@@ -650,7 +725,8 @@
     "title": "Bakugan Battle Brawlers",
     "url": "https://anilist.co/anime/2156",
     "format": "TV",
-    "episodes": 52
+    "episodes": 52,
+    "start": "2007-04-05"
    },
    "related": "sequel",
    "est": false,
@@ -670,7 +746,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx7580-dt2waY2ZK8SN.jpg",
    "aired": 12,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FG9DUEQZ91&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -680,7 +761,8 @@
      "title": "Battle Vixens: Ikki Tousen",
      "url": "https://anilist.co/anime/257",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2003-07-30"
     },
     {
      "id": 1956,
@@ -688,7 +770,8 @@
      "title": "Ikki Tousen: Dragon Destiny",
      "url": "https://anilist.co/anime/1956",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2007-02-26"
     },
     {
      "id": 4196,
@@ -696,7 +779,8 @@
      "title": "Ikki Tousen: Great Guardians",
      "url": "https://anilist.co/anime/4196",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2008-06-11"
     }
    ],
    "first": {
@@ -705,7 +789,8 @@
     "title": "Battle Vixens: Ikki Tousen",
     "url": "https://anilist.co/anime/257",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2003-07-30"
    },
    "related": "sequel",
    "extras": [
@@ -715,7 +800,8 @@
      "title": "Ikkitousen: Dragon Destiny Sekiheki Onsen Daikessen",
      "url": "https://anilist.co/anime/2905",
      "format": "SPECIAL",
-     "episodes": 6
+     "episodes": 6,
+     "start": "2007-06-24"
     },
     {
      "id": 5333,
@@ -723,7 +809,8 @@
      "title": "Ikkitousen: Great Guardians Battle Tour Club: Sexy Cosplay♥Kikenna Arubaito♥",
      "url": "https://anilist.co/anime/5333",
      "format": "SPECIAL",
-     "episodes": 6
+     "episodes": 6,
+     "start": "2008-09-30"
     }
    ],
    "est": false,
@@ -746,6 +833,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/heroman"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -777,7 +867,8 @@
      "title": "Big Windup!",
      "url": "https://anilist.co/anime/2159",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2007-04-13"
     }
    ],
    "first": {
@@ -786,7 +877,8 @@
     "title": "Big Windup!",
     "url": "https://anilist.co/anime/2159",
     "format": "TV",
-    "episodes": 25
+    "episodes": 25,
+    "start": "2007-04-13"
    },
    "related": "sequel",
    "extras": [
@@ -796,7 +888,8 @@
      "title": "Big Windup!: The Basics of Basics",
      "url": "https://anilist.co/anime/3887",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2008-02-27"
     }
    ],
    "est": true,
@@ -820,6 +913,10 @@
     "cr",
     "hu"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/night-raid-1931",
+    "hu": "http://www.hulu.com/night-raid-1931"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -843,6 +940,10 @@
     "cr",
     "hu"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/shin-koihime-musou-otome-tairan",
+    "hu": "http://www.hulu.com/shin-koihime-muso-otome-tairan"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -852,7 +953,8 @@
      "title": "Koihime†Musou",
      "url": "https://anilist.co/anime/4262",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2008-07-09"
     },
     {
      "id": 6112,
@@ -860,7 +962,8 @@
      "title": "Shin Koihime Musou",
      "url": "https://anilist.co/anime/6112",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2009-10-05"
     }
    ],
    "first": {
@@ -869,7 +972,8 @@
     "title": "Koihime†Musou",
     "url": "https://anilist.co/anime/4262",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2008-07-09"
    },
    "related": "sequel",
    "extras": [
@@ -879,7 +983,8 @@
      "title": "Koihime†Musou OVA",
      "url": "https://anilist.co/anime/5305",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2009-04-01"
     }
    ],
    "est": false,
@@ -902,6 +1007,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/reborn/episode-204-here-comes-a-vongola-family-style-school-trip-821323"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -911,7 +1019,8 @@
      "title": "REBORN!",
      "url": "https://anilist.co/anime/1604",
      "format": "TV",
-     "episodes": 203
+     "episodes": 203,
+     "start": "2006-10-07"
     }
    ],
    "first": {
@@ -920,10 +1029,12 @@
     "title": "REBORN!",
     "url": "https://anilist.co/anime/1604",
     "format": "TV",
-    "episodes": 203
+    "episodes": 203,
+    "start": "2006-10-07"
    },
    "related": "spinoff",
-   "premiere": null,
+   "premiere": "2010-03-16",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -963,6 +1074,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/lilpri"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -992,7 +1106,8 @@
      "title": "The Best!! Extremely Cool Student Council President",
      "url": "https://anilist.co/anime/6117",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2009-04-04"
     }
    ],
    "first": {
@@ -1001,7 +1116,8 @@
     "title": "The Best!! Extremely Cool Student Council President",
     "url": "https://anilist.co/anime/6117",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "2009-04-04"
    },
    "related": "sequel",
    "est": true,
@@ -1031,7 +1147,8 @@
      "title": "SOS TV Walpurgis Night Fever Episode 0",
      "url": "https://anilist.co/anime/8710",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2010-04-13"
     }
    ],
    "first": {
@@ -1040,7 +1157,8 @@
     "title": "SOS TV Walpurgis Night Fever Episode 0",
     "url": "https://anilist.co/anime/8710",
     "format": "SPECIAL",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2010-04-13"
    },
    "related": "sequel",
    "premiere": null,
@@ -1070,7 +1188,8 @@
      "title": "Ring ni Kakero 1",
      "url": "https://anilist.co/anime/23",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2004-10-06"
     },
     {
      "id": 1771,
@@ -1078,7 +1197,8 @@
      "title": "Ring ni Kakero 1 Episode: The Pacific War",
      "url": "https://anilist.co/anime/1771",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2006-04-06"
     }
    ],
    "first": {
@@ -1087,7 +1207,8 @@
     "title": "Ring ni Kakero 1",
     "url": "https://anilist.co/anime/23",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2004-10-06"
    },
    "related": "sequel",
    "est": true,
@@ -1147,7 +1268,12 @@
    "length": 3,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/8958.jpg",
    "aired": 2,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/watch?v=yjmC0RWGynU"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -1204,7 +1330,7 @@
    "romaji": "Saikyou Bushouden: Sangoku Engi",
    "url": "https://myanimelist.net/anime/6902",
    "episodes": 52,
-   "cover": "https://cdn.myanimelist.net/images/anime/1156/126909.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1156/126909.webp",
    "length": 25,
    "services": [],
    "dub": null,
@@ -1223,12 +1349,52 @@
    "romaji": "Bakugan Battle Brawlers: New Vestroia",
    "url": "https://myanimelist.net/anime/5337",
    "episodes": 52,
-   "cover": "https://cdn.myanimelist.net/images/anime/1894/133816.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1894/133816.webp",
    "length": 24,
-   "services": [],
+   "services": [
+    "tb",
+    "pv"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "chain": [
+    {
+     "id": 2156,
+     "malId": 2156,
+     "title": "Bakugan Battle Brawlers",
+     "url": "https://anilist.co/anime/2156",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2007-04-05"
+    }
+   ],
+   "first": {
+    "id": 2156,
+    "malId": 2156,
+    "title": "Bakugan Battle Brawlers",
+    "url": "https://anilist.co/anime/2156",
+    "format": "TV",
+    "episodes": 52,
+    "start": "2007-04-05"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 13143,
+     "malId": 13143,
+     "title": "Baku TECH! Bakugan",
+     "url": "https://anilist.co/anime/13143",
+     "format": "TV_SHORT",
+     "episodes": 51,
+     "start": "2012-04-07"
+    }
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300021656/bakugan-legends",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.4efe116e-d607-48ba-92da-5d87712264c0"
+   },
+   "premiere": "2010-03-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -1247,6 +1413,308 @@
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 108039,
+     "malId": 39592,
+     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+     "url": "https://anilist.co/anime/108039",
+     "format": "TV",
+     "episodes": 13,
+     "start": "2019-04-29"
+    },
+    {
+     "id": 80,
+     "malId": 80,
+     "title": "Mobile Suit Gundam",
+     "url": "https://anilist.co/anime/80",
+     "format": "TV",
+     "episodes": 43,
+     "start": "1979-04-07"
+    }
+   ],
+   "first": {
+    "id": 108039,
+    "malId": 39592,
+    "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+    "url": "https://anilist.co/anime/108039",
+    "format": "TV",
+    "episodes": 13,
+    "start": "2019-04-29"
+   },
+   "related": "spinoff",
+   "extras": [
+    {
+     "id": 2302,
+     "malId": 2302,
+     "title": "Kidou Senshi SD Gundam",
+     "url": "https://anilist.co/anime/2302",
+     "format": "SPECIAL",
+     "episodes": 3,
+     "start": "1988-03-12"
+    },
+    {
+     "id": 82,
+     "malId": 82,
+     "title": "Mobile Suit Gundam 0080: War in the Pocket",
+     "url": "https://anilist.co/anime/82",
+     "format": "OVA",
+     "episodes": 6,
+     "start": "1989-03-25"
+    },
+    {
+     "id": 96,
+     "malId": 96,
+     "title": "Mobile Fighter G Gundam",
+     "url": "https://anilist.co/anime/96",
+     "format": "TV",
+     "episodes": 49,
+     "start": "1994-04-22"
+    },
+    {
+     "id": 90,
+     "malId": 90,
+     "title": "Mobile Suit Gundam Wing",
+     "url": "https://anilist.co/anime/90",
+     "format": "TV",
+     "episodes": 49,
+     "start": "1995-04-07"
+    },
+    {
+     "id": 81,
+     "malId": 81,
+     "title": "Mobile Suit Gundam: The 08th MS Team",
+     "url": "https://anilist.co/anime/81",
+     "format": "OVA",
+     "episodes": 12,
+     "start": "1996-01-25"
+    },
+    {
+     "id": 92,
+     "malId": 92,
+     "title": "After War Gundam X",
+     "url": "https://anilist.co/anime/92",
+     "format": "TV",
+     "episodes": 39,
+     "start": "1996-04-05"
+    },
+    {
+     "id": 4540,
+     "malId": 4540,
+     "title": "Gundam: Mission To The Rise",
+     "url": "https://anilist.co/anime/4540",
+     "format": "SPECIAL",
+     "episodes": 1,
+     "start": "1998-08-01"
+    },
+    {
+     "id": 95,
+     "malId": 95,
+     "title": "Turn A Gundam",
+     "url": "https://anilist.co/anime/95",
+     "format": "TV",
+     "episodes": 50,
+     "start": "1999-04-09"
+    },
+    {
+     "id": 3288,
+     "malId": 3288,
+     "title": "Gundam Evolve",
+     "url": "https://anilist.co/anime/3288",
+     "format": "OVA",
+     "episodes": 15,
+     "start": "2001-05-17"
+    },
+    {
+     "id": 93,
+     "malId": 93,
+     "title": "Mobile Suit Gundam Seed",
+     "url": "https://anilist.co/anime/93",
+     "format": "TV",
+     "episodes": 50,
+     "start": "2002-10-05"
+    },
+    {
+     "id": 2391,
+     "malId": 2391,
+     "title": "SD Gundam Force",
+     "url": "https://anilist.co/anime/2391",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2004-01-07"
+    },
+    {
+     "id": 1917,
+     "malId": 1917,
+     "title": "Mobile Suit Gundam MS IGLOO: The Hidden One Year War",
+     "url": "https://anilist.co/anime/1917",
+     "format": "OVA",
+     "episodes": 3,
+     "start": "2004-07-19"
+    },
+    {
+     "id": 2581,
+     "malId": 2581,
+     "title": "Mobile Suit Gundam 00",
+     "url": "https://anilist.co/anime/2581",
+     "format": "TV",
+     "episodes": 25,
+     "start": "2007-10-06"
+    },
+    {
+     "id": 18449,
+     "malId": 18449,
+     "title": "Kidou Senshi Gundam Battlefield Record: Avant-Title",
+     "url": "https://anilist.co/anime/18449",
+     "format": "ONA",
+     "episodes": 1,
+     "start": "2009-09-03"
+    },
+    {
+     "id": 8287,
+     "malId": 8287,
+     "title": "SD Gundam Sangokuden Brave Battle Warriors",
+     "url": "https://anilist.co/anime/8287",
+     "format": "TV_SHORT",
+     "episodes": 51,
+     "start": "2010-04-03"
+    },
+    {
+     "id": 9040,
+     "malId": 9040,
+     "title": "Mokei Senshi Gunpla Builders Beginning G",
+     "url": "https://anilist.co/anime/9040",
+     "format": "SPECIAL",
+     "episodes": 3,
+     "start": "2010-08-15"
+    },
+    {
+     "id": 10808,
+     "malId": 10808,
+     "title": "Mobile Suit Gundam AGE",
+     "url": "https://anilist.co/anime/10808",
+     "format": "TV",
+     "episodes": 49,
+     "start": "2011-10-09"
+    },
+    {
+     "id": 19319,
+     "malId": 19319,
+     "title": "Gundam Build Fighters",
+     "url": "https://anilist.co/anime/19319",
+     "format": "TV",
+     "episodes": 25,
+     "start": "2013-10-07"
+    },
+    {
+     "id": 20658,
+     "malId": 23259,
+     "title": "Gundam: Reconguista in G",
+     "url": "https://anilist.co/anime/20658",
+     "format": "TV",
+     "episodes": 26,
+     "start": "2014-10-03"
+    },
+    {
+     "id": 10937,
+     "malId": 10937,
+     "title": "Mobile Suit Gundam: The Origin",
+     "url": "https://anilist.co/anime/10937",
+     "format": "OVA",
+     "episodes": 6,
+     "start": "2015-02-28"
+    },
+    {
+     "id": 21268,
+     "malId": 31251,
+     "title": "Mobile Suit GUNDAM Iron Blooded Orphans",
+     "url": "https://anilist.co/anime/21268",
+     "format": "TV",
+     "episodes": 25,
+     "start": "2015-10-04"
+    },
+    {
+     "id": 21458,
+     "malId": 31973,
+     "title": "Mobile Suit Gundam Thunderbolt",
+     "url": "https://anilist.co/anime/21458",
+     "format": "ONA",
+     "episodes": 4,
+     "start": "2015-12-25"
+    },
+    {
+     "id": 21893,
+     "malId": 33221,
+     "title": "Mobile Suit Gundam Thunderbolt: December Sky",
+     "url": "https://anilist.co/anime/21893",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2016-06-25"
+    },
+    {
+     "id": 108041,
+     "malId": 38715,
+     "title": "SD Gundam World Sangoku Soketsuden",
+     "url": "https://anilist.co/anime/108041",
+     "format": "ONA",
+     "episodes": 10,
+     "start": "2019-07-26"
+    },
+    {
+     "id": 135645,
+     "malId": 49211,
+     "title": "Gundam Breaker Battlogue",
+     "url": "https://anilist.co/anime/135645",
+     "format": "ONA",
+     "episodes": 6,
+     "start": "2021-10-19"
+    },
+    {
+     "id": 139273,
+     "malId": 49827,
+     "title": "Mobile Suit Gundam: Cucuruz Doan's Island",
+     "url": "https://anilist.co/anime/139273",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2022-06-03"
+    },
+    {
+     "id": 139274,
+     "malId": 49828,
+     "title": "Mobile Suit Gundam: The Witch from Mercury",
+     "url": "https://anilist.co/anime/139274",
+     "format": "TV",
+     "episodes": 12,
+     "start": "2022-10-02"
+    },
+    {
+     "id": 166703,
+     "malId": 55845,
+     "title": "GUNDAM: Requiem for Vengeance",
+     "url": "https://anilist.co/anime/166703",
+     "format": "ONA",
+     "episodes": 6,
+     "start": "2024-10-17"
+    },
+    {
+     "id": 183651,
+     "malId": 60478,
+     "title": "Kidou Senshi Gundam ALC ENCOUNTER",
+     "url": "https://anilist.co/anime/183651",
+     "format": "SPECIAL",
+     "episodes": 1,
+     "start": "2024-11-24"
+    },
+    {
+     "id": 185213,
+     "malId": 60449,
+     "title": "Mobile Suit Gundam GQuuuuuuX",
+     "url": "https://anilist.co/anime/185213",
+     "format": "TV",
+     "episodes": 12,
+     "start": "2025-04-09"
+    }
+   ],
    "est": true,
    "premiere": "2010-04-02",
    "time": "18:00",
@@ -1261,11 +1729,106 @@
    "romaji": "Duel Masters Cross Shock",
    "url": "https://myanimelist.net/anime/10528",
    "episodes": 50,
-   "cover": "https://cdn.myanimelist.net/images/anime/1053/105191.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1053/105191.webp",
    "length": 10,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 1685,
+     "malId": 1685,
+     "title": "Duel Masters",
+     "url": "https://anilist.co/anime/1685",
+     "format": "TV",
+     "episodes": 26,
+     "start": "2002-10-21"
+    },
+    {
+     "id": 4443,
+     "malId": 4443,
+     "title": "Duel Masters Charge",
+     "url": "https://anilist.co/anime/4443",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2004-04-19"
+    },
+    {
+     "id": 4444,
+     "malId": 4444,
+     "title": "Zero Duel Masters",
+     "url": "https://anilist.co/anime/4444",
+     "format": "TV",
+     "episodes": 12,
+     "start": "2007-04-09"
+    },
+    {
+     "id": 10526,
+     "malId": 10526,
+     "title": "Duel Masters Zero",
+     "url": "https://anilist.co/anime/10526",
+     "format": "TV_SHORT",
+     "episodes": 25,
+     "start": "2007-10-06"
+    },
+    {
+     "id": 10527,
+     "malId": 10527,
+     "title": "Duel Masters Cross",
+     "url": "https://anilist.co/anime/10527",
+     "format": "TV_SHORT",
+     "episodes": 100,
+     "start": "2008-04-05"
+    }
+   ],
+   "first": {
+    "id": 1685,
+    "malId": 1685,
+    "title": "Duel Masters",
+    "url": "https://anilist.co/anime/1685",
+    "format": "TV",
+    "episodes": 26,
+    "start": "2002-10-21"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 3669,
+     "malId": 3669,
+     "title": "Duel Masters Movie 1: Yami no Shiro no Maryuuou",
+     "url": "https://anilist.co/anime/3669",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2005-03-12"
+    },
+    {
+     "id": 10525,
+     "malId": 10525,
+     "title": "Shinseiki Duel Masters Flash",
+     "url": "https://anilist.co/anime/10525",
+     "format": "TV",
+     "episodes": 24,
+     "start": "2006-04-10"
+    },
+    {
+     "id": 6062,
+     "malId": 6062,
+     "title": "Duel Masters Movie 2: Lunatic God Saga",
+     "url": "https://anilist.co/anime/6062",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2009-09-19"
+    },
+    {
+     "id": 9282,
+     "malId": 9282,
+     "title": "Duel Masters Movie 3: Honoo no Kizuna XX",
+     "url": "https://anilist.co/anime/9282",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2010-08-21"
+    }
+   ],
    "est": true,
    "premiere": "2010-04-02",
    "time": "18:00",
@@ -1280,13 +1843,34 @@
    "romaji": "Choegang Habche: Mix Master",
    "url": "https://myanimelist.net/anime/31246",
    "episodes": 39,
-   "cover": "https://cdn.myanimelist.net/images/anime/10/75089.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/10/75089.webp",
    "length": 24,
    "services": [
     "pv"
    ],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 7395,
+     "malId": 7395,
+     "title": "Card Wang: Mix Master",
+     "url": "https://anilist.co/anime/7395",
+     "format": "TV",
+     "episodes": 39,
+     "start": "2005-10-04"
+    }
+   ],
+   "first": {
+    "id": 7395,
+    "malId": 7395,
+    "title": "Card Wang: Mix Master",
+    "url": "https://anilist.co/anime/7395",
+    "format": "TV",
+    "episodes": 39,
+    "start": "2005-10-04"
+   },
+   "related": "sequel",
    "est": false,
    "premiere": "2010-05-25",
    "time": "18:00",
@@ -1325,6 +1909,38 @@
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 4331,
+     "malId": 4331,
+     "title": "Penguin no Mondai",
+     "url": "https://anilist.co/anime/4331",
+     "format": "TV_SHORT",
+     "episodes": 100,
+     "start": "2008-04-05"
+    }
+   ],
+   "first": {
+    "id": 4331,
+    "malId": 4331,
+    "title": "Penguin no Mondai",
+    "url": "https://anilist.co/anime/4331",
+    "format": "TV_SHORT",
+    "episodes": 100,
+    "start": "2008-04-05"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 6063,
+     "malId": 6063,
+     "title": "Penguin no Mondai Movie",
+     "url": "https://anilist.co/anime/6063",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2009-09-19"
+    }
+   ],
    "est": true,
    "premiere": "2010-04-02",
    "time": "18:00",
@@ -1377,7 +1993,7 @@
    "romaji": "Bubble Bubble Cook",
    "url": "https://myanimelist.net/anime/48221",
    "episodes": 52,
-   "cover": "https://cdn.myanimelist.net/images/anime/1241/115325.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1241/115325.jpg",
    "length": 23,
    "services": [],
    "dub": null,
@@ -1404,6 +2020,11 @@
     "nf",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/durarara",
+    "nf": "http://www.netflix.com/title/80040119",
+    "cr": "https://www.crunchyroll.com/series/G619XVNEY/durarara"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1449,6 +2070,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/baka-and-test-summon-the-beasts",
+    "cr": "https://www.crunchyroll.com/baka-test-summon-the-beasts-"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1473,6 +2098,9 @@
     "hu",
     "hd"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/qwaser-of-stigmata"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1496,6 +2124,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/dance-in-the-vampire-bund"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1563,6 +2194,7 @@
    "note": null,
    "premiere": null,
    "time": null,
+   "drop": true,
    "weekday": null,
    "est": false,
    "upcoming": [],

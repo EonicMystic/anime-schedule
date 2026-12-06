@@ -3,8 +3,17 @@
  "season": "Spring",
  "year": 1968,
  "label": "Spring 1968",
- "updated": "2026-12-01T04:56-0600",
- "services": {},
+ "updated": "2026-12-06T05:21-0600",
+ "services": {
+  "nf": {
+   "name": "Netflix",
+   "color": "#e50914"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  }
+ },
  "shows": [
   {
    "id": 8394,
@@ -16,10 +25,16 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx8394-nO1PASsb5Tkj.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.29adfa9f-0d98-472c-8935-2b28d722d389"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1968-04-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -96,10 +111,16 @@
    "length": 22,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b17671-5FX5kKX8BcaG.png",
    "aired": 27,
-   "services": [],
+   "services": [
+    "nf"
+   ],
+   "links": {
+    "nf": "https://www.netflix.com/title/81145024"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1968-04-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1978,
  "label": "Spring 1978",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -36,9 +36,13 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/details/1000000051490/Future-Boy-Conan"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1978-04-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -59,6 +63,10 @@
     "cr",
     "tb"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/captain-harlock",
+    "tb": "https://tubitv.com/series/1831/captain-harlock?start=true"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -68,7 +76,8 @@
      "title": "Queen Millennia",
      "url": "https://anilist.co/anime/1548",
      "format": "TV",
-     "episodes": 42
+     "episodes": 42,
+     "start": "1981-04-16"
     },
     {
      "id": 1377,
@@ -76,7 +85,8 @@
      "title": "Space Symphonic Poem Maetel ~Galaxy Express 999 Side Story~",
      "url": "https://anilist.co/anime/1377",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2004-08-06"
     }
    ],
    "first": {
@@ -85,7 +95,8 @@
     "title": "Queen Millennia",
     "url": "https://anilist.co/anime/1548",
     "format": "TV",
-    "episodes": 42
+    "episodes": 42,
+    "start": "1981-04-16"
    },
    "related": "sequel",
    "extras": [
@@ -95,7 +106,8 @@
      "title": "Galaxy Express 999 (Movie)",
      "url": "https://anilist.co/anime/1301",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1979-08-04"
     },
     {
      "id": 1495,
@@ -103,10 +115,12 @@
      "title": "Maetel Legend",
      "url": "https://anilist.co/anime/1495",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2000-12-13"
     }
    ],
-   "premiere": null,
+   "premiere": "1978-03-14",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -166,9 +180,13 @@
    "services": [
     "pv"
    ],
+   "links": {
+    "pv": "https://www.amazon.co.jp/魔女っ子チックル/dp/B07ZK6FJG2"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1978-03-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -234,6 +252,46 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Winter 1978"
+  },
+  {
+   "id": null,
+   "malId": 10554,
+   "title": "Yakyuukyou no Uta",
+   "romaji": "Yakyuukyou no Uta",
+   "url": "https://myanimelist.net/anime/10554",
+   "episodes": 25,
+   "cover": "https://cdn.myanimelist.net/images/anime/1610/157143.webp",
+   "length": 46,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Winter 1978"
+  },
+  {
+   "id": null,
+   "malId": 3435,
+   "title": "Angie Girl",
+   "romaji": "Joou Heika no Petite Angie",
+   "url": "https://myanimelist.net/anime/3435",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/2/5634.jpg",
+   "length": 24,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Winter 1978"
   }
  ]

@@ -3,8 +3,13 @@
  "season": "Fall",
  "year": 1968,
  "label": "Fall 1968",
- "updated": "2026-12-01T04:56-0600",
- "services": {},
+ "updated": "2026-12-06T05:21-0600",
+ "services": {
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  }
+ },
  "shows": [
   {
    "id": 5997,
@@ -36,10 +41,16 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b6056-zTKPKiBiYsT1.png",
    "aired": 29,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b31dc7be-4b08-4bce-94a1-34c24efc56b2"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1968-09-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -56,10 +67,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx4044-O1lQ5cT4If0A.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.062b94bf-0482-4eb0-bcbb-7ab34f7f58d9"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1968-10-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

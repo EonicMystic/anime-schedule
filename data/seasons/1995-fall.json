@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 1995,
  "label": "Fall 1995",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -36,9 +36,13 @@
    "services": [
     "nf"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/81033445"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1995-10-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -78,9 +82,13 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/details/1000000048250/Saint-Tail-(Original-Language)"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1995-10-12",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -101,9 +109,14 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/sorcerer-hunters",
+    "rc": "https://www.retrocrush.tv/series/018736s/sorcerer-hunters"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1995-10-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -123,9 +136,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/el-hazard-the-wanderers"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1995-10-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -146,9 +163,14 @@
     "tb",
     "rc"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/4550/virtua_fighter",
+    "rc": "https://www.retrocrush.tv/series/010286s/virtua-fighter"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1995-10-09",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -270,6 +292,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GG5H5XQK4/chibi-maruko-chan"
+   },
    "dub": null,
    "note": "Starts at episode 1420",
    "chain": [
@@ -279,7 +304,8 @@
      "title": "Chibi Maruko-chan",
      "url": "https://anilist.co/anime/951",
      "format": "TV",
-     "episodes": 142
+     "episodes": 142,
+     "start": "1990-01-07"
     }
    ],
    "first": {
@@ -288,7 +314,8 @@
     "title": "Chibi Maruko-chan",
     "url": "https://anilist.co/anime/951",
     "format": "TV",
-    "episodes": 142
+    "episodes": 142,
+    "start": "1990-01-07"
    },
    "related": "sequel",
    "extras": [
@@ -298,7 +325,8 @@
      "title": "Chibi Maruko-chan Movie (1990)",
      "url": "https://anilist.co/anime/3203",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1990-12-15"
     },
     {
      "id": 168571,
@@ -306,10 +334,12 @@
      "title": "Chibi Maruko-chan Special",
      "url": "https://anilist.co/anime/168571",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1991-07-21"
     }
    ],
-   "premiere": null,
+   "premiere": "1995-08-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2000,
  "label": "Winter 2000",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -50,6 +54,11 @@
     "tb",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/boogiepop-phantom",
+    "tb": "https://tubitv.com/series/300006387/boogiepop-phantom",
+    "rc": "https://www.retrocrush.tv/details/DMR00002088/Boogiepop-Phantom-(Original-Japanese)"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -79,7 +88,8 @@
      "title": "Magical DoReMi",
      "url": "https://anilist.co/anime/350",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1999-02-07"
     }
    ],
    "first": {
@@ -88,7 +98,8 @@
     "title": "Magical DoReMi",
     "url": "https://anilist.co/anime/350",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1999-02-07"
    },
    "related": "sequel",
    "est": false,
@@ -112,6 +123,10 @@
     "hu",
     "tb"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/carried-by-the-wind-tsukikage-ran",
+    "tb": "https://tubitv.com/series/1998/carried_by_the_wind_tsukikage_ran"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -136,6 +151,11 @@
     "pv",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/pilot-candidate",
+    "pv": "https://www.amazon.com/gp/video/detail/B081KBYVHK/",
+    "rc": "https://www.retrocrush.tv/series/013187s/pilot-candidate"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -198,6 +218,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/super-milk-chan-flash"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -207,7 +230,8 @@
      "title": "Super Milk-Chan",
      "url": "https://anilist.co/anime/1743",
      "format": "TV_SHORT",
-     "episodes": 14
+     "episodes": 14,
+     "start": "1998-06-17"
     }
    ],
    "first": {
@@ -216,7 +240,8 @@
     "title": "Super Milk-Chan",
     "url": "https://anilist.co/anime/1743",
     "format": "TV_SHORT",
-    "episodes": 14
+    "episodes": 14,
+    "start": "1998-06-17"
    },
    "related": "sequel",
    "est": false,
@@ -239,6 +264,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/mon-colle-knights"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -303,6 +331,11 @@
     "nf",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/one-piece",
+    "hu": "http://www.hulu.com/one-piece",
+    "nf": "https://www.netflix.com/title/80107103"
+   },
    "dub": {
     "premiere": "2020-11-24",
     "time": "11:00"
@@ -315,7 +348,8 @@
      "title": "MONSTERS: 103 Mercies Dragon Damnation",
      "url": "https://anilist.co/anime/167404",
      "format": "ONA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2024-01-21"
     }
    ],
    "first": {
@@ -324,10 +358,12 @@
     "title": "MONSTERS: 103 Mercies Dragon Damnation",
     "url": "https://anilist.co/anime/167404",
     "format": "ONA",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2024-01-21"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-10-20",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -345,10 +381,13 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx136-gj0bbCpDNrKG.jpg",
    "aired": 62,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-10-16",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -379,7 +418,8 @@
      "title": "Initial D 1st Stage",
      "url": "https://anilist.co/anime/185",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1998-04-19"
     }
    ],
    "first": {
@@ -388,10 +428,12 @@
     "title": "Initial D 1st Stage",
     "url": "https://anilist.co/anime/185",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1998-04-19"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-10-15",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -435,7 +477,8 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-10-13",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -459,7 +502,8 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-10-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -543,6 +587,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/sorcerous-stabber-orphen-revenge"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -552,7 +599,8 @@
      "title": "Orphen",
      "url": "https://anilist.co/anime/1017",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "1998-10-03"
     }
    ],
    "first": {
@@ -561,10 +609,12 @@
     "title": "Orphen",
     "url": "https://anilist.co/anime/1017",
     "format": "TV",
-    "episodes": 24
+    "episodes": 24,
+    "start": "1998-10-03"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-10-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -587,9 +637,15 @@
     "pv",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/dai-guard",
+    "pv": "https://www.amazon.com/gp/video/detail/B07ZJP89LM/",
+    "rc": "https://www.retrocrush.tv/series/014483s/dai-guard"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-10-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -806,7 +862,8 @@
      "title": "Bikkuriman",
      "url": "https://anilist.co/anime/3909",
      "format": "TV",
-     "episodes": 75
+     "episodes": 75,
+     "start": "1987-10-11"
     },
     {
      "id": 9885,
@@ -814,7 +871,8 @@
      "title": "Shin Bikkuriman",
      "url": "https://anilist.co/anime/9885",
      "format": "TV",
-     "episodes": 72
+     "episodes": 72,
+     "start": "1989-04-09"
     },
     {
      "id": 6583,
@@ -822,7 +880,8 @@
      "title": "Super Bikkuriman",
      "url": "https://anilist.co/anime/6583",
      "format": "TV",
-     "episodes": 44
+     "episodes": 44,
+     "start": "1992-05-17"
     }
    ],
    "first": {
@@ -831,7 +890,8 @@
     "title": "Bikkuriman",
     "url": "https://anilist.co/anime/3909",
     "format": "TV",
-    "episodes": 75
+    "episodes": 75,
+    "start": "1987-10-11"
    },
    "related": "sequel",
    "extras": [
@@ -841,7 +901,8 @@
      "title": "Bikkuriman: Daiichiji Seima Taisen",
      "url": "https://anilist.co/anime/10203",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1988-03-12"
     },
     {
      "id": 10200,
@@ -849,7 +910,8 @@
      "title": "Bikkuriman: Muen Zone no Hihou",
      "url": "https://anilist.co/anime/10200",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1988-07-09"
     }
    ],
    "premiere": null,
@@ -879,6 +941,66 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Fall 1999"
+  },
+  {
+   "id": null,
+   "malId": 554,
+   "title": "Steel Angel Kurumi",
+   "romaji": "Koutetsu Tenshi Kurumi",
+   "url": "https://myanimelist.net/anime/554",
+   "episodes": 24,
+   "cover": "https://cdn.myanimelist.net/images/anime/1036/97570.webp",
+   "length": 15,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Fall 1999"
+  },
+  {
+   "id": null,
+   "malId": 1300,
+   "title": "Omishi Mahou Gekijou: Risky★Safety",
+   "romaji": "Omishi Mahou Gekijou: Risky★Safety",
+   "url": "https://myanimelist.net/anime/1300",
+   "episodes": 24,
+   "cover": "https://cdn.myanimelist.net/images/anime/13/14714.jpg",
+   "length": 10,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Fall 1999"
+  },
+  {
+   "id": null,
+   "malId": 48197,
+   "title": "Milo's Bug Quest",
+   "romaji": "Mailloui Daemoheom",
+   "url": "https://myanimelist.net/anime/48197",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1272/125167.jpg",
+   "length": 25,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Fall 1999"
   }
  ]

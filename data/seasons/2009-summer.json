@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2009,
  "label": "Summer 2009",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -36,6 +36,14 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -53,6 +61,10 @@
     "cr",
     "nf"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/bakemonogatari",
+    "nf": "https://www.netflix.com/title/80060347"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -62,7 +74,8 @@
      "title": "Nekomonogatari Black",
      "url": "https://anilist.co/anime/15689",
      "format": "TV",
-     "episodes": 4
+     "episodes": 4,
+     "start": "2012"
     }
    ],
    "first": {
@@ -71,7 +84,8 @@
     "title": "Nekomonogatari Black",
     "url": "https://anilist.co/anime/15689",
     "format": "TV",
-    "episodes": 4
+    "episodes": 4,
+    "start": "2012"
    },
    "related": "sequel",
    "extras": [
@@ -81,7 +95,8 @@
      "title": "Kizumonogatari Part 1: Tekketsu",
      "url": "https://anilist.co/anime/9260",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-01-08"
     },
     {
      "id": 21399,
@@ -89,7 +104,8 @@
      "title": "Kizumonogatari Part 2: Nekketsu",
      "url": "https://anilist.co/anime/21399",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2016-08-19"
     },
     {
      "id": 21400,
@@ -97,7 +113,8 @@
      "title": "Kizumonogatari Part 3: Reiketsu",
      "url": "https://anilist.co/anime/21400",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2017-01-06"
     }
    ],
    "est": false,
@@ -121,6 +138,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/spice-and-wolf",
+    "cr": "https://www.crunchyroll.com/spice-and-wolf"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -130,7 +151,8 @@
      "title": "Spice and Wolf",
      "url": "https://anilist.co/anime/2966",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2008-01-08"
     }
    ],
    "first": {
@@ -139,7 +161,8 @@
     "title": "Spice and Wolf",
     "url": "https://anilist.co/anime/2966",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2008-01-08"
    },
    "related": "sequel",
    "extras": [
@@ -149,7 +172,8 @@
      "title": "Spice and Wolf II: Wolf and the Amber Melancholy",
      "url": "https://anilist.co/anime/6007",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2009-04-30"
     }
    ],
    "est": false,
@@ -243,7 +267,8 @@
      "title": "When They Cry",
      "url": "https://anilist.co/anime/934",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2006-04-05"
     }
    ],
    "first": {
@@ -252,7 +277,8 @@
     "title": "When They Cry",
     "url": "https://anilist.co/anime/934",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2006-04-05"
    },
    "related": "spinoff",
    "extras": [
@@ -262,7 +288,8 @@
      "title": "Higurashi no Naku Koro ni: Nekogoroshi-hen",
      "url": "https://anilist.co/anime/2899",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2007-08-02"
     }
    ],
    "est": true,
@@ -283,8 +310,13 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx6164-xbfgW90cKuxo.jpg",
    "aired": 11,
    "services": [
-    "cr"
+    "cr",
+    "ov"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/sweet-blue-flowers",
+    "ov": "https://oceanveil.net/anime_titles/304"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -314,7 +346,8 @@
      "title": "Sayonara, Zetsubou-Sensei",
      "url": "https://anilist.co/anime/2605",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2007-07-08"
     },
     {
      "id": 3228,
@@ -322,7 +355,8 @@
      "title": "Zoku Sayonara, Zetsubou-Sensei",
      "url": "https://anilist.co/anime/3228",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2008-01-06"
     }
    ],
    "first": {
@@ -331,7 +365,8 @@
     "title": "Sayonara, Zetsubou-Sensei",
     "url": "https://anilist.co/anime/2605",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2007-07-08"
    },
    "related": "sequel",
    "extras": [
@@ -341,7 +376,8 @@
      "title": "Goku Sayonara Zetsubou Sensei",
      "url": "https://anilist.co/anime/4872",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2008-10-17"
     }
    ],
    "est": true,
@@ -406,6 +442,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/kanamemo"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -427,8 +466,14 @@
    "aired": 12,
    "services": [
     "cr",
-    "tb"
+    "tb",
+    "ov"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/charger-girl-ju-den-chan",
+    "tb": "https://tubitv.com/series/1963/juden-chan",
+    "ov": "https://oceanveil.net/anime_titles/292"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -451,6 +496,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/umi-monogatari"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -473,6 +521,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/taisho-baseball-girls"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -495,6 +546,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/ga-geijutsuka-art-design-class"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -517,6 +571,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/yokuwakaru-gendai-maho"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -626,7 +683,8 @@
      "title": "Hoshi ni Negai wo: COLD BODY + WARM HEART",
      "url": "https://anilist.co/anime/7230",
      "format": "ONA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2009-06-01"
     }
    ],
    "first": {
@@ -635,7 +693,8 @@
     "title": "Hoshi ni Negai wo: COLD BODY + WARM HEART",
     "url": "https://anilist.co/anime/7230",
     "format": "ONA",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2009-06-01"
    },
    "related": "sequel",
    "est": true,
@@ -665,7 +724,8 @@
      "title": "Shinjuku Shin-chan Patrol: Warui Otona ni Ki wo Tsukete",
      "url": "https://anilist.co/anime/5193",
      "format": "ONA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2008-08-16"
     }
    ],
    "first": {
@@ -674,7 +734,8 @@
     "title": "Shinjuku Shin-chan Patrol: Warui Otona ni Ki wo Tsukete",
     "url": "https://anilist.co/anime/5193",
     "format": "ONA",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2008-08-16"
    },
    "related": "sequel",
    "est": true,
@@ -704,7 +765,8 @@
      "title": "NOOBOW",
      "url": "https://anilist.co/anime/18573",
      "format": "TV_SHORT",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1995-10-05"
     }
    ],
    "first": {
@@ -713,7 +775,8 @@
     "title": "NOOBOW",
     "url": "https://anilist.co/anime/18573",
     "format": "TV_SHORT",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1995-10-05"
    },
    "related": "spinoff",
    "extras": [
@@ -723,7 +786,8 @@
      "title": "Noobow: Kieta Medal",
      "url": "https://anilist.co/anime/18575",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1990-03-28"
     }
    ],
    "est": true,
@@ -742,10 +806,15 @@
    "episodes": 39,
    "cover": "https://cdn.myanimelist.net/images/anime/10/85156.jpg",
    "length": 22,
-   "services": [],
+   "services": [
+    "pv"
+   ],
    "dub": null,
    "note": null,
    "est": true,
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.02af84a9-7ab1-de45-43ca-d7a228ff4c10"
+   },
    "premiere": "2009-07-12",
    "time": "18:00",
    "weekday": 6,
@@ -882,6 +951,12 @@
     "pv",
     "nf"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/fullmetal-alchemist-brotherhood",
+    "cr": "http://www.crunchyroll.com/fullmetal-alchemist-brotherhood",
+    "pv": "https://www.amazon.com/One-All/dp/B002T8C202/ref=sr_1_52/146-1307517-0174061?s=instant-video&rps=1&ie=UTF8&qid=1528858933&sr=1-52&refinements=p_n_theme_browse-bin%3A2650364011%2Cp_85%3A2470955011%2Cp_n_entity_type%3A14069184011%7C14069185011",
+    "nf": "https://www.netflix.com/title/70204981"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -906,6 +981,10 @@
     "nf",
     "cr"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/80132288",
+    "cr": "https://www.crunchyroll.com/the-melancholy-of-haruhi-suzumiya"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -915,7 +994,8 @@
      "title": "The Melancholy of Haruhi-chan Suzumiya",
      "url": "https://anilist.co/anime/5118",
      "format": "ONA",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2009-02-13"
     }
    ],
    "first": {
@@ -924,7 +1004,8 @@
     "title": "The Melancholy of Haruhi-chan Suzumiya",
     "url": "https://anilist.co/anime/5118",
     "format": "ONA",
-    "episodes": 25
+    "episodes": 25,
+    "start": "2009-02-13"
    },
    "related": "spinoff",
    "est": false,
@@ -949,6 +1030,10 @@
     "mx",
     "hu"
    ],
+   "links": {
+    "mx": "https://play.max.com/show/a27c6df9-74f5-4ba3-93a4-49f5411cb45c",
+    "hu": "https://www.hulu.com/series/878dfb40-872c-478c-b146-1e809365302b"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -958,7 +1043,8 @@
      "title": "Dragon Ball",
      "url": "https://anilist.co/anime/223",
      "format": "TV",
-     "episodes": 153
+     "episodes": 153,
+     "start": "1986-02-26"
     }
    ],
    "first": {
@@ -967,7 +1053,8 @@
     "title": "Dragon Ball",
     "url": "https://anilist.co/anime/223",
     "format": "TV",
-    "episodes": 153
+    "episodes": 153,
+    "start": "1986-02-26"
    },
    "related": "sequel",
    "extras": [
@@ -977,7 +1064,8 @@
      "title": "Dragon Ball Specials",
      "url": "https://anilist.co/anime/2520",
      "format": "SPECIAL",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1988-06"
     }
    ],
    "est": false,
@@ -1000,8 +1088,14 @@
    "aired": 25,
    "services": [
     "cr",
-    "tb"
+    "tb",
+    "ov"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/pandorahearts",
+    "tb": "https://tubitv.com/series/300007673/pandorahearts",
+    "ov": "https://oceanveil.net/anime_titles/350"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1027,6 +1121,10 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/phantom-requiem-for-the-phantom",
+    "cr": "https://www.crunchyroll.com/phantom-requiem-for-the-phantom"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1051,6 +1149,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/07-ghost",
+    "rc": "https://www.retrocrush.tv/series/012806s/07-ghost"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1076,6 +1178,11 @@
     "cr",
     "nf"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/beyblade-metal-fusion",
+    "cr": "http://www.crunchyroll.com/beyblade-metal-fusion",
+    "nf": "https://www.netflix.com/title/70213120"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1120,6 +1227,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/saki"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1165,6 +1275,9 @@
     "cr",
     "hd"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/hayate-the-combat-butler-season-1-2"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1174,7 +1287,8 @@
      "title": "Hayate the Combat Butler",
      "url": "https://anilist.co/anime/2026",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2007-04-01"
     }
    ],
    "first": {
@@ -1183,7 +1297,8 @@
     "title": "Hayate the Combat Butler",
     "url": "https://anilist.co/anime/2026",
     "format": "TV",
-    "episodes": 52
+    "episodes": 52,
+    "start": "2007-04-01"
    },
    "related": "sequel",
    "extras": [
@@ -1193,7 +1308,8 @@
      "title": "Hayate no Gotoku!!: Atsu ga Natsuize - Mizugi-hen!",
      "url": "https://anilist.co/anime/5521",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2009-03-06"
     }
    ],
    "est": false,
@@ -1226,7 +1342,8 @@
      "title": "Bakugan Battle Brawlers",
      "url": "https://anilist.co/anime/2156",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2007-04-05"
     }
    ],
    "first": {
@@ -1235,7 +1352,8 @@
     "title": "Bakugan Battle Brawlers",
     "url": "https://anilist.co/anime/2156",
     "format": "TV",
-    "episodes": 52
+    "episodes": 52,
+    "start": "2007-04-05"
    },
    "related": "sequel",
    "est": false,
@@ -1260,6 +1378,9 @@
     "hd",
     "hu"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/season/35350"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1284,6 +1405,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/shangri-la",
+    "cr": "https://www.crunchyroll.com/shangri-la"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1308,6 +1433,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/hanasakeru-seishonen",
+    "rc": "https://www.retrocrush.tv/series/019513s/hanasakeru-seishounen"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1351,7 +1480,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/5041.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/series-245924"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1376,6 +1510,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/mazinger-edition-z",
+    "rc": "https://www.retrocrush.tv/series/015079s/mazinger-edition-z%3A-the-impact!"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1438,7 +1576,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5494-CX9QBD5wWNRX.jpg",
    "aired": 39,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLbfBE23aoVrvA3XfDUEa2X1znZLEtJWdE"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1504,6 +1647,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/kaasan-moms-life"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1533,6 +1679,163 @@
    "weekday": 4,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Spring 2009"
+  },
+  {
+   "id": null,
+   "malId": 6481,
+   "title": "Sugar Bunnies Fleur",
+   "romaji": "Sugar Bunnies Fleur",
+   "url": "https://myanimelist.net/anime/6481",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/10/46117.jpg",
+   "length": 11,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 3885,
+     "malId": 3885,
+     "title": "Sugar Bunnies",
+     "url": "https://anilist.co/anime/3885",
+     "format": "TV_SHORT",
+     "episodes": 26,
+     "start": "2007-04-03"
+    },
+    {
+     "id": 6482,
+     "malId": 6482,
+     "title": "Sugar Bunnies Chocolate!",
+     "url": "https://anilist.co/anime/6482",
+     "format": "TV_SHORT",
+     "episodes": 26,
+     "start": "2008-04-01"
+    }
+   ],
+   "first": {
+    "id": 3885,
+    "malId": 3885,
+    "title": "Sugar Bunnies",
+    "url": "https://anilist.co/anime/3885",
+    "format": "TV_SHORT",
+    "episodes": 26,
+    "start": "2007-04-03"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 126882,
+     "malId": 33998,
+     "title": "Sugar Bunnies: Taisetsu na Tomodachi e...",
+     "url": "https://anilist.co/anime/126882",
+     "format": "SPECIAL",
+     "episodes": 1,
+     "start": "2007-11-20"
+    },
+    {
+     "id": 126881,
+     "malId": 33999,
+     "title": "Sugar Bunnies Chocolate! OVA",
+     "url": "https://anilist.co/anime/126881",
+     "format": "OVA",
+     "episodes": 1,
+     "start": "2009-02-04"
+    }
+   ],
+   "est": true,
+   "premiere": "2009-04-06",
+   "time": "18:00",
+   "weekday": 0,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2009"
+  },
+  {
+   "id": null,
+   "malId": 17102,
+   "title": "Rolling Stars",
+   "romaji": "Rolling Seutajeu",
+   "url": "https://myanimelist.net/anime/17102",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/2/45851.jpg",
+   "length": 26,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2009-04-14",
+   "time": "18:00",
+   "weekday": 1,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2009"
+  },
+  {
+   "id": null,
+   "malId": 19839,
+   "title": "Chess Player 2nd Season",
+   "romaji": "Weiqi Shaonian 2",
+   "url": "https://myanimelist.net/anime/19839",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1762/158049.jpg",
+   "length": 25,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 9952,
+     "malId": 9952,
+     "title": "Wei Qi Shao Nian",
+     "url": "https://anilist.co/anime/9952",
+     "format": "TV",
+     "episodes": 26,
+     "start": "2005-07-28"
+    }
+   ],
+   "first": {
+    "id": 9952,
+    "malId": 9952,
+    "title": "Wei Qi Shao Nian",
+    "url": "https://anilist.co/anime/9952",
+    "format": "TV",
+    "episodes": 26,
+    "start": "2005-07-28"
+   },
+   "related": "sequel",
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2009"
+  },
+  {
+   "id": null,
+   "malId": 48318,
+   "title": "Iljimae",
+   "romaji": "Iljimae",
+   "url": "https://myanimelist.net/anime/48318",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1875/114510.jpg",
+   "length": null,
+   "services": [
+    "pv"
+   ],
+   "dub": null,
+   "note": null,
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.80f96438-ce90-4838-9d37-fe31c12580d5"
+   },
+   "premiere": "2009-05-05",
+   "dateEst": true,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Spring 2009"
   }
  ]

@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 1992,
  "label": "Fall 1992",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -24,6 +24,10 @@
   "tb": {
    "name": "Tubi",
    "color": "#7408ff"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -44,9 +48,16 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "hu": "https://www.hulu.com/series/yu-yu-hakusho-e6f09891-7847-42f5-91eb-1bc17fe8dc5b",
+    "tb": "https://tubitv.com/series/2272/yu_yu_hakusho",
+    "nf": "https://www.netflix.com/title/81005375",
+    "cr": "https://www.crunchyroll.com/yu-yu-hakusho"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1992-10-10",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -83,10 +94,16 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/3110.jpg",
    "aired": 52,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7fb11fe7-7861-4b6b-a60a-a910704f5237"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1992-10-15",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -193,7 +210,8 @@
      "title": "Calimero",
      "url": "https://anilist.co/anime/2827",
      "format": "TV",
-     "episodes": 45
+     "episodes": 45,
+     "start": "1974-10-15"
     }
    ],
    "first": {
@@ -202,7 +220,8 @@
     "title": "Calimero",
     "url": "https://anilist.co/anime/2827",
     "format": "TV",
-    "episodes": 45
+    "episodes": 45,
+    "start": "1974-10-15"
    },
    "related": "sequel",
    "premiere": null,
@@ -222,10 +241,13 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3132-iUO11Foaz0MU.png",
    "aired": 26,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1992-11-28",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -285,9 +307,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/kobo-chan"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1992-10-19",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -314,7 +340,8 @@
      "title": "Shounen Ashibe",
      "url": "https://anilist.co/anime/8829",
      "format": "TV",
-     "episodes": 37
+     "episodes": 37,
+     "start": "1991-04-11"
     }
    ],
    "first": {
@@ -323,7 +350,8 @@
     "title": "Shounen Ashibe",
     "url": "https://anilist.co/anime/8829",
     "format": "TV",
-    "episodes": 37
+    "episodes": 37,
+    "start": "1991-04-11"
    },
    "related": "sequel",
    "premiere": null,
@@ -391,6 +419,26 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Summer 1992"
+  },
+  {
+   "id": null,
+   "malId": 2806,
+   "title": "Yadamon: Magical Dreamer",
+   "romaji": "Yadamon",
+   "url": "https://myanimelist.net/anime/2806",
+   "episodes": 170,
+   "cover": "https://cdn.myanimelist.net/images/anime/4/82764.webp",
+   "length": 10,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Summer 1992"
   }
  ]

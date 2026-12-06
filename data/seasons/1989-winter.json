@@ -3,8 +3,17 @@
  "season": "Winter",
  "year": 1989,
  "label": "Winter 1989",
- "updated": "2026-12-01T04:56-0600",
- "services": {},
+ "updated": "2026-12-06T05:21-0600",
+ "services": {
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
+  }
+ },
  "shows": [
   {
    "id": 1638,
@@ -86,7 +95,8 @@
      "title": "Manga Hajimete Monogatari",
      "url": "https://anilist.co/anime/10135",
      "format": "TV",
-     "episodes": 305
+     "episodes": 305,
+     "start": "1978-05-06"
     },
     {
      "id": 10136,
@@ -94,7 +104,8 @@
      "title": "Manga Doushite Monogatari",
      "url": "https://anilist.co/anime/10136",
      "format": "TV",
-     "episodes": 100
+     "episodes": 100,
+     "start": "1984-04-07"
     },
     {
      "id": 10137,
@@ -102,7 +113,8 @@
      "title": "Manga Naruhodo Monogatari",
      "url": "https://anilist.co/anime/10137",
      "format": "TV",
-     "episodes": 102
+     "episodes": 102,
+     "start": "1986-04-05"
     }
    ],
    "first": {
@@ -111,7 +123,8 @@
     "title": "Manga Hajimete Monogatari",
     "url": "https://anilist.co/anime/10135",
     "format": "TV",
-    "episodes": 305
+    "episodes": 305,
+    "start": "1978-05-06"
    },
    "related": "sequel",
    "premiere": null,
@@ -131,10 +144,16 @@
    "length": 26,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b1093-oNUjFBdNsYlU.jpg",
    "aired": 136,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/c/Oishinbo/videos"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1988-10-17",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -152,10 +171,16 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1960-ueSmUxBXWuFK.jpg",
    "aired": null,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/channel/UCfdaUfp87XteaYEoQhljKXQ"
+   },
    "dub": null,
    "note": "Starts at episode 1602",
-   "premiere": null,
+   "premiere": "1988-10-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -173,7 +198,12 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/4061.jpg",
    "aired": 23,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.52bb5d4d-f684-fab2-5aa8-751b7756877d"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -183,7 +213,8 @@
      "title": "Grimm's Fairy Tale Classics",
      "url": "https://anilist.co/anime/4060",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "1987-10-21"
     }
    ],
    "first": {
@@ -192,10 +223,12 @@
     "title": "Grimm's Fairy Tale Classics",
     "url": "https://anilist.co/anime/4060",
     "format": "TV",
-    "episodes": 24
+    "episodes": 24,
+    "start": "1987-10-21"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1988-10-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -264,6 +297,26 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Fall 1988"
+  },
+  {
+   "id": null,
+   "malId": 2467,
+   "title": "Tama of Third Street: Have You Seen My Tama?",
+   "romaji": "3 Choume no Tama: Uchi no Tama Shirimasen ka?",
+   "url": "https://myanimelist.net/anime/2467",
+   "episodes": 36,
+   "cover": "https://cdn.myanimelist.net/images/anime/9/74055.jpg",
+   "length": 23,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Fall 1988"
   }
  ]

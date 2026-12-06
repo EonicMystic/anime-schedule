@@ -3,11 +3,15 @@
  "season": "Spring",
  "year": 1981,
  "label": "Spring 1981",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
+  },
+  "hd": {
+   "name": "HIDIVE",
+   "color": "#1a9ad6"
   },
   "pv": {
    "name": "Prime Video",
@@ -20,6 +24,10 @@
   "tb": {
    "name": "Tubi",
    "color": "#7408ff"
+  },
+  "pc": {
+   "name": "Peacock",
+   "color": "#e8b10b"
   }
  },
  "shows": [
@@ -57,9 +65,14 @@
     "cr",
     "hu"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/go-lion",
+    "hu": "http://www.hulu.com/voltron-lion-force"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1981-03-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -76,10 +89,16 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b1548-lgNWG433PyKs.jpg",
    "aired": 42,
-   "services": [],
+   "services": [
+    "hd"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/interstitial/850227"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1981-04-16",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -96,7 +115,12 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5832-6di0YSEHyF3v.png",
    "aired": 33,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2dfcd686-0630-4b71-adc4-f4f97afb84df"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -106,7 +130,8 @@
      "title": "Tiger Mask",
      "url": "https://anilist.co/anime/3009",
      "format": "TV",
-     "episodes": 105
+     "episodes": 105,
+     "start": "1969-10-02"
     }
    ],
    "first": {
@@ -115,10 +140,12 @@
     "title": "Tiger Mask",
     "url": "https://anilist.co/anime/3009",
     "format": "TV",
-    "episodes": 105
+    "episodes": 105,
+    "start": "1969-10-02"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1981-04-20",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -195,10 +222,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx7106-8u4Pd1Ax3Lyg.jpg",
    "aired": 52,
-   "services": [],
+   "services": [
+    "hd"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/gold-lightan-golden-warrior"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1981-03-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -235,10 +268,20 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/4132.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "pc",
+    "pv",
+    "tb"
+   ],
+   "links": {
+    "pc": "https://www.peacocktv.com/watch/asset/tv/little-women/6347732432616572112/seasons/1/episodes/episode-1-episode-1/59a16ce9-95ec-3240-9f23-c58464aa11f9",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.ca232e51-bfa1-4aa6-a0ec-2ab2b73c1ced",
+    "tb": "https://tubitv.com/series/300002175/little-women"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1981-04-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -299,9 +342,14 @@
     "pv",
     "tb"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/The-Adventure-Begins/dp/B019EFG1MC/ref=sr_1_3?crid=19UFRONLGLAZR",
+    "tb": "https://tubitv.com/series/300008224/swiss-family-robinson"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1981-01-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -350,7 +398,8 @@
      "title": "Time Fighters",
      "url": "https://anilist.co/anime/3915",
      "format": "TV",
-     "episodes": 61
+     "episodes": 61,
+     "start": "1975-10-04"
     }
    ],
    "first": {
@@ -359,7 +408,8 @@
     "title": "Time Fighters",
     "url": "https://anilist.co/anime/3915",
     "format": "TV",
-    "episodes": 61
+    "episodes": 61,
+    "start": "1975-10-04"
    },
    "related": "spinoff",
    "extras": [
@@ -369,7 +419,8 @@
      "title": "Time Bokan Series: Yatterman",
      "url": "https://anilist.co/anime/3008",
      "format": "TV",
-     "episodes": 108
+     "episodes": 108,
+     "start": "1977-01-01"
     },
     {
      "id": 6889,
@@ -377,7 +428,8 @@
      "title": "Time Bokan Series: Zenderman",
      "url": "https://anilist.co/anime/6889",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "1979-02-03"
     },
     {
      "id": 8553,
@@ -385,7 +437,8 @@
      "title": "Time Bokan Series: Time Patrol-Tai Otasukeman",
      "url": "https://anilist.co/anime/8553",
      "format": "TV",
-     "episodes": 53
+     "episodes": 53,
+     "start": "1980-02-02"
     }
    ],
    "premiere": null,

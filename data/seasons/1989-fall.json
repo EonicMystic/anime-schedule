@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 1989,
  "label": "Fall 1989",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -12,6 +12,10 @@
   "hd": {
    "name": "HIDIVE",
    "color": "#1a9ad6"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
   },
   "hu": {
    "name": "Hulu",
@@ -38,7 +42,8 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1989-10-11",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -58,6 +63,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "https://www.hulu.com/series/ranma-12"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -67,7 +75,8 @@
      "title": "Ranma ½",
      "url": "https://anilist.co/anime/210",
      "format": "TV",
-     "episodes": 18
+     "episodes": 18,
+     "start": "1989-04-15"
     }
    ],
    "first": {
@@ -76,10 +85,12 @@
     "title": "Ranma ½",
     "url": "https://anilist.co/anime/210",
     "format": "TV",
-    "episodes": 18
+    "episodes": 18,
+    "start": "1989-04-15"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1989-10-20",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -120,6 +131,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/city-hunter",
+    "rc": "https://www.retrocrush.tv/series/018865s/city-hunter"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -129,7 +144,8 @@
      "title": "City Hunter",
      "url": "https://anilist.co/anime/1470",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1987-04-06"
     },
     {
      "id": 1471,
@@ -137,7 +153,8 @@
      "title": "City Hunter 2",
      "url": "https://anilist.co/anime/1471",
      "format": "TV",
-     "episodes": 63
+     "episodes": 63,
+     "start": "1988-04-02"
     }
    ],
    "first": {
@@ -146,7 +163,8 @@
     "title": "City Hunter",
     "url": "https://anilist.co/anime/1470",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1987-04-06"
    },
    "related": "sequel",
    "extras": [
@@ -156,10 +174,12 @@
      "title": "City Hunter: .357 Magnum",
      "url": "https://anilist.co/anime/1474",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1989-06-17"
     }
    ],
-   "premiere": null,
+   "premiere": "1989-10-15",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -196,10 +216,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2569.jpg",
    "aired": 52,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6b20b99-5f7a-b09b-ea06-7f6fd1355b25"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1989-10-09",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -286,7 +312,8 @@
      "title": "Mahoutsukai Sally",
      "url": "https://anilist.co/anime/3356",
      "format": "TV",
-     "episodes": 109
+     "episodes": 109,
+     "start": "1966-12-05"
     }
    ],
    "first": {
@@ -295,7 +322,8 @@
     "title": "Mahoutsukai Sally",
     "url": "https://anilist.co/anime/3356",
     "format": "TV",
-    "episodes": 109
+    "episodes": 109,
+    "start": "1966-12-05"
    },
    "related": "sequel",
    "premiere": null,
@@ -425,7 +453,8 @@
      "title": "GO! Wrestler Gundan",
      "url": "https://anilist.co/anime/138874",
      "format": "TV",
-     "episodes": 21
+     "episodes": 21,
+     "start": "1989-04-18"
     }
    ],
    "first": {
@@ -434,7 +463,8 @@
     "title": "GO! Wrestler Gundan",
     "url": "https://anilist.co/anime/138874",
     "format": "TV",
-    "episodes": 21
+    "episodes": 21,
+    "start": "1989-04-18"
    },
    "related": "sequel",
    "premiere": null,
@@ -521,6 +551,26 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Summer 1989"
+  },
+  {
+   "id": null,
+   "malId": 25717,
+   "title": "AIUEO Anime Sekai no Douwa: Aesop Monogatari Anime Series",
+   "romaji": "AIUEO Anime Sekai no Douwa: Aesop Monogatari Anime Series",
+   "url": "https://myanimelist.net/anime/25717",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/3/65297.jpg",
+   "length": 24,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Summer 1989"
   }
  ]

@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 1969,
  "label": "Winter 1969",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "pv": {
    "name": "Prime Video",
@@ -24,9 +24,13 @@
    "services": [
     "pv"
    ],
+   "links": {
+    "pv": "https://www.amazon.co.jp/ひみつのアッコちゃん-第1作/dp/B07125NPNP"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1969-01-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -53,7 +57,8 @@
      "title": "Dolphin Ouji",
      "url": "https://anilist.co/anime/8879",
      "format": "TV",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1965-04-04"
     },
     {
      "id": 8897,
@@ -61,7 +66,8 @@
      "title": "Ganbare! Marine Kid",
      "url": "https://anilist.co/anime/8897",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "1966-10-06"
     }
    ],
    "first": {
@@ -70,7 +76,8 @@
     "title": "Dolphin Ouji",
     "url": "https://anilist.co/anime/8879",
     "format": "TV",
-    "episodes": 3
+    "episodes": 3,
+    "start": "1965-04-04"
    },
    "related": "sequel",
    "premiere": null,
@@ -111,10 +118,16 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b6056-zTKPKiBiYsT1.png",
    "aired": 29,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.b31dc7be-4b08-4bce-94a1-34c24efc56b2"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1968-09-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -132,10 +145,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx4044-O1lQ5cT4If0A.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.062b94bf-0482-4eb0-bcbb-7ab34f7f58d9"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1968-10-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -162,6 +181,26 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Fall 1968"
+  },
+  {
+   "id": null,
+   "malId": 12765,
+   "title": "Yuuyake Banchou",
+   "romaji": "Yuuyake Banchou",
+   "url": "https://myanimelist.net/anime/12765",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1460/153780.jpg",
+   "length": 10,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Fall 1968"
   }
  ]

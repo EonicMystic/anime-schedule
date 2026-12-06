@@ -3,11 +3,19 @@
  "season": "Winter",
  "year": 1988,
  "label": "Winter 1988",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   },
   "rc": {
    "name": "RetroCrush",
@@ -49,9 +57,14 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/osomatsu-kun",
+    "rc": "https://www.retrocrush.tv/series/014672s/osomatsu-kun"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1988-02-13",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -118,7 +131,8 @@
      "title": "Gegege no Kitarou (1985)",
      "url": "https://anilist.co/anime/7307",
      "format": "TV",
-     "episodes": 108
+     "episodes": 108,
+     "start": "1985-10-12"
     }
    ],
    "first": {
@@ -127,7 +141,8 @@
     "title": "Gegege no Kitarou (1985)",
     "url": "https://anilist.co/anime/7307",
     "format": "TV",
-    "episodes": 108
+    "episodes": 108,
+    "start": "1985-10-12"
    },
    "related": "sequel",
    "extras": [
@@ -137,7 +152,8 @@
      "title": "Spooky Kitaro",
      "url": "https://anilist.co/anime/8152",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1985-12-21"
     },
     {
      "id": 8153,
@@ -145,7 +161,8 @@
      "title": "Gegege no Kitarou: Youkai Daisensou",
      "url": "https://anilist.co/anime/8153",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-03-15"
     },
     {
      "id": 8154,
@@ -153,7 +170,8 @@
      "title": "Spooky Kitarou: The Strongest Ghost Army! Landing in Japan!!",
      "url": "https://anilist.co/anime/8154",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-07-12"
     },
     {
      "id": 8155,
@@ -161,7 +179,8 @@
      "title": "Gegege no Kitarou: Gekitotsu!! Ijigen Youkai no Daihanran",
      "url": "https://anilist.co/anime/8155",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-12-20"
     }
    ],
    "premiere": null,
@@ -205,9 +224,13 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/019747s/grimm's-fairy-tale-classics"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1987-10-21",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -228,9 +251,13 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/014838s/the-three-musketeers"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1987-10-09",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -269,10 +296,18 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2579-VYTG0ibRu5dm.png",
    "aired": 26,
-   "services": [],
+   "services": [
+    "tb",
+    "pv"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300012906/around-the-world-with-willy-fog/season-1",
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e74bd200-6069-4910-91fb-1d19fff2b90a"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1987-10-10",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -363,7 +398,8 @@
      "title": "Norakuro Ittouhei",
      "url": "https://anilist.co/anime/118118",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1935"
     }
    ],
    "first": {
@@ -372,7 +408,8 @@
     "title": "Norakuro Ittouhei",
     "url": "https://anilist.co/anime/118118",
     "format": "MOVIE",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1935"
    },
    "related": "spinoff",
    "premiere": null,

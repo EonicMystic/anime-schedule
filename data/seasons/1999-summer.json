@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 1999,
  "label": "Summer 1999",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -47,6 +51,12 @@
     "rc",
     "nf"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/gto-the-animation",
+    "pv": "https://www.amazon.com/dp/B07HSVKWYN/",
+    "rc": "https://www.retrocrush.tv/details/DMR00006532/Great-Teacher-Onizuka-(Original-Japanese)",
+    "nf": "https://www.netflix.com/browse?jbv=80124041"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -56,7 +66,8 @@
      "title": "Shounan Junai Gumi!",
      "url": "https://anilist.co/anime/1913",
      "format": "OVA",
-     "episodes": 5
+     "episodes": 5,
+     "start": "1994-01-21"
     }
    ],
    "first": {
@@ -65,10 +76,12 @@
     "title": "Shounan Junai Gumi!",
     "url": "https://anilist.co/anime/1913",
     "format": "OVA",
-    "episodes": 5
+    "episodes": 5,
+    "start": "1994-01-21"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-06-30",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -89,9 +102,14 @@
     "rc",
     "tb"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/details/DMR00000057/Medabots",
+    "tb": "https://tubitv.com/series/300007258/medabots?start=true"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-07-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -111,9 +129,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/the-legend-of-black-heaven"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-07-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -134,6 +156,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/magic-users-club",
+    "rc": "https://www.retrocrush.tv/series/023844s/magic-user’s-club"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -143,7 +169,8 @@
      "title": "Magic User's Club!",
      "url": "https://anilist.co/anime/629",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1996-05-25"
     }
    ],
    "first": {
@@ -152,10 +179,12 @@
     "title": "Magic User's Club!",
     "url": "https://anilist.co/anime/629",
     "format": "OVA",
-    "episodes": 6
+    "episodes": 6,
+    "start": "1996-05-25"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-07-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -176,9 +205,14 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/soul-hunter",
+    "rc": "https://www.retrocrush.tv/series/011648s/soul-hunter-(houshin-engi)"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-07-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -245,7 +279,8 @@
      "title": "Space Pirate Mito",
      "url": "https://anilist.co/anime/2699",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "1999-01-04"
     }
    ],
    "first": {
@@ -254,7 +289,8 @@
     "title": "Space Pirate Mito",
     "url": "https://anilist.co/anime/2699",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "1999-01-04"
    },
    "related": "sequel",
    "premiere": null,
@@ -290,12 +326,18 @@
    "romaji": "Alexander Senki",
    "url": "https://myanimelist.net/anime/1442",
    "episodes": 13,
-   "cover": "https://cdn.myanimelist.net/images/anime/1108/95688.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1108/95688.jpg",
    "length": 23,
-   "services": [],
+   "services": [
+    "pv"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d4ae6380-994f-3b63-3c0d-5478fb37ba06"
+   },
+   "premiere": "1999-09-15",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -316,6 +358,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/digimon-adventure",
+    "cr": "https://www.crunchyroll.com/digimon-adventure"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -325,7 +371,8 @@
      "title": "Digimon Adventure (Movie)",
      "url": "https://anilist.co/anime/2961",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1999-03-06"
     }
    ],
    "first": {
@@ -334,10 +381,12 @@
     "title": "Digimon Adventure (Movie)",
     "url": "https://anilist.co/anime/2961",
     "format": "MOVIE",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1999-03-06"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-03-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -355,7 +404,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx95-5okHk1B0VKro.jpg",
    "aired": 50,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLJV1h9xQ7Hx-KWgqO7AKxmINiYGi6VM7e"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -365,7 +419,8 @@
      "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
      "url": "https://anilist.co/anime/108039",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2019-04-29"
     },
     {
      "id": 80,
@@ -373,7 +428,8 @@
      "title": "Mobile Suit Gundam",
      "url": "https://anilist.co/anime/80",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1979-04-07"
     }
    ],
    "first": {
@@ -382,7 +438,8 @@
     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
     "url": "https://anilist.co/anime/108039",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2019-04-29"
    },
    "related": "spinoff",
    "extras": [
@@ -392,7 +449,8 @@
      "title": "Kidou Senshi SD Gundam",
      "url": "https://anilist.co/anime/2302",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1988-03-12"
     },
     {
      "id": 82,
@@ -400,7 +458,8 @@
      "title": "Mobile Suit Gundam 0080: War in the Pocket",
      "url": "https://anilist.co/anime/82",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1989-03-25"
     },
     {
      "id": 96,
@@ -408,7 +467,8 @@
      "title": "Mobile Fighter G Gundam",
      "url": "https://anilist.co/anime/96",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1994-04-22"
     },
     {
      "id": 90,
@@ -416,7 +476,8 @@
      "title": "Mobile Suit Gundam Wing",
      "url": "https://anilist.co/anime/90",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1995-04-07"
     },
     {
      "id": 81,
@@ -424,7 +485,8 @@
      "title": "Mobile Suit Gundam: The 08th MS Team",
      "url": "https://anilist.co/anime/81",
      "format": "OVA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "1996-01-25"
     },
     {
      "id": 92,
@@ -432,7 +494,8 @@
      "title": "After War Gundam X",
      "url": "https://anilist.co/anime/92",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "1996-04-05"
     },
     {
      "id": 4540,
@@ -440,10 +503,12 @@
      "title": "Gundam: Mission To The Rise",
      "url": "https://anilist.co/anime/4540",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1998-08-01"
     }
    ],
-   "premiere": null,
+   "premiere": "1999-04-09",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -465,9 +530,14 @@
     "tb",
     "pv"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/2099/monster_rancher",
+    "pv": "https://www.amazon.com/gp/video/detail/B07Y8YSFGK/ref=atv_wl_hom_7_c_unkc_1_4"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-04-17",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -537,7 +607,8 @@
      "title": "Tenchi Muyo! GXP",
      "url": "https://anilist.co/anime/1133",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2002-04-02"
     }
    ],
    "first": {
@@ -546,7 +617,8 @@
     "title": "Tenchi Muyo! GXP",
     "url": "https://anilist.co/anime/1133",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2002-04-02"
    },
    "related": "spinoff",
    "premiere": null,
@@ -572,9 +644,15 @@
     "pv",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/gokudo",
+    "pv": "https://www.amazon.com/dp/B07NSPKBQS/",
+    "rc": "https://www.retrocrush.tv/series/009157s/gokudo-(dubbed)"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-04-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -616,9 +694,13 @@
    "services": [
     "tb"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/2261/im_gonna_be_an_angel"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-04-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -725,9 +807,15 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/gp/video/detail/B07Y2FPMJ7/",
+    "cr": "https://www.crunchyroll.com/psybuster",
+    "rc": "https://www.retrocrush.tv/series/011248s/cybuster"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-05-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -775,6 +863,46 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Spring 1999"
+  },
+  {
+   "id": null,
+   "malId": 4709,
+   "title": "Aesop's World",
+   "romaji": "Aesop's World",
+   "url": "https://myanimelist.net/anime/4709",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/8/72148.jpg",
+   "length": 11,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 1999"
+  },
+  {
+   "id": null,
+   "malId": 2701,
+   "title": "Little Susie and Marvy",
+   "romaji": "Susie-chan to Marvy",
+   "url": "https://myanimelist.net/anime/2701",
+   "episodes": 104,
+   "cover": "https://cdn.myanimelist.net/images/anime/10/3640.jpg",
+   "length": 15,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Spring 1999"
   }
  ]

@@ -3,11 +3,15 @@
  "season": "Winter",
  "year": 1979,
  "label": "Winter 1979",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
   },
   "hu": {
    "name": "Hulu",
@@ -39,7 +43,8 @@
      "title": "Konnichiwa Anne: Before Green Gables",
      "url": "https://anilist.co/anime/5494",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "2009-04-05"
     }
    ],
    "first": {
@@ -48,7 +53,8 @@
     "title": "Konnichiwa Anne: Before Green Gables",
     "url": "https://anilist.co/anime/5494",
     "format": "TV",
-    "episodes": 39
+    "episodes": 39,
+    "start": "2009-04-05"
    },
    "related": "sequel",
    "premiere": null,
@@ -68,10 +74,18 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b2230-eiNFhWajivaS.jpg",
    "aired": 50,
-   "services": [],
+   "services": [
+    "hu",
+    "tb"
+   ],
+   "links": {
+    "hu": "https://www.hulu.com/watch/ccf74865-b56a-4b40-9180-b348afaca30b",
+    "tb": "https://tubitv.com/series/300019824/angel"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1979-02-09",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -98,7 +112,8 @@
      "title": "Time Fighters",
      "url": "https://anilist.co/anime/3915",
      "format": "TV",
-     "episodes": 61
+     "episodes": 61,
+     "start": "1975-10-04"
     }
    ],
    "first": {
@@ -107,7 +122,8 @@
     "title": "Time Fighters",
     "url": "https://anilist.co/anime/3915",
     "format": "TV",
-    "episodes": 61
+    "episodes": 61,
+    "start": "1975-10-04"
    },
    "related": "spinoff",
    "extras": [
@@ -117,7 +133,8 @@
      "title": "Time Bokan Series: Yatterman",
      "url": "https://anilist.co/anime/3008",
      "format": "TV",
-     "episodes": 108
+     "episodes": 108,
+     "start": "1977-01-01"
     }
    ],
    "premiere": null,
@@ -181,6 +198,10 @@
     "cr",
     "tb"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/galaxy-express-999",
+    "tb": "https://tubitv.com/series/1834/galaxy_express_999"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -190,7 +211,8 @@
      "title": "Queen Millennia",
      "url": "https://anilist.co/anime/1548",
      "format": "TV",
-     "episodes": 42
+     "episodes": 42,
+     "start": "1981-04-16"
     },
     {
      "id": 1377,
@@ -198,7 +220,8 @@
      "title": "Space Symphonic Poem Maetel ~Galaxy Express 999 Side Story~",
      "url": "https://anilist.co/anime/1377",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2004-08-06"
     }
    ],
    "first": {
@@ -207,7 +230,8 @@
     "title": "Queen Millennia",
     "url": "https://anilist.co/anime/1548",
     "format": "TV",
-    "episodes": 42
+    "episodes": 42,
+    "start": "1981-04-16"
    },
    "related": "sequel",
    "extras": [
@@ -217,10 +241,12 @@
      "title": "Maetel Legend",
      "url": "https://anilist.co/anime/1495",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2000-12-13"
     }
    ],
-   "premiere": null,
+   "premiere": "1978-09-14",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -238,10 +264,16 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2618-guJAqUkp0pyT.png",
    "aired": 26,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5cb985c6-541e-fe47-c471-3ce8458b8cf1"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1978-10-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -262,6 +294,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/star-blazers"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -271,7 +306,8 @@
      "title": "Star Blazers: The Quest for Iscandar",
      "url": "https://anilist.co/anime/1650",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1974-10-06"
     }
    ],
    "first": {
@@ -280,10 +316,12 @@
     "title": "Star Blazers: The Quest for Iscandar",
     "url": "https://anilist.co/anime/1650",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1974-10-06"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1978-10-14",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -353,7 +391,8 @@
      "title": "Gatchaman",
      "url": "https://anilist.co/anime/2389",
      "format": "TV",
-     "episodes": 105
+     "episodes": 105,
+     "start": "1972-10-01"
     }
    ],
    "first": {
@@ -362,7 +401,8 @@
     "title": "Gatchaman",
     "url": "https://anilist.co/anime/2389",
     "format": "TV",
-    "episodes": 105
+    "episodes": 105,
+    "start": "1972-10-01"
    },
    "related": "sequel",
    "premiere": null,

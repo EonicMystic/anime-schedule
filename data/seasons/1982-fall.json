@@ -3,11 +3,15 @@
  "season": "Fall",
  "year": 1982,
  "label": "Fall 1982",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
   },
   "rc": {
    "name": "RetroCrush",
@@ -28,6 +32,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/robotech"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -37,7 +44,8 @@
      "title": "Macross Zero",
      "url": "https://anilist.co/anime/194",
      "format": "OVA",
-     "episodes": 5
+     "episodes": 5,
+     "start": "2002-12-21"
     }
    ],
    "first": {
@@ -46,10 +54,12 @@
     "title": "Macross Zero",
     "url": "https://anilist.co/anime/194",
     "format": "OVA",
-    "episodes": 5
+    "episodes": 5,
+    "start": "2002-12-21"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1982-10-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -66,10 +76,16 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2451-nNs4TE6zKxjW.jpg",
    "aired": 31,
-   "services": [],
+   "services": [
+    "rc"
+   ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/watch/1000000023014/resurrection-the-psycho-gun"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1982-10-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -110,6 +126,9 @@
     "rc",
     "cr"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/015838s/arcadia-of-my-youth%3A-endless-orbit-ssx"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -119,7 +138,8 @@
      "title": "Captain Harlock: Arcadia of my Youth",
      "url": "https://anilist.co/anime/2202",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1982-07-28"
     }
    ],
    "first": {
@@ -128,10 +148,12 @@
     "title": "Captain Harlock: Arcadia of my Youth",
     "url": "https://anilist.co/anime/2202",
     "format": "MOVIE",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1982-07-28"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1982-10-13",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -158,7 +180,8 @@
      "title": "Maya the Bee",
      "url": "https://anilist.co/anime/2571",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "1975-04-01"
     }
    ],
    "first": {
@@ -167,7 +190,8 @@
     "title": "Maya the Bee",
     "url": "https://anilist.co/anime/2571",
     "format": "TV",
-    "episodes": 52
+    "episodes": 52,
+    "start": "1975-04-01"
    },
    "related": "sequel",
    "premiere": null,
@@ -307,10 +331,16 @@
    "length": 22,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1279-m4VozI4m665B.jpg",
    "aired": 39,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.034fceb1-8c22-4ccc-ab24-429f642a8ef0"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1982-06-29",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -359,7 +389,8 @@
      "title": "Galaxy Cyclone Braiger",
      "url": "https://anilist.co/anime/4240",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "1981-10-06"
     }
    ],
    "first": {
@@ -368,7 +399,8 @@
     "title": "Galaxy Cyclone Braiger",
     "url": "https://anilist.co/anime/4240",
     "format": "TV",
-    "episodes": 39
+    "episodes": 39,
+    "start": "1981-10-06"
    },
    "related": "sequel",
    "premiere": null,

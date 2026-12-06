@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1982,
  "label": "Spring 1982",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -12,6 +12,18 @@
   "hd": {
    "name": "HIDIVE",
    "color": "#1a9ad6"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
+  },
+  "pc": {
+   "name": "Peacock",
+   "color": "#e8b10b"
   },
   "rc": {
    "name": "RetroCrush",
@@ -32,9 +44,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GMEHME7NJ/fairy-princess-minky-momo"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1982-03-18",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -134,9 +150,13 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/020079s/acrobunch"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1982-05-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -153,10 +173,20 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/3969.jpg",
    "aired": 24,
-   "services": [],
+   "services": [
+    "pv",
+    "tb",
+    "pc"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.62bb1122-8385-99c0-b386-cbd87f27d77f",
+    "tb": "https://tubitv.com/series/944/gerry-anderson-thunderbirds",
+    "pc": "https://www.peacocktv.com/watch/asset/tv/thunderbirds/7217505825001714112/seasons/1/episodes/trapped-in-the-sky-episode-1/dbb7a604-babc-3caf-8913-5e320ed78043"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1982-04-17",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -213,10 +243,16 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/8239.jpg",
    "aired": 22,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.36b7eb35-e4a6-6b17-e7be-68b7ccae58c0"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1982-05-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -230,12 +266,18 @@
    "romaji": "Taiyou no Ko Esteban",
    "url": "https://myanimelist.net/anime/1279",
    "episodes": 39,
-   "cover": "https://cdn.myanimelist.net/images/anime/1936/134369.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1936/134369.jpg",
    "length": 27,
-   "services": [],
+   "services": [
+    "pv"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.034fceb1-8c22-4ccc-ab24-429f642a8ef0"
+   },
+   "premiere": "1982-05-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -257,7 +299,8 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1982-02-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -296,7 +339,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx8011-jWIwRTYsZb9G.png",
    "aired": 58,
-   "services": [],
+   "services": [
+    "hd"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/interstitial/973099"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -306,7 +354,8 @@
      "title": "Time Fighters",
      "url": "https://anilist.co/anime/3915",
      "format": "TV",
-     "episodes": 61
+     "episodes": 61,
+     "start": "1975-10-04"
     }
    ],
    "first": {
@@ -315,7 +364,8 @@
     "title": "Time Fighters",
     "url": "https://anilist.co/anime/3915",
     "format": "TV",
-    "episodes": 61
+    "episodes": 61,
+    "start": "1975-10-04"
    },
    "related": "spinoff",
    "extras": [
@@ -325,7 +375,8 @@
      "title": "Time Bokan Series: Yatterman",
      "url": "https://anilist.co/anime/3008",
      "format": "TV",
-     "episodes": 108
+     "episodes": 108,
+     "start": "1977-01-01"
     },
     {
      "id": 6889,
@@ -333,7 +384,8 @@
      "title": "Time Bokan Series: Zenderman",
      "url": "https://anilist.co/anime/6889",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "1979-02-03"
     },
     {
      "id": 8553,
@@ -341,7 +393,8 @@
      "title": "Time Bokan Series: Time Patrol-Tai Otasukeman",
      "url": "https://anilist.co/anime/8553",
      "format": "TV",
-     "episodes": 53
+     "episodes": 53,
+     "start": "1980-02-02"
     },
     {
      "id": 4154,
@@ -349,10 +402,12 @@
      "title": "Firebird",
      "url": "https://anilist.co/anime/4154",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "1981-02-07"
     }
    ],
-   "premiere": null,
+   "premiere": "1982-02-13",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

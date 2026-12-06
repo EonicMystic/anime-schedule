@@ -3,8 +3,12 @@
  "season": "Winter",
  "year": 1966,
  "label": "Winter 1966",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
+  "cr": {
+   "name": "Crunchyroll",
+   "color": "#f47521"
+  },
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
@@ -21,10 +25,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/9884-CGiD1zldkPwY.png",
    "aired": 56,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.23db05d5-c071-4de6-a9bc-a726e6e2f46b"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1966-02-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -64,9 +74,13 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/021797s/kimba-the-white-lion"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1965-10-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

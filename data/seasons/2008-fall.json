@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2008,
  "label": "Fall 2008",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,14 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -51,6 +59,12 @@
     "nf",
     "tb"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/toradora",
+    "pv": "https://www.amazon.com/dp/B07L7D9ZTJ/",
+    "nf": "https://www.netflix.com/title/80049275",
+    "tb": "https://tubitv.com/series/300007821/toradora"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -75,6 +89,11 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "nf": "http://movies.netflix.com/WiMovie/Black_Butler/70204955",
+    "hu": "https://www.hulu.com/series/black-butler",
+    "cr": "https://www.crunchyroll.com/series/GYQ43P3E6/black-butler"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -98,6 +117,10 @@
     "hd",
     "pv"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/clannad-after-story",
+    "pv": "https://www.amazon.com/gp/video/detail/B01MY6K92X/ref=atv_dp_season_select_s2?tag=techblast0f-20"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -107,7 +130,8 @@
      "title": "Clannad",
      "url": "https://anilist.co/anime/2167",
      "format": "TV",
-     "episodes": 23
+     "episodes": 23,
+     "start": "2007-10-05"
     }
    ],
    "first": {
@@ -116,7 +140,8 @@
     "title": "Clannad",
     "url": "https://anilist.co/anime/2167",
     "format": "TV",
-    "episodes": 23
+    "episodes": 23,
+    "start": "2007-10-05"
    },
    "related": "sequel",
    "est": false,
@@ -143,6 +168,12 @@
     "tb",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/a-certain-magical-index",
+    "cr": "https://www.crunchyroll.com/a-certain-magical-index/",
+    "nf": "https://www.netflix.com/title/70308188",
+    "tb": "https://tubitv.com/series/2313/a_certain_magical_index"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -165,6 +196,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/rosario-vampire"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -174,7 +208,8 @@
      "title": "Rosario + Vampire",
      "url": "https://anilist.co/anime/2993",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2008-01-03"
     }
    ],
    "first": {
@@ -183,7 +218,8 @@
     "title": "Rosario + Vampire",
     "url": "https://anilist.co/anime/2993",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2008-01-03"
    },
    "related": "sequel",
    "est": false,
@@ -207,6 +243,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/michiko-and-hatchin",
+    "cr": "https://www.crunchyroll.com/michiko-hatchin"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -230,6 +270,10 @@
     "nf",
     "pv"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/80007757",
+    "pv": "https://www.primevideo.com/-/es/detail/0TN5ICF7AIEHNKWRVEQY2C6VCD/ref=atv_dp_share_cu_r"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -276,6 +320,12 @@
     "nf",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/vampire-knight",
+    "cr": "https://www.crunchyroll.com/vampire-knight",
+    "tb": "https://tubitv.com/series/2906/vampire_knight",
+    "nf": "https://www.netflix.com/title/70309457"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -285,7 +335,8 @@
      "title": "Vampire Knight",
      "url": "https://anilist.co/anime/3457",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2008-04-08"
     }
    ],
    "first": {
@@ -294,7 +345,8 @@
     "title": "Vampire Knight",
     "url": "https://anilist.co/anime/3457",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2008-04-08"
    },
    "related": "sequel",
    "est": false,
@@ -317,6 +369,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/chaoshead"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -339,6 +394,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/ga-rei-zero"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -361,6 +419,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/skip-beat"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -385,6 +446,10 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/casshern-sins",
+    "cr": "https://www.crunchyroll.com/casshern-sins"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -407,6 +472,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/yozakura-quartet"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -458,7 +526,8 @@
      "title": "ef ~ A Tale of Memories",
      "url": "https://anilist.co/anime/2924",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2007-10-07"
     }
    ],
    "first": {
@@ -467,7 +536,8 @@
     "title": "ef ~ A Tale of Memories",
     "url": "https://anilist.co/anime/2924",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2007-10-07"
    },
    "related": "sequel",
    "extras": [
@@ -477,7 +547,8 @@
      "title": "ef: a tale of memories. - prologue",
      "url": "https://anilist.co/anime/6361",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2007-08-24"
     }
    ],
    "est": false,
@@ -501,6 +572,10 @@
     "cr",
     "hu"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/mobile-suit-gundam-00",
+    "hu": "https://www.hulu.com/series/mobile-suit-gundam-00-40824b7b-4c44-486b-85ab-d27ecc20b775"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -510,7 +585,8 @@
      "title": "Mobile Suit Gundam 00",
      "url": "https://anilist.co/anime/2581",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2007-10-06"
     }
    ],
    "first": {
@@ -519,7 +595,8 @@
     "title": "Mobile Suit Gundam 00",
     "url": "https://anilist.co/anime/2581",
     "format": "TV",
-    "episodes": 25
+    "episodes": 25,
+    "start": "2007-10-06"
    },
    "related": "sequel",
    "est": false,
@@ -543,6 +620,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/corpse-princess",
+    "cr": "https://www.crunchyroll.com/corpse-princess-shikabane-hime"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -565,6 +646,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/junjo-romantica"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -574,7 +658,8 @@
      "title": "Junjo Romantica",
      "url": "https://anilist.co/anime/3092",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2008-04-11"
     }
    ],
    "first": {
@@ -583,7 +668,8 @@
     "title": "Junjo Romantica",
     "url": "https://anilist.co/anime/3092",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2008-04-11"
    },
    "related": "sequel",
    "est": false,
@@ -623,7 +709,12 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/nx4477-Qg9EwJP1f5NF.jpg",
    "aired": 11,
-   "services": [],
+   "services": [
+    "nf"
+   ],
+   "links": {
+    "nf": "https://www.netflix.com/title/80073596"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -633,7 +724,8 @@
      "title": "Nodame Cantabile",
      "url": "https://anilist.co/anime/1698",
      "format": "TV",
-     "episodes": 23
+     "episodes": 23,
+     "start": "2007-01-12"
     }
    ],
    "first": {
@@ -642,7 +734,8 @@
     "title": "Nodame Cantabile",
     "url": "https://anilist.co/anime/1698",
     "format": "TV",
-    "episodes": 23
+    "episodes": 23,
+    "start": "2007-01-12"
    },
    "related": "sequel",
    "extras": [
@@ -652,7 +745,8 @@
      "title": "Nodame Cantabile: Nodame to Chiaki no Umi Monogatari",
      "url": "https://anilist.co/anime/3965",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2008-02-16"
     }
    ],
    "est": false,
@@ -699,6 +793,10 @@
     "pv",
     "hd"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/earl-and-fairy",
+    "pv": "https://www.amazon.com/gp/video/detail/B07XB3JDTN/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -722,6 +820,10 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/hell-girl-three-vessels",
+    "pv": "https://www.amazon.com/gp/video/detail/B074GFK1XL"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -731,7 +833,8 @@
      "title": "Hell Girl",
      "url": "https://anilist.co/anime/228",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2005-10-05"
     },
     {
      "id": 1594,
@@ -739,7 +842,8 @@
      "title": "Hell Girl: Two Mirrors",
      "url": "https://anilist.co/anime/1594",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2006-10-06"
     }
    ],
    "first": {
@@ -748,7 +852,8 @@
     "title": "Hell Girl",
     "url": "https://anilist.co/anime/228",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2005-10-05"
    },
    "related": "sequel",
    "est": false,
@@ -791,6 +896,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/shugo-chara"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -800,7 +908,8 @@
      "title": "Shugo Chara!",
      "url": "https://anilist.co/anime/2923",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2007-10-06"
     }
    ],
    "first": {
@@ -809,7 +918,8 @@
     "title": "Shugo Chara!",
     "url": "https://anilist.co/anime/2923",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "2007-10-06"
    },
    "related": "sequel",
    "est": false,
@@ -851,8 +961,14 @@
    "aired": 13,
    "services": [
     "hu",
-    "cr"
+    "cr",
+    "ov"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/hyakko",
+    "cr": "http://www.crunchyroll.com/hyakko",
+    "ov": "https://oceanveil.net/anime_titles/355"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -875,6 +991,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/kemeko-dx"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -937,6 +1056,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/magicians-academy"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -959,6 +1081,9 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/013079s/tytania"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -978,7 +1103,12 @@
    "length": 11,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5583-T8aPlKeDc699.png",
    "aired": 1,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://youtu.be/NlZ3RCQfBok"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -1008,7 +1138,8 @@
      "title": "Fist of the Blue Sky",
      "url": "https://anilist.co/anime/1541",
      "format": "TV",
-     "episodes": 22
+     "episodes": 22,
+     "start": "2006-10-05"
     },
     {
      "id": 967,
@@ -1016,7 +1147,8 @@
      "title": "Fist of the North Star",
      "url": "https://anilist.co/anime/967",
      "format": "TV",
-     "episodes": 109
+     "episodes": 109,
+     "start": "1984-10-04"
     }
    ],
    "first": {
@@ -1025,7 +1157,8 @@
     "title": "Fist of the Blue Sky",
     "url": "https://anilist.co/anime/1541",
     "format": "TV",
-    "episodes": 22
+    "episodes": 22,
+    "start": "2006-10-05"
    },
    "related": "spinoff",
    "extras": [
@@ -1035,7 +1168,8 @@
      "title": "New Fist of the North Star",
      "url": "https://anilist.co/anime/1357",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2003-07-24"
     },
     {
      "id": 3864,
@@ -1043,7 +1177,8 @@
      "title": "Fist of the Blue Sky OVA",
      "url": "https://anilist.co/anime/3864",
      "format": "OVA",
-     "episodes": 4
+     "episodes": 4,
+     "start": "2007-05-24"
     }
    ],
    "est": true,
@@ -1070,26 +1205,6 @@
    "premiere": "2008-10-07",
    "time": "18:00",
    "weekday": 1,
-   "upcoming": [],
-   "status": "FINISHED"
-  },
-  {
-   "id": 11687,
-   "malId": 11687,
-   "title": "Pussycat",
-   "romaji": "Pussycat",
-   "url": "https://anilist.co/anime/11687",
-   "episodes": 1,
-   "length": 5,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/11687-1WMqmk5QQjkx.jpg",
-   "aired": 1,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "est": true,
-   "premiere": "2008-12-07",
-   "time": "18:00",
-   "weekday": 6,
    "upcoming": [],
    "status": "FINISHED"
   },
@@ -1233,7 +1348,8 @@
      "title": "Noramimi",
      "url": "https://anilist.co/anime/3514",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2008-01-09"
     }
    ],
    "first": {
@@ -1242,7 +1358,8 @@
     "title": "Noramimi",
     "url": "https://anilist.co/anime/3514",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2008-01-09"
    },
    "related": "sequel",
    "est": true,
@@ -1279,7 +1396,7 @@
    "romaji": "Tentai Senshi Sunred",
    "url": "https://myanimelist.net/anime/5005",
    "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/11/11740.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/11/11740.jpg",
    "length": 13,
    "services": [],
    "dub": null,
@@ -1298,7 +1415,7 @@
    "romaji": "Giga Tribe",
    "url": "https://myanimelist.net/anime/19501",
    "episodes": 39,
-   "cover": "https://cdn.myanimelist.net/images/anime/12/52321.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/12/52321.jpg",
    "length": 20,
    "services": [],
    "dub": null,
@@ -1321,8 +1438,13 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx3167-IBEzQTk9wvbr.jpg",
    "aired": 6,
    "services": [
-    "cr"
+    "cr",
+    "ov"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/time-of-eve",
+    "ov": "https://oceanveil.net/anime_titles/190"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1343,7 +1465,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx4177-olqlJzn1DNN0.png",
    "aired": 26,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/series-245922"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1367,6 +1494,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/blade-of-the-immortal"
+   },
    "dub": null,
    "note": null,
    "est": false,

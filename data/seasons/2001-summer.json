@@ -3,11 +3,15 @@
  "season": "Summer",
  "year": 2001,
  "label": "Summer 2001",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
+  },
+  "nf": {
+   "name": "Netflix",
+   "color": "#e50914"
   },
   "hd": {
    "name": "HIDIVE",
@@ -28,6 +32,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -45,6 +53,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/fruits-basket",
+    "cr": "https://www.crunchyroll.com/fruits-basket-2001"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -64,7 +76,16 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx154-hSYv4EtcBE1p.png",
    "aired": 64,
-   "services": [],
+   "services": [
+    "nf",
+    "tb",
+    "pv"
+   ],
+   "links": {
+    "nf": "https://www.netflix.com/",
+    "tb": "https://tubitv.com/series/4875/shaman-king-espa-ol/season-1",
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.60ba5b67-e53b-1358-de8f-fe8ac94b49d0"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -94,7 +115,8 @@
      "title": "Baki the Grappler",
      "url": "https://anilist.co/anime/287",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2001-01-09"
     }
    ],
    "first": {
@@ -103,7 +125,8 @@
     "title": "Baki the Grappler",
     "url": "https://anilist.co/anime/287",
     "format": "TV",
-    "episodes": 24
+    "episodes": 24,
+    "start": "2001-01-09"
    },
    "related": "sequel",
    "est": true,
@@ -126,6 +149,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GQWH0M4DM/s-cry-ed"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -177,7 +203,8 @@
      "title": "Crest of the Stars",
      "url": "https://anilist.co/anime/290",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "1999-01-02"
     },
     {
      "id": 396,
@@ -185,7 +212,8 @@
      "title": "Banner of the Stars",
      "url": "https://anilist.co/anime/396",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2000-04-14"
     }
    ],
    "first": {
@@ -194,7 +222,8 @@
     "title": "Crest of the Stars",
     "url": "https://anilist.co/anime/290",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "1999-01-02"
    },
    "related": "sequel",
    "extras": [
@@ -204,7 +233,8 @@
      "title": "Passage of the Stars: Birth",
      "url": "https://anilist.co/anime/1124",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-04-07"
     }
    ],
    "est": false,
@@ -224,7 +254,12 @@
    "length": 6,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/4460-dJTy6ocwVP1o.jpg",
    "aired": 1,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/watch?v=5fxc6CH9bHU"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -267,6 +302,9 @@
    "services": [
     "tb"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/2097/magical_meow_meow_taruto"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -311,6 +349,11 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/gp/video/detail/B07WWJBV3K/",
+    "cr": "https://www.crunchyroll.com/cosmo-warrior-zero",
+    "rc": "https://www.retrocrush.tv/series/010937s/cosmo-warrior-zero"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -320,7 +363,8 @@
      "title": "Young Harlock wo Oe! Cosmo Warrior Zero Gaiden",
      "url": "https://anilist.co/anime/1677",
      "format": "TV",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2001-06-21"
     }
    ],
    "first": {
@@ -329,7 +373,8 @@
     "title": "Young Harlock wo Oe! Cosmo Warrior Zero Gaiden",
     "url": "https://anilist.co/anime/1677",
     "format": "TV",
-    "episodes": 2
+    "episodes": 2,
+    "start": "2001-06-21"
    },
    "related": "sequel",
    "est": false,
@@ -354,11 +399,16 @@
     "rc",
     "cr"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/gp/video/detail/B07WWJBV3K/",
+    "rc": "https://www.retrocrush.tv/series/010937s/cosmo-warrior-zero"
+   },
    "dub": null,
    "note": null,
    "est": false,
    "premiere": "2001-06-20",
    "time": "18:01",
+   "drop": true,
    "weekday": 2,
    "upcoming": [],
    "status": "FINISHED"
@@ -494,6 +544,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/digimon-tamers"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -503,7 +556,8 @@
      "title": "Digimon: Digital Monsters",
      "url": "https://anilist.co/anime/552",
      "format": "TV",
-     "episodes": 54
+     "episodes": 54,
+     "start": "1999-03-07"
     }
    ],
    "first": {
@@ -512,7 +566,8 @@
     "title": "Digimon: Digital Monsters",
     "url": "https://anilist.co/anime/552",
     "format": "TV",
-    "episodes": 54
+    "episodes": 54,
+    "start": "1999-03-07"
    },
    "related": "spinoff",
    "extras": [
@@ -522,7 +577,8 @@
      "title": "Digimon Adventure (Movie)",
      "url": "https://anilist.co/anime/2961",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1999-03-06"
     },
     {
      "id": 8490,
@@ -530,7 +586,8 @@
      "title": "Digimon Adventure 3D: Digimon Grand Prix!",
      "url": "https://anilist.co/anime/8490",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-07-16"
     }
    ],
    "est": false,
@@ -554,6 +611,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GR19PXG06/noir"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -618,7 +678,12 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1048-Moj6UpnnUwBr.jpg",
    "aired": 13,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90ba00f8-898d-f5cc-79e2-94489f9c4756"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -642,6 +707,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/super-gals"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -666,6 +734,9 @@
     "rc",
     "cr"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/024734s/sister-princess"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -710,6 +781,9 @@
    "services": [
     "tb"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/2260/figure_17_subbed"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -763,7 +837,8 @@
      "title": "Z.O.E 2167 Idolo",
      "url": "https://anilist.co/anime/1248",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-02-21"
     }
    ],
    "first": {
@@ -772,7 +847,8 @@
     "title": "Z.O.E 2167 Idolo",
     "url": "https://anilist.co/anime/1248",
     "format": "OVA",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2001-02-21"
    },
    "related": "sequel",
    "est": true,
@@ -796,6 +872,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/youre-under-arrest-fast-and-furious/"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -805,7 +884,8 @@
      "title": "You're Under Arrest! (TV)",
      "url": "https://anilist.co/anime/1372",
      "format": "TV",
-     "episodes": 47
+     "episodes": 47,
+     "start": "1996-10-05"
     },
     {
      "id": 2011,
@@ -813,7 +893,8 @@
      "title": "You’re Under Arrest! Mini Specials",
      "url": "https://anilist.co/anime/2011",
      "format": "TV_SHORT",
-     "episodes": 20
+     "episodes": 20,
+     "start": "1999-03-30"
     }
    ],
    "first": {
@@ -822,7 +903,8 @@
     "title": "You're Under Arrest! (TV)",
     "url": "https://anilist.co/anime/1372",
     "format": "TV",
-    "episodes": 47
+    "episodes": 47,
+    "start": "1996-10-05"
    },
    "related": "sequel",
    "extras": [
@@ -832,7 +914,8 @@
      "title": "You're Under Arrest!",
      "url": "https://anilist.co/anime/1577",
      "format": "OVA",
-     "episodes": 4
+     "episodes": 4,
+     "start": "1994-09-24"
     },
     {
      "id": 4162,
@@ -840,7 +923,8 @@
      "title": "You're Under Arrest: Diverting Traffic at the Beach",
      "url": "https://anilist.co/anime/4162",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1997"
     },
     {
      "id": 2013,
@@ -848,7 +932,8 @@
      "title": "You're Under Arrest! The Motion Picture",
      "url": "https://anilist.co/anime/2013",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1999-04-29"
     }
    ],
    "est": false,
@@ -872,6 +957,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/shingu-secret-of-the-stellar-wars"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -916,6 +1004,9 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/020865s/star-ocean-ex"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -983,6 +1074,11 @@
     "hu",
     "hd"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/chance-pop-session",
+    "hu": "http://www.hulu.com/chance-pop-session",
+    "hd": "https://www.hidive.com/tv/chance-pop-session"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1013,7 +1109,8 @@
      "title": "Hyper Combat Unit Dangaioh",
      "url": "https://anilist.co/anime/498",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1987-09-28"
     }
    ],
    "first": {
@@ -1022,7 +1119,8 @@
     "title": "Hyper Combat Unit Dangaioh",
     "url": "https://anilist.co/anime/498",
     "format": "OVA",
-    "episodes": 3
+    "episodes": 3,
+    "start": "1987-09-28"
    },
    "related": "sequel",
    "est": true,
@@ -1046,6 +1144,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/G3KHEVDV7/offside"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1139,7 +1240,8 @@
      "title": "BuBu ChaCha",
      "url": "https://anilist.co/anime/4054",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1999-04-29"
     }
    ],
    "first": {
@@ -1148,7 +1250,8 @@
     "title": "BuBu ChaCha",
     "url": "https://anilist.co/anime/4054",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1999-04-29"
    },
    "related": "sequel",
    "est": true,
@@ -1220,6 +1323,88 @@
    "weekday": 0,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Spring 2001"
+  },
+  {
+   "id": null,
+   "malId": 383,
+   "title": "Galaxy Angel",
+   "romaji": "Galaxy Angel",
+   "url": "https://myanimelist.net/anime/383",
+   "episodes": 24,
+   "cover": "https://cdn.myanimelist.net/images/anime/4/6075.jpg",
+   "length": 14,
+   "services": [
+    "yt"
+   ],
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2001-04-06",
+   "time": "09:31",
+   "weekday": 4,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2001"
+  },
+  {
+   "id": null,
+   "malId": 1734,
+   "title": "Ajimu: Kaigan Monogatari",
+   "romaji": "Ajimu: Kaigan Monogatari",
+   "url": "https://myanimelist.net/anime/1734",
+   "episodes": 4,
+   "cover": "https://cdn.myanimelist.net/images/anime/12/10174.jpg",
+   "length": 28,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2001"
+  },
+  {
+   "id": null,
+   "malId": 3151,
+   "title": "BASToF Syndrome",
+   "romaji": "Genei Toushi Bastof Lemon",
+   "url": "https://myanimelist.net/anime/3151",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/6/21151.jpg",
+   "length": 24,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2001-05-02",
+   "time": "18:00",
+   "weekday": 2,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2001"
+  },
+  {
+   "id": null,
+   "malId": 32590,
+   "title": "Taeng-gu & Ulasyong",
+   "romaji": "Taeng-gu & Ulasyong",
+   "url": "https://myanimelist.net/anime/32590",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1196/155370.jpg",
+   "length": 23,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Spring 2001"
   }
  ]

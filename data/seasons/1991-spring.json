@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1991,
  "label": "Spring 1991",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -12,6 +12,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -29,6 +33,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/city-hunter",
+    "rc": "https://www.retrocrush.tv/series/018865s/city-hunter"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -38,7 +46,8 @@
      "title": "City Hunter",
      "url": "https://anilist.co/anime/1470",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1987-04-06"
     },
     {
      "id": 1471,
@@ -46,7 +55,8 @@
      "title": "City Hunter 2",
      "url": "https://anilist.co/anime/1471",
      "format": "TV",
-     "episodes": 63
+     "episodes": 63,
+     "start": "1988-04-02"
     },
     {
      "id": 1472,
@@ -54,7 +64,8 @@
      "title": "City Hunter 3",
      "url": "https://anilist.co/anime/1472",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "1989-10-15"
     }
    ],
    "first": {
@@ -63,7 +74,8 @@
     "title": "City Hunter",
     "url": "https://anilist.co/anime/1470",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1987-04-06"
    },
    "related": "sequel",
    "extras": [
@@ -73,7 +85,8 @@
      "title": "City Hunter: .357 Magnum",
      "url": "https://anilist.co/anime/1474",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1989-06-17"
     },
     {
      "id": 1475,
@@ -81,7 +94,8 @@
      "title": "City Hunter: Bay City Wars",
      "url": "https://anilist.co/anime/1475",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1990-08-25"
     },
     {
      "id": 1476,
@@ -89,10 +103,12 @@
      "title": "City Hunter: Million Dollar Conspiracy",
      "url": "https://anilist.co/anime/1476",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1990-08-25"
     }
    ],
-   "premiere": null,
+   "premiere": "1991-04-28",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -109,10 +125,16 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1391-99GnhCkyPKCn.jpg",
    "aired": 37,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLxSscENEp7JgRTB106KfQHKncVda6Z4gs"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1991-03-15",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -523,6 +545,26 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Winter 1991"
+  },
+  {
+   "id": null,
+   "malId": 9015,
+   "title": "Obake no... Holly",
+   "romaji": "Obake no... Holly",
+   "url": "https://myanimelist.net/anime/9015",
+   "episodes": 200,
+   "cover": "https://cdn.myanimelist.net/images/anime/6/24954.jpg",
+   "length": 10,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Winter 1991"
   }
  ]

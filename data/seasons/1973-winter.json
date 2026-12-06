@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 1973,
  "label": "Winter 1973",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "nf": {
    "name": "Netflix",
@@ -16,6 +16,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -88,10 +92,16 @@
    "episodes": 92,
    "cover": "https://cdn.myanimelist.net/images/anime/1485/144735.jpg",
    "length": 25,
-   "services": [],
+   "services": [
+    "nf"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "nf": "https://www.netflix.com/"
+   },
+   "premiere": "1972-12-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -111,9 +121,13 @@
    "services": [
     "nf"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/80004485"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1972-12-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -134,9 +148,13 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/gatchaman"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1972-10-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -154,10 +172,13 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5618-y1q6PqL5uRuc.jpg",
    "aired": 103,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1972-10-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -178,9 +199,13 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/019746s/astroganger"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1972-10-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

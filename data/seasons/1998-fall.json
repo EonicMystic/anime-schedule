@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 1998,
  "label": "Fall 1998",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -24,6 +24,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -37,10 +41,16 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx145-vcSv07afgy6c.png",
    "aired": 26,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl2hfl5u1q08bqKaeLVJi_Gd"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1998-10-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -60,9 +70,13 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/sorcerous-stabber-orphen"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1998-10-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -103,9 +117,13 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/bubble-gum-crisis-tokyo-2040"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1998-10-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -126,9 +144,14 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/gasaraki",
+    "cr": "https://www.crunchyroll.com/gasaraki"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1998-10-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -148,9 +171,13 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/009787s/the-devil-lady"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1998-10-10",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -197,7 +224,8 @@
      "title": "Saber Marionette J",
      "url": "https://anilist.co/anime/573",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "1996-10-01"
     }
    ],
    "first": {
@@ -206,7 +234,8 @@
     "title": "Saber Marionette J",
     "url": "https://anilist.co/anime/573",
     "format": "TV",
-    "episodes": 25
+    "episodes": 25,
+    "start": "1996-10-01"
    },
    "related": "sequel",
    "extras": [
@@ -216,7 +245,8 @@
      "title": "Saber Marionette J Again",
      "url": "https://anilist.co/anime/1191",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1997-11-25"
     }
    ],
    "premiere": null,
@@ -261,9 +291,15 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B07YX8HRKP/",
+    "cr": "https://www.crunchyroll.com/eat-man-98",
+    "rc": "https://www.retrocrush.tv/series/010628s/eat-man-'98"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1998-10-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1990,
  "label": "Spring 1990",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -16,6 +16,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -34,9 +38,13 @@
     "cr",
     "hd"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/details/1000000009651/Nadia:-The-Secret-of-Blue-Water-(Original-Japanese)"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1990-04-13",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -53,7 +61,12 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2150.jpg",
    "aired": 78,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLL0kUUHCSZA6VQjBcZ8TJ-tshEMyPsSt6"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -63,7 +76,8 @@
      "title": "Comet in Moominland",
      "url": "https://anilist.co/anime/2313",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1992-08-08"
     }
    ],
    "first": {
@@ -72,10 +86,12 @@
     "title": "Comet in Moominland",
     "url": "https://anilist.co/anime/2313",
     "format": "MOVIE",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1992-08-08"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1990-04-12",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -96,9 +112,14 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/ng-knight-lamune-40",
+    "rc": "https://www.retrocrush.tv/series/021349s/ng-knight-lamune-40"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1990-04-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -165,7 +186,8 @@
      "title": "Mashin Eiyuuden Wataru",
      "url": "https://anilist.co/anime/3837",
      "format": "TV",
-     "episodes": 45
+     "episodes": 45,
+     "start": "1988-04-15"
     }
    ],
    "first": {
@@ -174,7 +196,8 @@
     "title": "Mashin Eiyuuden Wataru",
     "url": "https://anilist.co/anime/3837",
     "format": "TV",
-    "episodes": 45
+    "episodes": 45,
+    "start": "1988-04-15"
    },
    "related": "sequel",
    "extras": [
@@ -184,7 +207,8 @@
      "title": "Shin Mashin Eiyuuden Wataru Majinzan",
      "url": "https://anilist.co/anime/9403",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1989-08-05"
     }
    ],
    "premiere": null,
@@ -293,7 +317,8 @@
      "title": "Chibi Maruko-chan Pilot Film",
      "url": "https://anilist.co/anime/168556",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1990"
     }
    ],
    "first": {
@@ -302,7 +327,8 @@
     "title": "Chibi Maruko-chan Pilot Film",
     "url": "https://anilist.co/anime/168556",
     "format": "SPECIAL",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1990"
    },
    "related": "spinoff",
    "premiere": null,
@@ -327,9 +353,14 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/samurai-pizza-cats",
+    "rc": "https://www.retrocrush.tv/series/009353s/samurai-pizza-cats"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1990-02-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -398,6 +429,26 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Winter 1990"
+  },
+  {
+   "id": null,
+   "malId": 2819,
+   "title": "Dragon Warrior",
+   "romaji": "Dragon Quest: Yuusha Abel Densetsu",
+   "url": "https://myanimelist.net/anime/2819",
+   "episodes": 43,
+   "cover": "https://cdn.myanimelist.net/images/anime/1270/114210.jpg",
+   "length": 24,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Winter 1990"
   }
  ]

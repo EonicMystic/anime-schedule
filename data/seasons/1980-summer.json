@@ -3,11 +3,15 @@
  "season": "Summer",
  "year": 1980,
  "label": "Summer 1980",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
+  },
+  "hd": {
+   "name": "HIDIVE",
+   "color": "#1a9ad6"
   },
   "pv": {
    "name": "Prime Video",
@@ -34,9 +38,15 @@
     "rc",
     "cr"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B07XWZL3M4/",
+    "rc": "https://www.retrocrush.tv/series/011735s/space-warrior-baldios",
+    "cr": "https://www.crunchyroll.com/space-warrior-baldios"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1980-06-30",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -92,10 +102,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx930-q5HD8fnAiRQD.jpg",
    "aired": 39,
-   "services": [],
+   "services": [
+    "hd"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/space-runaway-ideon"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1980-05-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -186,7 +202,8 @@
      "title": "King Arthur and the Knights of the Round Table",
      "url": "https://anilist.co/anime/4199",
      "format": "TV",
-     "episodes": 30
+     "episodes": 30,
+     "start": "1979-09-09"
     }
    ],
    "first": {
@@ -195,7 +212,8 @@
     "title": "King Arthur and the Knights of the Round Table",
     "url": "https://anilist.co/anime/4199",
     "format": "TV",
-    "episodes": 30
+    "episodes": 30,
+    "start": "1979-09-09"
    },
    "related": "sequel",
    "premiere": null,

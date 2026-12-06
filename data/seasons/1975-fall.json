@@ -3,8 +3,13 @@
  "season": "Fall",
  "year": 1975,
  "label": "Fall 1975",
- "updated": "2026-12-01T04:56-0600",
- "services": {},
+ "updated": "2026-12-06T05:21-0600",
+ "services": {
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  }
+ },
  "shows": [
   {
    "id": 1985,
@@ -26,7 +31,8 @@
      "title": "Mazinger Z",
      "url": "https://anilist.co/anime/2253",
      "format": "TV",
-     "episodes": 92
+     "episodes": 92,
+     "start": "1972-12-03"
     },
     {
      "id": 5658,
@@ -34,7 +40,8 @@
      "title": "Great Mazinger",
      "url": "https://anilist.co/anime/5658",
      "format": "TV",
-     "episodes": 56
+     "episodes": 56,
+     "start": "1974-09-08"
     }
    ],
    "first": {
@@ -43,7 +50,8 @@
     "title": "Mazinger Z",
     "url": "https://anilist.co/anime/2253",
     "format": "TV",
-    "episodes": 92
+    "episodes": 92,
+    "start": "1972-12-03"
    },
    "related": "sequel",
    "extras": [
@@ -53,7 +61,8 @@
      "title": "Mazinger Z vs. Devilman",
      "url": "https://anilist.co/anime/3898",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1973-07-18"
     },
     {
      "id": 4406,
@@ -61,7 +70,8 @@
      "title": "Mazinger Z tai Ankoku Daishogun",
      "url": "https://anilist.co/anime/4406",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1974-07-25"
     },
     {
      "id": 4386,
@@ -69,7 +79,8 @@
      "title": "Great Mazinger vs. Getter Robo G: Kuuchuu Dai-Gekitotsu",
      "url": "https://anilist.co/anime/4386",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1975-07-26"
     }
    ],
    "premiere": null,
@@ -179,7 +190,8 @@
      "title": "Tensai Bakabon",
      "url": "https://anilist.co/anime/6468",
      "format": "TV",
-     "episodes": 40
+     "episodes": 40,
+     "start": "1971-09-25"
     }
    ],
    "first": {
@@ -188,7 +200,8 @@
     "title": "Tensai Bakabon",
     "url": "https://anilist.co/anime/6468",
     "format": "TV",
-    "episodes": 40
+    "episodes": 40,
+    "start": "1971-09-25"
    },
    "related": "sequel",
    "premiere": null,
@@ -268,10 +281,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1458-KYkrFAIi5vvb.png",
    "aired": 26,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b6b74954-f2b1-6178-5f72-83b977d831fb"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1975-07-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

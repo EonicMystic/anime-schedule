@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2007,
  "label": "Summer 2007",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -68,6 +72,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/school-days"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -91,8 +98,15 @@
     "tb",
     "nf",
     "cr",
+    "ov",
     "hu"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/1624/mononoke",
+    "nf": "https://www.netflix.com/title/80169676",
+    "cr": "https://www.crunchyroll.com/series/GQWH0M1MK/mononoke",
+    "ov": "https://oceanveil.net/anime_titles/374"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -124,7 +138,8 @@
      "title": "When They Cry",
      "url": "https://anilist.co/anime/934",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2006-04-05"
     }
    ],
    "first": {
@@ -133,7 +148,8 @@
     "title": "When They Cry",
     "url": "https://anilist.co/anime/934",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2006-04-05"
    },
    "related": "sequel",
    "est": false,
@@ -166,7 +182,8 @@
      "title": "The Familiar of Zero",
      "url": "https://anilist.co/anime/1195",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2006-07-03"
     }
    ],
    "first": {
@@ -175,7 +192,8 @@
     "title": "The Familiar of Zero",
     "url": "https://anilist.co/anime/1195",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2006-07-03"
    },
    "related": "sequel",
    "est": false,
@@ -219,9 +237,14 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/devil-may-cry",
+    "cr": "https://www.crunchyroll.com/devil-may-cry"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "2007-06-14",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -241,6 +264,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/shigurui-death-frenzy"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -266,6 +292,12 @@
     "pv",
     "rc"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/zombie-loan",
+    "tb": "https://tubitv.com/series/4539/zombie_loan",
+    "pv": "https://www.amazon.com/dp/B07RQW4LDH/",
+    "rc": "https://www.retrocrush.tv/series/010140s/zombie-loan"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -349,6 +381,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/tokyo-majin",
+    "cr": "https://www.crunchyroll.com/tokyo-majin"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -358,7 +394,8 @@
      "title": "Tokyo Majin",
      "url": "https://anilist.co/anime/1860",
      "format": "TV",
-     "episodes": 14
+     "episodes": 14,
+     "start": "2007-01-19"
     }
    ],
    "first": {
@@ -367,7 +404,8 @@
     "title": "Tokyo Majin",
     "url": "https://anilist.co/anime/1860",
     "format": "TV",
-    "episodes": 14
+    "episodes": 14,
+    "start": "2007-01-19"
    },
    "related": "sequel",
    "est": false,
@@ -447,7 +485,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2564-xKQtlkedJIzt.png",
    "aired": 12,
-   "services": [],
+   "services": [
+    "tb"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300000151/code-e/season-1"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -470,6 +513,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/mushi-uta"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -499,7 +545,8 @@
      "title": "BUZZER BEATER",
      "url": "https://anilist.co/anime/406",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2005-02-05"
     }
    ],
    "first": {
@@ -508,7 +555,8 @@
     "title": "BUZZER BEATER",
     "url": "https://anilist.co/anime/406",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2005-02-05"
    },
    "related": "sequel",
    "est": false,
@@ -528,7 +576,12 @@
    "length": 5,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2967.jpg",
    "aired": 12,
-   "services": [],
+   "services": [
+    "tb"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300002380/final-examination-kujira/season-1"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -612,6 +665,10 @@
     "hu",
     "nf"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/gurren-lagann",
+    "hu": "http://www.hulu.com/gurren-lagann"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -656,6 +713,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GY8V7NP8Y/lucky-star"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -679,6 +739,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/lovely-complex"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -703,6 +766,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/claymore",
+    "cr": "https://www.crunchyroll.com/claymore"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -728,6 +795,11 @@
     "cr",
     "tb"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/kaze-no-stigma",
+    "cr": "http://www.crunchyroll.com/kaze-no-stigma",
+    "tb": "https://tubitv.com/series/2378/kaze_no_stigma"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -752,6 +824,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/my-bride-is-a-mermaid",
+    "cr": "https://www.crunchyroll.com/my-bride-is-a-mermaid"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -775,6 +851,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/bokurano"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -799,6 +878,9 @@
     "hd",
     "pv"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/moribito-guardian-of-the-spirit"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -823,6 +905,9 @@
     "nf",
     "hd"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/81299264"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -846,6 +931,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/hayate-the-combat-butler-season-1-2"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -869,6 +957,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/romeo-x-juliet"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -893,6 +984,9 @@
     "tb",
     "pv"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/300007092/bakugan-battle-brawlers?start=true"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -940,6 +1034,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/heroic-age",
+    "cr": "https://www.crunchyroll.com/heroic-age"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -965,6 +1063,10 @@
     "tb",
     "hd"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/nagasarete-airanto",
+    "tb": "https://tubitv.com/series/300007372/nasagarete-airanto"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -989,6 +1091,10 @@
     "hu",
     "hd"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/princess-resurrection",
+    "hd": "https://www.hidive.com/tv/princess-resurrection"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1012,6 +1118,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/toward-the-terra"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1036,6 +1145,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/el-cazador-de-la-bruja",
+    "cr": "https://www.crunchyroll.com/el-cazador-de-la-bruja"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1066,7 +1179,8 @@
      "title": "Magical Girl Lyrical Nanoha",
      "url": "https://anilist.co/anime/76",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2004-10-03"
     },
     {
      "id": 77,
@@ -1074,7 +1188,8 @@
      "title": "Magical Girl Lyrical Nanoha A's",
      "url": "https://anilist.co/anime/77",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2005-10-02"
     }
    ],
    "first": {
@@ -1083,7 +1198,8 @@
     "title": "Magical Girl Lyrical Nanoha",
     "url": "https://anilist.co/anime/76",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2004-10-03"
    },
    "related": "sequel",
    "est": true,
@@ -1108,6 +1224,10 @@
     "hu",
     "tb"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/blue-dragon-uncut",
+    "tb": "https://tubitv.com/series/1965/blue_dragon_uncut"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1203,7 +1323,8 @@
      "title": "Neon Genesis Evangelion",
      "url": "https://anilist.co/anime/30",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1995-10-03"
     }
    ],
    "first": {
@@ -1212,7 +1333,8 @@
     "title": "Neon Genesis Evangelion",
     "url": "https://anilist.co/anime/30",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1995-10-03"
    },
    "related": "spinoff",
    "est": true,
@@ -1236,6 +1358,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/idolmster-xenoglossia"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1260,6 +1385,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/emma-a-victorian-romance",
+    "cr": "https://www.crunchyroll.com/emma-a-victorian-romance"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1269,7 +1398,8 @@
      "title": "Emma: A Victorian Romance",
      "url": "https://anilist.co/anime/345",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2005-04-03"
     }
    ],
    "first": {
@@ -1278,7 +1408,8 @@
     "title": "Emma: A Victorian Romance",
     "url": "https://anilist.co/anime/345",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2005-04-03"
    },
    "related": "sequel",
    "est": false,
@@ -1309,7 +1440,8 @@
      "title": "The Story of Saiunkoku",
      "url": "https://anilist.co/anime/957",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "2006-04-08"
     }
    ],
    "first": {
@@ -1318,7 +1450,8 @@
     "title": "The Story of Saiunkoku",
     "url": "https://anilist.co/anime/957",
     "format": "TV",
-    "episodes": 39
+    "episodes": 39,
+    "start": "2006-04-08"
    },
    "related": "sequel",
    "est": true,
@@ -1342,6 +1475,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/toka-gettan-the-moonlight-lady-returns"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1351,7 +1487,8 @@
      "title": "YAMIBO: Darkness, the Hat, and Travelers of the Books",
      "url": "https://anilist.co/anime/497",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2003-10-02"
     }
    ],
    "first": {
@@ -1360,7 +1497,8 @@
     "title": "YAMIBO: Darkness, the Hat, and Travelers of the Books",
     "url": "https://anilist.co/anime/497",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2003-10-02"
    },
    "related": "spinoff",
    "est": false,
@@ -1385,6 +1523,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/oh-edo-rocket",
+    "cr": "https://www.crunchyroll.com/oh-edo-rocket"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1405,7 +1547,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2106.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "hd"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/kissdum-r-engage-planet"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -1436,7 +1583,8 @@
      "title": "Koutetsu Jeeg",
      "url": "https://anilist.co/anime/4198",
      "format": "TV",
-     "episodes": 46
+     "episodes": 46,
+     "start": "1975-10-05"
     }
    ],
    "first": {
@@ -1445,7 +1593,8 @@
     "title": "Koutetsu Jeeg",
     "url": "https://anilist.co/anime/4198",
     "format": "TV",
-    "episodes": 46
+    "episodes": 46,
+    "start": "1975-10-05"
    },
    "related": "sequel",
    "est": true,
@@ -1560,7 +1709,8 @@
      "title": "Spider Riders",
      "url": "https://anilist.co/anime/2619",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2006-04-05"
     }
    ],
    "first": {
@@ -1569,7 +1719,8 @@
     "title": "Spider Riders",
     "url": "https://anilist.co/anime/2619",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2006-04-05"
    },
    "related": "sequel",
    "est": false,
@@ -1600,7 +1751,8 @@
      "title": "Duel Masters",
      "url": "https://anilist.co/anime/1685",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2002-10-21"
     },
     {
      "id": 4443,
@@ -1608,7 +1760,8 @@
      "title": "Duel Masters Charge",
      "url": "https://anilist.co/anime/4443",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2004-04-19"
     }
    ],
    "first": {
@@ -1617,7 +1770,8 @@
     "title": "Duel Masters",
     "url": "https://anilist.co/anime/1685",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2002-10-21"
    },
    "related": "sequel",
    "extras": [
@@ -1627,7 +1781,8 @@
      "title": "Duel Masters Movie 1: Yami no Shiro no Maryuuou",
      "url": "https://anilist.co/anime/3669",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2005-03-12"
     },
     {
      "id": 10525,
@@ -1635,7 +1790,8 @@
      "title": "Shinseiki Duel Masters Flash",
      "url": "https://anilist.co/anime/10525",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2006-04-10"
     }
    ],
    "est": true,
@@ -1656,7 +1812,14 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/7522.jpg",
    "aired": 39,
-   "services": [],
+   "services": [
+    "tb",
+    "pv"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300016416/tai-chi-chasers/season-1",
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20b5e757-62e6-4007-a202-ef67e6a3c794"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -1686,6 +1849,148 @@
    "weekday": 5,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Spring 2007"
+  },
+  {
+   "id": null,
+   "malId": 9200,
+   "title": "Dae Jang Geum: Jang Geum's Dream 2",
+   "romaji": "Dae Jang Geum: Jang Geum's Dream 2",
+   "url": "https://myanimelist.net/anime/9200",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/11/25501.jpg",
+   "length": 24,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 1778,
+     "malId": 1778,
+     "title": "Janggeumiui kkum",
+     "url": "https://anilist.co/anime/1778",
+     "format": "TV",
+     "episodes": 26,
+     "start": "2005-10-29"
+    }
+   ],
+   "first": {
+    "id": 1778,
+    "malId": 1778,
+    "title": "Janggeumiui kkum",
+    "url": "https://anilist.co/anime/1778",
+    "format": "TV",
+    "episodes": 26,
+    "start": "2005-10-29"
+   },
+   "related": "sequel",
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2007"
+  },
+  {
+   "id": null,
+   "malId": 5520,
+   "title": "Onegai My Melody Sukkiri♪",
+   "romaji": "Onegai My Melody Sukkiri♪",
+   "url": "https://myanimelist.net/anime/5520",
+   "episodes": 52,
+   "cover": "https://cdn.myanimelist.net/images/anime/10/23593.jpg",
+   "length": 10,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 2489,
+     "malId": 2489,
+     "title": "Onegai My Melody",
+     "url": "https://anilist.co/anime/2489",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2005-04-03"
+    },
+    {
+     "id": 4114,
+     "malId": 4114,
+     "title": "Onegai My Melody: Kuru Kuru Shuffle!",
+     "url": "https://anilist.co/anime/4114",
+     "format": "TV",
+     "episodes": 52,
+     "start": "2006-04-02"
+    }
+   ],
+   "first": {
+    "id": 2489,
+    "malId": 2489,
+    "title": "Onegai My Melody",
+    "url": "https://anilist.co/anime/2489",
+    "format": "TV",
+    "episodes": 52,
+    "start": "2005-04-03"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 14947,
+     "malId": 14947,
+     "title": "Onegai My Melody: Yuu & Ai",
+     "url": "https://anilist.co/anime/14947",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2012-08-11"
+    }
+   ],
+   "est": false,
+   "premiere": "2007-03-31",
+   "time": "18:30",
+   "weekday": 5,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2007"
+  },
+  {
+   "id": null,
+   "malId": 3885,
+   "title": "Sugar Bunnies",
+   "romaji": "Sugar Bunnies",
+   "url": "https://myanimelist.net/anime/3885",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/5/6947.jpg",
+   "length": 11,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2007-04-02",
+   "time": "18:00",
+   "weekday": 0,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2007"
+  },
+  {
+   "id": null,
+   "malId": 19467,
+   "title": "Revbahaf Wang-gug Jaegeon-soelgi",
+   "romaji": "Revbahaf Wang-gug Jaegeon-soelgi",
+   "url": "https://myanimelist.net/anime/19467",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/4/52259.jpg",
+   "length": 20,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2007-05-20",
+   "time": "18:00",
+   "weekday": 6,
+   "upcoming": [],
+   "status": null,
    "continuing": "Spring 2007"
   }
  ]

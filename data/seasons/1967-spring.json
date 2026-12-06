@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1967,
  "label": "Spring 1967",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -30,7 +30,8 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1967-04-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -51,6 +52,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/princess-knight",
+    "rc": "https://www.retrocrush.tv/series/021630s/princess-knight"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -60,7 +65,8 @@
      "title": "Ribbon no Kishi Pilot",
      "url": "https://anilist.co/anime/103709",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1966-11-28"
     }
    ],
    "first": {
@@ -69,10 +75,12 @@
     "title": "Ribbon no Kishi Pilot",
     "url": "https://anilist.co/anime/103709",
     "format": "SPECIAL",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1966-11-28"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1967-04-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -99,7 +107,8 @@
      "title": "Superkid (1983)",
      "url": "https://anilist.co/anime/11595",
      "format": "TV_SHORT",
-     "episodes": 526
+     "episodes": 526,
+     "start": "1983-04-04"
     }
    ],
    "first": {
@@ -108,7 +117,8 @@
     "title": "Superkid (1983)",
     "url": "https://anilist.co/anime/11595",
     "format": "TV_SHORT",
-    "episodes": 526
+    "episodes": 526,
+    "start": "1983-04-04"
    },
    "related": "sequel",
    "extras": [
@@ -118,7 +128,8 @@
      "title": "Perman: Birdman ga Yatte Kita!!",
      "url": "https://anilist.co/anime/185670",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1983-03-12"
     }
    ],
    "premiere": null,
@@ -188,7 +199,8 @@
      "title": "Sekai no Ouja: King Kong Taikai",
      "url": "https://anilist.co/anime/208836",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1966"
     }
    ],
    "first": {
@@ -197,7 +209,8 @@
     "title": "Sekai no Ouja: King Kong Taikai",
     "url": "https://anilist.co/anime/208836",
     "format": "SPECIAL",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1966"
    },
    "related": "sequel",
    "premiere": null,

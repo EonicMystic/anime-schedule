@@ -3,8 +3,13 @@
  "season": "Spring",
  "year": 1973,
  "label": "Spring 1973",
- "updated": "2026-12-01T04:56-0600",
- "services": {},
+ "updated": "2026-12-06T05:21-0600",
+ "services": {
+  "nf": {
+   "name": "Netflix",
+   "color": "#e50914"
+  }
+ },
  "shows": [
   {
    "id": 501,
@@ -167,6 +172,32 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Winter 1973"
+  },
+  {
+   "id": null,
+   "malId": 2253,
+   "title": "Mazinger Z",
+   "romaji": "Mazinger Z",
+   "url": "https://myanimelist.net/anime/2253",
+   "episodes": 92,
+   "cover": "https://cdn.myanimelist.net/images/anime/1485/144735.jpg",
+   "length": 25,
+   "services": [
+    "nf"
+   ],
+   "dub": null,
+   "note": null,
+   "links": {
+    "nf": "https://www.netflix.com/"
+   },
+   "premiere": "1972-12-03",
+   "dateEst": true,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Winter 1973"
   }
  ]

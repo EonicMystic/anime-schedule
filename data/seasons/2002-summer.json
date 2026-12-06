@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2002,
  "label": "Summer 2002",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -45,6 +49,10 @@
     "hd",
     "pv"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/princess-tutu",
+    "pv": "https://www.amazon.com/dp/B003B1VIXI"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -67,6 +75,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/witch-hunter-robin"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -89,6 +100,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/she-the-ultimate-weapon"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -128,7 +142,12 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/1127.jpg",
    "aired": 12,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FG50UZQKJK&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -138,7 +157,8 @@
      "title": "UFO Princess Valkyrie Special: Bridal Training",
      "url": "https://anilist.co/anime/1129",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2003-08-23"
     }
    ],
    "first": {
@@ -147,7 +167,8 @@
     "title": "UFO Princess Valkyrie Special: Bridal Training",
     "url": "https://anilist.co/anime/1129",
     "format": "SPECIAL",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2003-08-23"
    },
    "related": "spinoff",
    "est": false,
@@ -191,6 +212,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/demon-lord-dante",
+    "rc": "https://www.retrocrush.tv/series/013619s/demon-lord-dante"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -306,14 +331,20 @@
    "romaji": "Asagiri no Miko",
    "url": "https://myanimelist.net/anime/231",
    "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/3/75196.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/3/75196.jpg",
    "length": 12,
    "services": [
-    "cr"
+    "cr",
+    "tb",
+    "rc"
    ],
    "dub": null,
    "note": null,
    "est": false,
+   "links": {
+    "tb": "https://tubitv.com/series/300007120/shrine-of-the-morning-mist-dubbed/season-1",
+    "rc": "https://www.retrocrush.tv/watch/DMR00013710/the-three-maiden-sisters-make-their-appearance"
+   },
    "premiere": "2002-07-03",
    "time": "18:01",
    "weekday": 2,
@@ -352,6 +383,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/azumanga-daioh"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -375,6 +409,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/chobits"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -401,6 +438,12 @@
     "rc",
     "tb"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/the-twelve-kingdoms",
+    "pv": "https://www.amazon.com/gp/video/detail/B07GHW2RB7/",
+    "rc": "https://www.retrocrush.tv/series/007201s/the-twelve-kingdoms-(english-subtitles)",
+    "tb": "https://tubitv.com/series/4729/the-twelve-kingdoms"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -421,7 +464,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx48-1Jxw9YoMf8LZ.png",
    "aired": 26,
-   "services": [],
+   "services": [
+    "hu"
+   ],
+   "links": {
+    "hu": "https://www.hulu.com/series/hacksign-7115efe3-23b9-4688-954d-88384cab48ba"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -466,6 +514,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/digimon-frontier"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -475,7 +526,8 @@
      "title": "Digimon: Digital Monsters",
      "url": "https://anilist.co/anime/552",
      "format": "TV",
-     "episodes": 54
+     "episodes": 54,
+     "start": "1999-03-07"
     }
    ],
    "first": {
@@ -484,7 +536,8 @@
     "title": "Digimon: Digital Monsters",
     "url": "https://anilist.co/anime/552",
     "format": "TV",
-    "episodes": 54
+    "episodes": 54,
+    "start": "1999-03-07"
    },
    "related": "spinoff",
    "extras": [
@@ -494,7 +547,8 @@
      "title": "Digimon Adventure (Movie)",
      "url": "https://anilist.co/anime/2961",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1999-03-06"
     },
     {
      "id": 8490,
@@ -502,7 +556,8 @@
      "title": "Digimon Adventure 3D: Digimon Grand Prix!",
      "url": "https://anilist.co/anime/8490",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-07-16"
     },
     {
      "id": 874,
@@ -510,7 +565,8 @@
      "title": "Digimon Tamers",
      "url": "https://anilist.co/anime/874",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2001-04-01"
     }
    ],
    "est": false,
@@ -556,6 +612,9 @@
     "tb",
     "cr"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/2314/ai_yori_aoshi"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -586,7 +645,8 @@
      "title": "Mega Man: Upon a Star",
      "url": "https://anilist.co/anime/1854",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2002-09-20"
     }
    ],
    "first": {
@@ -595,7 +655,8 @@
     "title": "Mega Man: Upon a Star",
     "url": "https://anilist.co/anime/1854",
     "format": "OVA",
-    "episodes": 3
+    "episodes": 3,
+    "start": "2002-09-20"
    },
    "related": "spinoff",
    "premiere": null,
@@ -683,6 +744,9 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/tenchi-muyo-gxp"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -727,6 +791,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/pita-ten"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -789,7 +856,12 @@
    "length": 11,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/337.jpg",
    "aired": 24,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5ebb396b-98eb-2550-89e0-5ea815272307"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -810,7 +882,12 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b3006-XANMoAUZPtcn.jpg",
    "aired": 330,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/@Atashinchi/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -862,7 +939,8 @@
      "title": "Wild 7",
      "url": "https://anilist.co/anime/1959",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1994-12-17"
     }
    ],
    "first": {
@@ -871,7 +949,8 @@
     "title": "Wild 7",
     "url": "https://anilist.co/anime/1959",
     "format": "OVA",
-    "episodes": 2
+    "episodes": 2,
+    "start": "1994-12-17"
    },
    "related": "sequel",
    "est": false,
@@ -902,7 +981,8 @@
      "title": "Super Express Hikarian",
      "url": "https://anilist.co/anime/5189",
      "format": "TV_SHORT",
-     "episodes": 156
+     "episodes": 156,
+     "start": "1997-04-02"
     }
    ],
    "first": {
@@ -911,7 +991,8 @@
     "title": "Super Express Hikarian",
     "url": "https://anilist.co/anime/5189",
     "format": "TV_SHORT",
-    "episodes": 156
+    "episodes": 156,
+    "start": "1997-04-02"
    },
    "related": "sequel",
    "est": true,

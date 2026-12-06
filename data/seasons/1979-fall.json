@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 1979,
  "label": "Fall 1979",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "pv": {
    "name": "Prime Video",
@@ -24,9 +24,13 @@
    "services": [
     "pv"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/gp/video/detail/B09KGCTYBG/ref=atv_3p_fre_c_pvsEvL_brws_21_5"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1979-10-10",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -73,7 +77,8 @@
      "title": "Gatchaman",
      "url": "https://anilist.co/anime/2389",
      "format": "TV",
-     "episodes": 105
+     "episodes": 105,
+     "start": "1972-10-01"
     },
     {
      "id": 6374,
@@ -81,7 +86,8 @@
      "title": "Eagle Riders",
      "url": "https://anilist.co/anime/6374",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "1978-10-01"
     }
    ],
    "first": {
@@ -90,7 +96,8 @@
     "title": "Gatchaman",
     "url": "https://anilist.co/anime/2389",
     "format": "TV",
-    "episodes": 105
+    "episodes": 105,
+    "start": "1972-10-01"
    },
    "related": "sequel",
    "premiere": null,

@@ -3,11 +3,15 @@
  "season": "Winter",
  "year": 1992,
  "label": "Winter 1992",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
+  },
+  "nf": {
+   "name": "Netflix",
+   "color": "#e50914"
   },
   "hu": {
    "name": "Hulu",
@@ -28,9 +32,13 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/sailor-moon"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1992-03-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -147,7 +155,14 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2229-aAZ38PLgyd1P.png",
    "aired": 46,
-   "services": [],
+   "services": [
+    "nf",
+    "cr"
+   ],
+   "links": {
+    "nf": "https://www.netflix.com/title/81374392",
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGR1QK4Q76&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -157,7 +172,8 @@
      "title": "Dragon Warrior",
      "url": "https://anilist.co/anime/2819",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1989-12-02"
     }
    ],
    "first": {
@@ -166,10 +182,12 @@
     "title": "Dragon Warrior",
     "url": "https://anilist.co/anime/2819",
     "format": "TV",
-    "episodes": 43
+    "episodes": 43,
+    "start": "1989-12-02"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1991-10-17",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -197,7 +215,8 @@
      "title": "Moomin",
      "url": "https://anilist.co/anime/2150",
      "format": "TV",
-     "episodes": 78
+     "episodes": 78,
+     "start": "1990-04-12"
     }
    ],
    "first": {
@@ -206,7 +225,8 @@
     "title": "Moomin",
     "url": "https://anilist.co/anime/2150",
     "format": "TV",
-    "episodes": 78
+    "episodes": 78,
+    "start": "1990-04-12"
    },
    "related": "sequel",
    "extras": [
@@ -216,7 +236,8 @@
      "title": "Comet in Moominland",
      "url": "https://anilist.co/anime/2313",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1992-08-08"
     }
    ],
    "premiere": null,
@@ -261,9 +282,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GMEHME7NJ/fairy-princess-minky-momo"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1991-10-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -291,7 +316,8 @@
      "title": "Kinnikuman",
      "url": "https://anilist.co/anime/3272",
      "format": "TV",
-     "episodes": 137
+     "episodes": 137,
+     "start": "1983-04-03"
     }
    ],
    "first": {
@@ -300,7 +326,8 @@
     "title": "Kinnikuman",
     "url": "https://anilist.co/anime/3272",
     "format": "TV",
-    "episodes": 137
+    "episodes": 137,
+    "start": "1983-04-03"
    },
    "related": "sequel",
    "extras": [
@@ -310,7 +337,8 @@
      "title": "Kinnikuman: Kessen! Shichinin no Seigi Choujin vs. Uchuu Nobushi",
      "url": "https://anilist.co/anime/3280",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1984-07-04"
     },
     {
      "id": 3273,
@@ -318,7 +346,8 @@
      "title": "Kinnikuman: Ubawareta Championship Belt",
      "url": "https://anilist.co/anime/3273",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1984-07-14"
     },
     {
      "id": 3274,
@@ -326,7 +355,8 @@
      "title": "Kinnikuman: Daiabare! Segi Choujin",
      "url": "https://anilist.co/anime/3274",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1984-12-22"
     },
     {
      "id": 3275,
@@ -334,7 +364,8 @@
      "title": "Kinnikuman: Seigi Choujin vs. Kodai Choujin",
      "url": "https://anilist.co/anime/3275",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1985-03-16"
     },
     {
      "id": 3276,
@@ -342,7 +373,8 @@
      "title": "Kinnikuman: Gyakushuu! Uchuu Kakure Choujin",
      "url": "https://anilist.co/anime/3276",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1985-07-13"
     },
     {
      "id": 3277,
@@ -350,7 +382,8 @@
      "title": "Kinnikuman: Haresugata! Seigi Choujin",
      "url": "https://anilist.co/anime/3277",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1985-12-21"
     },
     {
      "id": 3278,
@@ -358,7 +391,8 @@
      "title": "Kinnikuman: New York Kikiippatsu!",
      "url": "https://anilist.co/anime/3278",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-03-15"
     },
     {
      "id": 3279,
@@ -366,7 +400,8 @@
      "title": "Kinnikuman: Seigi Choujin vs. Senshi Choujin",
      "url": "https://anilist.co/anime/3279",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-12-20"
     }
    ],
    "premiere": null,

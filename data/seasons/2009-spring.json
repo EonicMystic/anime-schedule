@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2009,
  "label": "Spring 2009",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -36,6 +36,14 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -55,6 +63,12 @@
     "pv",
     "nf"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/fullmetal-alchemist-brotherhood",
+    "cr": "http://www.crunchyroll.com/fullmetal-alchemist-brotherhood",
+    "pv": "https://www.amazon.com/One-All/dp/B002T8C202/ref=sr_1_52/146-1307517-0174061?s=instant-video&rps=1&ie=UTF8&qid=1528858933&sr=1-52&refinements=p_n_theme_browse-bin%3A2650364011%2Cp_85%3A2470955011%2Cp_n_entity_type%3A14069184011%7C14069185011",
+    "nf": "https://www.netflix.com/title/70204981"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -79,6 +93,10 @@
     "cr",
     "nf"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/k-on-season-1",
+    "cr": "https://www.crunchyroll.com/series/GXJHM3N2E/k-on"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -102,6 +120,10 @@
     "nf",
     "cr"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/80132288",
+    "cr": "https://www.crunchyroll.com/the-melancholy-of-haruhi-suzumiya"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -111,7 +133,8 @@
      "title": "The Melancholy of Haruhi-chan Suzumiya",
      "url": "https://anilist.co/anime/5118",
      "format": "ONA",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2009-02-13"
     }
    ],
    "first": {
@@ -120,7 +143,8 @@
     "title": "The Melancholy of Haruhi-chan Suzumiya",
     "url": "https://anilist.co/anime/5118",
     "format": "ONA",
-    "episodes": 25
+    "episodes": 25,
+    "start": "2009-02-13"
    },
    "related": "spinoff",
    "est": false,
@@ -145,6 +169,11 @@
     "tb",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/eden-of-the-east",
+    "tb": "https://tubitv.com/series/2269/eden_of_the_east",
+    "cr": "https://www.crunchyroll.com/eden-of-the-east"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -168,6 +197,10 @@
     "mx",
     "hu"
    ],
+   "links": {
+    "mx": "https://play.max.com/show/a27c6df9-74f5-4ba3-93a4-49f5411cb45c",
+    "hu": "https://www.hulu.com/series/878dfb40-872c-478c-b146-1e809365302b"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -177,7 +210,8 @@
      "title": "Dragon Ball",
      "url": "https://anilist.co/anime/223",
      "format": "TV",
-     "episodes": 153
+     "episodes": 153,
+     "start": "1986-02-26"
     }
    ],
    "first": {
@@ -186,7 +220,8 @@
     "title": "Dragon Ball",
     "url": "https://anilist.co/anime/223",
     "format": "TV",
-    "episodes": 153
+    "episodes": 153,
+    "start": "1986-02-26"
    },
    "related": "sequel",
    "extras": [
@@ -196,7 +231,8 @@
      "title": "Dragon Ball Specials",
      "url": "https://anilist.co/anime/2520",
      "format": "SPECIAL",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1988-06"
     }
    ],
    "est": false,
@@ -218,8 +254,14 @@
    "aired": 25,
    "services": [
     "cr",
-    "tb"
+    "tb",
+    "ov"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/pandorahearts",
+    "tb": "https://tubitv.com/series/300007673/pandorahearts",
+    "ov": "https://oceanveil.net/anime_titles/350"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -244,6 +286,10 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/phantom-requiem-for-the-phantom",
+    "cr": "https://www.crunchyroll.com/phantom-requiem-for-the-phantom"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -267,6 +313,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/07-ghost",
+    "rc": "https://www.retrocrush.tv/series/012806s/07-ghost"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -291,6 +341,11 @@
     "cr",
     "nf"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/beyblade-metal-fusion",
+    "cr": "http://www.crunchyroll.com/beyblade-metal-fusion",
+    "nf": "https://www.netflix.com/title/70213120"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -355,32 +410,15 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/saki"
+   },
    "dub": null,
    "note": null,
    "est": false,
    "premiere": "2009-04-05",
    "time": "11:01",
    "weekday": 6,
-   "upcoming": [],
-   "status": "FINISHED"
-  },
-  {
-   "id": 4719,
-   "malId": 4719,
-   "title": "Queen's Blade: The Exiled Virgin",
-   "romaji": "Queen's Blade: Rurou no Senshi",
-   "url": "https://anilist.co/anime/4719",
-   "episodes": 12,
-   "length": 24,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx4719-je2iLM7t0jsd.jpg",
-   "aired": 12,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "est": true,
-   "premiere": "2009-04-01",
-   "time": "18:00",
-   "weekday": 2,
    "upcoming": [],
    "status": "FINISHED"
   },
@@ -405,6 +443,33 @@
    "status": "FINISHED"
   },
   {
+   "id": 4719,
+   "malId": 4719,
+   "title": "Queen's Blade: The Exiled Virgin",
+   "romaji": "Queen's Blade: Rurou no Senshi",
+   "url": "https://anilist.co/anime/4719",
+   "episodes": 12,
+   "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx4719-je2iLM7t0jsd.jpg",
+   "aired": 12,
+   "services": [
+    "hd",
+    "pv"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/interstitial/548165",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.ed2a9a10-cb52-4ff8-9b70-6fea214029c3"
+   },
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2009-04-01",
+   "time": "18:00",
+   "weekday": 2,
+   "upcoming": [],
+   "status": "FINISHED"
+  },
+  {
    "id": 4192,
    "malId": 4192,
    "title": "Hayate the Combat Butler!!",
@@ -418,6 +483,9 @@
     "cr",
     "hd"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/hayate-the-combat-butler-season-1-2"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -427,7 +495,8 @@
      "title": "Hayate the Combat Butler",
      "url": "https://anilist.co/anime/2026",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2007-04-01"
     }
    ],
    "first": {
@@ -436,7 +505,8 @@
     "title": "Hayate the Combat Butler",
     "url": "https://anilist.co/anime/2026",
     "format": "TV",
-    "episodes": 52
+    "episodes": 52,
+    "start": "2007-04-01"
    },
    "related": "sequel",
    "extras": [
@@ -446,7 +516,8 @@
      "title": "Hayate no Gotoku!!: Atsu ga Natsuize - Mizugi-hen!",
      "url": "https://anilist.co/anime/5521",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2009-03-06"
     }
    ],
    "est": false,
@@ -466,7 +537,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/5150.jpg",
    "aired": 12,
-   "services": [],
+   "services": [
+    "hd"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/hatsukoi-limited"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -521,7 +597,8 @@
      "title": "Bakugan Battle Brawlers",
      "url": "https://anilist.co/anime/2156",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2007-04-05"
     }
    ],
    "first": {
@@ -530,7 +607,8 @@
     "title": "Bakugan Battle Brawlers",
     "url": "https://anilist.co/anime/2156",
     "format": "TV",
-    "episodes": 52
+    "episodes": 52,
+    "start": "2007-04-05"
    },
    "related": "sequel",
    "est": false,
@@ -554,6 +632,9 @@
     "hd",
     "hu"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/season/35350"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -577,6 +658,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/shangri-la",
+    "cr": "https://www.crunchyroll.com/shangri-la"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -619,7 +704,12 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5734-HaegyErRLtXd.png",
    "aired": 12,
-   "services": [],
+   "services": [
+    "hd"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/tayutama-kiss-on-my-deity"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -640,8 +730,13 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5984-xUyb6AQ4dzei.png",
    "aired": 11,
    "services": [
-    "cr"
+    "cr",
+    "ov"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/ristorante-paradiso",
+    "ov": "https://oceanveil.net/anime_titles/364"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -665,6 +760,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/hanasakeru-seishonen",
+    "rc": "https://www.retrocrush.tv/series/019513s/hanasakeru-seishounen"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -706,7 +805,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/5041.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/series-245924"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -730,6 +834,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/mazinger-edition-z",
+    "rc": "https://www.retrocrush.tv/series/015079s/mazinger-edition-z%3A-the-impact!"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -772,6 +880,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/polyphonica-crimson-s"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -811,7 +922,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5494-CX9QBD5wWNRX.jpg",
    "aired": 39,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLbfBE23aoVrvA3XfDUEa2X1znZLEtJWdE"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -894,6 +1010,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/kaasan-moms-life"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -970,7 +1089,7 @@
    "romaji": "Hoshi ni Negai wo: Cold Body + Warm Heart",
    "url": "https://myanimelist.net/anime/7230",
    "episodes": 1,
-   "cover": "https://cdn.myanimelist.net/images/anime/2/67065.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/2/67065.jpg",
    "length": 22,
    "services": [],
    "dub": null,
@@ -994,6 +1113,56 @@
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 3885,
+     "malId": 3885,
+     "title": "Sugar Bunnies",
+     "url": "https://anilist.co/anime/3885",
+     "format": "TV_SHORT",
+     "episodes": 26,
+     "start": "2007-04-03"
+    },
+    {
+     "id": 6482,
+     "malId": 6482,
+     "title": "Sugar Bunnies Chocolate!",
+     "url": "https://anilist.co/anime/6482",
+     "format": "TV_SHORT",
+     "episodes": 26,
+     "start": "2008-04-01"
+    }
+   ],
+   "first": {
+    "id": 3885,
+    "malId": 3885,
+    "title": "Sugar Bunnies",
+    "url": "https://anilist.co/anime/3885",
+    "format": "TV_SHORT",
+    "episodes": 26,
+    "start": "2007-04-03"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 126882,
+     "malId": 33998,
+     "title": "Sugar Bunnies: Taisetsu na Tomodachi e...",
+     "url": "https://anilist.co/anime/126882",
+     "format": "SPECIAL",
+     "episodes": 1,
+     "start": "2007-11-20"
+    },
+    {
+     "id": 126881,
+     "malId": 33999,
+     "title": "Sugar Bunnies Chocolate! OVA",
+     "url": "https://anilist.co/anime/126881",
+     "format": "OVA",
+     "episodes": 1,
+     "start": "2009-02-04"
+    }
+   ],
    "est": true,
    "premiere": "2009-04-06",
    "time": "18:00",
@@ -1053,6 +1222,27 @@
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 9952,
+     "malId": 9952,
+     "title": "Wei Qi Shao Nian",
+     "url": "https://anilist.co/anime/9952",
+     "format": "TV",
+     "episodes": 26,
+     "start": "2005-07-28"
+    }
+   ],
+   "first": {
+    "id": 9952,
+    "malId": 9952,
+    "title": "Wei Qi Shao Nian",
+    "url": "https://anilist.co/anime/9952",
+    "format": "TV",
+    "episodes": 26,
+    "start": "2005-07-28"
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -1107,10 +1297,16 @@
    "episodes": 26,
    "cover": "https://cdn.myanimelist.net/images/anime/1875/114510.jpg",
    "length": null,
-   "services": [],
+   "services": [
+    "pv"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.80f96438-ce90-4838-9d37-fe31c12580d5"
+   },
+   "premiere": "2009-05-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -1130,6 +1326,9 @@
    "services": [
     "nf"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/80995578"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1139,7 +1338,8 @@
      "title": "Hajime no Ippo: The Fighting!",
      "url": "https://anilist.co/anime/263",
      "format": "TV",
-     "episodes": 75
+     "episodes": 75,
+     "start": "2000-10-04"
     }
    ],
    "first": {
@@ -1148,7 +1348,8 @@
     "title": "Hajime no Ippo: The Fighting!",
     "url": "https://anilist.co/anime/263",
     "format": "TV",
-    "episodes": 75
+    "episodes": 75,
+    "start": "2000-10-04"
    },
    "related": "sequel",
    "extras": [
@@ -1158,7 +1359,8 @@
      "title": "Hajime no Ippo: The Fighting! - Boxer's Fist",
      "url": "https://anilist.co/anime/12069",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2003-03-21"
     },
     {
      "id": 264,
@@ -1166,7 +1368,8 @@
      "title": "Hajime no Ippo: The Fighting! - Champion Road",
      "url": "https://anilist.co/anime/264",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2003-04-18"
     },
     {
      "id": 265,
@@ -1174,7 +1377,8 @@
      "title": "Hajime no Ippo: The Fighting! - Mashiba vs Kimura",
      "url": "https://anilist.co/anime/265",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2003-09-05"
     }
    ],
    "est": false,
@@ -1200,6 +1404,11 @@
     "tb",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/hetalia-axis-powers",
+    "tb": "https://tubitv.com/series/2239/hetalia",
+    "cr": "https://www.crunchyroll.com/hetalia"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1224,6 +1433,9 @@
     "hu",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/chrome-shelled-regios"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1233,7 +1445,8 @@
      "title": "Legend of Regios",
      "url": "https://anilist.co/anime/6368",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2009-03-27"
     }
    ],
    "first": {
@@ -1242,7 +1455,8 @@
     "title": "Legend of Regios",
     "url": "https://anilist.co/anime/6368",
     "format": "SPECIAL",
-    "episodes": 3
+    "episodes": 3,
+    "start": "2009-03-27"
    },
    "related": "sequel",
    "est": false,
@@ -1266,6 +1480,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/erin"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1317,7 +1534,8 @@
      "title": "The Melancholy of Haruhi Suzumiya (2009)",
      "url": "https://anilist.co/anime/4382",
      "format": "TV",
-     "episodes": 28
+     "episodes": 28,
+     "start": "2009-04-03"
     }
    ],
    "first": {
@@ -1326,7 +1544,8 @@
     "title": "The Melancholy of Haruhi Suzumiya (2009)",
     "url": "https://anilist.co/anime/4382",
     "format": "TV",
-    "episodes": 28
+    "episodes": 28,
+    "start": "2009-04-03"
    },
    "related": "spinoff",
    "est": false,
@@ -1357,7 +1576,8 @@
      "title": "Major S1",
      "url": "https://anilist.co/anime/627",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2004-11-13"
     },
     {
      "id": 558,
@@ -1365,7 +1585,8 @@
      "title": "Major S2",
      "url": "https://anilist.co/anime/558",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2005-12-10"
     },
     {
      "id": 1842,
@@ -1373,7 +1594,8 @@
      "title": "Major S3",
      "url": "https://anilist.co/anime/1842",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2007-01-06"
     },
     {
      "id": 3226,
@@ -1381,7 +1603,8 @@
      "title": "Major S4",
      "url": "https://anilist.co/anime/3226",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2008-01-05"
     }
    ],
    "first": {
@@ -1390,7 +1613,8 @@
     "title": "Major S1",
     "url": "https://anilist.co/anime/627",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2004-11-13"
    },
    "related": "sequel",
    "extras": [
@@ -1400,7 +1624,8 @@
      "title": "Major: Yuujou no Ikkyuu",
      "url": "https://anilist.co/anime/5029",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2008-12-13"
     }
    ],
    "est": true,
@@ -1431,7 +1656,8 @@
      "title": "Baka and Test - Summon the Beasts",
      "url": "https://anilist.co/anime/6347",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2010-01-07"
     }
    ],
    "first": {
@@ -1440,7 +1666,8 @@
     "title": "Baka and Test - Summon the Beasts",
     "url": "https://anilist.co/anime/6347",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2010-01-07"
    },
    "related": "spinoff",
    "premiere": null,
@@ -1471,7 +1698,8 @@
      "title": "The Melancholy of Haruhi Suzumiya (2009)",
      "url": "https://anilist.co/anime/4382",
      "format": "TV",
-     "episodes": 28
+     "episodes": 28,
+     "start": "2009-04-03"
     }
    ],
    "first": {
@@ -1480,7 +1708,8 @@
     "title": "The Melancholy of Haruhi Suzumiya (2009)",
     "url": "https://anilist.co/anime/4382",
     "format": "TV",
-    "episodes": 28
+    "episodes": 28,
+    "start": "2009-04-03"
    },
    "related": "spinoff",
    "est": false,
@@ -1522,7 +1751,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx5307-4SpesUsU7y7m.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "tb"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300013797/the-girl-who-leapt-through-space/season-1"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -1546,6 +1780,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/slayers-evolution-r"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1555,7 +1792,8 @@
      "title": "The Slayers",
      "url": "https://anilist.co/anime/534",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1995-04-07"
     },
     {
      "id": 535,
@@ -1563,7 +1801,8 @@
      "title": "The Slayers Next",
      "url": "https://anilist.co/anime/535",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1996-04-05"
     },
     {
      "id": 1172,
@@ -1571,7 +1810,8 @@
      "title": "The Slayers Try",
      "url": "https://anilist.co/anime/1172",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1997-04-04"
     },
     {
      "id": 4028,
@@ -1579,7 +1819,8 @@
      "title": "The Slayers Revolution",
      "url": "https://anilist.co/anime/4028",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2008-07-03"
     }
    ],
    "first": {
@@ -1588,7 +1829,8 @@
     "title": "The Slayers",
     "url": "https://anilist.co/anime/534",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1995-04-07"
    },
    "related": "sequel",
    "extras": [
@@ -1598,7 +1840,8 @@
      "title": "Slayers: The Motion Picture",
      "url": "https://anilist.co/anime/536",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-07-29"
     },
     {
      "id": 1170,
@@ -1606,7 +1849,8 @@
      "title": "Slayers: The Book of Spells",
      "url": "https://anilist.co/anime/1170",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1996-07-25"
     },
     {
      "id": 867,
@@ -1614,7 +1858,8 @@
      "title": "Slayers Gorgeous",
      "url": "https://anilist.co/anime/867",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1998-08-01"
     },
     {
      "id": 1171,
@@ -1622,7 +1867,8 @@
      "title": "Slayers Excellent",
      "url": "https://anilist.co/anime/1171",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1998-10-25"
     },
     {
      "id": 866,
@@ -1630,7 +1876,8 @@
      "title": "Slayers Premium",
      "url": "https://anilist.co/anime/866",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-12-22"
     }
    ],
    "est": false,
@@ -1723,6 +1970,86 @@
    "weekday": 2,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Winter 2009"
+  },
+  {
+   "id": null,
+   "malId": 5809,
+   "title": "Kupu~!! Mamegoma!",
+   "romaji": "Kupu~!! Mamegoma!",
+   "url": "https://myanimelist.net/anime/5809",
+   "episodes": 51,
+   "cover": "https://cdn.myanimelist.net/images/anime/12/19916.jpg",
+   "length": 12,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2009-01-09",
+   "time": "18:00",
+   "weekday": 4,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Winter 2009"
+  },
+  {
+   "id": null,
+   "malId": 5883,
+   "title": "Examurai Sengoku",
+   "romaji": "Examurai Sengoku",
+   "url": "https://myanimelist.net/anime/5883",
+   "episodes": 24,
+   "cover": "https://cdn.myanimelist.net/images/anime/13/33643.jpg",
+   "length": 12,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2009-01-10",
+   "time": "18:00",
+   "weekday": 5,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Winter 2009"
+  },
+  {
+   "id": null,
+   "malId": 5841,
+   "title": "Yume wo Kanaeru Zou",
+   "romaji": "Yume wo Kanaeru Zou",
+   "url": "https://myanimelist.net/anime/5841",
+   "episodes": 12,
+   "cover": "https://cdn.myanimelist.net/images/anime/10/12867.jpg",
+   "length": 10,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2009-01-12",
+   "time": "18:00",
+   "weekday": 0,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Winter 2009"
+  },
+  {
+   "id": null,
+   "malId": 41415,
+   "title": "Shen Shou Jin Gang",
+   "romaji": "Shen Shou Jin Gang",
+   "url": "https://myanimelist.net/anime/41415",
+   "episodes": 46,
+   "cover": "https://cdn.myanimelist.net/images/anime/1084/106398.jpg",
+   "length": 15,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Winter 2009"
   }
  ]

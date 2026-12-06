@@ -3,11 +3,15 @@
  "season": "Spring",
  "year": 1992,
  "label": "Spring 1992",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "hu": {
    "name": "Hulu",
    "color": "#1ce783"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   }
  },
  "shows": [
@@ -20,7 +24,7 @@
    "episodes": null,
    "length": 21,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b966-QUCdKAk4ls9J.jpg",
-   "aired": 1363,
+   "aired": 1364,
    "services": [],
    "dub": null,
    "note": "Starts at episode 1163",
@@ -71,7 +75,8 @@
      "title": "Matchless Raijin-Oh",
      "url": "https://anilist.co/anime/1897",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1991-04-03"
     }
    ],
    "first": {
@@ -80,7 +85,8 @@
     "title": "Matchless Raijin-Oh",
     "url": "https://anilist.co/anime/1897",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1991-04-03"
    },
    "related": "sequel",
    "premiere": null,
@@ -110,7 +116,8 @@
      "title": "Gigantor",
      "url": "https://anilist.co/anime/2686",
      "format": "TV",
-     "episodes": 83
+     "episodes": 83,
+     "start": "1963-10-20"
     },
     {
      "id": 145563,
@@ -118,7 +125,8 @@
      "title": "Tetsujin 28-gou 2",
      "url": "https://anilist.co/anime/145563",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "1965-09-01"
     }
    ],
    "first": {
@@ -127,7 +135,8 @@
     "title": "Gigantor",
     "url": "https://anilist.co/anime/2686",
     "format": "TV",
-    "episodes": 83
+    "episodes": 83,
+    "start": "1963-10-20"
    },
    "related": "sequel",
    "premiere": null,
@@ -257,7 +266,8 @@
      "title": "Bikkuriman",
      "url": "https://anilist.co/anime/3909",
      "format": "TV",
-     "episodes": 75
+     "episodes": 75,
+     "start": "1987-10-11"
     },
     {
      "id": 9885,
@@ -265,7 +275,8 @@
      "title": "Shin Bikkuriman",
      "url": "https://anilist.co/anime/9885",
      "format": "TV",
-     "episodes": 72
+     "episodes": 72,
+     "start": "1989-04-09"
     }
    ],
    "first": {
@@ -274,7 +285,8 @@
     "title": "Bikkuriman",
     "url": "https://anilist.co/anime/3909",
     "format": "TV",
-    "episodes": 75
+    "episodes": 75,
+    "start": "1987-10-11"
    },
    "related": "sequel",
    "extras": [
@@ -284,7 +296,8 @@
      "title": "Bikkuriman: Daiichiji Seima Taisen",
      "url": "https://anilist.co/anime/10203",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1988-03-12"
     },
     {
      "id": 10200,
@@ -292,7 +305,8 @@
      "title": "Bikkuriman: Muen Zone no Hihou",
      "url": "https://anilist.co/anime/10200",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1988-07-09"
     }
    ],
    "premiere": null,
@@ -349,12 +363,20 @@
    "romaji": "Bishoujo Senshi Sailor Moon",
    "url": "https://myanimelist.net/anime/530",
    "episodes": 46,
-   "cover": "https://cdn.myanimelist.net/images/anime/1440/92258.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1440/92258.webp",
    "length": 24,
-   "services": [],
+   "services": [
+    "hu",
+    "tb"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "hu": "https://www.hulu.com/watch/74177447-5445-4d48-a342-d1ebe08a14b3",
+    "tb": "https://tubitv.com/series/1628/sailor-moon/season-1"
+   },
+   "premiere": "1992-03-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -450,9 +472,13 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/sailor-moon"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1992-03-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2001,
  "label": "Spring 2001",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -48,6 +52,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/digimon-tamers"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -57,7 +64,8 @@
      "title": "Digimon: Digital Monsters",
      "url": "https://anilist.co/anime/552",
      "format": "TV",
-     "episodes": 54
+     "episodes": 54,
+     "start": "1999-03-07"
     }
    ],
    "first": {
@@ -66,7 +74,8 @@
     "title": "Digimon: Digital Monsters",
     "url": "https://anilist.co/anime/552",
     "format": "TV",
-    "episodes": 54
+    "episodes": 54,
+    "start": "1999-03-07"
    },
    "related": "spinoff",
    "extras": [
@@ -76,7 +85,8 @@
      "title": "Digimon Adventure (Movie)",
      "url": "https://anilist.co/anime/2961",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1999-03-06"
     },
     {
      "id": 8490,
@@ -84,7 +94,8 @@
      "title": "Digimon Adventure 3D: Digimon Grand Prix!",
      "url": "https://anilist.co/anime/8490",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-07-16"
     }
    ],
    "est": false,
@@ -107,6 +118,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GR19PXG06/noir"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -151,6 +165,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/pretear"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -190,7 +207,12 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1048-Moj6UpnnUwBr.jpg",
    "aired": 13,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90ba00f8-898d-f5cc-79e2-94489f9c4756"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -213,6 +235,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/super-gals"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -236,6 +261,9 @@
     "rc",
     "cr"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/024734s/sister-princess"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -278,6 +306,9 @@
    "services": [
     "tb"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/2260/figure_17_subbed"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -343,6 +374,10 @@
     "hu",
     "tb"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/geneshaft",
+    "tb": "https://tubitv.com/series/1959/gene-shaft"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -372,7 +407,8 @@
      "title": "Z.O.E 2167 Idolo",
      "url": "https://anilist.co/anime/1248",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-02-21"
     }
    ],
    "first": {
@@ -381,7 +417,8 @@
     "title": "Z.O.E 2167 Idolo",
     "url": "https://anilist.co/anime/1248",
     "format": "OVA",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2001-02-21"
    },
    "related": "sequel",
    "est": true,
@@ -404,6 +441,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/youre-under-arrest-fast-and-furious/"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -413,7 +453,8 @@
      "title": "You're Under Arrest! (TV)",
      "url": "https://anilist.co/anime/1372",
      "format": "TV",
-     "episodes": 47
+     "episodes": 47,
+     "start": "1996-10-05"
     },
     {
      "id": 2011,
@@ -421,7 +462,8 @@
      "title": "You’re Under Arrest! Mini Specials",
      "url": "https://anilist.co/anime/2011",
      "format": "TV_SHORT",
-     "episodes": 20
+     "episodes": 20,
+     "start": "1999-03-30"
     }
    ],
    "first": {
@@ -430,7 +472,8 @@
     "title": "You're Under Arrest! (TV)",
     "url": "https://anilist.co/anime/1372",
     "format": "TV",
-    "episodes": 47
+    "episodes": 47,
+    "start": "1996-10-05"
    },
    "related": "sequel",
    "extras": [
@@ -440,7 +483,8 @@
      "title": "You're Under Arrest!",
      "url": "https://anilist.co/anime/1577",
      "format": "OVA",
-     "episodes": 4
+     "episodes": 4,
+     "start": "1994-09-24"
     },
     {
      "id": 4162,
@@ -448,7 +492,8 @@
      "title": "You're Under Arrest: Diverting Traffic at the Beach",
      "url": "https://anilist.co/anime/4162",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1997"
     },
     {
      "id": 2013,
@@ -456,7 +501,8 @@
      "title": "You're Under Arrest! The Motion Picture",
      "url": "https://anilist.co/anime/2013",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1999-04-29"
     }
    ],
    "est": false,
@@ -479,6 +525,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/shingu-secret-of-the-stellar-wars"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -521,6 +570,9 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/020865s/star-ocean-ex"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -585,6 +637,11 @@
     "hu",
     "hd"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/chance-pop-session",
+    "hu": "http://www.hulu.com/chance-pop-session",
+    "hd": "https://www.hidive.com/tv/chance-pop-session"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -614,7 +671,8 @@
      "title": "Hyper Combat Unit Dangaioh",
      "url": "https://anilist.co/anime/498",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1987-09-28"
     }
    ],
    "first": {
@@ -623,7 +681,8 @@
     "title": "Hyper Combat Unit Dangaioh",
     "url": "https://anilist.co/anime/498",
     "format": "OVA",
-    "episodes": 3
+    "episodes": 3,
+    "start": "1987-09-28"
    },
    "related": "sequel",
    "est": true,
@@ -646,32 +705,15 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/G3KHEVDV7/offside"
+   },
    "dub": null,
    "note": null,
    "est": false,
    "premiere": "2001-05-09",
    "time": "18:01",
    "weekday": 2,
-   "upcoming": [],
-   "status": "FINISHED"
-  },
-  {
-   "id": 2259,
-   "malId": 2259,
-   "title": "Dr. Rin ni Kiitemite!",
-   "romaji": "Dr. Rin ni Kiitemite!",
-   "url": "https://anilist.co/anime/2259",
-   "episodes": 51,
-   "length": 24,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2259.jpg",
-   "aired": 51,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
    "upcoming": [],
    "status": "FINISHED"
   },
@@ -692,6 +734,26 @@
    "premiere": "2001-03-31",
    "time": "18:00",
    "weekday": 5,
+   "upcoming": [],
+   "status": "FINISHED"
+  },
+  {
+   "id": 2259,
+   "malId": 2259,
+   "title": "Dr. Rin ni Kiitemite!",
+   "romaji": "Dr. Rin ni Kiitemite!",
+   "url": "https://anilist.co/anime/2259",
+   "episodes": 51,
+   "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2259.jpg",
+   "aired": 51,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
    "upcoming": [],
    "status": "FINISHED"
   },
@@ -775,7 +837,8 @@
      "title": "BuBu ChaCha",
      "url": "https://anilist.co/anime/4054",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1999-04-29"
     }
    ],
    "first": {
@@ -784,7 +847,8 @@
     "title": "BuBu ChaCha",
     "url": "https://anilist.co/anime/4054",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1999-04-29"
    },
    "related": "sequel",
    "est": true,
@@ -861,9 +925,11 @@
    "romaji": "Galaxy Angel",
    "url": "https://myanimelist.net/anime/383",
    "episodes": 24,
-   "cover": "https://cdn.myanimelist.net/images/anime/4/6075.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/4/6075.jpg",
    "length": 14,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
    "est": false,
@@ -899,7 +965,7 @@
    "romaji": "Ajimu: Kaigan Monogatari",
    "url": "https://myanimelist.net/anime/1734",
    "episodes": 4,
-   "cover": "https://cdn.myanimelist.net/images/anime/12/10174.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/12/10174.jpg",
    "length": 28,
    "services": [],
    "dub": null,
@@ -918,11 +984,43 @@
    "romaji": "Koutetsu Tenshi Kurumi 2",
    "url": "https://myanimelist.net/anime/555",
    "episodes": 12,
-   "cover": "https://cdn.myanimelist.net/images/anime/1019/151452.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1019/151452.jpg",
    "length": 15,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 554,
+     "malId": 554,
+     "title": "Steel Angel Kurumi",
+     "url": "https://anilist.co/anime/554",
+     "format": "TV_SHORT",
+     "episodes": 24,
+     "start": "1999-10-05"
+    }
+   ],
+   "first": {
+    "id": 554,
+    "malId": 554,
+    "title": "Steel Angel Kurumi",
+    "url": "https://anilist.co/anime/554",
+    "format": "TV_SHORT",
+    "episodes": 24,
+    "start": "1999-10-05"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 557,
+     "malId": 557,
+     "title": "Steel Angel Kurumi Encore",
+     "url": "https://anilist.co/anime/557",
+     "format": "OVA",
+     "episodes": 4,
+     "start": "2000-07-19"
+    }
+   ],
    "est": true,
    "premiere": "2001-04-11",
    "time": "18:00",
@@ -1005,6 +1103,11 @@
     "pv",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/beyblade",
+    "nf": "https://www.netflix.com/title/70155614",
+    "pv": "https://www.primevideo.com/-/es/detail/0H7I8WW7MTPGHQJHTYFNZAU4IK/ref=atv_dp_season_select_s1"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1014,7 +1117,8 @@
      "title": "Beyblade Burst",
      "url": "https://anilist.co/anime/21236",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2016-04-04"
     },
     {
      "id": 98289,
@@ -1022,7 +1126,8 @@
      "title": "Beyblade Burst Evolution",
      "url": "https://anilist.co/anime/98289",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2017-04-03"
     },
     {
      "id": 101115,
@@ -1030,7 +1135,8 @@
      "title": "Beyblade Burst Turbo",
      "url": "https://anilist.co/anime/101115",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2018-04-02"
     },
     {
      "id": 108853,
@@ -1038,7 +1144,8 @@
      "title": "Beyblade Burst Rise",
      "url": "https://anilist.co/anime/108853",
      "format": "ONA",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2019-04-05"
     },
     {
      "id": 116786,
@@ -1046,7 +1153,8 @@
      "title": "Beyblade Burst Surge",
      "url": "https://anilist.co/anime/116786",
      "format": "ONA",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2020-04-03"
     },
     {
      "id": 130253,
@@ -1054,7 +1162,8 @@
      "title": "Beyblade Burst QuadDrive",
      "url": "https://anilist.co/anime/130253",
      "format": "ONA",
-     "episodes": 52
+     "episodes": 52,
+     "start": "2021-04-02"
     },
     {
      "id": 166062,
@@ -1062,7 +1171,8 @@
      "title": "Beyblade Burst QuadStrike",
      "url": "https://anilist.co/anime/166062",
      "format": "ONA",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2023-04-04"
     }
    ],
    "first": {
@@ -1071,7 +1181,8 @@
     "title": "Beyblade Burst",
     "url": "https://anilist.co/anime/21236",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "2016-04-04"
    },
    "related": "spinoff",
    "est": false,
@@ -1102,7 +1213,8 @@
      "title": "Magical DoReMi",
      "url": "https://anilist.co/anime/350",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1999-02-07"
     },
     {
      "id": 351,
@@ -1110,7 +1222,8 @@
      "title": "Ojamajo Doremi Sharp",
      "url": "https://anilist.co/anime/351",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "2000-02-06"
     }
    ],
    "first": {
@@ -1119,7 +1232,8 @@
     "title": "Magical DoReMi",
     "url": "https://anilist.co/anime/350",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1999-02-07"
    },
    "related": "sequel",
    "extras": [
@@ -1129,7 +1243,8 @@
      "title": "Ojamajo Doremi Sharp (Movie)",
      "url": "https://anilist.co/anime/2947",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-07-08"
     }
    ],
    "est": true,

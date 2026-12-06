@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2002,
  "label": "Spring 2002",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -44,6 +48,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/azumanga-daioh"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -66,6 +73,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/chobits"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -91,6 +101,12 @@
     "rc",
     "tb"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/the-twelve-kingdoms",
+    "pv": "https://www.amazon.com/gp/video/detail/B07GHW2RB7/",
+    "rc": "https://www.retrocrush.tv/series/007201s/the-twelve-kingdoms-(english-subtitles)",
+    "tb": "https://tubitv.com/series/4729/the-twelve-kingdoms"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -110,7 +126,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx48-1Jxw9YoMf8LZ.png",
    "aired": 26,
-   "services": [],
+   "services": [
+    "hu"
+   ],
+   "links": {
+    "hu": "https://www.hulu.com/series/hacksign-7115efe3-23b9-4688-954d-88384cab48ba"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -153,6 +174,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/digimon-frontier"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -162,7 +186,8 @@
      "title": "Digimon: Digital Monsters",
      "url": "https://anilist.co/anime/552",
      "format": "TV",
-     "episodes": 54
+     "episodes": 54,
+     "start": "1999-03-07"
     }
    ],
    "first": {
@@ -171,7 +196,8 @@
     "title": "Digimon: Digital Monsters",
     "url": "https://anilist.co/anime/552",
     "format": "TV",
-    "episodes": 54
+    "episodes": 54,
+    "start": "1999-03-07"
    },
    "related": "spinoff",
    "extras": [
@@ -181,7 +207,8 @@
      "title": "Digimon Adventure (Movie)",
      "url": "https://anilist.co/anime/2961",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1999-03-06"
     },
     {
      "id": 8490,
@@ -189,7 +216,8 @@
      "title": "Digimon Adventure 3D: Digimon Grand Prix!",
      "url": "https://anilist.co/anime/8490",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-07-16"
     },
     {
      "id": 874,
@@ -197,7 +225,8 @@
      "title": "Digimon Tamers",
      "url": "https://anilist.co/anime/874",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2001-04-01"
     }
    ],
    "est": false,
@@ -217,7 +246,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/306-o0cw2vphUh6b.jpg",
    "aired": 13,
-   "services": [],
+   "services": [
+    "hd"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/magical-shopping-arcade-abenobashi"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -261,6 +295,9 @@
     "tb",
     "cr"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/2314/ai_yori_aoshi"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -290,7 +327,8 @@
      "title": "Mega Man: Upon a Star",
      "url": "https://anilist.co/anime/1854",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2002-09-20"
     }
    ],
    "first": {
@@ -299,7 +337,8 @@
     "title": "Mega Man: Upon a Star",
     "url": "https://anilist.co/anime/1854",
     "format": "OVA",
-    "episodes": 3
+    "episodes": 3,
+    "start": "2002-09-20"
    },
    "related": "spinoff",
    "premiere": null,
@@ -383,6 +422,9 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/tenchi-muyo-gxp"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -445,6 +487,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/pita-ten"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -524,7 +569,12 @@
    "length": 11,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/337.jpg",
    "aired": 24,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5ebb396b-98eb-2550-89e0-5ea815272307"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -544,7 +594,12 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b3006-XANMoAUZPtcn.jpg",
    "aired": 330,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/@Atashinchi/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -594,7 +649,8 @@
      "title": "Wild 7",
      "url": "https://anilist.co/anime/1959",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1994-12-17"
     }
    ],
    "first": {
@@ -603,7 +659,8 @@
     "title": "Wild 7",
     "url": "https://anilist.co/anime/1959",
     "format": "OVA",
-    "episodes": 2
+    "episodes": 2,
+    "start": "1994-12-17"
    },
    "related": "sequel",
    "est": false,
@@ -633,7 +690,8 @@
      "title": "Super Express Hikarian",
      "url": "https://anilist.co/anime/5189",
      "format": "TV_SHORT",
-     "episodes": 156
+     "episodes": 156,
+     "start": "1997-04-02"
     }
    ],
    "first": {
@@ -642,7 +700,8 @@
     "title": "Super Express Hikarian",
     "url": "https://anilist.co/anime/5189",
     "format": "TV_SHORT",
-    "episodes": 156
+    "episodes": 156,
+    "start": "1997-04-02"
    },
    "related": "sequel",
    "est": true,
@@ -688,6 +747,12 @@
     "tb",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/full-metal-panic",
+    "cr": "http://www.crunchyroll.com/full-metal-panic",
+    "tb": "https://tubitv.com/series/2372/full_metal_panic",
+    "pv": "https://www.amazon.com/dp/B01MZEDIEI"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -711,6 +776,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/rahxephon"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -734,6 +802,9 @@
    "services": [
     "pv"
    ],
+   "links": {
+    "pv": "https://www.primevideo.com/-/es/detail/0HMO96MLU1NAWGJYP7RS7JHAAZ/ref=atv_dp_season_select_s2"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -743,7 +814,8 @@
      "title": "Beyblade",
      "url": "https://anilist.co/anime/288",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2001-01-08"
     }
    ],
    "first": {
@@ -752,7 +824,8 @@
     "title": "Beyblade",
     "url": "https://anilist.co/anime/288",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "2001-01-08"
    },
    "related": "sequel",
    "est": false,
@@ -783,7 +856,8 @@
      "title": "Magical DoReMi",
      "url": "https://anilist.co/anime/350",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1999-02-07"
     },
     {
      "id": 351,
@@ -791,7 +865,8 @@
      "title": "Ojamajo Doremi Sharp",
      "url": "https://anilist.co/anime/351",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "2000-02-06"
     },
     {
      "id": 352,
@@ -799,7 +874,8 @@
      "title": "Motto! Ojamajo Doremi",
      "url": "https://anilist.co/anime/352",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2001-02-04"
     }
    ],
    "first": {
@@ -808,7 +884,8 @@
     "title": "Magical DoReMi",
     "url": "https://anilist.co/anime/350",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1999-02-07"
    },
    "related": "sequel",
    "extras": [
@@ -818,7 +895,8 @@
      "title": "Ojamajo Doremi Sharp (Movie)",
      "url": "https://anilist.co/anime/2947",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-07-08"
     },
     {
      "id": 2948,
@@ -826,7 +904,8 @@
      "title": "Motto! Ojamajo Doremi Kaeru Ishi no Himitsu",
      "url": "https://anilist.co/anime/2948",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-07-14"
     },
     {
      "id": 12591,
@@ -834,7 +913,8 @@
      "title": "Ojamajo Doremi OVA",
      "url": "https://anilist.co/anime/12591",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2001"
     }
    ],
    "est": true,
@@ -865,7 +945,8 @@
      "title": "Kinnikuman",
      "url": "https://anilist.co/anime/3272",
      "format": "TV",
-     "episodes": 137
+     "episodes": 137,
+     "start": "1983-04-03"
     },
     {
      "id": 3281,
@@ -873,7 +954,8 @@
      "title": "Kinnikuman: Kinnikusei Oui Soudatsu-hen",
      "url": "https://anilist.co/anime/3281",
      "format": "TV",
-     "episodes": 46
+     "episodes": 46,
+     "start": "1991-10-06"
     }
    ],
    "first": {
@@ -882,7 +964,8 @@
     "title": "Kinnikuman",
     "url": "https://anilist.co/anime/3272",
     "format": "TV",
-    "episodes": 137
+    "episodes": 137,
+    "start": "1983-04-03"
    },
    "related": "sequel",
    "extras": [
@@ -892,7 +975,8 @@
      "title": "Kinnikuman: Kessen! Shichinin no Seigi Choujin vs. Uchuu Nobushi",
      "url": "https://anilist.co/anime/3280",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1984-07-04"
     },
     {
      "id": 3273,
@@ -900,7 +984,8 @@
      "title": "Kinnikuman: Ubawareta Championship Belt",
      "url": "https://anilist.co/anime/3273",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1984-07-14"
     },
     {
      "id": 3274,
@@ -908,7 +993,8 @@
      "title": "Kinnikuman: Daiabare! Segi Choujin",
      "url": "https://anilist.co/anime/3274",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1984-12-22"
     },
     {
      "id": 3275,
@@ -916,7 +1002,8 @@
      "title": "Kinnikuman: Seigi Choujin vs. Kodai Choujin",
      "url": "https://anilist.co/anime/3275",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1985-03-16"
     },
     {
      "id": 3276,
@@ -924,7 +1011,8 @@
      "title": "Kinnikuman: Gyakushuu! Uchuu Kakure Choujin",
      "url": "https://anilist.co/anime/3276",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1985-07-13"
     },
     {
      "id": 3277,
@@ -932,7 +1020,8 @@
      "title": "Kinnikuman: Haresugata! Seigi Choujin",
      "url": "https://anilist.co/anime/3277",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1985-12-21"
     },
     {
      "id": 3278,
@@ -940,7 +1029,8 @@
      "title": "Kinnikuman: New York Kikiippatsu!",
      "url": "https://anilist.co/anime/3278",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-03-15"
     },
     {
      "id": 3279,
@@ -948,7 +1038,8 @@
      "title": "Kinnikuman: Seigi Choujin vs. Senshi Choujin",
      "url": "https://anilist.co/anime/3279",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1986-12-20"
     }
    ],
    "est": false,
@@ -972,6 +1063,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/mirage-of-blaze"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -995,6 +1089,9 @@
    "services": [
     "tb"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/300009076/seven-of-seven-english-dubbed"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1087,6 +1184,46 @@
    "weekday": 6,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Winter 2002"
+  },
+  {
+   "id": null,
+   "malId": 2287,
+   "title": "Fighting Foodons",
+   "romaji": "Kakutou Ryouri Densetsu Bistro Recipe",
+   "url": "https://myanimelist.net/anime/2287",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1715/105092.jpg",
+   "length": 25,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Winter 2002"
+  },
+  {
+   "id": null,
+   "malId": 48215,
+   "title": "Hero & Amy",
+   "romaji": "Haerowa Toremi",
+   "url": "https://myanimelist.net/anime/48215",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1948/126940.jpg",
+   "length": 25,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Winter 2002"
   }
  ]

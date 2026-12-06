@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1996,
  "label": "Spring 1996",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -46,7 +50,8 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1996-04-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -66,6 +71,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "https://www.hulu.com/sailor-moon"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -75,7 +83,8 @@
      "title": "Sailor Moon",
      "url": "https://anilist.co/anime/530",
      "format": "TV",
-     "episodes": 46
+     "episodes": 46,
+     "start": "1992-03-07"
     },
     {
      "id": 740,
@@ -83,7 +92,8 @@
      "title": "Sailor Moon R",
      "url": "https://anilist.co/anime/740",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1993-03-06"
     },
     {
      "id": 532,
@@ -91,7 +101,8 @@
      "title": "Sailor Moon S",
      "url": "https://anilist.co/anime/532",
      "format": "TV",
-     "episodes": 38
+     "episodes": 38,
+     "start": "1994-03-19"
     },
     {
      "id": 1239,
@@ -99,7 +110,8 @@
      "title": "Sailor Moon SuperS",
      "url": "https://anilist.co/anime/1239",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "1995-03-04"
     }
    ],
    "first": {
@@ -108,7 +120,8 @@
     "title": "Sailor Moon",
     "url": "https://anilist.co/anime/530",
     "format": "TV",
-    "episodes": 46
+    "episodes": 46,
+    "start": "1992-03-07"
    },
    "related": "sequel",
    "extras": [
@@ -118,7 +131,8 @@
      "title": "Sailor Moon R: The Movie",
      "url": "https://anilist.co/anime/531",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1993-12-05"
     },
     {
      "id": 997,
@@ -126,7 +140,8 @@
      "title": "Sailor Moon S Movie: Hearts in Ice",
      "url": "https://anilist.co/anime/997",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1994-12-04"
     },
     {
      "id": 3076,
@@ -134,7 +149,8 @@
      "title": "Bishoujo Senshi Sailor Moon SuperS Special",
      "url": "https://anilist.co/anime/3076",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1995-04-08"
     },
     {
      "id": 1240,
@@ -142,7 +158,8 @@
      "title": "Sailor Moon SuperS the Movie: Black Dream Hole",
      "url": "https://anilist.co/anime/1240",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-12-23"
     },
     {
      "id": 1278,
@@ -150,10 +167,12 @@
      "title": "Sailor Moon SuperS Plus: Ami's First Love",
      "url": "https://anilist.co/anime/1278",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-12-23"
     }
    ],
-   "premiere": null,
+   "premiere": "1996-03-09",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -173,9 +192,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://crunchyroll.com/series/G8DHV78G9/kodocha"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1996-04-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -196,6 +219,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/the-slayers-next",
+    "cr": "https://www.crunchyroll.com/the-slayers"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -205,7 +232,8 @@
      "title": "The Slayers",
      "url": "https://anilist.co/anime/534",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1995-04-07"
     }
    ],
    "first": {
@@ -214,7 +242,8 @@
     "title": "The Slayers",
     "url": "https://anilist.co/anime/534",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1995-04-07"
    },
    "related": "sequel",
    "extras": [
@@ -224,7 +253,8 @@
      "title": "Slayers: The Motion Picture",
      "url": "https://anilist.co/anime/536",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-07-29"
     },
     {
      "id": 1170,
@@ -232,7 +262,8 @@
      "title": "Slayers: The Book of Spells",
      "url": "https://anilist.co/anime/1170",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1996-07-25"
     },
     {
      "id": 1171,
@@ -240,10 +271,12 @@
      "title": "Slayers Excellent",
      "url": "https://anilist.co/anime/1171",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1998-10-25"
     }
    ],
-   "premiere": null,
+   "premiere": "1996-04-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -263,6 +296,9 @@
    "services": [
     "tb"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/300014179/after-war-gundam-x"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -272,7 +308,8 @@
      "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
      "url": "https://anilist.co/anime/108039",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2019-04-29"
     },
     {
      "id": 80,
@@ -280,7 +317,8 @@
      "title": "Mobile Suit Gundam",
      "url": "https://anilist.co/anime/80",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1979-04-07"
     }
    ],
    "first": {
@@ -289,7 +327,8 @@
     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
     "url": "https://anilist.co/anime/108039",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2019-04-29"
    },
    "related": "spinoff",
    "extras": [
@@ -299,7 +338,8 @@
      "title": "Kidou Senshi SD Gundam",
      "url": "https://anilist.co/anime/2302",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1988-03-12"
     },
     {
      "id": 82,
@@ -307,7 +347,8 @@
      "title": "Mobile Suit Gundam 0080: War in the Pocket",
      "url": "https://anilist.co/anime/82",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1989-03-25"
     },
     {
      "id": 96,
@@ -315,7 +356,8 @@
      "title": "Mobile Fighter G Gundam",
      "url": "https://anilist.co/anime/96",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1994-04-22"
     },
     {
      "id": 90,
@@ -323,7 +365,8 @@
      "title": "Mobile Suit Gundam Wing",
      "url": "https://anilist.co/anime/90",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1995-04-07"
     },
     {
      "id": 81,
@@ -331,10 +374,12 @@
      "title": "Mobile Suit Gundam: The 08th MS Team",
      "url": "https://anilist.co/anime/81",
      "format": "OVA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "1996-01-25"
     }
    ],
-   "premiere": null,
+   "premiere": "1996-04-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -371,10 +416,13 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/3010.jpg",
    "aired": 52,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1996-04-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -391,10 +439,16 @@
    "length": 22,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx286-F7VBU6hw5Sfn.png",
    "aired": 25,
-   "services": [],
+   "services": [
+    "tb"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300022256/bt-x-doblado/season-1"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1996-04-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -411,10 +465,13 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2817-mB2pQYkCZQt1.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1996-04-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -455,6 +512,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/vs-knight-lamune-40-fire",
+    "rc": "https://www.retrocrush.tv/series/021404s/vs-knight-lamune-40-fire"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -464,7 +525,8 @@
      "title": "NG Knight Lamune & 40",
      "url": "https://anilist.co/anime/2084",
      "format": "TV",
-     "episodes": 38
+     "episodes": 38,
+     "start": "1990-04-06"
     }
    ],
    "first": {
@@ -473,7 +535,8 @@
     "title": "NG Knight Lamune & 40",
     "url": "https://anilist.co/anime/2084",
     "format": "TV",
-    "episodes": 38
+    "episodes": 38,
+    "start": "1990-04-06"
    },
    "related": "sequel",
    "extras": [
@@ -483,7 +546,8 @@
      "title": "NG Knight Lamune & 40 EX",
      "url": "https://anilist.co/anime/2085",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1991-07-21"
     },
     {
      "id": 2086,
@@ -491,10 +555,12 @@
      "title": "NG Knight Lamune & 40 DX",
      "url": "https://anilist.co/anime/2086",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1993-06-23"
     }
    ],
-   "premiere": null,
+   "premiere": "1996-04-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -581,7 +647,8 @@
      "title": "Ijiwaru Baa-san",
      "url": "https://anilist.co/anime/20079",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "1970-09-03"
     }
    ],
    "first": {
@@ -590,7 +657,8 @@
     "title": "Ijiwaru Baa-san",
     "url": "https://anilist.co/anime/20079",
     "format": "TV",
-    "episodes": 39
+    "episodes": 39,
+    "start": "1970-09-03"
    },
    "related": "sequel",
    "premiere": null,
@@ -614,6 +682,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "https://www.hulu.com/series/dragon-ball-gt-6c1ab43c-c550-4e80-a299-e788f0a3d980",
+    "cr": "https://www.crunchyroll.com/dragon-ball-gt"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -623,7 +695,8 @@
      "title": "Dragon Ball",
      "url": "https://anilist.co/anime/223",
      "format": "TV",
-     "episodes": 153
+     "episodes": 153,
+     "start": "1986-02-26"
     },
     {
      "id": 813,
@@ -631,7 +704,8 @@
      "title": "Dragon Ball Z",
      "url": "https://anilist.co/anime/813",
      "format": "TV",
-     "episodes": 291
+     "episodes": 291,
+     "start": "1989-04-26"
     }
    ],
    "first": {
@@ -640,7 +714,8 @@
     "title": "Dragon Ball",
     "url": "https://anilist.co/anime/223",
     "format": "TV",
-    "episodes": 153
+    "episodes": 153,
+    "start": "1986-02-26"
    },
    "related": "sequel",
    "extras": [
@@ -650,7 +725,8 @@
      "title": "Dragon Ball Specials",
      "url": "https://anilist.co/anime/2520",
      "format": "SPECIAL",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1988-06"
     },
     {
      "id": 894,
@@ -658,7 +734,8 @@
      "title": "Dragon Ball Z: Dead Zone",
      "url": "https://anilist.co/anime/894",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1989-07-15"
     },
     {
      "id": 895,
@@ -666,7 +743,8 @@
      "title": "Dragon Ball Z: The World's Strongest",
      "url": "https://anilist.co/anime/895",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1990-03-10"
     },
     {
      "id": 896,
@@ -674,7 +752,8 @@
      "title": "Dragon Ball Z: The Tree of Might",
      "url": "https://anilist.co/anime/896",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1990-07-07"
     },
     {
      "id": 986,
@@ -682,7 +761,8 @@
      "title": "Dragon Ball Z: Bardock – The Father of Goku",
      "url": "https://anilist.co/anime/986",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1990-10-17"
     },
     {
      "id": 897,
@@ -690,7 +770,8 @@
      "title": "Dragon Ball Z: Lord Slug",
      "url": "https://anilist.co/anime/897",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1991-03-19"
     },
     {
      "id": 898,
@@ -698,7 +779,8 @@
      "title": "Dragon Ball Z: Cooler's Revenge",
      "url": "https://anilist.co/anime/898",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1991-07-20"
     },
     {
      "id": 899,
@@ -706,7 +788,8 @@
      "title": "Dragon Ball Z: The Return of Cooler",
      "url": "https://anilist.co/anime/899",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1992-03-07"
     },
     {
      "id": 900,
@@ -714,7 +797,8 @@
      "title": "Dragon Ball Z: Super Android 13!",
      "url": "https://anilist.co/anime/900",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1992-07-11"
     },
     {
      "id": 6714,
@@ -722,7 +806,8 @@
      "title": "Dragon Ball Z: Atsumare! Goku's World",
      "url": "https://anilist.co/anime/6714",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1992"
     },
     {
      "id": 985,
@@ -730,7 +815,8 @@
      "title": "Dragon Ball Z: The History of Trunks",
      "url": "https://anilist.co/anime/985",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1993-02-24"
     },
     {
      "id": 901,
@@ -738,7 +824,8 @@
      "title": "Dragon Ball Z: Broly - The Legendary Super Saiyan",
      "url": "https://anilist.co/anime/901",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1993-03-06"
     },
     {
      "id": 902,
@@ -746,7 +833,8 @@
      "title": "Dragon Ball Z: Bojack Unbound",
      "url": "https://anilist.co/anime/902",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1993-07-10"
     },
     {
      "id": 984,
@@ -754,7 +842,8 @@
      "title": "Dragon Ball Z: Plan to Eradicate the Saiyans",
      "url": "https://anilist.co/anime/984",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1993-07-23"
     },
     {
      "id": 903,
@@ -762,7 +851,8 @@
      "title": "Dragon Ball Z: Broly - Second Coming",
      "url": "https://anilist.co/anime/903",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1994-03-12"
     },
     {
      "id": 904,
@@ -770,7 +860,8 @@
      "title": "Dragon Ball Z: Bio-Broly",
      "url": "https://anilist.co/anime/904",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1994-07-09"
     },
     {
      "id": 905,
@@ -778,7 +869,8 @@
      "title": "Dragon Ball Z: Fusion Reborn",
      "url": "https://anilist.co/anime/905",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-03-04"
     },
     {
      "id": 906,
@@ -786,10 +878,12 @@
      "title": "Dragon Ball Z: Wrath of the Dragon",
      "url": "https://anilist.co/anime/906",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1995-07-15"
     }
    ],
-   "premiere": null,
+   "premiere": "1996-02-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -812,6 +906,9 @@
     "cr",
     "hu"
    ],
+   "links": {
+    "nf": "http://www.netflix.com/title/80016571"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -821,7 +918,8 @@
      "title": "Rurouni Kenshin OVA: Trust & Betrayal (Tsuioku-hen)",
      "url": "https://anilist.co/anime/44",
      "format": "OVA",
-     "episodes": 4
+     "episodes": 4,
+     "start": "1999-02-20"
     }
    ],
    "first": {
@@ -830,10 +928,12 @@
     "title": "Rurouni Kenshin OVA: Trust & Betrayal (Tsuioku-hen)",
     "url": "https://anilist.co/anime/44",
     "format": "OVA",
-    "episodes": 4
+    "episodes": 4,
+    "start": "1999-02-20"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1996-01-10",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -850,23 +950,26 @@
    "episodes": null,
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx235-MyYT7K3chBdO.jpg",
-   "aired": 1221,
+   "aired": 1222,
    "services": [
     "cr",
     "nf",
     "pv",
     "tb"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/case-closed",
+    "nf": "http://www.netflix.com/title/80090370",
+    "pv": "https://www.amazon.com/The-Bizarre-Manhunt-Murder/dp/B09Q2CH8RS/ref=sr_1_1?crid=3667GOL0MHJ0P",
+    "tb": "https://tubitv.com/series/300010357/case-closed-subbed?start=true"
+   },
    "dub": {
     "premiere": "2023-03-15",
     "time": "23:30"
    },
    "note": "Starts at episode 1067",
-   "delay": {
-    "from": "2026-11-27",
-    "until": "2026-12-04"
-   },
-   "premiere": null,
+   "premiere": "1996-01-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -977,6 +1080,26 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Winter 1996"
+  },
+  {
+   "id": null,
+   "malId": 48172,
+   "title": "Duchiwa Ppukku",
+   "romaji": "Duchiwa Ppukku",
+   "url": "https://myanimelist.net/anime/48172",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1230/130312.jpg",
+   "length": null,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Winter 1996"
   }
  ]

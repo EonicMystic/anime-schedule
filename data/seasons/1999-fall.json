@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 1999,
  "label": "Fall 1999",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -51,6 +55,11 @@
     "nf",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/one-piece",
+    "hu": "http://www.hulu.com/one-piece",
+    "nf": "https://www.netflix.com/title/80107103"
+   },
    "dub": {
     "premiere": "2020-11-24",
     "time": "11:00"
@@ -63,7 +72,8 @@
      "title": "MONSTERS: 103 Mercies Dragon Damnation",
      "url": "https://anilist.co/anime/167404",
      "format": "ONA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2024-01-21"
     }
    ],
    "first": {
@@ -72,10 +82,12 @@
     "title": "MONSTERS: 103 Mercies Dragon Damnation",
     "url": "https://anilist.co/anime/167404",
     "format": "ONA",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2024-01-21"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-10-20",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -92,10 +104,13 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx136-gj0bbCpDNrKG.jpg",
    "aired": 62,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-10-16",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -125,7 +140,8 @@
      "title": "Initial D 1st Stage",
      "url": "https://anilist.co/anime/185",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "1998-04-19"
     }
    ],
    "first": {
@@ -134,10 +150,12 @@
     "title": "Initial D 1st Stage",
     "url": "https://anilist.co/anime/185",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "1998-04-19"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-10-15",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -179,7 +197,8 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-10-13",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -202,7 +221,8 @@
    ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-10-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -282,6 +302,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/sorcerous-stabber-orphen-revenge"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -291,7 +314,8 @@
      "title": "Orphen",
      "url": "https://anilist.co/anime/1017",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "1998-10-03"
     }
    ],
    "first": {
@@ -300,10 +324,12 @@
     "title": "Orphen",
     "url": "https://anilist.co/anime/1017",
     "format": "TV",
-    "episodes": 24
+    "episodes": 24,
+    "start": "1998-10-03"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-10-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -324,9 +350,14 @@
     "rc",
     "pv"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/013567s/cybersix",
+    "pv": "https://www.amazon.com/gp/video/detail/B084ZZ8WLX/"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-09-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -348,9 +379,15 @@
     "pv",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/dai-guard",
+    "pv": "https://www.amazon.com/gp/video/detail/B07ZJP89LM/",
+    "rc": "https://www.retrocrush.tv/series/014483s/dai-guard"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-10-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -427,10 +464,16 @@
    "length": 28,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1442-RACKqxGiBWiD.jpg",
    "aired": 13,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.d4ae6380-994f-3b63-3c0d-5478fb37ba06"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-09-14",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -597,7 +640,8 @@
      "title": "Bikkuriman",
      "url": "https://anilist.co/anime/3909",
      "format": "TV",
-     "episodes": 75
+     "episodes": 75,
+     "start": "1987-10-11"
     },
     {
      "id": 9885,
@@ -605,7 +649,8 @@
      "title": "Shin Bikkuriman",
      "url": "https://anilist.co/anime/9885",
      "format": "TV",
-     "episodes": 72
+     "episodes": 72,
+     "start": "1989-04-09"
     },
     {
      "id": 6583,
@@ -613,7 +658,8 @@
      "title": "Super Bikkuriman",
      "url": "https://anilist.co/anime/6583",
      "format": "TV",
-     "episodes": 44
+     "episodes": 44,
+     "start": "1992-05-17"
     }
    ],
    "first": {
@@ -622,7 +668,8 @@
     "title": "Bikkuriman",
     "url": "https://anilist.co/anime/3909",
     "format": "TV",
-    "episodes": 75
+    "episodes": 75,
+    "start": "1987-10-11"
    },
    "related": "sequel",
    "extras": [
@@ -632,7 +679,8 @@
      "title": "Bikkuriman: Daiichiji Seima Taisen",
      "url": "https://anilist.co/anime/10203",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1988-03-12"
     },
     {
      "id": 10200,
@@ -640,7 +688,8 @@
      "title": "Bikkuriman: Muen Zone no Hihou",
      "url": "https://anilist.co/anime/10200",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1988-07-09"
     }
    ],
    "premiere": null,
@@ -743,6 +792,12 @@
     "rc",
     "nf"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/gto-the-animation",
+    "pv": "https://www.amazon.com/dp/B07HSVKWYN/",
+    "rc": "https://www.retrocrush.tv/details/DMR00006532/Great-Teacher-Onizuka-(Original-Japanese)",
+    "nf": "https://www.netflix.com/browse?jbv=80124041"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -752,7 +807,8 @@
      "title": "Shounan Junai Gumi!",
      "url": "https://anilist.co/anime/1913",
      "format": "OVA",
-     "episodes": 5
+     "episodes": 5,
+     "start": "1994-01-21"
     }
    ],
    "first": {
@@ -761,10 +817,12 @@
     "title": "Shounan Junai Gumi!",
     "url": "https://anilist.co/anime/1913",
     "format": "OVA",
-    "episodes": 5
+    "episodes": 5,
+    "start": "1994-01-21"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-06-30",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -786,9 +844,14 @@
     "rc",
     "tb"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/details/DMR00000057/Medabots",
+    "tb": "https://tubitv.com/series/300007258/medabots?start=true"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-07-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -809,9 +872,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/the-legend-of-black-heaven"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-07-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -833,6 +900,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/magic-users-club",
+    "rc": "https://www.retrocrush.tv/series/023844s/magic-user’s-club"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -842,7 +913,8 @@
      "title": "Magic User's Club!",
      "url": "https://anilist.co/anime/629",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1996-05-25"
     }
    ],
    "first": {
@@ -851,10 +923,12 @@
     "title": "Magic User's Club!",
     "url": "https://anilist.co/anime/629",
     "format": "OVA",
-    "episodes": 6
+    "episodes": 6,
+    "start": "1996-05-25"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1999-07-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -876,9 +950,14 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/soul-hunter",
+    "rc": "https://www.retrocrush.tv/series/011648s/soul-hunter-(houshin-engi)"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1999-07-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -927,7 +1006,8 @@
      "title": "Space Pirate Mito",
      "url": "https://anilist.co/anime/2699",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "1999-01-04"
     }
    ],
    "first": {
@@ -936,7 +1016,8 @@
     "title": "Space Pirate Mito",
     "url": "https://anilist.co/anime/2699",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "1999-01-04"
    },
    "related": "sequel",
    "premiere": null,
@@ -945,6 +1026,26 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Summer 1999"
+  },
+  {
+   "id": null,
+   "malId": 32230,
+   "title": "Journey to the West: Legends of the Monkey King",
+   "romaji": "Xi You Ji",
+   "url": "https://myanimelist.net/anime/32230",
+   "episodes": 52,
+   "cover": "https://cdn.myanimelist.net/images/anime/8/77384.jpg",
+   "length": 25,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Summer 1999"
   }
  ]

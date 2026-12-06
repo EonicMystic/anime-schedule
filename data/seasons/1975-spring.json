@@ -3,8 +3,17 @@
  "season": "Spring",
  "year": 1975,
  "label": "Spring 1975",
- "updated": "2026-12-01T04:56-0600",
- "services": {},
+ "updated": "2026-12-06T05:21-0600",
+ "services": {
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
+  }
+ },
  "shows": [
   {
    "id": 2571,
@@ -16,10 +25,18 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2571-ixhrLt5XsQMU.png",
    "aired": 52,
-   "services": [],
+   "services": [
+    "pv",
+    "tb"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c5afd1cc-8ebf-49cc-a47f-ed95bcf55b6a",
+    "tb": "https://tubitv.com/series/300021539/maya-the-bee"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1975-04-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -86,7 +103,8 @@
      "title": "Getter Robo",
      "url": "https://anilist.co/anime/3579",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1974-04-04"
     }
    ],
    "first": {
@@ -95,7 +113,8 @@
     "title": "Getter Robo",
     "url": "https://anilist.co/anime/3579",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1974-04-04"
    },
    "related": "sequel",
    "extras": [
@@ -105,7 +124,8 @@
      "title": "Getter Robo Movie",
      "url": "https://anilist.co/anime/8252",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1974-07-27"
     }
    ],
    "premiere": null,

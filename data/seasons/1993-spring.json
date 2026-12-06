@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1993,
  "label": "Spring 1993",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -12,6 +12,10 @@
   "hu": {
    "name": "Hulu",
    "color": "#1ce783"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -28,6 +32,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/sailor-moon"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -37,7 +44,8 @@
      "title": "Sailor Moon",
      "url": "https://anilist.co/anime/530",
      "format": "TV",
-     "episodes": 46
+     "episodes": 46,
+     "start": "1992-03-07"
     }
    ],
    "first": {
@@ -46,10 +54,12 @@
     "title": "Sailor Moon",
     "url": "https://anilist.co/anime/530",
     "format": "TV",
-    "episodes": 46
+    "episodes": 46,
+    "start": "1992-03-07"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1993-03-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -76,7 +86,8 @@
      "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
      "url": "https://anilist.co/anime/108039",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2019-04-29"
     },
     {
      "id": 80,
@@ -84,7 +95,8 @@
      "title": "Mobile Suit Gundam",
      "url": "https://anilist.co/anime/80",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1979-04-07"
     },
     {
      "id": 85,
@@ -92,7 +104,8 @@
      "title": "Mobile Suit Zeta Gundam",
      "url": "https://anilist.co/anime/85",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "1985-03-02"
     },
     {
      "id": 86,
@@ -100,7 +113,8 @@
      "title": "Mobile Suit Gundam ZZ",
      "url": "https://anilist.co/anime/86",
      "format": "TV",
-     "episodes": 47
+     "episodes": 47,
+     "start": "1986-03-08"
     },
     {
      "id": 21658,
@@ -108,7 +122,8 @@
      "title": "MOBILE SUIT GUNDAM UNICORN RE:0096",
      "url": "https://anilist.co/anime/21658",
      "format": "TV",
-     "episodes": 22
+     "episodes": 22,
+     "start": "2016-04-03"
     }
    ],
    "first": {
@@ -117,7 +132,8 @@
     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
     "url": "https://anilist.co/anime/108039",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2019-04-29"
    },
    "related": "sequel",
    "extras": [
@@ -127,7 +143,8 @@
      "title": "Mobile Suit Gundam III: Encounters in Space",
      "url": "https://anilist.co/anime/1092",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1982-03-13"
     },
     {
      "id": 87,
@@ -135,7 +152,8 @@
      "title": "Mobile Suit Gundam: Char's Counterattack",
      "url": "https://anilist.co/anime/87",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1988-03-12"
     },
     {
      "id": 2302,
@@ -143,7 +161,8 @@
      "title": "Kidou Senshi SD Gundam",
      "url": "https://anilist.co/anime/2302",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1988-03-12"
     },
     {
      "id": 82,
@@ -151,7 +170,8 @@
      "title": "Mobile Suit Gundam 0080: War in the Pocket",
      "url": "https://anilist.co/anime/82",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1989-03-25"
     },
     {
      "id": 88,
@@ -159,7 +179,8 @@
      "title": "Mobile Suit Gundam F91",
      "url": "https://anilist.co/anime/88",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1991-03-16"
     },
     {
      "id": 84,
@@ -167,7 +188,8 @@
      "title": "Mobile Suit Gundam 0083: Stardust Memory",
      "url": "https://anilist.co/anime/84",
      "format": "OVA",
-     "episodes": 13
+     "episodes": 13,
+     "start": "1991-05-23"
     }
    ],
    "premiere": null,
@@ -187,10 +209,13 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2400-qtL4ZLOVQeWH.jpg",
    "aired": 45,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1993-04-11",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -207,10 +232,16 @@
    "length": 22,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2335-zdHIPIdf5Zr3.png",
    "aired": 52,
-   "services": [],
+   "services": [
+    "hu"
+   ],
+   "links": {
+    "hu": "https://www.hulu.com/watch/73a4b397-ba9f-4f37-9f15-31c4ff020cfe"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1993-04-09",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -257,7 +288,8 @@
      "title": "Matchless Raijin-Oh",
      "url": "https://anilist.co/anime/1897",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "1991-04-03"
     },
     {
      "id": 2916,
@@ -265,7 +297,8 @@
      "title": "Energetic Bomb Ganbaruger",
      "url": "https://anilist.co/anime/2916",
      "format": "TV",
-     "episodes": 47
+     "episodes": 47,
+     "start": "1992-04-01"
     }
    ],
    "first": {
@@ -274,7 +307,8 @@
     "title": "Matchless Raijin-Oh",
     "url": "https://anilist.co/anime/1897",
     "format": "TV",
-    "episodes": 51
+    "episodes": 51,
+    "start": "1991-04-03"
    },
    "related": "sequel",
    "premiere": null,
@@ -351,7 +385,7 @@
    "romaji": "Pokonyan!",
    "url": "https://myanimelist.net/anime/6779",
    "episodes": 170,
-   "cover": "https://cdn.myanimelist.net/images/anime/1531/134124.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1531/134124.jpg",
    "length": 10,
    "services": [],
    "dub": null,
@@ -376,9 +410,13 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/the-irresponsible-captain-tylor"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1993-01-25",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -448,7 +486,8 @@
      "title": "Tales of Little Women",
      "url": "https://anilist.co/anime/2548",
      "format": "TV",
-     "episodes": 48
+     "episodes": 48,
+     "start": "1987-01-11"
     }
    ],
    "first": {
@@ -457,7 +496,8 @@
     "title": "Tales of Little Women",
     "url": "https://anilist.co/anime/2548",
     "format": "TV",
-    "episodes": 48
+    "episodes": 48,
+    "start": "1987-01-11"
    },
    "related": "sequel",
    "premiere": null,

@@ -3,8 +3,13 @@
  "season": "Fall",
  "year": 1969,
  "label": "Fall 1969",
- "updated": "2026-12-01T04:56-0600",
- "services": {},
+ "updated": "2026-12-06T05:21-0600",
+ "services": {
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  }
+ },
  "shows": [
   {
    "id": 1550,
@@ -36,7 +41,12 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b3009-7bHBgwMpl7TL.jpg",
    "aired": 105,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.23a42aa9-b29b-44d2-9c16-12ebdd0ab2b4"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -46,7 +56,8 @@
      "title": "Tiger Mask Pilot Film",
      "url": "https://anilist.co/anime/148001",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1969"
     }
    ],
    "first": {
@@ -55,10 +66,12 @@
     "title": "Tiger Mask Pilot Film",
     "url": "https://anilist.co/anime/148001",
     "format": "SPECIAL",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1969"
    },
    "related": "spinoff",
-   "premiere": null,
+   "premiere": "1969-10-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -74,7 +87,7 @@
    "episodes": null,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2406-nP8NIct9Sci3.jpg",
-   "aired": 2860,
+   "aired": 2861,
    "services": [],
    "dub": null,
    "note": "Starts at episode 2773",

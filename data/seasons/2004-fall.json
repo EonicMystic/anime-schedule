@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2004,
  "label": "Fall 2004",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,10 @@
   "tb": {
    "name": "Tubi",
    "color": "#7408ff"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -52,6 +56,10 @@
     "pv",
     "nf"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/bleach",
+    "dp": "https://www.disneyplus.com/en-gb/series/bleach/6g48QKlgQdWK"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -96,6 +104,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/gankutsuou"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -120,6 +131,10 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/school-rumble",
+    "cr": "https://www.crunchyroll.com/school-rumble"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -145,6 +160,12 @@
     "tb",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/yu-gi-oh-gx",
+    "hu": "http://www.hulu.com/yu-gi-oh-gx",
+    "tb": "https://tubitv.com/series/3455/yu_gi_oh_gx",
+    "pv": "https://www.amazon.com/dp/B07KMP7GDN/"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -154,7 +175,8 @@
      "title": "Yu-Gi-Oh!",
      "url": "https://anilist.co/anime/481",
      "format": "TV",
-     "episodes": 224
+     "episodes": 224,
+     "start": "2000-04-18"
     }
    ],
    "first": {
@@ -163,7 +185,8 @@
     "title": "Yu-Gi-Oh!",
     "url": "https://anilist.co/anime/481",
     "format": "TV",
-    "episodes": 224
+    "episodes": 224,
+    "start": "2000-04-18"
    },
    "related": "sequel",
    "extras": [
@@ -173,7 +196,8 @@
      "title": "Yu☆Gi☆Oh! Duel Monsters: Battle City Special",
      "url": "https://anilist.co/anime/5458",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-01-01"
     },
     {
      "id": 1894,
@@ -181,7 +205,8 @@
      "title": "Yu-Gi-Oh! The Movie: Pyramid of Light",
      "url": "https://anilist.co/anime/1894",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2004-08-13"
     }
    ],
    "est": false,
@@ -201,7 +226,12 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx240-YaEXxztQRFix.jpg",
    "aired": 12,
-   "services": [],
+   "services": [
+    "ov"
+   ],
+   "links": {
+    "ov": "https://oceanveil.net/anime_titles/320"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -225,6 +255,10 @@
     "hu",
     "hd"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/rozen-maiden",
+    "hd": "https://www.hidive.com/tv/rozen-maiden"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -248,6 +282,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/desert-punk",
+    "cr": "https://www.crunchyroll.com/desert-punk"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -310,6 +348,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/G60X904VR/my-hime"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -332,6 +373,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/yakitate-japan"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -355,6 +399,10 @@
     "cr",
     "nf"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/mobile-suit-gundam-seed-destiny",
+    "nf": "https://www.netflix.com/title/81724493"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -364,7 +412,8 @@
      "title": "Mobile Suit Gundam Seed",
      "url": "https://anilist.co/anime/93",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2002-10-05"
     }
    ],
    "first": {
@@ -373,7 +422,8 @@
     "title": "Mobile Suit Gundam Seed",
     "url": "https://anilist.co/anime/93",
     "format": "TV",
-    "episodes": 50
+    "episodes": 50,
+    "start": "2002-10-05"
    },
    "related": "sequel",
    "extras": [
@@ -383,7 +433,8 @@
      "title": "Mobile Suit Gundam Seed MSV Astray",
      "url": "https://anilist.co/anime/864",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2004-03-01"
     },
     {
      "id": 2298,
@@ -391,7 +442,8 @@
      "title": "Mobile Suit Gundam Seed: After-Phase Between the Stars",
      "url": "https://anilist.co/anime/2298",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2004-03-26"
     }
    ],
    "est": false,
@@ -415,6 +467,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/gakuen-alice",
+    "cr": "https://www.crunchyroll.com/gakuen-alice"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -434,7 +490,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx143-RcqeTmjW0Amu.jpg",
    "aired": 12,
-   "services": [],
+   "services": [
+    "hd"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/destiny-of-the-shrine-maiden"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -496,7 +557,12 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx297-Sg9F6AkZczuH.jpg",
    "aired": 12,
-   "services": [],
+   "services": [
+    "ov"
+   ],
+   "links": {
+    "ov": "https://oceanveil.net/anime_titles/299"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -541,6 +607,10 @@
     "pv",
     "cr"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/4135/black_jack",
+    "pv": "https://www.amazon.com/dp/B07G3HMN8D/"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -550,7 +620,8 @@
      "title": "Black Jack Specials: Inochi wo Meguru Yottsu no Kiseki",
      "url": "https://anilist.co/anime/1373",
      "format": "TV",
-     "episodes": 4
+     "episodes": 4,
+     "start": "2003-12-22"
     }
    ],
    "first": {
@@ -559,7 +630,8 @@
     "title": "Black Jack Specials: Inochi wo Meguru Yottsu no Kiseki",
     "url": "https://anilist.co/anime/1373",
     "format": "TV",
-    "episodes": 4
+    "episodes": 4,
+    "start": "2003-12-22"
    },
    "related": "sequel",
    "est": false,
@@ -579,7 +651,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/125.jpg",
    "aired": 13,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.82cb1e9d-4ef8-4122-afcd-40b9bc98cf57"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -603,6 +680,9 @@
     "tb",
     "hd"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/2417/utakata"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -645,6 +725,9 @@
    "services": [
     "pv"
    ],
+   "links": {
+    "pv": "https://www.amazon.co.jp/gp/video/detail/B0FKZRM6BJ"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -667,6 +750,9 @@
    "services": [
     "tb"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/1969/haruka_beyond_the_stream_of_time_a_tale_of_the_eight_guardians"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -736,7 +822,8 @@
      "title": "MegaMan NT Warrior",
      "url": "https://anilist.co/anime/1710",
      "format": "TV",
-     "episodes": 56
+     "episodes": 56,
+     "start": "2002-03-04"
     },
     {
      "id": 2108,
@@ -744,7 +831,8 @@
      "title": "MegaMan: NT Warrior AXESS",
      "url": "https://anilist.co/anime/2108",
      "format": "TV",
-     "episodes": 51
+     "episodes": 51,
+     "start": "2003-10-04"
     }
    ],
    "first": {
@@ -753,7 +841,8 @@
     "title": "MegaMan NT Warrior",
     "url": "https://anilist.co/anime/1710",
     "format": "TV",
-    "episodes": 56
+    "episodes": 56,
+    "start": "2002-03-04"
    },
    "related": "sequel",
    "est": true,
@@ -783,7 +872,8 @@
      "title": "To Heart",
      "url": "https://anilist.co/anime/472",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "1999-04-02"
     }
    ],
    "first": {
@@ -792,7 +882,8 @@
     "title": "To Heart",
     "url": "https://anilist.co/anime/472",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "1999-04-02"
    },
    "related": "sequel",
    "extras": [
@@ -802,7 +893,8 @@
      "title": "To Heart Special Mini-Episodes",
      "url": "https://anilist.co/anime/3977",
      "format": "SPECIAL",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1999-04-01"
     }
    ],
    "est": true,
@@ -872,7 +964,8 @@
      "title": "Zoids New Century/Zero",
      "url": "https://anilist.co/anime/764",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2001-01-06"
     }
    ],
    "first": {
@@ -881,7 +974,8 @@
     "title": "Zoids New Century/Zero",
     "url": "https://anilist.co/anime/764",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2001-01-06"
    },
    "related": "sequel",
    "est": true,
@@ -1038,11 +1132,32 @@
    "romaji": "Shen Diao Xia Lu II: Xiang Yang Feng Yun",
    "url": "https://myanimelist.net/anime/960",
    "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/1788/139203.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1788/139203.jpg",
    "length": 20,
    "services": [],
    "dub": null,
    "note": null,
+   "chain": [
+    {
+     "id": 959,
+     "malId": 959,
+     "title": "Legend of Condor Hero",
+     "url": "https://anilist.co/anime/959",
+     "format": "TV",
+     "episodes": 26,
+     "start": "2001-04-11"
+    }
+   ],
+   "first": {
+    "id": 959,
+    "malId": 959,
+    "title": "Legend of Condor Hero",
+    "url": "https://anilist.co/anime/959",
+    "format": "TV",
+    "episodes": 26,
+    "start": "2001-04-11"
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -1057,12 +1172,19 @@
    "romaji": "Final Approach",
    "url": "https://myanimelist.net/anime/119",
    "episodes": 13,
-   "cover": "https://cdn.myanimelist.net/images/anime/11/14607.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/11/14607.webp",
    "length": 14,
-   "services": [],
+   "services": [
+    "pv",
+    "tb"
+   ],
    "dub": null,
    "note": null,
    "est": true,
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.867255ae-4dac-48be-9579-3859fbce4ff2",
+    "tb": "https://tubitv.com/series/300009629/final-approach"
+   },
    "premiere": "2004-10-02",
    "time": "18:00",
    "weekday": 5,
@@ -1095,7 +1217,7 @@
    "romaji": "Byeolnala: Super Zuri",
    "url": "https://myanimelist.net/anime/63720",
    "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/1014/156051.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1014/156051.jpg",
    "length": 24,
    "services": [],
    "dub": null,
@@ -1121,6 +1243,10 @@
     "pv",
     "cr"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/gp/video/detail/B00C134SZC/ref=atv_me_ani_c_Kk0p5H_brws_8_19",
+    "cr": "https://www.crunchyroll.com/series/G6WE0Z9G6/elfen-lied"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1145,6 +1271,10 @@
     "cr",
     "nf"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/gantz",
+    "nf": "https://www.netflix.com/title/80133769"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1154,7 +1284,8 @@
      "title": "Gantz",
      "url": "https://anilist.co/anime/384",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2004-04-12"
     }
    ],
    "first": {
@@ -1163,7 +1294,8 @@
     "title": "Gantz",
     "url": "https://anilist.co/anime/384",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2004-04-12"
    },
    "related": "sequel",
    "est": false,
@@ -1189,9 +1321,15 @@
     "nf",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/samurai-7",
+    "nf": "https://www.netflix.com/title/70205019",
+    "cr": "https://www.crunchyroll.com/samurai-7"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "2004-06-12",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -1212,6 +1350,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/fafner"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1221,7 +1362,8 @@
      "title": "Soukyuu no Fafner: RIGHT OF LEFT - single program",
      "url": "https://anilist.co/anime/560",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2005-12-30"
     }
    ],
    "first": {
@@ -1230,7 +1372,8 @@
     "title": "Soukyuu no Fafner: RIGHT OF LEFT - single program",
     "url": "https://anilist.co/anime/560",
     "format": "SPECIAL",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2005-12-30"
    },
    "related": "sequel",
    "est": false,
@@ -1277,6 +1420,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "https://www.hulu.jp/otogi-zoshi?migrated=true"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1286,7 +1432,8 @@
      "title": "KAI DOH MARU",
      "url": "https://anilist.co/anime/1622",
      "format": "OVA",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-12-19"
     }
    ],
    "first": {
@@ -1295,7 +1442,8 @@
     "title": "KAI DOH MARU",
     "url": "https://anilist.co/anime/1622",
     "format": "OVA",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2001-12-19"
    },
    "related": "sequel",
    "est": false,
@@ -1347,7 +1495,8 @@
      "title": "Queen Millennia",
      "url": "https://anilist.co/anime/1548",
      "format": "TV",
-     "episodes": 42
+     "episodes": 42,
+     "start": "1981-04-16"
     }
    ],
    "first": {
@@ -1356,7 +1505,8 @@
     "title": "Queen Millennia",
     "url": "https://anilist.co/anime/1548",
     "format": "TV",
-    "episodes": 42
+    "episodes": 42,
+    "start": "1981-04-16"
    },
    "related": "sequel",
    "extras": [
@@ -1366,7 +1516,8 @@
      "title": "Harlock Saga: The Ring of the Nibelung",
      "url": "https://anilist.co/anime/1645",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1999-01-25"
     },
     {
      "id": 1495,
@@ -1374,7 +1525,8 @@
      "title": "Maetel Legend",
      "url": "https://anilist.co/anime/1495",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "2000-12-13"
     }
    ],
    "est": true,
@@ -1426,7 +1578,8 @@
      "title": "Monkey Turn",
      "url": "https://anilist.co/anime/2740",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2004-01-11"
     }
    ],
    "first": {
@@ -1435,7 +1588,8 @@
     "title": "Monkey Turn",
     "url": "https://anilist.co/anime/2740",
     "format": "TV",
-    "episodes": 25
+    "episodes": 25,
+    "start": "2004-01-11"
    },
    "related": "sequel",
    "est": true,
@@ -1444,6 +1598,26 @@
    "weekday": 5,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Summer 2004"
+  },
+  {
+   "id": null,
+   "malId": 57115,
+   "title": "Black Rubber Shoes 3rd Season",
+   "romaji": "Geomjeong Gomusin 3rd Season",
+   "url": "https://myanimelist.net/anime/57115",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1460/139578.jpg",
+   "length": 24,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Summer 2004"
   }
  ]

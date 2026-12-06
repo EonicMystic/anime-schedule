@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2003,
  "label": "Summer 2003",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -51,6 +55,11 @@
     "tb",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/full-metal-panic-fumoffu",
+    "cr": "https://www.crunchyroll.com/full-metal-panic-fumoffu",
+    "tb": "https://tubitv.com/series/2377/full_metal_panic_fumoffu"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -60,7 +69,8 @@
      "title": "Full Metal Panic!",
      "url": "https://anilist.co/anime/71",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2002-01-08"
     },
     {
      "id": 73,
@@ -68,7 +78,8 @@
      "title": "Full Metal Panic! The Second Raid",
      "url": "https://anilist.co/anime/73",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2005-07-14"
     }
    ],
    "first": {
@@ -77,7 +88,8 @@
     "title": "Full Metal Panic!",
     "url": "https://anilist.co/anime/71",
     "format": "TV",
-    "episodes": 24
+    "episodes": 24,
+    "start": "2002-01-08"
    },
    "related": "spinoff",
    "est": false,
@@ -117,7 +129,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx133-jsmCU1ZXlD7s.png",
    "aired": 12,
-   "services": [],
+   "services": [
+    "ov"
+   ],
+   "links": {
+    "ov": "https://oceanveil.net/anime_titles/324"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -141,6 +158,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/please-twins",
+    "cr": "https://www.crunchyroll.com/please-twins"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -150,7 +171,8 @@
      "title": "Please☆Teacher!",
      "url": "https://anilist.co/anime/195",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2002-01-10"
     }
    ],
    "first": {
@@ -159,7 +181,8 @@
     "title": "Please☆Teacher!",
     "url": "https://anilist.co/anime/195",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2002-01-10"
    },
    "related": "spinoff",
    "extras": [
@@ -169,7 +192,8 @@
      "title": "Please☆Teacher: Marie Love Theater",
      "url": "https://anilist.co/anime/7474",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-10-25"
     }
    ],
    "est": false,
@@ -233,9 +257,14 @@
     "hu",
     "hd"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/popotan",
+    "hd": "https://www.hidive.com/tv/popotan"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "2003-07-18",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -284,7 +313,8 @@
      "title": "HAPPY☆LESSON (TV)",
      "url": "https://anilist.co/anime/260",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2002-04-01"
     }
    ],
    "first": {
@@ -293,7 +323,8 @@
     "title": "HAPPY☆LESSON (TV)",
     "url": "https://anilist.co/anime/260",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2002-04-01"
    },
    "related": "sequel",
    "extras": [
@@ -303,7 +334,8 @@
      "title": "HAPPY☆LESSON: Hoka Hoka★Kanna to Futari Kiri",
      "url": "https://anilist.co/anime/7579",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-12-13"
     }
    ],
    "est": true,
@@ -425,7 +457,7 @@
    "romaji": "Nezha Chuanqi",
    "url": "https://myanimelist.net/anime/39936",
    "episodes": 52,
-   "cover": "https://cdn.myanimelist.net/images/anime/1396/101385.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1396/101385.webp",
    "length": 22,
    "services": [],
    "dub": null,
@@ -444,7 +476,7 @@
    "romaji": "Suhoyojeong Michel",
    "url": "https://myanimelist.net/anime/4801",
    "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/8/9197.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/8/9197.webp",
    "length": 25,
    "services": [],
    "dub": null,
@@ -489,6 +521,9 @@
     "hd",
     "cr"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/kinos-journey"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -498,7 +533,8 @@
      "title": "Kino no Tabi: Nanika wo Suru Tame ni -life goes on.-",
      "url": "https://anilist.co/anime/1379",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2005-02-19"
     }
    ],
    "first": {
@@ -507,7 +543,8 @@
     "title": "Kino no Tabi: Nanika wo Suru Tame ni -life goes on.-",
     "url": "https://anilist.co/anime/1379",
     "format": "MOVIE",
-    "episodes": 1
+    "episodes": 1,
+    "start": "2005-02-19"
    },
    "related": "sequel",
    "est": false,
@@ -532,6 +569,9 @@
     "pv",
     "cr"
    ],
+   "links": {
+    "pv": "https://www.amazon.de/gp/video/detail/amzn1.dv.gti.a8580322-6b26-400e-a3fe-e5fa827b9560?autoplay=0&ref_=atv_cf_strg_wb"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -556,6 +596,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/last-exile",
+    "cr": "https://www.crunchyroll.com/last-exile"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -605,6 +649,12 @@
     "tb",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/sonic-x",
+    "nf": "https://www.netflix.com/title/60036794",
+    "tb": "https://tubitv.com/series/2100/sonic_x",
+    "pv": "https://www.amazon.com/Chaos-Control-Freaks/dp/B07HKS8PHG/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -628,6 +678,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GMEHME7KW/dnangel"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -651,6 +704,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/scrapped-princess"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -697,6 +753,11 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/kaleido-star",
+    "cr": "https://www.crunchyroll.com/kaleido-star",
+    "pv": "https://www.primevideo.com/detail/0HOMSFBN5N0AS5RDDO8XT7GT6V/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -720,6 +781,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GMEHMENP7/ninja-scroll-the-series"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -729,7 +793,8 @@
      "title": "Ninja Scroll",
      "url": "https://anilist.co/anime/617",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1993-06-05"
     }
    ],
    "first": {
@@ -738,7 +803,8 @@
     "title": "Ninja Scroll",
     "url": "https://anilist.co/anime/617",
     "format": "MOVIE",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1993-06-05"
    },
    "related": "sequel",
    "est": false,
@@ -762,6 +828,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/air-master"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -794,7 +863,8 @@
      "title": "Atom: The Beginning",
      "url": "https://anilist.co/anime/21830",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2017-04-15"
     }
    ],
    "first": {
@@ -803,7 +873,8 @@
     "title": "Atom: The Beginning",
     "url": "https://anilist.co/anime/21830",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2017-04-15"
    },
    "related": "sequel",
    "est": true,
@@ -849,6 +920,10 @@
     "hu",
     "pv"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/mythical-detective-loki-ragnarok",
+    "pv": "https://www.amazon.com/gp/video/detail/B00C138812/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -874,6 +949,11 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B07WP6ZMGD/",
+    "cr": "https://www.crunchyroll.com/ultra-maniac",
+    "rc": "https://www.retrocrush.tv/series/011059s/ultra-maniac-(dubbed)"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -898,6 +978,9 @@
     "rc",
     "cr"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/023425s/stellvia"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -944,6 +1027,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/gad-guard"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1079,7 +1165,8 @@
      "title": "Mistin",
      "url": "https://anilist.co/anime/20858",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2001-10-13"
     },
     {
      "id": 20857,
@@ -1087,7 +1174,8 @@
      "title": "Kasumin 2nd Series",
      "url": "https://anilist.co/anime/20857",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2002-10-05"
     }
    ],
    "first": {
@@ -1096,7 +1184,8 @@
     "title": "Mistin",
     "url": "https://anilist.co/anime/20858",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2001-10-13"
    },
    "related": "sequel",
    "est": true,
@@ -1147,6 +1236,46 @@
    "weekday": 3,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Spring 2003"
+  },
+  {
+   "id": null,
+   "malId": 1683,
+   "title": "Di Gi Charat Nyo",
+   "romaji": "Di Gi Charat Nyo",
+   "url": "https://myanimelist.net/anime/1683",
+   "episodes": 104,
+   "cover": "https://cdn.myanimelist.net/images/anime/1846/133810.jpg",
+   "length": 12,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2003-04-05",
+   "time": "18:30",
+   "weekday": 5,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 2003"
+  },
+  {
+   "id": null,
+   "malId": 5129,
+   "title": "Zentrix",
+   "romaji": "Jikuu Boukenki Zentrix",
+   "url": "https://myanimelist.net/anime/5129",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/4/10050.jpg",
+   "length": 25,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": true,
+   "premiere": "2003-04-04",
+   "time": "18:00",
+   "weekday": 4,
+   "upcoming": [],
+   "status": null,
    "continuing": "Spring 2003"
   }
  ]

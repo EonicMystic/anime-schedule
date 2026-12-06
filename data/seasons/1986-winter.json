@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 1986,
  "label": "Winter 1986",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -16,6 +16,10 @@
   "hu": {
    "name": "Hulu",
    "color": "#1ce783"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -33,9 +37,14 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/dragon-ball",
+    "cr": "https://www.crunchyroll.com/dragon-ball"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1986-02-26",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -153,10 +162,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b714-J770J3curufA.jpg",
    "aired": 86,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLhGamQZtJ7K8YgHGXIBnvJfeyNtJRU_ms"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1985-10-20",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -177,9 +192,13 @@
    "services": [
     "pv"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/Murmurs-Of-The-Devil/dp/B0946KYQLD/ref=sr_1_2?crid=2UWINNMQTFKQY&"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1985-10-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

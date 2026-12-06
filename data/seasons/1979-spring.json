@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1979,
  "label": "Spring 1979",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -12,6 +12,18 @@
   "nf": {
    "name": "Netflix",
    "color": "#e50914"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "hu": {
+   "name": "Hulu",
+   "color": "#1ce783"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   }
  },
  "shows": [
@@ -29,6 +41,10 @@
     "nf",
     "cr"
    ],
+   "links": {
+    "nf": "https://www.netflix.com/watch/80124040",
+    "cr": "https://www.crunchyroll.com/mobile-suit-gundam"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -38,7 +54,8 @@
      "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
      "url": "https://anilist.co/anime/108039",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2019-04-29"
     }
    ],
    "first": {
@@ -47,10 +64,12 @@
     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
     "url": "https://anilist.co/anime/108039",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2019-04-29"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1979-04-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -67,10 +86,16 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx4690-PUFrRzqQtPSd.jpg",
    "aired": 50,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.29adfa9f-0d98-472c-8935-2b28d722d389"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1979-03-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -87,10 +112,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b3444-8dXzcjNcyDpL.png",
    "aired": 50,
-   "services": [],
+   "services": [
+    "tb"
+   ],
+   "links": {
+    "tb": "https://tubitv.com/series/300014357/the-ultraman/season-1"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1979-04-04",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -177,7 +208,8 @@
      "title": "Seton Animal Chronicles",
      "url": "https://anilist.co/anime/7845",
      "format": "TV",
-     "episodes": 45
+     "episodes": 45,
+     "start": "1989-10-14"
     }
    ],
    "first": {
@@ -186,7 +218,8 @@
     "title": "Seton Animal Chronicles",
     "url": "https://anilist.co/anime/7845",
     "format": "TV",
-    "episodes": 45
+    "episodes": 45,
+    "start": "1989-10-14"
    },
    "related": "spinoff",
    "premiere": null,
@@ -216,7 +249,8 @@
      "title": "Kyojin no Hoshi",
      "url": "https://anilist.co/anime/5834",
      "format": "TV",
-     "episodes": 182
+     "episodes": 182,
+     "start": "1968-03-30"
     },
     {
      "id": 15875,
@@ -224,7 +258,8 @@
      "title": "Shin Kyojin no Hoshi",
      "url": "https://anilist.co/anime/15875",
      "format": "TV",
-     "episodes": 52
+     "episodes": 52,
+     "start": "1977-10-01"
     }
    ],
    "first": {
@@ -233,7 +268,8 @@
     "title": "Kyojin no Hoshi",
     "url": "https://anilist.co/anime/5834",
     "format": "TV",
-    "episodes": 182
+    "episodes": 182,
+    "start": "1968-03-30"
    },
    "related": "sequel",
    "extras": [
@@ -243,7 +279,8 @@
      "title": "Kyojin no Hoshi: Chizome no Kesshousen",
      "url": "https://anilist.co/anime/17441",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1969-07-26"
     },
     {
      "id": 17443,
@@ -251,7 +288,8 @@
      "title": "Kyojin no Hoshi: Ike Ike Hyuuma",
      "url": "https://anilist.co/anime/17443",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1969-12-20"
     },
     {
      "id": 17445,
@@ -259,7 +297,8 @@
      "title": "Kyojin no Hoshi: Dai League Ball",
      "url": "https://anilist.co/anime/17445",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1970-03-21"
     },
     {
      "id": 17447,
@@ -267,7 +306,8 @@
      "title": "Kyojin no Hoshi: Shukumei no Taiketsu",
      "url": "https://anilist.co/anime/17447",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1970-08-01"
     }
    ],
    "premiere": null,
@@ -304,12 +344,39 @@
    "romaji": "Doraemon (1979)",
    "url": "https://myanimelist.net/anime/2471",
    "episodes": 1787,
-   "cover": "https://cdn.myanimelist.net/images/anime/3/3953.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/3/3953.jpg",
    "length": 11,
-   "services": [],
+   "services": [
+    "pv"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "chain": [
+    {
+     "id": 501,
+     "malId": 501,
+     "title": "Doraemon",
+     "url": "https://anilist.co/anime/501",
+     "format": "TV",
+     "episodes": 26,
+     "start": "1973-04-01"
+    }
+   ],
+   "first": {
+    "id": 501,
+    "malId": 501,
+    "title": "Doraemon",
+    "url": "https://anilist.co/anime/501",
+    "format": "TV",
+    "episodes": 26,
+    "start": "1973-04-01"
+   },
+   "related": "sequel",
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e76b7e10-5a52-4a92-9dc1-0ae6febf9aff"
+   },
+   "premiere": "1979-04-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -336,7 +403,8 @@
      "title": "Konnichiwa Anne: Before Green Gables",
      "url": "https://anilist.co/anime/5494",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "2009-04-05"
     }
    ],
    "first": {
@@ -345,7 +413,8 @@
     "title": "Konnichiwa Anne: Before Green Gables",
     "url": "https://anilist.co/anime/5494",
     "format": "TV",
-    "episodes": 39
+    "episodes": 39,
+    "start": "2009-04-05"
    },
    "related": "sequel",
    "premiere": null,
@@ -366,10 +435,18 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b2230-eiNFhWajivaS.jpg",
    "aired": 50,
-   "services": [],
+   "services": [
+    "hu",
+    "tb"
+   ],
+   "links": {
+    "hu": "https://www.hulu.com/watch/ccf74865-b56a-4b40-9180-b348afaca30b",
+    "tb": "https://tubitv.com/series/300019824/angel"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1979-02-09",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -397,7 +474,8 @@
      "title": "Time Fighters",
      "url": "https://anilist.co/anime/3915",
      "format": "TV",
-     "episodes": 61
+     "episodes": 61,
+     "start": "1975-10-04"
     }
    ],
    "first": {
@@ -406,7 +484,8 @@
     "title": "Time Fighters",
     "url": "https://anilist.co/anime/3915",
     "format": "TV",
-    "episodes": 61
+    "episodes": 61,
+    "start": "1975-10-04"
    },
    "related": "spinoff",
    "extras": [
@@ -416,7 +495,8 @@
      "title": "Time Bokan Series: Yatterman",
      "url": "https://anilist.co/anime/3008",
      "format": "TV",
-     "episodes": 108
+     "episodes": 108,
+     "start": "1977-01-01"
     }
    ],
    "premiere": null,

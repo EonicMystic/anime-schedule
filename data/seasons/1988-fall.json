@@ -3,8 +3,17 @@
  "season": "Fall",
  "year": 1988,
  "label": "Fall 1988",
- "updated": "2026-12-01T04:56-0600",
- "services": {},
+ "updated": "2026-12-06T05:21-0600",
+ "services": {
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
+  }
+ },
  "shows": [
   {
    "id": 1093,
@@ -16,10 +25,16 @@
    "length": 26,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b1093-oNUjFBdNsYlU.jpg",
    "aired": 136,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/c/Oishinbo/videos"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1988-10-17",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -36,10 +51,16 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1960-ueSmUxBXWuFK.jpg",
    "aired": null,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/channel/UCfdaUfp87XteaYEoQhljKXQ"
+   },
    "dub": null,
    "note": "Starts at episode 1602",
-   "premiere": null,
+   "premiere": "1988-10-03",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -56,7 +77,12 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/4061.jpg",
    "aired": 23,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.52bb5d4d-f684-fab2-5aa8-751b7756877d"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -66,7 +92,8 @@
      "title": "Grimm's Fairy Tale Classics",
      "url": "https://anilist.co/anime/4060",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "1987-10-21"
     }
    ],
    "first": {
@@ -75,10 +102,12 @@
     "title": "Grimm's Fairy Tale Classics",
     "url": "https://anilist.co/anime/4060",
     "format": "TV",
-    "episodes": 24
+    "episodes": 24,
+    "start": "1987-10-21"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1988-10-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -165,7 +194,8 @@
      "title": "Topo Gigio",
      "url": "https://anilist.co/anime/4584",
      "format": "TV",
-     "episodes": 21
+     "episodes": 21,
+     "start": "1988-04-27"
     }
    ],
    "first": {
@@ -174,7 +204,8 @@
     "title": "Topo Gigio",
     "url": "https://anilist.co/anime/4584",
     "format": "TV",
-    "episodes": 21
+    "episodes": 21,
+    "start": "1988-04-27"
    },
    "related": "sequel",
    "premiere": null,
@@ -191,7 +222,7 @@
    "romaji": "3 Choume no Tama: Uchi no Tama Shirimasen ka?",
    "url": "https://myanimelist.net/anime/2467",
    "episodes": 36,
-   "cover": "https://cdn.myanimelist.net/images/anime/9/74055.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/9/74055.jpg",
    "length": 23,
    "services": [],
    "dub": null,
@@ -222,6 +253,46 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Summer 1988"
+  },
+  {
+   "id": null,
+   "malId": 17092,
+   "title": "Dallyeola Hani",
+   "romaji": "Dallyeola Hani",
+   "url": "https://myanimelist.net/anime/17092",
+   "episodes": 13,
+   "cover": "https://cdn.myanimelist.net/images/anime/4/45712.jpg",
+   "length": 29,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Summer 1988"
+  },
+  {
+   "id": null,
+   "malId": 8520,
+   "title": "Biriken",
+   "romaji": "Biriken",
+   "url": "https://myanimelist.net/anime/8520",
+   "episodes": 32,
+   "cover": "https://cdn.myanimelist.net/images/anime/7/23069.jpg",
+   "length": 13,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Summer 1988"
   }
  ]

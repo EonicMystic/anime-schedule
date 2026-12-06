@@ -3,11 +3,15 @@
  "season": "Summer",
  "year": 1985,
  "label": "Summer 1985",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
   },
   "rc": {
    "name": "RetroCrush",
@@ -29,9 +33,14 @@
     "rc",
     "cr"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/details/DMR00004121/Dirty-Pair",
+    "cr": "https://www.crunchyroll.com/dirty-pair"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1985-07-15",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -51,9 +60,13 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/025403s/magical-emi,-the-magic-star"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1985-06-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -93,6 +106,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/mobile-suit-zeta-gundam"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -102,7 +118,8 @@
      "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
      "url": "https://anilist.co/anime/108039",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2019-04-29"
     },
     {
      "id": 80,
@@ -110,7 +127,8 @@
      "title": "Mobile Suit Gundam",
      "url": "https://anilist.co/anime/80",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1979-04-07"
     }
    ],
    "first": {
@@ -119,10 +137,12 @@
     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
     "url": "https://anilist.co/anime/108039",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2019-04-29"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1985-03-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -140,10 +160,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1065-kwtHZDN5cAOG.jpg",
    "aired": 101,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.1ea9f79b-f019-fda2-9f3a-262dc5c16171"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1985-03-24",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -165,9 +191,14 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/dancouga-super-beast-machine-god",
+    "rc": "https://www.retrocrush.tv/series/011356s/dancouga%3A-super-beast-machine-god"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1985-04-05",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -248,10 +279,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/2805.jpg",
    "aired": 39,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40b9af57-9728-9946-4851-dbfe6be19849"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1985-04-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -278,6 +315,76 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Spring 1985"
+  },
+  {
+   "id": null,
+   "malId": 7981,
+   "title": "Obake no Q-tarou (1985)",
+   "romaji": "Obake no Q-tarou (1985)",
+   "url": "https://myanimelist.net/anime/7981",
+   "episodes": 510,
+   "cover": "https://cdn.myanimelist.net/images/anime/1380/155113.jpg",
+   "length": 15,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 1547,
+     "malId": 1547,
+     "title": "Obake no Q-tarou",
+     "url": "https://anilist.co/anime/1547",
+     "format": "TV",
+     "episodes": 96,
+     "start": "1965-08-29"
+    },
+    {
+     "id": 7980,
+     "malId": 7980,
+     "title": "Shin Obake no Q-tarou",
+     "url": "https://anilist.co/anime/7980",
+     "format": "TV",
+     "episodes": 70,
+     "start": "1971-09-01"
+    }
+   ],
+   "first": {
+    "id": 1547,
+    "malId": 1547,
+    "title": "Obake no Q-tarou",
+    "url": "https://anilist.co/anime/1547",
+    "format": "TV",
+    "episodes": 96,
+    "start": "1965-08-29"
+   },
+   "related": "sequel",
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Spring 1985"
+  },
+  {
+   "id": null,
+   "malId": 3434,
+   "title": "Bumpety Boo",
+   "romaji": "Hey! Bumboo",
+   "url": "https://myanimelist.net/anime/3434",
+   "episodes": 130,
+   "cover": "https://cdn.myanimelist.net/images/anime/1607/156050.jpg",
+   "length": 10,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Spring 1985"
   }
  ]

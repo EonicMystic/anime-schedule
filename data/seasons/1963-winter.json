@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 1963,
  "label": "Winter 1963",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "rc": {
    "name": "RetroCrush",
@@ -24,6 +24,9 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/details/DMR00001413/Astro-Boy-(1963)"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -33,7 +36,8 @@
      "title": "Atom: The Beginning",
      "url": "https://anilist.co/anime/21830",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2017-04-15"
     }
    ],
    "first": {
@@ -42,10 +46,12 @@
     "title": "Atom: The Beginning",
     "url": "https://anilist.co/anime/21830",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2017-04-15"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "1963-01-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

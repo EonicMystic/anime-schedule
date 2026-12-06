@@ -3,11 +3,15 @@
  "season": "Fall",
  "year": 2001,
  "label": "Fall 2001",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
+  },
+  "nf": {
+   "name": "Netflix",
+   "color": "#e50914"
   },
   "hd": {
    "name": "HIDIVE",
@@ -45,6 +49,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/hellsing",
+    "cr": "https://www.crunchyroll.com/hellsing"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -67,6 +75,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://crunchyroll.com/series/G79H23V91/the-prince-of-tennis"
+   },
    "dub": {
     "premiere": "2021-10-10",
     "time": "16:00"
@@ -93,6 +104,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/hikaru-no-go",
+    "cr": "https://www.crunchyroll.com/hikaru-no-go"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -136,9 +151,14 @@
     "hu",
     "hd"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/mahoromatic-automatic-maiden",
+    "hd": "https://www.hidive.com/tv/mahoromatic-automatic-maiden"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "2001-10-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -159,6 +179,9 @@
     "cr",
     "pv"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/x"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -168,7 +191,8 @@
      "title": "Tokyo BABYLON",
      "url": "https://anilist.co/anime/1043",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1992-10-21"
     }
    ],
    "first": {
@@ -177,7 +201,8 @@
     "title": "Tokyo BABYLON",
     "url": "https://anilist.co/anime/1043",
     "format": "OVA",
-    "episodes": 2
+    "episodes": 2,
+    "start": "1992-10-21"
    },
    "related": "sequel",
    "est": false,
@@ -200,6 +225,9 @@
    "services": [
     "pv"
    ],
+   "links": {
+    "pv": "https://www.primevideo.com/-/es/detail/0FR9VXBHF7L33IYJGWSOTVKTHZ/ref=atv_sr_fle_c_Tn74RA_45_1_2?sr=1-45&pageTypeIdSource=ASIN&pageTypeId=B096Y7LZQC&qid=1702543506718"
+   },
    "dub": null,
    "note": null,
    "est": true,
@@ -243,6 +271,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/vandread",
+    "cr": "https://www.crunchyroll.com/vandread"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -252,7 +284,8 @@
      "title": "Vandread",
      "url": "https://anilist.co/anime/180",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2000-10-03"
     }
    ],
    "first": {
@@ -261,7 +294,8 @@
     "title": "Vandread",
     "url": "https://anilist.co/anime/180",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2000-10-03"
    },
    "related": "sequel",
    "est": false,
@@ -285,6 +319,10 @@
     "rc",
     "cr"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/017699s/cyborg-009:-the-cyborg-soldier",
+    "cr": "https://www.crunchyroll.com/cyborg-009-the-cyborg-soldier"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -327,6 +365,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/a-little-snow-fairy-sugar"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -389,6 +430,9 @@
    "services": [
     "tb"
    ],
+   "links": {
+    "tb": "https://tubitv.com/series/300006466/angel-tales"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -431,6 +475,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GREXH8DQ2/zaion-i-wish-you-were-here"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -453,6 +500,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/magical-play"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -482,7 +532,8 @@
      "title": "Crush Gear Nitro",
      "url": "https://anilist.co/anime/7048",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2003-02-02"
     }
    ],
    "first": {
@@ -491,7 +542,8 @@
     "title": "Crush Gear Nitro",
     "url": "https://anilist.co/anime/7048",
     "format": "TV",
-    "episodes": 50
+    "episodes": 50,
+    "start": "2003-02-02"
    },
    "related": "spinoff",
    "est": true,
@@ -523,7 +575,8 @@
      "title": "Project ARMS",
      "url": "https://anilist.co/anime/1492",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2001-04-07"
     }
    ],
    "first": {
@@ -532,7 +585,8 @@
     "title": "Project ARMS",
     "url": "https://anilist.co/anime/1492",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2001-04-07"
    },
    "related": "sequel",
    "est": false,
@@ -557,6 +611,11 @@
     "tb",
     "rc"
    ],
+   "links": {
+    "pv": "https://www.amazon.com/dp/B07PHPBLDF/",
+    "tb": "https://tubitv.com/series/4536/fighting_foodons",
+    "rc": "https://www.retrocrush.tv/series/008532s/fighting-foodons"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -686,7 +745,8 @@
      "title": "Nanchatte Vampiyan",
      "url": "https://anilist.co/anime/4420",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1999"
     }
    ],
    "first": {
@@ -695,7 +755,8 @@
     "title": "Nanchatte Vampiyan",
     "url": "https://anilist.co/anime/4420",
     "format": "SPECIAL",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1999"
    },
    "related": "sequel",
    "est": false,
@@ -732,7 +793,7 @@
    "romaji": "A-jang.com",
    "url": "https://myanimelist.net/anime/9433",
    "episodes": 13,
-   "cover": "https://cdn.myanimelist.net/images/anime/1166/99139.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1166/99139.webp",
    "length": 25,
    "services": [],
    "dub": null,
@@ -758,6 +819,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/fruits-basket",
+    "cr": "https://www.crunchyroll.com/fruits-basket-2001"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -778,7 +843,16 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx154-hSYv4EtcBE1p.png",
    "aired": 64,
-   "services": [],
+   "services": [
+    "nf",
+    "tb",
+    "pv"
+   ],
+   "links": {
+    "nf": "https://www.netflix.com/",
+    "tb": "https://tubitv.com/series/4875/shaman-king-espa-ol/season-1",
+    "pv": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.60ba5b67-e53b-1358-de8f-fe8ac94b49d0"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -809,7 +883,8 @@
      "title": "Baki the Grappler",
      "url": "https://anilist.co/anime/287",
      "format": "TV",
-     "episodes": 24
+     "episodes": 24,
+     "start": "2001-01-09"
     }
    ],
    "first": {
@@ -818,7 +893,8 @@
     "title": "Baki the Grappler",
     "url": "https://anilist.co/anime/287",
     "format": "TV",
-    "episodes": 24
+    "episodes": 24,
+    "start": "2001-01-09"
    },
    "related": "sequel",
    "est": true,
@@ -842,6 +918,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GQWH0M4DM/s-cry-ed"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -934,6 +1013,46 @@
    "weekday": 6,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Summer 2001"
+  },
+  {
+   "id": null,
+   "malId": 3772,
+   "title": "Cubix",
+   "romaji": "Saiko Robot Kombock",
+   "url": "https://myanimelist.net/anime/3772",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/4/20756.jpg",
+   "length": 24,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Summer 2001"
+  },
+  {
+   "id": null,
+   "malId": 32580,
+   "title": "Uniminipet",
+   "romaji": "Uniminipet",
+   "url": "https://myanimelist.net/anime/32580",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/2/78218.jpg",
+   "length": 21,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Summer 2001"
   }
  ]

@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1986,
  "label": "Spring 1986",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -35,7 +35,8 @@
      "title": "Prelude Maison Ikkoku: Meguru Haru no Sakura no you ni...",
      "url": "https://anilist.co/anime/3484",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1992-06-25"
     }
    ],
    "first": {
@@ -44,7 +45,8 @@
     "title": "Prelude Maison Ikkoku: Meguru Haru no Sakura no you ni...",
     "url": "https://anilist.co/anime/3484",
     "format": "SPECIAL",
-    "episodes": 1
+    "episodes": 1,
+    "start": "1992-06-25"
    },
    "related": "sequel",
    "premiere": null,
@@ -67,6 +69,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/mobile-suit-gundam-zz"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -76,7 +81,8 @@
      "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
      "url": "https://anilist.co/anime/108039",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2019-04-29"
     },
     {
      "id": 80,
@@ -84,7 +90,8 @@
      "title": "Mobile Suit Gundam",
      "url": "https://anilist.co/anime/80",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1979-04-07"
     },
     {
      "id": 85,
@@ -92,7 +99,8 @@
      "title": "Mobile Suit Zeta Gundam",
      "url": "https://anilist.co/anime/85",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "1985-03-02"
     }
    ],
    "first": {
@@ -101,7 +109,8 @@
     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
     "url": "https://anilist.co/anime/108039",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2019-04-29"
    },
    "related": "sequel",
    "extras": [
@@ -111,10 +120,12 @@
      "title": "Mobile Suit Gundam III: Encounters in Space",
      "url": "https://anilist.co/anime/1092",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1982-03-13"
     }
    ],
-   "premiere": null,
+   "premiere": "1986-03-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -281,7 +292,8 @@
      "title": "Manga Hajimete Monogatari",
      "url": "https://anilist.co/anime/10135",
      "format": "TV",
-     "episodes": 305
+     "episodes": 305,
+     "start": "1978-05-06"
     },
     {
      "id": 10136,
@@ -289,7 +301,8 @@
      "title": "Manga Doushite Monogatari",
      "url": "https://anilist.co/anime/10136",
      "format": "TV",
-     "episodes": 100
+     "episodes": 100,
+     "start": "1984-04-07"
     }
    ],
    "first": {
@@ -298,7 +311,8 @@
     "title": "Manga Hajimete Monogatari",
     "url": "https://anilist.co/anime/10135",
     "format": "TV",
-    "episodes": 305
+    "episodes": 305,
+    "start": "1978-05-06"
    },
    "related": "sequel",
    "premiere": null,
@@ -322,9 +336,14 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/dragon-ball",
+    "cr": "https://www.crunchyroll.com/dragon-ball"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1986-02-26",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

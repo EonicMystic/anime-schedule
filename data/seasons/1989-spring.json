@@ -3,15 +3,23 @@
  "season": "Spring",
  "year": 1989,
  "label": "Spring 1989",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
   },
+  "nf": {
+   "name": "Netflix",
+   "color": "#e50914"
+  },
   "hu": {
    "name": "Hulu",
    "color": "#1ce783"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -28,6 +36,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/dragon-ball-z"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -37,7 +48,8 @@
      "title": "Dragon Ball",
      "url": "https://anilist.co/anime/223",
      "format": "TV",
-     "episodes": 153
+     "episodes": 153,
+     "start": "1986-02-26"
     }
    ],
    "first": {
@@ -46,7 +58,8 @@
     "title": "Dragon Ball",
     "url": "https://anilist.co/anime/223",
     "format": "TV",
-    "episodes": 153
+    "episodes": 153,
+    "start": "1986-02-26"
    },
    "related": "sequel",
    "extras": [
@@ -56,10 +69,12 @@
      "title": "Dragon Ball Specials",
      "url": "https://anilist.co/anime/2520",
      "format": "SPECIAL",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1988-06"
     }
    ],
-   "premiere": null,
+   "premiere": "1989-04-26",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -79,9 +94,13 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/ranma-12"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1989-04-15",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -168,7 +187,8 @@
      "title": "Transformers The Headmasters",
      "url": "https://anilist.co/anime/925",
      "format": "TV",
-     "episodes": 35
+     "episodes": 35,
+     "start": "1987-07-03"
     },
     {
      "id": 924,
@@ -176,7 +196,8 @@
      "title": "Transformers Super-God Masterforce",
      "url": "https://anilist.co/anime/924",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1988-04-12"
     }
    ],
    "first": {
@@ -185,7 +206,8 @@
     "title": "Transformers The Headmasters",
     "url": "https://anilist.co/anime/925",
     "format": "TV",
-    "episodes": 35
+    "episodes": 35,
+    "start": "1987-07-03"
    },
    "related": "sequel",
    "premiere": null,
@@ -205,10 +227,16 @@
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx8194-AIrsu7iVulsr.png",
    "aired": 42,
-   "services": [],
+   "services": [
+    "nf"
+   ],
+   "links": {
+    "nf": "https://www.netflix.com/title/81400498"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1989-04-15",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -225,10 +253,16 @@
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2818-qeiEiTIzzCjE.png",
    "aired": 41,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLxSscENEp7JjuFGSZR8N3SEYTVStToEcF"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1989-04-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -315,7 +349,8 @@
      "title": "Bikkuriman",
      "url": "https://anilist.co/anime/3909",
      "format": "TV",
-     "episodes": 75
+     "episodes": 75,
+     "start": "1987-10-11"
     }
    ],
    "first": {
@@ -324,7 +359,8 @@
     "title": "Bikkuriman",
     "url": "https://anilist.co/anime/3909",
     "format": "TV",
-    "episodes": 75
+    "episodes": 75,
+    "start": "1987-10-11"
    },
    "related": "sequel",
    "extras": [
@@ -334,7 +370,8 @@
      "title": "Bikkuriman: Daiichiji Seima Taisen",
      "url": "https://anilist.co/anime/10203",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1988-03-12"
     },
     {
      "id": 10200,
@@ -342,7 +379,8 @@
      "title": "Bikkuriman: Muen Zone no Hihou",
      "url": "https://anilist.co/anime/10200",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1988-07-09"
     }
    ],
    "premiere": null,
@@ -372,7 +410,8 @@
      "title": "Biriken",
      "url": "https://anilist.co/anime/8520",
      "format": "TV_SHORT",
-     "episodes": 32
+     "episodes": 32,
+     "start": "1988-07-11"
     }
    ],
    "first": {
@@ -381,7 +420,8 @@
     "title": "Biriken",
     "url": "https://anilist.co/anime/8520",
     "format": "TV_SHORT",
-    "episodes": 32
+    "episodes": 32,
+    "start": "1988-07-11"
    },
    "related": "sequel",
    "premiere": null,
@@ -494,7 +534,8 @@
      "title": "Manga Hajimete Monogatari",
      "url": "https://anilist.co/anime/10135",
      "format": "TV",
-     "episodes": 305
+     "episodes": 305,
+     "start": "1978-05-06"
     },
     {
      "id": 10136,
@@ -502,7 +543,8 @@
      "title": "Manga Doushite Monogatari",
      "url": "https://anilist.co/anime/10136",
      "format": "TV",
-     "episodes": 100
+     "episodes": 100,
+     "start": "1984-04-07"
     },
     {
      "id": 10137,
@@ -510,7 +552,8 @@
      "title": "Manga Naruhodo Monogatari",
      "url": "https://anilist.co/anime/10137",
      "format": "TV",
-     "episodes": 102
+     "episodes": 102,
+     "start": "1986-04-05"
     }
    ],
    "first": {
@@ -519,7 +562,8 @@
     "title": "Manga Hajimete Monogatari",
     "url": "https://anilist.co/anime/10135",
     "format": "TV",
-    "episodes": 305
+    "episodes": 305,
+    "start": "1978-05-06"
    },
    "related": "sequel",
    "premiere": null,

@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2002,
  "label": "Fall 2002",
- "updated": "2026-12-01T04:56-0600",
+ "updated": "2026-12-06T05:21-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -36,6 +36,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -56,6 +60,12 @@
     "tb",
     "pv"
    ],
+   "links": {
+    "cr": "http://www.crunchyroll.com/naruto",
+    "hu": "http://www.hulu.com/naruto",
+    "nf": "https://www.netflix.com/title/70205012",
+    "tb": "https://tubitv.com/series/1622/naruto"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -101,6 +111,10 @@
     "as",
     "nf"
    ],
+   "links": {
+    "as": "https://www.adultswim.com/videos/ghost-in-the-shell",
+    "nf": "https://www.netflix.com/title/70213091"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -130,7 +144,8 @@
      "title": "Pokémon",
      "url": "https://anilist.co/anime/527",
      "format": "TV",
-     "episodes": 276
+     "episodes": 276,
+     "start": "1997-04-01"
     }
    ],
    "first": {
@@ -139,7 +154,8 @@
     "title": "Pokémon",
     "url": "https://anilist.co/anime/527",
     "format": "TV",
-    "episodes": 276
+    "episodes": 276,
+    "start": "1997-04-01"
    },
    "related": "sequel",
    "extras": [
@@ -149,7 +165,8 @@
      "title": "Pokémon: The First Movie",
      "url": "https://anilist.co/anime/528",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1998-07-18"
     },
     {
      "id": 4874,
@@ -157,7 +174,8 @@
      "title": "Pokémon: Pikachu's Winter Vacation",
      "url": "https://anilist.co/anime/4874",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1998-12-22"
     },
     {
      "id": 1117,
@@ -165,7 +183,8 @@
      "title": "Pokémon the Movie 2000",
      "url": "https://anilist.co/anime/1117",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1999-07-17"
     },
     {
      "id": 10916,
@@ -173,7 +192,8 @@
      "title": "Pokémon: Pikachu's Winter Vacation 2",
      "url": "https://anilist.co/anime/10916",
      "format": "OVA",
-     "episodes": 2
+     "episodes": 2,
+     "start": "1999-12-22"
     },
     {
      "id": 1118,
@@ -181,7 +201,8 @@
      "title": "Pokémon 3: The Movie",
      "url": "https://anilist.co/anime/1118",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-07-08"
     },
     {
      "id": 10917,
@@ -189,7 +210,8 @@
      "title": "Pokémon: Pikachu's Winter Vacation (2001)",
      "url": "https://anilist.co/anime/10917",
      "format": "OVA",
-     "episodes": 3
+     "episodes": 3,
+     "start": "2000-12-22"
     },
     {
      "id": 1709,
@@ -197,7 +219,8 @@
      "title": "Pokémon: Mewtwo Returns",
      "url": "https://anilist.co/anime/1709",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2000-12-30"
     },
     {
      "id": 1119,
@@ -205,7 +228,8 @@
      "title": "Pokémon 4Ever",
      "url": "https://anilist.co/anime/1119",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-07-07"
     },
     {
      "id": 1525,
@@ -213,7 +237,8 @@
      "title": "Pokémon: The Legend of Thunder!",
      "url": "https://anilist.co/anime/1525",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2001-12-30"
     },
     {
      "id": 1120,
@@ -221,7 +246,8 @@
      "title": "Pokémon Heroes",
      "url": "https://anilist.co/anime/1120",
      "format": "MOVIE",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-07-13"
     }
    ],
    "est": false,
@@ -246,6 +272,11 @@
     "hu",
     "nf"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/mobile-suit-gundam-seed",
+    "hu": "https://www.hulu.com/series/mobile-suit-gundam-seed-remaster-bac63af8-d526-437d-91e1-747ba6192e2e",
+    "nf": "https://www.netflix.com/title/80146549"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -255,7 +286,8 @@
      "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
      "url": "https://anilist.co/anime/108039",
      "format": "TV",
-     "episodes": 13
+     "episodes": 13,
+     "start": "2019-04-29"
     },
     {
      "id": 80,
@@ -263,7 +295,8 @@
      "title": "Mobile Suit Gundam",
      "url": "https://anilist.co/anime/80",
      "format": "TV",
-     "episodes": 43
+     "episodes": 43,
+     "start": "1979-04-07"
     }
    ],
    "first": {
@@ -272,7 +305,8 @@
     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
     "url": "https://anilist.co/anime/108039",
     "format": "TV",
-    "episodes": 13
+    "episodes": 13,
+    "start": "2019-04-29"
    },
    "related": "spinoff",
    "extras": [
@@ -282,7 +316,8 @@
      "title": "Kidou Senshi SD Gundam",
      "url": "https://anilist.co/anime/2302",
      "format": "SPECIAL",
-     "episodes": 3
+     "episodes": 3,
+     "start": "1988-03-12"
     },
     {
      "id": 82,
@@ -290,7 +325,8 @@
      "title": "Mobile Suit Gundam 0080: War in the Pocket",
      "url": "https://anilist.co/anime/82",
      "format": "OVA",
-     "episodes": 6
+     "episodes": 6,
+     "start": "1989-03-25"
     },
     {
      "id": 96,
@@ -298,7 +334,8 @@
      "title": "Mobile Fighter G Gundam",
      "url": "https://anilist.co/anime/96",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1994-04-22"
     },
     {
      "id": 90,
@@ -306,7 +343,8 @@
      "title": "Mobile Suit Gundam Wing",
      "url": "https://anilist.co/anime/90",
      "format": "TV",
-     "episodes": 49
+     "episodes": 49,
+     "start": "1995-04-07"
     },
     {
      "id": 81,
@@ -314,7 +352,8 @@
      "title": "Mobile Suit Gundam: The 08th MS Team",
      "url": "https://anilist.co/anime/81",
      "format": "OVA",
-     "episodes": 12
+     "episodes": 12,
+     "start": "1996-01-25"
     },
     {
      "id": 92,
@@ -322,7 +361,8 @@
      "title": "After War Gundam X",
      "url": "https://anilist.co/anime/92",
      "format": "TV",
-     "episodes": 39
+     "episodes": 39,
+     "start": "1996-04-05"
     },
     {
      "id": 4540,
@@ -330,7 +370,8 @@
      "title": "Gundam: Mission To The Rise",
      "url": "https://anilist.co/anime/4540",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "1998-08-01"
     },
     {
      "id": 95,
@@ -338,7 +379,8 @@
      "title": "Turn A Gundam",
      "url": "https://anilist.co/anime/95",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "1999-04-09"
     },
     {
      "id": 3288,
@@ -346,7 +388,8 @@
      "title": "Gundam Evolve",
      "url": "https://anilist.co/anime/3288",
      "format": "OVA",
-     "episodes": 15
+     "episodes": 15,
+     "start": "2001-05-17"
     }
    ],
    "est": false,
@@ -369,6 +412,9 @@
    "services": [
     "hd"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/get-backers/"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -392,6 +438,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/kiddy-grade",
+    "cr": "https://www.crunchyroll.com/kiddy-grade"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -411,7 +461,12 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx341-e5TBpjJbU8Pl.png",
    "aired": 25,
-   "services": [],
+   "services": [
+    "pv"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.ffc476c4-e6b5-48c4-938e-093953afbb41"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -435,6 +490,10 @@
     "hu",
     "hd"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/mahoromatic-something-more-beautiful",
+    "hd": "https://www.hidive.com/tv/mahoromatic-something-more-beautiful"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -444,7 +503,8 @@
      "title": "Mahoromatic: Automatic Maiden",
      "url": "https://anilist.co/anime/276",
      "format": "TV",
-     "episodes": 12
+     "episodes": 12,
+     "start": "2001-10-06"
     }
    ],
    "first": {
@@ -453,7 +513,8 @@
     "title": "Mahoromatic: Automatic Maiden",
     "url": "https://anilist.co/anime/276",
     "format": "TV",
-    "episodes": 12
+    "episodes": 12,
+    "start": "2001-10-06"
    },
    "related": "sequel",
    "est": false,
@@ -517,6 +578,10 @@
     "hu",
     "cr"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/heat-guy-j",
+    "cr": "https://www.crunchyroll.com/heat-guy-j"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -536,52 +601,19 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx17-6kqIbdUk3dgi.png",
    "aired": 52,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLbfBE23aoVrtf9w8gHTMyzhz2QqbusGqW"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "2002-09-11",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
-   "upcoming": [],
-   "status": "FINISHED"
-  },
-  {
-   "id": 1685,
-   "malId": 1685,
-   "title": "Duel Masters",
-   "romaji": "Duel Masters",
-   "url": "https://anilist.co/anime/1685",
-   "episodes": 26,
-   "length": 21,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1685-56q9vP5NAKd2.jpg",
-   "aired": 26,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "chain": [
-    {
-     "id": 146859,
-     "malId": null,
-     "title": "DUEL MASTERS PLAY'S: Sekai-kan Movie",
-     "url": "https://anilist.co/anime/146859",
-     "format": "ONA",
-     "episodes": 1
-    }
-   ],
-   "first": {
-    "id": 146859,
-    "malId": null,
-    "title": "DUEL MASTERS PLAY'S: Sekai-kan Movie",
-    "url": "https://anilist.co/anime/146859",
-    "format": "ONA",
-    "episodes": 1
-   },
-   "related": "spinoff",
-   "est": false,
-   "premiere": "2002-10-20",
-   "time": "18:01",
-   "weekday": 6,
    "upcoming": [],
    "status": "FINISHED"
   },
@@ -606,6 +638,54 @@
    "status": "FINISHED"
   },
   {
+   "id": 1685,
+   "malId": 1685,
+   "title": "Duel Masters",
+   "romaji": "Duel Masters",
+   "url": "https://anilist.co/anime/1685",
+   "episodes": 26,
+   "length": 21,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx1685-56q9vP5NAKd2.jpg",
+   "aired": 26,
+   "services": [
+    "pv",
+    "tb"
+   ],
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.48bbed34-48d2-24d2-151e-8d9b8d1d2fda",
+    "tb": "https://tubitv.com/series/7/duel-masters/season-1"
+   },
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 146859,
+     "malId": null,
+     "title": "DUEL MASTERS PLAY'S: Sekai-kan Movie",
+     "url": "https://anilist.co/anime/146859",
+     "format": "ONA",
+     "episodes": 1,
+     "start": "2019-11-15"
+    }
+   ],
+   "first": {
+    "id": 146859,
+    "malId": null,
+    "title": "DUEL MASTERS PLAY'S: Sekai-kan Movie",
+    "url": "https://anilist.co/anime/146859",
+    "format": "ONA",
+    "episodes": 1,
+    "start": "2019-11-15"
+   },
+   "related": "spinoff",
+   "est": false,
+   "premiere": "2002-10-20",
+   "time": "18:01",
+   "weekday": 6,
+   "upcoming": [],
+   "status": "FINISHED"
+  },
+  {
    "id": 833,
    "malId": 833,
    "title": "Gravion",
@@ -618,6 +698,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/gravion"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -637,7 +720,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/653.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "rc"
+   ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/watch/DMR00005656/old-man-detective-novel-rice-porridge-original-angel-parfait-with-the-works"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -647,7 +735,8 @@
      "title": "Galaxy Angel",
      "url": "https://anilist.co/anime/383",
      "format": "TV_SHORT",
-     "episodes": 25
+     "episodes": 25,
+     "start": "2001-04-07"
     },
     {
      "id": 652,
@@ -655,7 +744,8 @@
      "title": "Galaxy Angel Z",
      "url": "https://anilist.co/anime/652",
      "format": "TV",
-     "episodes": 9
+     "episodes": 9,
+     "start": "2002-02-03"
     }
    ],
    "first": {
@@ -664,7 +754,8 @@
     "title": "Galaxy Angel",
     "url": "https://anilist.co/anime/383",
     "format": "TV_SHORT",
-    "episodes": 25
+    "episodes": 25,
+    "start": "2001-04-07"
    },
    "related": "sequel",
    "extras": [
@@ -674,7 +765,8 @@
      "title": "Galaxy Angel: Five Sukiyaki Lunch Boxes",
      "url": "https://anilist.co/anime/13287",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-01-25"
     },
     {
      "id": 2206,
@@ -682,7 +774,8 @@
      "title": "Galaxy Angel Z: Kasure of Gunpowder & Tobacco Smoke",
      "url": "https://anilist.co/anime/2206",
      "format": "SPECIAL",
-     "episodes": 1
+     "episodes": 1,
+     "start": "2002-04-25"
     }
    ],
    "est": false,
@@ -725,6 +818,9 @@
    "services": [
     "hu"
    ],
+   "links": {
+    "hu": "http://www.hulu.com/piano-the-melody-of-a-young-girls-heart"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -747,6 +843,9 @@
    "services": [
     "rc"
    ],
+   "links": {
+    "rc": "https://www.retrocrush.tv/series/013566s/knight-hunters-eternity"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -756,7 +855,8 @@
      "title": "Knight Hunters",
      "url": "https://anilist.co/anime/447",
      "format": "TV",
-     "episodes": 25
+     "episodes": 25,
+     "start": "1998-04-09"
     }
    ],
    "first": {
@@ -765,7 +865,8 @@
     "title": "Knight Hunters",
     "url": "https://anilist.co/anime/447",
     "format": "TV",
-    "episodes": 25
+    "episodes": 25,
+    "start": "1998-04-09"
    },
    "related": "sequel",
    "est": false,
@@ -875,7 +976,8 @@
      "title": "Shin Megami Tensei: Devil Children",
      "url": "https://anilist.co/anime/4067",
      "format": "TV",
-     "episodes": 50
+     "episodes": 50,
+     "start": "2000-10-07"
     }
    ],
    "first": {
@@ -884,7 +986,8 @@
     "title": "Shin Megami Tensei: Devil Children",
     "url": "https://anilist.co/anime/4067",
     "format": "TV",
-    "episodes": 50
+    "episodes": 50,
+    "start": "2000-10-07"
    },
    "related": "sequel",
    "est": true,
@@ -914,7 +1017,8 @@
      "title": "Mistin",
      "url": "https://anilist.co/anime/20858",
      "format": "TV",
-     "episodes": 26
+     "episodes": 26,
+     "start": "2001-10-13"
     }
    ],
    "first": {
@@ -923,7 +1027,8 @@
     "title": "Mistin",
     "url": "https://anilist.co/anime/20858",
     "format": "TV",
-    "episodes": 26
+    "episodes": 26,
+    "start": "2001-10-13"
    },
    "related": "sequel",
    "est": true,
@@ -981,10 +1086,16 @@
    "episodes": 26,
    "cover": "https://cdn.myanimelist.net/images/anime/1740/144036.jpg",
    "length": 25,
-   "services": [],
+   "services": [
+    "pv"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.778fb916-c5b7-4677-80bb-f989844304dd"
+   },
+   "premiere": "2002-10-06",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -1043,6 +1154,10 @@
     "hd",
     "pv"
    ],
+   "links": {
+    "hd": "https://www.hidive.com/tv/princess-tutu",
+    "pv": "https://www.amazon.com/dp/B003B1VIXI"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1066,6 +1181,9 @@
    "services": [
     "cr"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/witch-hunter-robin"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1132,6 +1250,10 @@
     "cr",
     "rc"
    ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/demon-lord-dante",
+    "rc": "https://www.retrocrush.tv/series/013619s/demon-lord-dante"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -1203,6 +1325,74 @@
    "weekday": 1,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Summer 2002"
+  },
+  {
+   "id": null,
+   "malId": 980,
+   "title": "Ground Defense Force! Mao-chan",
+   "romaji": "Rikujou Bouei-tai Mao-chan",
+   "url": "https://myanimelist.net/anime/980",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/10/75213.jpg",
+   "length": 13,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2002-07-02",
+   "time": "11:35",
+   "weekday": 1,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Summer 2002"
+  },
+  {
+   "id": null,
+   "malId": 231,
+   "title": "Shrine of the Morning Mist",
+   "romaji": "Asagiri no Miko",
+   "url": "https://myanimelist.net/anime/231",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/3/75196.jpg",
+   "length": 12,
+   "services": [
+    "cr",
+    "tb",
+    "rc"
+   ],
+   "dub": null,
+   "note": null,
+   "est": false,
+   "links": {
+    "tb": "https://tubitv.com/series/300007120/shrine-of-the-morning-mist-dubbed/season-1",
+    "rc": "https://www.retrocrush.tv/watch/DMR00013710/the-three-maiden-sisters-make-their-appearance"
+   },
+   "premiere": "2002-07-03",
+   "time": "18:01",
+   "weekday": 2,
+   "upcoming": [],
+   "status": null,
+   "continuing": "Summer 2002"
+  },
+  {
+   "id": null,
+   "malId": 37798,
+   "title": "Chaechaepong Kimchi Pong",
+   "romaji": "Chaechaepong Kimchi Pong",
+   "url": "https://myanimelist.net/anime/37798",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1529/92094.jpg",
+   "length": 24,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null,
    "continuing": "Summer 2002"
   }
  ]
