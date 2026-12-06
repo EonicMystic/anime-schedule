@@ -43,6 +43,13 @@ SEASON_START_MONTH = {"WINTER": 1, "SPRING": 4, "SUMMER": 7, "FALL": 10}
 with open(os.path.join(ROOT, "services.json"), encoding="utf-8") as _f:
     SERVICE_LIST = json.load(_f)
 YT_LOG = []  # YouTube links counted, printed in the run log
+LOOKUP_LOG = []  # what each service lookup found or why it failed, saved to data/lookup-log.txt
+
+
+def note(msg):
+    """Print a lookup result and keep it for data/lookup-log.txt (readable in the repo without opening the run log)."""
+    print(msg)
+    LOOKUP_LOG.append(msg.strip())
 UNLISTED = {}  # service name -> number of shows, for ones not in services.json
 
 
@@ -276,7 +283,7 @@ def yt_check(url, minutes=None):
         YT_DOWN[0] = 0
     except Exception as e:
         YT_DOWN[0] += 1
-        print(f"  YouTube check failed for {url}: {e}")
+        note(f"  YouTube check failed for {url}: {e}")
     YT_CACHE[url] = result
     return result
 
@@ -888,9 +895,10 @@ SITE_BY_DOMAIN = {"iq.com": "iQIYI", "netflix.com": "Netflix", "crunchyroll.com"
 DOMAIN = re.compile(r"^https?://(?:[\w-]+\.)*(" + "|".join(re.escape(d) for d in SITE_BY_DOMAIN) + r")(?:[/:?#]|$)", re.I)
 
 
-def needs_lookup(s, season_begun):
-    """Only look up shows that have started or start within two weeks; later ones are just Service TBA for now."""
-    if s["services"]:
+def needs_lookup(s, season_begun, more=False):
+    """Only look up shows that have started or start within two weeks; later ones are just Service TBA for now.
+    With more=True, a show only MyAnimeList has (no AniList links) is looked up even with a service, to find others."""
+    if s["services"] and not (more and not (s.get("id") or 0) > 0):
         return False
     d = s.get("usPremiere") or s.get("premiere")
     if not d:
@@ -901,47 +909,86 @@ def needs_lookup(s, season_begun):
         return season_begun
 
 
+MAL_PAGE_URL = "https://myanimelist.net/anime/{id}"
+
+
+def mal_page_links(mal_id):
+    """Streaming links from the show's MyAnimeList page itself: its "Streaming Platforms" and "Available At" boxes.
+    [{"site", "type", "url"}]. Used because Jikan doesn't answer GitHub's servers."""
+    html = get_text(MAL_PAGE_URL.format(id=mal_id), timeout=15)
+    links = []
+    for head in ("Streaming Platforms", "Available At"):
+        i = html.find(">" + head + "<")
+        if i < 0:
+            continue
+        end = min([j for j in (html.find("<h2", i + 10), html.find("Resources<", i + 10)) if j > 0] or [i + 20000])
+        for href, body in re.findall(r'<a[^>]+href="(https?://[^"]+)"[^>]*>(.*?)</a>', html[i:end], re.S):
+            href = href.replace("&amp;", "&")
+            name = re.sub(r"<[^>]+>|\s+", " ", body).strip()
+            m = DOMAIN.search(href)
+            if m:
+                site = SITE_BY_DOMAIN[m.group(1).lower()]
+            elif re.search(r"youtube\.com|youtu\.be", href):
+                site = "YouTube"
+            elif head == "Streaming Platforms":
+                site = name
+            else:
+                continue  # an official site or social account, not somewhere to watch
+            links.append({"site": site, "type": "STREAMING", "url": href, "_from": head})
+    return links
+
+
+def jikan_links(mal_id):
+    """The same links through Jikan (api.jikan.moe), as a backup."""
+    d = get_json(JIKAN_STREAM_URL.format(id=mal_id), timeout=10)
+    links = [{"site": x.get("name"), "type": "STREAMING", "url": x.get("url"), "_from": "Streaming Platforms"} for x in d.get("data") or []]
+    time.sleep(1.2)
+    ext = get_json(JIKAN_EXTERNAL_URL.format(id=mal_id), timeout=10)
+    for x in ext.get("data") or []:
+        u = x.get("url") or ""
+        m = DOMAIN.search(u)
+        if m:
+            links.append({"site": SITE_BY_DOMAIN[m.group(1).lower()], "type": "STREAMING", "url": u, "_from": "Available At"})
+        elif re.search(r"youtube\.com|youtu\.be", u):
+            links.append({"site": "YouTube", "type": "STREAMING", "url": u, "_from": "Available At"})
+    return links
+
+
 def add_mal_streams(shows, season_begun=True):
-    """Shows no other source gave a service: use MyAnimeList's streaming list (through Jikan, no key needed)."""
-    found = fails = 0
+    """Shows no other source gave a service: use the streaming sites on their MyAnimeList page."""
+    found = 0
+    fails = {"page": 0, "jikan": 0}
     for s in shows:
-        if not s.get("malId") or not needs_lookup(s, season_begun):
+        if not s.get("malId") or not needs_lookup(s, season_begun, more=True):
             continue
-        try:
-            d = get_json(JIKAN_STREAM_URL.format(id=s["malId"]), timeout=10)
-        except Exception as e:
-            print(f"  MyAnimeList streaming for {s['title']} failed: {e}")
-            fails += 1
-            if fails >= 3:
-                print("  MyAnimeList streaming isn't answering; skipping the rest")
-                return
-            time.sleep(2)
-            continue
-        links = [{"site": x.get("name"), "type": "STREAMING", "url": x.get("url")} for x in d.get("data") or []]
-        listed = ", ".join(l["site"] or "?" for l in links) or "nothing"
-        if not services_from_links(links, s["title"], s.get("length")):
-            # Not in MyAnimeList's streaming list: a streaming site can still be under its other links ("Official Site" on iq.com).
-            time.sleep(1.2)
+        links, how = None, ""
+        for src, fn in (("page", mal_page_links), ("jikan", jikan_links)):
+            if fails[src] >= 3:
+                continue  # that source isn't answering this run
             try:
-                ext = get_json(JIKAN_EXTERNAL_URL.format(id=s["malId"]), timeout=10)
-                links += [{"site": SITE_BY_DOMAIN[m.group(1).lower()], "type": "STREAMING", "url": x.get("url")}
-                          for x in ext.get("data") or [] for m in [DOMAIN.search(x.get("url") or "")] if m]
-                # YouTube links there count only when the check finds the series playing in the US.
-                links += [{"site": "YouTube", "type": "STREAMING", "url": x.get("url")} for x in ext.get("data") or []
-                          if re.search(r"youtube\.com|youtu\.be", x.get("url") or "")
-                          and yt_check(x.get("url"), s.get("length")) == "full"]
+                links, how = fn(s["malId"]), src
+                fails[src] = 0
+                break
             except Exception as e:
-                print(f"  MyAnimeList links for {s['title']} failed: {e}")
+                fails[src] += 1
+                note(f"  MyAnimeList {'page' if src == 'page' else 'via Jikan'} for {s['title']} failed: {e}")
+                time.sleep(2)
+        if links is None:
+            continue
+        # A YouTube link from "Available At" counts only when the check finds the series playing in the US.
+        links = [l for l in links if not (l["site"] == "YouTube" and l["_from"] == "Available At"
+                                          and yt_check(l["url"], s.get("length")) != "full")]
         for k in services_from_links(links, s["title"], s.get("length")):
             if k not in s["services"]:
                 s["services"].append(k)
-        print(f"  MyAnimeList: {s['title']} -> {', '.join(s['services']) or 'no service'} (streaming list: {listed})")
+        listed = ", ".join(sorted({l["site"] or "?" for l in links})) or "nothing"
+        note(f"  MyAnimeList ({how}): {s['title']} -> {', '.join(s['services']) or 'no service'} (links: {listed})")
         if s["services"]:
             found += 1
             s["_ytFull"] = s.get("_ytFull") or yt_full(links, s.get("length"))
-        time.sleep(1.2)  # Jikan allows about one request a second
+        time.sleep(1.5)  # go easy on MyAnimeList
     if found:
-        print(f"  MyAnimeList streaming lists: services for {found} more shows")
+        note(f"  MyAnimeList: services for {found} more shows")
 
 
 JUSTWATCH_URL = "https://apis.justwatch.com/graphql"
@@ -998,15 +1045,15 @@ def add_justwatch(shows, season_begun=True):
         try:
             hit = justwatch_services(s["title"])
         except Exception as e:
-            print(f"  JustWatch failed ({e}); skipping the rest")
+            note(f"  JustWatch failed ({e}); skipping the rest")
             return
         if hit:
             s["services"] = hit[0]
             found += 1
-            print(f"  JustWatch: {s['title']} -> {hit[1]} ({', '.join(hit[0])})")
+            note(f"  JustWatch: {s['title']} -> {hit[1]} ({', '.join(hit[0])})")
         time.sleep(0.5)
     if found:
-        print(f"  JustWatch: services for {found} more shows")
+        note(f"  JustWatch: services for {found} more shows")
 
 
 # Services you set by hand, for shows no source lists right. Keys are "al<AniList id>" or "mal<MyAnimeList id>".
@@ -1030,6 +1077,7 @@ def apply_overrides(shows):
 def build_season(season, year, mal_id, token):
     """Every show that starts in this season, with US times. None if AniList had nothing."""
     print(f"{season_label(season, year)}:")
+    LOOKUP_LOG.append(f"{season_label(season, year)}:")
     try:
         media = fetch_anilist(season, year)
     except Exception as e:
@@ -1221,6 +1269,17 @@ def main():
     write_index(now)
     write_mal_scores()
     report_unlisted()
+    write_lookup_log(now)
+
+
+def write_lookup_log(now):
+    """data/lookup-log.txt: what every service lookup and YouTube check decided on the last run."""
+    lines = [f"Service lookups, run {now}", ""] + LOOKUP_LOG + ["", "YouTube links (check result - url, language, notes):"]
+    lines += ["  " + l for l in sorted(set(YT_LOG))]
+    if UNLISTED:
+        lines += ["", "Streaming services not in services.json: " + ", ".join(f"{n} ({c})" for n, c in sorted(UNLISTED.items(), key=lambda x: -x[1]))]
+    with open(os.path.join(ROOT, "data", "lookup-log.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
 
 
 def parse_season(text):
