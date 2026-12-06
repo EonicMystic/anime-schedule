@@ -24,6 +24,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
@@ -58,6 +59,8 @@ def service_key(name):
     n = (name or "").strip().lower()
     if not n:
         return None
+    if re.search(r"\bstore\b|\bitunes\b", n):
+        return None  # a store where you buy episodes (Apple TV Store), not streaming
     for svc in SERVICE_LIST:
         if any(re.search(r"\b" + re.escape(m.lower()) + r"\b", n) for m in svc["match"]):
             return svc["key"]
@@ -164,7 +167,7 @@ def norm(s):
 
 
 # YouTube channels that only stream to Asia (blocked in the US).
-ASIA_ONLY = re.compile(r"muse ?asia|museasia|ani-?one|anione|aniplus|muse ?indonesia|muse ?thailand|muse ?vietnam", re.I)
+ASIA_ONLY = re.compile(r"\basia\b|museasia|ani-?one|anione|aniplus|muse ?indonesia|muse ?thailand|muse ?vietnam|muse ?india", re.I)
 ASIA_LANGS = {"chinese", "korean", "thai", "vietnamese", "indonesian", "malay", "tagalog", "hindi"}
 
 
@@ -211,8 +214,15 @@ YT_DOWN = [0]  # failures in a row; after a few, stop trying for this run
 
 def get_text(url, timeout=10):
     req = urllib.request.Request(url, headers=YT_BROWSER)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", "replace")
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt == 0:
+                time.sleep(20)  # asked to slow down: wait once, then try again
+                continue
+            raise
 
 
 def yt_video(vid):
@@ -247,6 +257,65 @@ def yt_videos(url):
     return ids[:6], False
 
 
+# YouTube Data API (official, free key in the YOUTUBE_API_KEY secret). Used instead of opening pages when the key is set:
+# YouTube answers GitHub's servers with "Too Many Requests" for pages, but not for the API.
+YT_KEY = os.environ.get("YOUTUBE_API_KEY", "").strip()
+YT_API = "https://www.googleapis.com/youtube/v3/"
+
+
+def yt_api(path, **params):
+    q = urllib.parse.urlencode({**params, "key": YT_KEY})
+    return get_json(YT_API + path + "?" + q, timeout=15)
+
+
+def iso_secs(d):
+    m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
+    if not m:
+        return 0
+    dd, h, mi, se = (int(x or 0) for x in m.groups())
+    return ((dd * 24 + h) * 60 + mi) * 60 + se
+
+
+def yt_api_videos(url):
+    """(video ids, single video?) through the API, or None for a link it can't read."""
+    u = url or ""
+    one = re.search(r"(?:v=|youtu\.be/|/shorts/|/embed/|/live/)([\w-]{11})", u)
+    if one and "list=" not in u:
+        return [one.group(1)], True
+    lst = re.search(r"list=([\w-]+)", u)
+    if not lst:
+        ch = None
+        m = re.search(r"youtube\.com/channel/(UC[\w-]+)", u)
+        h = re.search(r"youtube\.com/@([^/?#]+)", u)
+        usr = re.search(r"youtube\.com/(?:user|c)/([^/?#]+)", u)
+        if m:
+            ch = yt_api("channels", part="contentDetails", id=m.group(1))
+        elif h:
+            ch = yt_api("channels", part="contentDetails", forHandle="@" + urllib.parse.unquote(h.group(1)))
+        elif usr:
+            ch = yt_api("channels", part="contentDetails", forUsername=usr.group(1))
+        items = (ch or {}).get("items") or []
+        if not items:
+            return None
+        pid = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    else:
+        pid = lst.group(1)
+    d = yt_api("playlistItems", part="contentDetails", playlistId=pid, maxResults=15)
+    return [i["contentDetails"]["videoId"] for i in d.get("items") or []], False
+
+
+def yt_api_infos(ids):
+    d = yt_api("videos", part="contentDetails,snippet,status", id=",".join(ids[:15]))
+    out = []
+    for v in d.get("items") or []:
+        rr = (v.get("contentDetails") or {}).get("regionRestriction") or {}
+        us = ("US" in rr["allowed"]) if "allowed" in rr else ("US" not in (rr.get("blocked") or []))
+        public = (v.get("status") or {}).get("privacyStatus", "public") == "public"
+        out.append({"ok": us and public, "secs": iso_secs((v.get("contentDetails") or {}).get("duration")),
+                    "owner": (v.get("snippet") or {}).get("channelTitle", "")})
+    return out
+
+
 def yt_check(url, minutes=None):
     """"full" (episodes that play in the US), "episode" (one episode, usually a free first one), "promo" (another service's
     channel, or only trailers), "blocked" (doesn't play in the US), or None when YouTube couldn't be read."""
@@ -256,25 +325,28 @@ def yt_check(url, minutes=None):
         return None
     result = None
     try:
-        got = yt_videos(url)
+        got = yt_api_videos(url) if YT_KEY else yt_videos(url)
         if got and got[0]:
             ids, single = got
             # Shortest video that counts as an episode: most of the show's own episode length, so a 2-minute short
             # still counts; 5 minutes when the length isn't known (trailers and clips are shorter).
             need = max(60, int(minutes * 60 * 0.6)) if minutes else 5 * 60
             infos = []
-            for vid in ids[:4]:
-                info = yt_video(vid)
-                time.sleep(0.3)
-                if info:
-                    infos.append(info)
-                    if info["ok"] and info["secs"] >= need:
-                        break
+            if YT_KEY:
+                infos = yt_api_infos(ids)  # one request covers up to 15 videos
+            else:
+                for vid in ids[:4]:
+                    info = yt_video(vid)
+                    time.sleep(1)
+                    if info:
+                        infos.append(info)
+                        if info["ok"] and info["secs"] >= need:
+                            break
             if infos:
                 owner = next((i["owner"] for i in infos if i["owner"]), "")
                 if owner and service_key_quiet(owner) not in (None, "yt"):
                     result = "promo"
-                elif any(i["ok"] and i["secs"] >= need for i in infos):
+                elif sum(i["ok"] and i["secs"] >= need for i in infos) >= (1 if single else min(2, len(infos))):
                     result = "episode" if single else "full"
                 elif not any(i["ok"] for i in infos):
                     result = "blocked"
@@ -299,7 +371,7 @@ def service_key_quiet(name):
 
 def yt_verdict(link, minutes=None, check=True):
     """The YouTube check for a link, falling back to the channel-name rules when YouTube couldn't be read
-    (or isn't checked: shows more than two weeks from starting only have trailers so far)."""
+    (or isn't checked: shows more than a month from starting only have trailers so far)."""
     v = yt_check(link.get("url"), minutes) if check and link.get("url") else None
     if v is None:
         if asia_only(link):
@@ -330,14 +402,14 @@ def services_from_links(links, title="", minutes=None, check=True):
 
 
 def started_soon(sd):
-    """True if an AniList startDate is known and within two weeks (or past): only then are YouTube links worth checking."""
+    """True if an AniList startDate is known and within a month (or past): only then are YouTube links worth checking."""
     if not (sd or {}).get("year"):
         return False
     try:
         d = date(sd["year"], sd.get("month") or 12, sd.get("day") or 28)
     except ValueError:
         return False
-    return d <= datetime.now(TZ).date() + timedelta(days=14)
+    return d <= datetime.now(TZ).date() + timedelta(days=30)
 
 
 def build_show(m):
@@ -891,12 +963,17 @@ JIKAN_EXTERNAL_URL = "https://api.jikan.moe/v4/anime/{id}/external"
 # a bare YouTube playlist there doesn't say whose channel it is.
 SITE_BY_DOMAIN = {"iq.com": "iQIYI", "netflix.com": "Netflix", "crunchyroll.com": "Crunchyroll", "hidive.com": "HIDIVE",
                   "tubitv.com": "Tubi", "hulu.com": "Hulu", "disneyplus.com": "Disney+", "primevideo.com": "Prime Video",
-                  "retrocrush.tv": "RetroCrush"}
+                  "amazon.com": "Prime Video", "retrocrush.tv": "RetroCrush", "viki.com": "Viki", "therokuchannel.roku.com": "The Roku Channel",
+                  "watch.plex.tv": "Plex", "oceanveil.com": "OceanVeil", "max.com": "HBO Max", "peacocktv.com": "Peacock"}
+# Services whose web address is the same in every country, so a link alone doesn't say it streams in the US.
+GLOBAL_SITES = {"Netflix", "Crunchyroll", "Disney+", "iQIYI", "Viki", "HIDIVE"}
+# These are the US sites: Hulu Japan (hulu.jp), Amazon Japan (amazon.co.jp) and the like don't match, so a Japan-only
+# listing on MyAnimeList isn't counted as streaming in the US.
 DOMAIN = re.compile(r"^https?://(?:[\w-]+\.)*(" + "|".join(re.escape(d) for d in SITE_BY_DOMAIN) + r")(?:[/:?#]|$)", re.I)
 
 
 def needs_lookup(s, season_begun, more=False):
-    """Only look up shows that have started or start within two weeks; later ones are just Service TBA for now.
+    """Only look up shows that have started or start within a month; later ones are just Service TBA for now.
     With more=True, a show only MyAnimeList has (no AniList links) is looked up even with a service, to find others."""
     if s["services"] and not (more and not (s.get("id") or 0) > 0):
         return False
@@ -904,7 +981,7 @@ def needs_lookup(s, season_begun, more=False):
     if not d:
         return season_begun
     try:
-        return date.fromisoformat(d[:10]) <= datetime.now(TZ).date() + timedelta(days=14)
+        return date.fromisoformat(d[:10]) <= datetime.now(TZ).date() + timedelta(days=30)
     except ValueError:
         return season_begun
 
@@ -914,27 +991,37 @@ MAL_PAGE_URL = "https://myanimelist.net/anime/{id}"
 
 def mal_page_links(mal_id):
     """Streaming links from the show's MyAnimeList page itself: its "Streaming Platforms" and "Available At" boxes.
-    [{"site", "type", "url"}]. Used because Jikan doesn't answer GitHub's servers."""
+    MyAnimeList lists every country's services together, so a link counts only by its US web address
+    (hulu.com, not hulu.jp); a store like Apple TV, where you buy episodes, isn't streaming and isn't counted."""
     html = get_text(MAL_PAGE_URL.format(id=mal_id), timeout=15)
     links = []
     for head in ("Streaming Platforms", "Available At"):
         i = html.find(">" + head + "<")
         if i < 0:
             continue
-        end = min([j for j in (html.find("<h2", i + 10), html.find("Resources<", i + 10)) if j > 0] or [i + 20000])
-        for href, body in re.findall(r'<a[^>]+href="(https?://[^"]+)"[^>]*>(.*?)</a>', html[i:end], re.S):
+        # The box ends where the next sidebar heading starts.
+        ends = [j for j in (html.find("<h2", i + 10), html.find(">Resources<", i + 10), html.find(">Available At<", i + 10)) if j > 0]
+        box = html[i:min(ends) if ends else i + 4000]
+        for href, body in re.findall(r'<a[^>]+href="(https?://[^"]+)"[^>]*>(.*?)</a>', box, re.S):
             href = href.replace("&amp;", "&")
-            name = re.sub(r"<[^>]+>|\s+", " ", body).strip()
+            label = re.sub(r"<[^>]+>|\s+", " ", body).replace("&amp;", "&").strip()  # "Ani-One Asia", "Official Site"...
+            via_jw = "justwatch.com" in href
+            if via_jw:
+                # MyAnimeList's streaming box goes through JustWatch links for Japan's catalog; the real address is inside.
+                inner = [urllib.parse.unquote(v) for k, v in re.findall(r"[?&](r|url|u)=([^&]+)", href)]
+                href = next((u for u in inner if u.startswith("http") and "justwatch" not in u), "")
+                if not href:
+                    continue
+            if re.search(r"/(jp|ja|kr|tw|hk|th|id|ph|sg|my|in|cn)(/|-[a-z]{2}/)", href, re.I):
+                continue  # a link to another country's catalog
             m = DOMAIN.search(href)
             if m:
                 site = SITE_BY_DOMAIN[m.group(1).lower()]
+                if via_jw and site in GLOBAL_SITES:
+                    continue  # same address in every country (Netflix, Crunchyroll...): a Japan listing says nothing about the US
+                links.append({"site": site, "type": "STREAMING", "url": href, "notes": label, "_from": head})
             elif re.search(r"youtube\.com|youtu\.be", href):
-                site = "YouTube"
-            elif head == "Streaming Platforms":
-                site = name
-            else:
-                continue  # an official site or social account, not somewhere to watch
-            links.append({"site": site, "type": "STREAMING", "url": href, "_from": head})
+                links.append({"site": "YouTube", "type": "STREAMING", "url": href, "notes": label, "_from": head})
     return links
 
 
