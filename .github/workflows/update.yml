@@ -27,6 +27,7 @@ jobs:
         env:
           ANIMESCHEDULE_TOKEN: ${{ secrets.ANIMESCHEDULE_TOKEN }}
           MAL_CLIENT_ID: ${{ secrets.MAL_CLIENT_ID }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python scripts/update.py
 
       - name: Commit if changed
