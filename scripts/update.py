@@ -191,9 +191,11 @@ YT_PROMO = re.compile(r"crunchyroll|netflix|hidive|disney|hulu|prime ?video|amaz
 
 
 def yt_full(links, minutes=None, check=True):
-    """True when one of the show's YouTube links carries the whole series and plays in the US."""
+    """True when one of the show's YouTube links carries the whole series and plays in the US.
+    Only a playlist counts here (this decides whether YouTube shows next to another service): an official channel's
+    long videos can be older seasons or specials (Tokyo Revengers' channel), not this season's episodes."""
     return any((l.get("type") or "").upper() == "STREAMING" and service_key_quiet(l.get("site")) == "yt"
-               and yt_verdict(l, minutes, check) == "full" for l in links or [])
+               and "list=" in (l.get("url") or "") and yt_verdict(l, minutes, check) == "full" for l in links or [])
 
 
 def main_services(keys, full=False):
