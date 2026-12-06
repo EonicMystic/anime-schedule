@@ -1,8 +1,8 @@
 """Build data/filler.json: which episodes of long-running anime are filler or recaps.
 
-MyAnimeList marks filler and recap episodes, and Jikan (api.jikan.moe, a free public MAL API) serves
-them a page of 100 episodes at a time. The anime tracker reads the finished file, so its filler guide
-loads instantly instead of asking Jikan from your phone.
+MyAnimeList marks filler and recap episodes on each show's episode list (100 episodes a page), which this
+reads directly. (It used Jikan, a public MAL API, before, but Jikan doesn't answer GitHub's servers.)
+The anime tracker reads the finished file, so its filler guide loads instantly.
 
 Which shows: every show in data/seasons/ with a MyAnimeList ID and 40+ episodes (that's where filler
 lives). Shows still airing are checked every run, picking up from their last page; finished shows are
@@ -15,6 +15,7 @@ Uses only the Python standard library.
 import glob
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -24,29 +25,44 @@ from datetime import date, timedelta
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 OUT = os.path.join(DATA_DIR, "filler.json")
-JIKAN = "https://api.jikan.moe/v4/anime/{mal}/episodes?page={page}"
-UA = {"User-Agent": "anime-schedule-site (github.com/EonicMystic)", "Accept": "application/json"}
+EPISODES = "https://myanimelist.net/anime/{mal}/_/episode?offset={offset}"
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+      "Accept-Language": "en-US,en;q=0.9"}
 MIN_EPISODES = 40
 RECHECK_DAYS = 120
-GAP = 1.2  # seconds between requests; Jikan allows about 60 a minute
+GAP = 2  # seconds between pages, to go easy on MyAnimeList
 
 
 def get(url):
-    """GET JSON with retries for rate limits, server errors and timeouts. None on 404."""
+    """GET a page's HTML with retries for rate limits, server errors and timeouts. None on 404."""
     for attempt in range(6):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=45) as r:
-                return json.load(r)
+                return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return None
             wait = int(e.headers.get("Retry-After", "0") or 0) if e.code == 429 else 0
-            print(f"    Jikan {e.code}, retrying")
-            time.sleep(max(wait, 5 * (attempt + 1)))
+            print(f"    MyAnimeList {e.code}, retrying")
+            time.sleep(max(wait, 10 * (attempt + 1)))
         except (urllib.error.URLError, TimeoutError, OSError) as e:
-            print(f"    Jikan unreachable ({e}), retrying")
-            time.sleep(5 * (attempt + 1))
-    raise RuntimeError("Jikan kept failing")
+            print(f"    MyAnimeList unreachable ({e}), retrying")
+            time.sleep(10 * (attempt + 1))
+    raise RuntimeError("MyAnimeList kept failing")
+
+
+def parse_page(html):
+    """[(episode number, "filler" | "recap" | None)] from one page of a show's episode list."""
+    out = []
+    for row in re.split(r"<tr\b", html)[1:]:
+        if "episode-list-data" not in row[:300]:
+            continue
+        num = re.search(r'class="episode-number[^"]*"[^>]*>\s*(\d+)', row) or re.search(r"/episode/(\d+)", row)
+        if not num:
+            continue
+        tag = re.search(r">\s*(Filler|Recap)\s*<", row)
+        out.append((int(num.group(1)), tag.group(1).lower() if tag else None))
+    return out
 
 
 def ranges(nums):
@@ -99,25 +115,28 @@ def fetch(mal, old=None):
     filler = set(unranges(old["f"])) if old else set()
     recap = set(unranges(old["r"])) if old else set()
     total = old["n"] if old else 0
-    page = max(1, (total - 1) // 100 + 1) if old and total else 1
-    first_new = (page - 1) * 100 + 1
-    filler = {n for n in filler if n < first_new}
-    recap = {n for n in recap if n < first_new}
+    offset = ((total - 1) // 100) * 100 if old and total else 0
+    filler = {n for n in filler if n <= offset}
+    recap = {n for n in recap if n <= offset}
     while True:
-        d = get(JIKAN.format(mal=mal, page=page))
+        html = get(EPISODES.format(mal=mal, offset=offset))
         time.sleep(GAP)
-        if d is None:
+        if html is None:
             break
-        for ep in d.get("data") or []:
-            n = ep.get("mal_id") or 0
+        rows = parse_page(html)
+        if not rows:
+            if offset == 0 and "episode-list-data" not in html and "Episodes" not in html:
+                raise RuntimeError("didn't get an episode list (blocked?)")
+            break
+        for n, kind in rows:
             total = max(total, n)
-            if ep.get("filler"):
+            if kind == "filler":
                 filler.add(n)
-            if ep.get("recap"):
+            elif kind == "recap":
                 recap.add(n)
-        if not (d.get("pagination") or {}).get("has_next_page"):
+        if len(rows) < 100:
             break
-        page += 1
+        offset += 100
     return {"f": ranges(filler), "r": ranges(recap), "n": total}
 
 
@@ -142,7 +161,7 @@ def main(minutes):
     due = sorted((m for m, c in cands.items() if c["done"] and str(m) in db and db[str(m)].get("at", "") < stale),
                  key=lambda m: db[str(m)].get("at", ""))
     print(f"{len(cands)} long shows: {len(airing)} airing, {len(missing)} not fetched yet, {len(due)} due a recheck")
-    done = failed = 0
+    done = failed = streak = 0
     for mal in airing + missing + due:
         if time.time() > deadline:
             print("Time's up; the rest will be picked up next run")
@@ -154,7 +173,12 @@ def main(minutes):
         except Exception as e:  # keep going; this show is retried next run
             print(f"  {cands[mal]['title']}: failed ({e})")
             failed += 1
+            streak += 1
+            if streak >= 3:
+                print("MyAnimeList isn't answering; stopping for this run")
+                break
             continue
+        streak = 0
         entry["at"] = today.isoformat()
         if cands[mal]["done"]:
             entry["done"] = 1
