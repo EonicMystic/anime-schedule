@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-05T20:42-0600",
+ "updated": "2026-12-05T21:24-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -207,10 +207,6 @@
    "time": "09:00",
    "weekday": 5,
    "upcoming": [
-    {
-     "ep": 10,
-     "at": "2026-12-05T09:00"
-    },
     {
      "ep": 11,
      "at": "2026-12-12T09:00"
@@ -2159,10 +2155,6 @@
    "weekday": 5,
    "upcoming": [
     {
-     "ep": 9,
-     "at": "2026-12-05T09:00"
-    },
-    {
      "ep": 10,
      "at": "2026-12-12T09:00"
     }
@@ -2327,10 +2319,6 @@
    "time": "09:00",
    "weekday": 5,
    "upcoming": [
-    {
-     "ep": 10,
-     "at": "2026-12-05T09:00"
-    },
     {
      "ep": 11,
      "at": "2026-12-12T09:00"
@@ -2722,7 +2710,9 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx188034-oRwVKBMezOOk.jpg",
    "aired": 9,
-   "services": [],
+   "services": [
+    "hd"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -2775,7 +2765,8 @@
      "start": "2026-04-10"
     }
    ],
-   "premiere": null,
+   "premiere": "2026-10-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -4571,7 +4562,7 @@
    "romaji": "Zhen Hun Jie 5th Season",
    "url": "https://myanimelist.net/anime/62958",
    "episodes": 30,
-   "cover": "https://cdn.myanimelist.net/images/anime/1005/161347.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1005/161347.jpg",
    "length": null,
    "services": [],
    "dub": null,
