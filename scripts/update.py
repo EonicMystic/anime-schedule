@@ -134,7 +134,7 @@ query ($season: MediaSeason, $year: Int, $page: Int) {
       episodes
       duration
       status
-      title { english romaji }
+      title { english romaji native }
       synonyms
       coverImage { medium }
       startDate { year month day }
@@ -477,6 +477,7 @@ def build_show(m):
         show["note"] = "2-episode premiere"
     names = {norm(m["title"]["english"]), norm(m["title"]["romaji"])} | {norm(s) for s in m.get("synonyms") or []}
     show["_names"] = {n for n in names if n}
+    show["_native"] = re.sub(r"\s+", "", (m.get("title") or {}).get("native") or "")
     ed = m.get("endDate") or {}
     show["_end"] = date(ed["year"], ed["month"], ed["day"]) if ed.get("year") and ed.get("month") and ed.get("day") else None
     show["_status"] = m.get("status")
@@ -682,6 +683,9 @@ def add_first_seasons(shows, mal_client_id=None):
             # Seasons, oldest first: the first season, then each one up to the season before this show
             # (for a spin-off, up to the show it comes from). The schedule offers the oldest one you haven't finished.
             path = [REL[x] for x in list(reversed(w["path"])) + w.get("fwd", []) if REL.get(x)]
+            # Release order, whatever order the links were followed in (AniList can point a spin-off at a special
+            # in the middle of a series, as with Monster Strike).
+            path = sorted({r["id"]: r for r in path}.values(), key=lambda r: r["start"])
             chain = [r for r in path if r["format"] in MAIN] or path
             extras = [r for r in path if r not in chain] + [REL[i] for i in extra_ids.get(key(s), ()) if REL.get(i)]
             extras = sorted({r["id"]: r for r in extras}.values(), key=lambda r: r["start"])
@@ -789,8 +793,18 @@ def merge_mal(shows, season, year, client_id):
                 show["title"] = en
                 titled += 1
             continue
-        if any(nm in s["_names"] for s in shows for nm in names):
-            continue  # same show, AniList just lacks the MAL id
+        # The same show when AniList just lacks the MAL id: a matching title, the same original-language title,
+        # or one English title containing the other ("Monster Strike: Mera×Death - ..." and "Mera×Death: ...").
+        nat = re.sub(r"\s+", "", alt.get("ja") or "")
+        same = next((s for s in shows if s.get("_names") and (any(nm in s["_names"] for nm in names)
+                     or (nat and nat == s.get("_native"))
+                     or any(len(a) >= 12 and len(b) >= 12 and (a in b or b in a) for a in names for b in s["_names"]))), None)
+        if same:
+            if not same.get("malId"):
+                same["malId"] = n["id"]  # so MyAnimeList lookups work for it
+                by_mal[n["id"]] = same
+            same["_names"] |= names
+            continue
         shows.append({
             "id": None, "malId": n["id"], "title": en or n.get("title"), "romaji": n.get("title"),
             "url": f"https://myanimelist.net/anime/{n['id']}", "episodes": n.get("num_episodes") or None,
