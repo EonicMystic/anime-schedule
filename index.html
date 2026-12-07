@@ -66,6 +66,16 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .filters{display:flex;flex-wrap:wrap;gap:6px}
 .filters button{border:1px solid var(--line);background:var(--surface);color:var(--muted);font:500 13px var(--body);padding:5px 10px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .filters button[aria-pressed="true"]{border-color:var(--accent);color:var(--ink);background:var(--accent-soft)}
+.filters button.gx{border-color:var(--warn,#d9534f);color:var(--ink);text-decoration:line-through;text-decoration-color:var(--muted)}
+#gfilt{margin-top:8px;border:1px solid var(--line);border-radius:12px;padding:6px 10px;background:var(--surface)}
+#gfilt summary{cursor:pointer;font:600 13px var(--body);color:var(--ink);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#gfilt .gsum{font-weight:500;color:var(--muted)}
+#gfilt .ghelp{margin:6px 0 8px;font-size:12.5px;color:var(--muted)}
+#gfilt .grow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 4px}
+#gfilt .seg button{border:1px solid var(--line);background:var(--surface);color:var(--muted);font:500 12.5px var(--body);padding:4px 9px;cursor:pointer}
+#gfilt .seg button:first-child{border-radius:999px 0 0 999px}#gfilt .seg button:last-child{border-radius:0 999px 999px 0;border-left:0}
+#gfilt .seg button[aria-pressed="true"]{color:var(--ink);background:var(--accent-soft);border-color:var(--accent)}
+#gfilt .gclear{border:0;background:none;color:var(--accent);font:500 12.5px var(--body);cursor:pointer;padding:4px}
 button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
 .day{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
@@ -208,6 +218,12 @@ footer a{color:var(--accent)}
       <button id="v-myweek" aria-pressed="false">My Weekly<span class="count" id="c2"></span></button>
     </div>
     <div class="filters" id="filters" role="group" aria-label="Streaming service filter"></div>
+    <div class="filters" id="cfilters" role="group" aria-label="Country filter" hidden style="margin-top:6px"></div>
+    <details id="gfilt" hidden><summary><span>Genres</span><span id="gsum" class="gsum"></span></summary>
+      <p class="ghelp">Tap a genre once to show only shows with it (✓), again to hide shows with it (✕), and again to clear it.</p>
+      <div class="filters" id="gfilters" role="group" aria-label="Genre filter"></div>
+      <div class="grow"><span class="seg" role="group" aria-label="How to match the ✓ genres"><button type="button" id="g-any">Any ✓ genre</button><button type="button" id="g-all">All ✓ genres</button></span><button type="button" class="gclear" id="g-clear">Clear genres</button></div>
+    </details>
   </div>
 
   <main id="out"></main>
@@ -219,7 +235,15 @@ footer a{color:var(--accent)}
 // Streaming services come from each season file (edit services.json in the repo to add one).
 let P={cr:["Crunchyroll","#f47521"],nf:["Netflix","#e50914"],hd:["HIDIVE","#1a9ad6"],pv:["Prime Video","#1399c6"],hu:["Hulu","#1ce783"],dp:["Disney+","#3d63f2"],tba:["Service TBA","var(--tba)"],none:["No US stream","var(--tba)"]};
 const DOW=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
-let view="prem", active=new Set(Object.keys(P)), shows=[], dubOnly=false, airingOnly=false, kind="";  // kind: "" all, "seq" sequels and spin-offs, "new" new series
+let view="prem", active=new Set(Object.keys(P)), shows=[], dubOnly=false, airingOnly=false, kind="";
+// Country and genre filters (saved in this browser). Older season files have no country: AniList shows there
+// were all Japanese (the update only took Japanese shows from AniList then).
+const COUNTRY={JP:"Japan",CN:"China",KR:"South Korea",TW:"Taiwan","?":"Other or unknown"};
+const ctryOf=s=>s.country||(s.id>0?"JP":"?");
+let ctryOff=new Set(), gInc=new Set(), gExc=new Set(), gAll=false, cgLoaded=false;  // loaded from storage on first use
+function genreOk(s){const g=s.genres||[];if(g.some(x=>gExc.has(x)))return false;if(!gInc.size)return true;
+  return gAll?[...gInc].every(x=>g.includes(x)):g.some(x=>gInc.has(x))}
+const ctryOk=s=>!ctryOff.has(COUNTRY[ctryOf(s)]?ctryOf(s):"?");  // kind: "" all, "seq" sequels and spin-offs, "new" new series
 // Watchlists: one per season, saved in this browser only.
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let watched=new Set();
@@ -245,6 +269,34 @@ function fmtTime(t){if(!t)return "TBA";let[h,m]=t.split(":").map(Number);const a
 const started=s=>!!s.continuing||s.status==="RELEASING"||s.status==="FINISHED"||(!!s.premiere&&dt(s.premiere)<=new Date());
 const svc=s=>s.services.length?s.services:[started(s)?"none":"tba"];
 // Each service links to the show on that service when a source gave its address.
+// Country chips (only when a season has shows from more than one country) and the genre panel.
+function buildCountryGenre(){
+  if(!cgLoaded){cgLoaded=true;ctryOff=new Set(store.get("ctry:off",[]));gInc=new Set(store.get("genre:inc",[]));gExc=new Set(store.get("genre:exc",[]));gAll=!!store.get("genre:all",false)}
+  const C=$("cfilters"),cnt={};shows.forEach(s=>{const k=COUNTRY[ctryOf(s)]?ctryOf(s):"?";cnt[k]=(cnt[k]||0)+1});
+  const keys=Object.keys(COUNTRY).filter(k=>cnt[k]);
+  C.hidden=keys.length<2;C.innerHTML="";
+  keys.forEach(k=>{const b=document.createElement("button");b.type="button";b.setAttribute("aria-pressed",!ctryOff.has(k));b.textContent=`${COUNTRY[k]} (${cnt[k]})`;
+    b.onclick=()=>{ctryOff.has(k)?ctryOff.delete(k):ctryOff.add(k);b.setAttribute("aria-pressed",!ctryOff.has(k));store.set("ctry:off",[...ctryOff]);render()};C.appendChild(b)});
+  const gc={};shows.forEach(s=>(s.genres||[]).forEach(g=>gc[g]=(gc[g]||0)+1));
+  const G=Object.keys(gc).sort((a,b)=>gc[b]-gc[a]||a.localeCompare(b));
+  $("gfilt").hidden=!G.length;
+  const draw=()=>{
+    $("gfilters").innerHTML="";
+    G.forEach(g=>{const b=document.createElement("button");b.type="button";const st=gInc.has(g)?1:gExc.has(g)?2:0;
+      b.setAttribute("aria-pressed",st===1);if(st===2)b.className="gx";
+      b.setAttribute("aria-label",`${g}: ${st===1?"only shows with it":st===2?"hiding shows with it":"not filtered"}`);
+      b.textContent=`${st===1?"✓ ":st===2?"✕ ":""}${g} (${gc[g]})`;
+      b.onclick=()=>{if(gInc.has(g)){gInc.delete(g);gExc.add(g)}else if(gExc.has(g))gExc.delete(g);else gInc.add(g);save();draw();render()};
+      $("gfilters").appendChild(b)});
+    $("g-any").setAttribute("aria-pressed",!gAll);$("g-all").setAttribute("aria-pressed",gAll);
+    const parts=[...[...gInc].map(g=>"✓ "+g),...[...gExc].map(g=>"✕ "+g)];
+    $("gsum").textContent=parts.length?"· "+(parts.length>3?parts.slice(0,3).join(", ")+` +${parts.length-3}`:parts.join(", ")):"";
+  };
+  const save=()=>{store.set("genre:inc",[...gInc]);store.set("genre:exc",[...gExc]);store.set("genre:all",gAll)};
+  $("g-any").onclick=()=>{gAll=false;save();draw();render()};$("g-all").onclick=()=>{gAll=true;save();draw();render()};
+  $("g-clear").onclick=()=>{gInc.clear();gExc.clear();save();draw();render()};
+  draw();
+}
 function plats(s){return svc(s).map(p=>{const[n,c]=P[p]||[p,"var(--tba)"],u=(s.links||{})[p];
   return u&&/^https?:\/\//.test(u)?`<a class="plat" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Watch ${esc(s.title)} on ${esc(n)}"><span class="dot" style="background:${c}"></span><span class="pn">${esc(n)}</span><span class="ext" aria-hidden="true">↗</span></a>`
     :`<span class="plat"><span class="dot" style="background:${c}"></span>${esc(n)}</span>`}).join("")}
@@ -426,7 +478,7 @@ setInterval(()=>{const T=TR(); if(!T||!T.countdown) return; document.querySelect
 function render(){
   renderUpNext();
   const mine=isMine();
-  const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s)))&&(!dubOnly||hasDub(s))&&(!airingOnly||!done(s))&&(!kind||(kind==="seq")===isSeq(s)));
+  const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s)))&&(!dubOnly||hasDub(s))&&(!airingOnly||!done(s))&&(!kind||(kind==="seq")===isSeq(s))&&ctryOk(s)&&genreOk(s));
   const n=shows.filter(s=>watched.has(sid(s))).length;
   document.getElementById("c1").textContent=n?`(${n})`:"";
   document.getElementById("c2").textContent=n?`(${n})`:"";
@@ -453,7 +505,7 @@ function render(){
     });
   }
   if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div class="sh">${cover(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${brk(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div>${trk(s)}${firstSeason(s)}</div></div>${watchBtn(s)}</div>`).join("")}</section>`;
-  if(!h) h=`<div class="note">No shows match these filters.${airingOnly?" Every show here has finished; turn off Airing only to see the whole season.":""}${kind?` No ${kind==="seq"?"sequels or spin-offs":"new series"} match; turn that filter off to see everything.`:""}${dubOnly?" No English dubs have been announced for this selection yet.":" Turn a service back on above."}</div>`;
+  if(!h) h=`<div class="note">No shows match these filters.${airingOnly?" Every show here has finished; turn off Airing only to see the whole season.":""}${kind?` No ${kind==="seq"?"sequels or spin-offs":"new series"} match; turn that filter off to see everything.`:""}${dubOnly?" No English dubs have been announced for this selection yet.":" Turn a service back on above."}${gInc.size||gExc.size?" Your genre filter may be hiding them too.":""}</div>`;
   document.getElementById("out").innerHTML=`<div style="display:grid;gap:14px">${h}</div>`;
 }
 const VIEWS=["prem","week","myprem","myweek"];
@@ -572,6 +624,7 @@ function loadSeason(key){
         b.onclick=()=>{kind=kind===k?"":k;F.querySelectorAll("[data-kind]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.kind===kind));render()};F.appendChild(b)};
       mk("seq","Sequels & spin-offs");mk("new","New series");
     } else kind="";
+    buildCountryGenre();
     render();
   };
   if(cache[key]) return go(cache[key]);
