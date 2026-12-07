@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2027,
  "label": "Spring 2027",
- "updated": "2026-12-06T19:34-0600",
+ "updated": "2026-12-07T02:00-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -925,7 +925,12 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx193296-jbZOdDKmrIVO.jpg",
    "aired": null,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://www.crunchyroll.com"
+   },
    "dub": null,
    "note": null,
    "premiere": null,
@@ -1093,6 +1098,26 @@
    "status": "NOT_YET_RELEASED"
   },
   {
+   "id": 220722,
+   "malId": 65608,
+   "title": "Yuriko in Cat's Planet",
+   "romaji": "Kuru Hi mo Neko Me~waku",
+   "url": "https://anilist.co/anime/220722",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220722-k5wYFdaS7oGK.jpg",
+   "aired": null,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
    "id": null,
    "malId": 58849,
    "title": "Free Fire Daybreak",
@@ -1182,7 +1207,7 @@
    "romaji": "Kidou Senshi Gundam RG: XARX-ZERO",
    "url": "https://myanimelist.net/anime/64667",
    "episodes": null,
-   "cover": "https://cdn.myanimelist.net/images/anime/1473/159137.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1473/159137.webp",
    "length": null,
    "services": [],
    "dub": null,
@@ -1602,7 +1627,7 @@
    "romaji": "Tougen Anki: Nikko Kegon no Taki-hen Part 2",
    "url": "https://myanimelist.net/anime/65023",
    "episodes": 12,
-   "cover": "https://cdn.myanimelist.net/images/anime/1155/161190.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1155/161190.webp",
    "length": null,
    "services": [
     "nf",
@@ -1659,25 +1684,6 @@
     "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FG7PU34XJ5&subId3=justappsvod",
     "tb": "https://tubitv.com/series/300019230/tougen-anki"
    },
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": null
-  },
-  {
-   "id": null,
-   "malId": 65608,
-   "title": "Yuriko in Cat's Planet",
-   "romaji": "Kuru Hi mo Neko Me~waku",
-   "url": "https://myanimelist.net/anime/65608",
-   "episodes": null,
-   "cover": "https://cdn.myanimelist.net/images/anime/1075/161477.jpg",
-   "length": null,
-   "services": [],
-   "dub": null,
-   "note": null,
    "premiere": null,
    "time": null,
    "weekday": null,
