@@ -243,6 +243,8 @@ const ctryOf=s=>s.country||(s.id>0?"JP":"?");
 let ctryOff=new Set(), gInc=new Set(), gExc=new Set(), gAll=false, cgLoaded=false;  // loaded from storage on first use
 // Kids shows: "" all, "only" just kids shows, "hide" none (saved in this browser).
 let kidsMode="";
+// Not following: Premieres and Weekly show only the shows you don't follow yet (to find new ones).
+let notFollowing=false;
 const kidsOk=s=>!kidsMode||(kidsMode==="only")===!!s.kids;
 function genreOk(s){const g=s.genres||[];if(g.some(x=>gExc.has(x)))return false;if(!gInc.size)return true;
   return gAll?[...gInc].every(x=>g.includes(x)):g.some(x=>gInc.has(x))}
@@ -482,7 +484,7 @@ setInterval(()=>{const T=TR(); if(!T||!T.countdown) return; document.querySelect
 function render(){
   renderUpNext();
   const mine=isMine();
-  const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s)))&&(!dubOnly||hasDub(s))&&(!airingOnly||!done(s))&&(!kind||(kind==="seq")===isSeq(s))&&ctryOk(s)&&genreOk(s)&&kidsOk(s));
+  const list=shows.filter(s=>svc(s).some(p=>active.has(p))&&(!mine||watched.has(sid(s)))&&(mine||!notFollowing||!watched.has(sid(s)))&&(!dubOnly||hasDub(s))&&(!airingOnly||!done(s))&&(!kind||(kind==="seq")===isSeq(s))&&ctryOk(s)&&genreOk(s)&&kidsOk(s));
   const n=shows.filter(s=>watched.has(sid(s))).length;
   document.getElementById("c1").textContent=n?`(${n})`:"";
   document.getElementById("c2").textContent=n?`(${n})`:"";
@@ -509,11 +511,13 @@ function render(){
     });
   }
   if(undated.length) h+=`<section class="day tba-list"><h2>US release not announced<small>${undated.length} show${undated.length===1?"":"s"}</small></h2>${undated.map(s=>`<div class="row"><div class="sh">${cover(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${brk(s)}${s.note?`<span class="flag">${esc(s.note)}</span>`:""}</div>${trk(s)}${firstSeason(s)}</div></div>${watchBtn(s)}</div>`).join("")}</section>`;
-  if(!h) h=`<div class="note">No shows match these filters.${airingOnly?" Every show here has finished; turn off Airing only to see the whole season.":""}${kind?` No ${kind==="seq"?"sequels or spin-offs":"new series"} match; turn that filter off to see everything.`:""}${dubOnly?" No English dubs have been announced for this selection yet.":" Turn a service back on above."}${gInc.size||gExc.size||kidsMode?" Your genre or kids filter may be hiding them too.":""}</div>`;
+  if(!h) h=`<div class="note">No shows match these filters.${airingOnly?" Every show here has finished; turn off Airing only to see the whole season.":""}${kind?` No ${kind==="seq"?"sequels or spin-offs":"new series"} match; turn that filter off to see everything.`:""}${dubOnly?" No English dubs have been announced for this selection yet.":" Turn a service back on above."}${gInc.size||gExc.size||kidsMode?" Your genre or kids filter may be hiding them too.":""}${notFollowing&&!isMine()?" Not following is on, so shows you follow are hidden.":""}</div>`;
   document.getElementById("out").innerHTML=`<div style="display:grid;gap:14px">${h}</div>`;
 }
 const VIEWS=["prem","week","myprem","myweek"];
-function setView(v){if(!VIEWS.includes(v))v="prem";view=v;store.set("view",v);VIEWS.forEach(x=>document.getElementById("v-"+x).setAttribute("aria-pressed",x===v));if(shows.length)render()}
+function setView(v){if(!VIEWS.includes(v))v="prem";view=v;store.set("view",v);VIEWS.forEach(x=>document.getElementById("v-"+x).setAttribute("aria-pressed",x===v));
+  {const nb=document.getElementById("f-unf");if(nb)nb.hidden=isMine()}  // only for Premieres and Weekly
+  if(shows.length)render()}
 VIEWS.forEach(x=>document.getElementById("v-"+x).onclick=()=>setView(x));
 setView(view);
 document.getElementById("out").addEventListener("change",async e=>{
@@ -638,6 +642,9 @@ function loadSeason(key){
       kb.onclick=()=>{kidsMode=kidsMode===""?"only":kidsMode==="only"?"hide":"";store.set("kids:mode",kidsMode);lab();render()};
       lab();F.appendChild(kb);
     } else kidsMode="";
+    {const nb=document.createElement("button");nb.id="f-unf";nb.setAttribute("aria-pressed",notFollowing);nb.textContent="Not following";
+      nb.title="Only shows you don't follow yet";nb.hidden=isMine();
+      nb.onclick=()=>{notFollowing=!notFollowing;nb.setAttribute("aria-pressed",notFollowing);render()};F.appendChild(nb)}
     buildCountryGenre();
     render();
   };
