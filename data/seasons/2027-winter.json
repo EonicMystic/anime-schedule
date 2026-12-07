@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-06T13:15-0600",
+ "updated": "2026-12-06T19:34-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -481,7 +481,7 @@
     "cr"
    ],
    "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00374970PTBR&subId3=justappsvod"
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00374970FRFR&subId3=justappsvod"
    },
    "dub": null,
    "note": null,
@@ -1373,10 +1373,10 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
    "est": false,
+   "premiere": "2027-01-04",
+   "time": "08:30",
+   "weekday": 0,
    "upcoming": [],
    "status": "NOT_YET_RELEASED"
   },
@@ -2516,6 +2516,71 @@
   },
   {
    "id": null,
+   "malId": 63632,
+   "title": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "romaji": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+   "url": "https://myanimelist.net/anime/63632",
+   "episodes": null,
+   "cover": "https://cdn.myanimelist.net/images/anime/1756/158774.jpg",
+   "length": null,
+   "services": [
+    "cr"
+   ],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 137667,
+     "malId": 49818,
+     "title": "Lord of Mysteries",
+     "url": "https://anilist.co/anime/137667",
+     "format": "ONA",
+     "episodes": 13,
+     "start": "2025-06-28"
+    }
+   ],
+   "first": {
+    "id": 137667,
+    "malId": 49818,
+    "title": "Lord of Mysteries",
+    "url": "https://anilist.co/anime/137667",
+    "format": "ONA",
+    "episodes": 13,
+    "start": "2025-06-28"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 206875,
+     "malId": 62286,
+     "title": "Lord of Mysteries: Chibi Theatre",
+     "url": "https://anilist.co/anime/206875",
+     "format": "ONA",
+     "episodes": 9,
+     "start": "2025-06-28"
+    },
+    {
+     "id": 199448,
+     "malId": 62276,
+     "title": "Lord of Mysteries Specials",
+     "url": "https://anilist.co/anime/199448",
+     "format": "ONA",
+     "episodes": 3,
+     "start": "2026-06-20"
+    }
+   ],
+   "links": {
+    "cr": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.1e09fc29-2212-42a7-a8aa-f4724e54575e"
+   },
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null
+  },
+  {
+   "id": null,
    "malId": 64744,
    "title": "Josemaru",
    "romaji": "Josemaru",
@@ -2647,6 +2712,10 @@
     {
      "ep": 11,
      "at": "2026-12-12T09:00"
+    },
+    {
+     "ep": 12,
+     "at": "2026-12-19T09:00"
     }
    ],
    "status": "RELEASING",
@@ -2681,6 +2750,10 @@
     {
      "ep": 10,
      "at": "2026-12-08T06:55"
+    },
+    {
+     "ep": 11,
+     "at": "2026-12-15T06:55"
     }
    ],
    "status": "RELEASING",
@@ -2964,12 +3037,12 @@
    "weekday": 6,
    "upcoming": [
     {
-     "ep": 9,
-     "at": "2026-12-06T10:00"
-    },
-    {
      "ep": 10,
      "at": "2026-12-13T10:00"
+    },
+    {
+     "ep": 11,
+     "at": "2026-12-20T10:00"
     }
    ],
    "status": "RELEASING",
@@ -3023,12 +3096,12 @@
    "weekday": 6,
    "upcoming": [
     {
-     "ep": 10,
-     "at": "2026-12-06T03:00"
-    },
-    {
      "ep": 11,
      "at": "2026-12-13T03:00"
+    },
+    {
+     "ep": 12,
+     "at": "2026-12-20T03:00"
     }
    ],
    "status": "RELEASING",
@@ -3081,6 +3154,10 @@
     {
      "ep": 12,
      "at": "2026-12-12T07:31"
+    },
+    {
+     "ep": 13,
+     "at": "2026-12-19T07:31"
     }
    ],
    "status": "RELEASING",
@@ -3119,6 +3196,10 @@
     {
      "ep": 7,
      "at": "2026-12-07T08:30"
+    },
+    {
+     "ep": 8,
+     "at": "2026-12-14T08:30"
     }
    ],
    "status": "RELEASING",
@@ -3150,6 +3231,10 @@
     {
      "ep": 10,
      "at": "2026-12-12T03:30"
+    },
+    {
+     "ep": 11,
+     "at": "2026-12-19T03:30"
     }
    ],
    "status": "RELEASING",
@@ -3181,6 +3266,10 @@
     {
      "ep": 7,
      "at": "2026-12-11T06:01"
+    },
+    {
+     "ep": 8,
+     "at": "2026-12-18T06:01"
     }
    ],
    "status": "RELEASING",
@@ -3215,6 +3304,10 @@
     {
      "ep": 10,
      "at": "2026-12-09T09:15"
+    },
+    {
+     "ep": 11,
+     "at": "2026-12-16T09:15"
     }
    ],
    "status": "RELEASING",
@@ -3287,12 +3380,12 @@
    "weekday": 6,
    "upcoming": [
     {
-     "ep": 9,
-     "at": "2026-12-06T02:30"
-    },
-    {
      "ep": 10,
      "at": "2026-12-13T02:30"
+    },
+    {
+     "ep": 11,
+     "at": "2026-12-20T02:30"
     }
    ],
    "status": "RELEASING",
@@ -3327,6 +3420,10 @@
     {
      "ep": 10,
      "at": "2026-12-08T08:31"
+    },
+    {
+     "ep": 11,
+     "at": "2026-12-15T08:31"
     }
    ],
    "status": "RELEASING",
@@ -3358,6 +3455,10 @@
     {
      "ep": 11,
      "at": "2026-12-12T09:00"
+    },
+    {
+     "ep": 11,
+     "at": "2026-12-19T09:00"
     }
    ],
    "status": "RELEASING",
@@ -3387,12 +3488,12 @@
    "weekday": 6,
    "upcoming": [
     {
-     "ep": 10,
-     "at": "2026-12-06T10:00"
-    },
-    {
      "ep": 11,
      "at": "2026-12-13T10:00"
+    },
+    {
+     "ep": 12,
+     "at": "2026-12-20T10:00"
     }
    ],
    "status": "RELEASING",
@@ -3484,6 +3585,10 @@
     {
      "ep": 10,
      "at": "2026-12-08T08:30"
+    },
+    {
+     "ep": 10,
+     "at": "2026-12-15T08:30"
     }
    ],
    "status": "RELEASING",
@@ -3515,6 +3620,10 @@
     {
      "ep": 11,
      "at": "2026-12-11T19:00"
+    },
+    {
+     "ep": 12,
+     "at": "2026-12-18T19:00"
     }
    ],
    "status": "RELEASING",
