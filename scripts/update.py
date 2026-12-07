@@ -128,6 +128,7 @@ query ($season: MediaSeason, $year: Int, $page: Int) {
       idMal
       countryOfOrigin
       genres
+      tags { name rank }
       siteUrl
       format
       episodes
@@ -436,6 +437,8 @@ def build_show(m):
         "romaji": m["title"]["romaji"],
         "country": m.get("countryOfOrigin"),  # JP, CN, KR, TW...
         "genres": m.get("genres") or [],
+        # Made for kids: AniList's "Kids" tag (when it's a main part of the show), or MyAnimeList's Kids genre (below).
+        "kids": any(t.get("name") == "Kids" and (t.get("rank") or 0) >= 50 for t in m.get("tags") or []),
         "url": m["siteUrl"],
         "episodes": m.get("episodes"),
         "length": m.get("duration"),  # minutes per episode
@@ -766,9 +769,11 @@ def merge_mal(shows, season, year, client_id):
         names = {norm(n.get("title")), norm(en)} | {norm(x) for x in alt.get("synonyms") or []}
         names.discard("")
         genres = [g["name"] for g in n.get("genres") or [] if g.get("name") in ANILIST_GENRES]
+        kids = any(g.get("name") == "Kids" for g in n.get("genres") or [])
         show = by_mal.get(n["id"])
         if show:
             show["_names"] |= names
+            show["kids"] = show.get("kids") or kids
             if not show.get("genres") and genres:
                 show["genres"] = genres
             if sd and not show.get("premiere"):
@@ -791,7 +796,7 @@ def merge_mal(shows, season, year, client_id):
             "url": f"https://myanimelist.net/anime/{n['id']}", "episodes": n.get("num_episodes") or None,
             "cover": (n.get("main_picture") or {}).get("medium"),
             "length": round(n["average_episode_duration"] / 60) if n.get("average_episode_duration") else None,
-            "country": country_of(alt.get("ja")), "genres": genres,
+            "country": country_of(alt.get("ja")), "genres": genres, "kids": kids,
             "services": [], "premiere": sd.isoformat() if sd else None, "jpTime": None, "weekday": None,
             "usTime": None, "usWeekday": None, "dub": None, "note": None, "_names": names,
             "_end": ed, "_drop": drop,
