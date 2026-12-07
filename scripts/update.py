@@ -123,9 +123,11 @@ query ($season: MediaSeason, $year: Int, $page: Int) {
   Page(page: $page, perPage: 50) {
     pageInfo { hasNextPage }
     media(season: $season, seasonYear: $year, type: ANIME, format_in: [TV, ONA],
-          countryOfOrigin: "JP", isAdult: false, sort: POPULARITY_DESC) {
+          isAdult: false, sort: POPULARITY_DESC) {
       id
       idMal
+      countryOfOrigin
+      genres
       siteUrl
       format
       episodes
@@ -432,6 +434,8 @@ def build_show(m):
         "malId": m.get("idMal"),
         "title": title,
         "romaji": m["title"]["romaji"],
+        "country": m.get("countryOfOrigin"),  # JP, CN, KR, TW...
+        "genres": m.get("genres") or [],
         "url": m["siteUrl"],
         "episodes": m.get("episodes"),
         "length": m.get("duration"),  # minutes per episode
@@ -691,7 +695,7 @@ def add_first_seasons(shows, mal_client_id=None):
 
 
 MAL_URL = "https://api.myanimelist.net/v2/anime/season/{year}/{season}"
-MAL_FIELDS = "alternative_titles,media_type,start_season,start_date,end_date,average_episode_duration,num_episodes,nsfw,main_picture,mean"
+MAL_FIELDS = "alternative_titles,genres,media_type,start_season,start_date,end_date,average_episode_duration,num_episodes,nsfw,main_picture,mean"
 MAL_SCORES = {}  # MyAnimeList id -> MAL score, for every show seen this run (written to data/mal-scores.json)
 
 
@@ -715,6 +719,25 @@ def full_date(s):
         return date.fromisoformat(s) if s and len(s) == 10 else None
     except ValueError:
         return None
+
+
+# AniList's genre names; MyAnimeList's genres that match them are used for shows only MyAnimeList has
+# (its others, like Shounen or Isekai, are demographics or themes, not genres on AniList).
+ANILIST_GENRES = {"Action", "Adventure", "Comedy", "Drama", "Ecchi", "Fantasy", "Horror", "Mahou Shoujo", "Mecha", "Music",
+                  "Mystery", "Psychological", "Romance", "Sci-Fi", "Slice of Life", "Sports", "Supernatural", "Thriller"}
+
+
+def country_of(native):
+    """Country from a show's native-language title, for shows only MyAnimeList has (it doesn't list a country):
+    Hangul is Korean, kana is Japanese, Chinese characters alone are Chinese. None if it can't tell."""
+    t = native or ""
+    if re.search(r"[\uac00-\ud7af\u1100-\u11ff]", t):
+        return "KR"
+    if re.search(r"[\u3040-\u30ff]", t):
+        return "JP"
+    if re.search(r"[\u4e00-\u9fff]", t):
+        return "CN"
+    return None
 
 
 def merge_mal(shows, season, year, client_id):
@@ -742,9 +765,12 @@ def merge_mal(shows, season, year, client_id):
         drop = bool(sd and ed and sd == ed and (n.get("num_episodes") or 0) > 1)
         names = {norm(n.get("title")), norm(en)} | {norm(x) for x in alt.get("synonyms") or []}
         names.discard("")
+        genres = [g["name"] for g in n.get("genres") or [] if g.get("name") in ANILIST_GENRES]
         show = by_mal.get(n["id"])
         if show:
             show["_names"] |= names
+            if not show.get("genres") and genres:
+                show["genres"] = genres
             if sd and not show.get("premiere"):
                 show["premiere"] = sd.isoformat()
             if ed and not show.get("_end"):
@@ -765,6 +791,7 @@ def merge_mal(shows, season, year, client_id):
             "url": f"https://myanimelist.net/anime/{n['id']}", "episodes": n.get("num_episodes") or None,
             "cover": (n.get("main_picture") or {}).get("medium"),
             "length": round(n["average_episode_duration"] / 60) if n.get("average_episode_duration") else None,
+            "country": country_of(alt.get("ja")), "genres": genres,
             "services": [], "premiere": sd.isoformat() if sd else None, "jpTime": None, "weekday": None,
             "usTime": None, "usWeekday": None, "dub": None, "note": None, "_names": names,
             "_end": ed, "_drop": drop,
