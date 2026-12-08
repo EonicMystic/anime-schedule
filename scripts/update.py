@@ -1478,6 +1478,22 @@ def report_unlisted():
             print("  " + line)
 
 
+def dedupe_across_seasons(built):
+    """AniList and MyAnimeList can put the same show in different seasons: a show starting in late December is
+    Winter on AniList but Fall on MyAnimeList (it goes by the start month). A show only MyAnimeList added is
+    dropped when AniList has the same show (same MyAnimeList id) in another season, so it's listed once, in
+    AniList's season."""
+    on_anilist = {s["malId"] for shows in built.values() if shows for s in shows if (s.get("id") or 0) > 0 and s.get("malId")}
+    for sy, shows in built.items():
+        if not shows:
+            continue
+        keep = [s for s in shows if (s.get("id") or 0) > 0 or s.get("malId") not in on_anilist]
+        if len(keep) < len(shows):
+            gone = [s["title"] for s in shows if s not in keep]
+            print(f"{season_label(*sy)}: {len(gone)} listed in another season on AniList, dropped here: {', '.join(gone)}")
+            shows[:] = keep
+
+
 FUTURE_SEASONS = 12  # how many seasons past the next one to look for announcements (three years)
 
 
@@ -1506,6 +1522,7 @@ def main():
         print("AnimeSchedule didn't return any season. Leaving the data unchanged.")
         sys.exit(1)
 
+    dedupe_across_seasons(built)
     apply_this_week([s for shows in built.values() if shows for s in shows], token)
 
     now = datetime.now(TZ).strftime("%Y-%m-%dT%H:%M%z")
