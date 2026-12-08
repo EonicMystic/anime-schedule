@@ -156,6 +156,12 @@ a.plat:hover .pn,a.plat:focus-visible .pn{text-decoration:underline}
 .sh{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;align-items:start}
 .cv{width:40px;height:57px;border-radius:5px;object-fit:cover;background:var(--snow);display:block}
 .brk{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#b4560f;border:1px solid currentColor;padding:0 6px;border-radius:4px}
+.added{background:var(--accent-soft);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 14px;display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.added div{flex:1 1 260px;min-width:0}
+.added b{font-family:var(--display);font-size:16px}
+.added p{margin:4px 0 0;line-height:1.5}
+.added button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:inherit;border-radius:8px;padding:5px 12px;cursor:pointer}
+.flag.newadd{background:var(--accent);color:var(--surface)}
 .upnext{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .upnext h2{margin:0;display:flex;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font-family:var(--display);font-weight:600;font-size:19px}
 .upnext h2 small{font-family:var(--mono);font-size:12px;color:var(--muted);font-weight:500}
@@ -207,6 +213,8 @@ footer a{color:var(--accent)}
   </nav>
 
   <div class="note" id="note"><b>About the times.</b> Loading…</div>
+
+  <section class="added" id="added" hidden aria-live="polite"></section>
 
   <section class="upnext" id="upnext" hidden aria-live="polite"></section>
 
@@ -310,7 +318,26 @@ function plats(s){return svc(s).map(p=>{const[n,c]=P[p]||[p,"var(--tba)"],u=(s.l
     :`<span class="plat"><span class="dot" style="background:${c}"></span>${esc(n)}</span>`}).join("")}
 // All times are US streaming release times in CST (UTC-6) all year.
 function timeCell(s){return `<div class="time ${s.time?"":"na"}">${s.time&&s.est?"≈ ":""}${fmtTime(s.time)}${s.time&&s.est?'<span class="sub" title="Estimated from the premiere time; the US upload may be up to an hour or so later">est.</span>':""}</div>`}
-function title(s){return s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title)}
+function title(s){return (s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title))+(NEWIDS.has(sid(s))?` <span class="flag newadd" title="Added since you last checked this season">New</span>`:"")}
+// Shows added to a season since you last opened it. Saved per season in this browser:
+// "seen:<season>" = every show id seen last time, "added:<season>" = new ones you haven't dismissed yet.
+let NEWIDS=new Set();
+const keysOf=s=>[s.id>0?"al"+s.id:"",s.malId?"mal"+s.malId:"","t:"+String(s.title||"").toLowerCase()].filter(Boolean);
+function checkAdded(d){
+  const seen=store.get("seen:"+d.key,null),cur=new Set(d.shows.map(sid));
+  let pend=store.get("added:"+d.key,[]).filter(x=>cur.has(x));
+  if(seen){const S=new Set(seen);d.shows.forEach(s=>{if(!keysOf(s).some(x=>S.has(x))&&!pend.includes(sid(s)))pend.push(sid(s))})}
+  store.set("seen:"+d.key,[...new Set(d.shows.flatMap(keysOf))]);
+  store.set("added:"+d.key,pend);NEWIDS=new Set(pend);renderAdded(d);
+}
+function renderAdded(d){
+  const el=$("added"),list=d.shows.filter(s=>NEWIDS.has(sid(s)));
+  if(!list.length){el.hidden=true;el.innerHTML="";return}
+  const n=list.length;
+  el.innerHTML=`<div><b>${n} show${n===1?"":"s"} added since you last checked</b><p>${list.map(s=>esc(s.title)).join(" · ")}</p></div><button type="button" id="added-ok">Got it</button>`;
+  el.hidden=false;
+  $("added-ok").onclick=()=>{store.set("added:"+d.key,[]);NEWIDS=new Set();renderAdded(d);render()};
+}
 const done=s=>s.status==="FINISHED"||s.status==="CANCELLED";
 const short=d=>dt(d).toLocaleDateString("en-US",{month:"short",day:"numeric"});
 // Dub from this schedule's data, or from the tracker's dub lists (MAL-Dubs and hand-checked ones) when the schedule has none.
@@ -576,7 +603,7 @@ function slotOf(key){for(const k of ["previous","current","next"]) if(index[k]&&
   if(futureList().some(f=>f.key===key)) return "future"; return index.archive.some(a=>a.key===key)?"archive":null}
 function markSeason(slot){["previous","current","next","future","archive"].forEach(k=>$("s-"+k).setAttribute("aria-pressed",k===slot))}
 function showFuture(){
-  markSeason("future");season=null;$("controls").hidden=true;$("upnext").hidden=true;
+  markSeason("future");season=null;$("controls").hidden=true;$("upnext").hidden=true;$("added").hidden=true;
   $("h1").textContent="Future Seasons";document.title="Future Anime Seasons";
   const f=futureList();
   $("note").innerHTML="<b>Future seasons.</b> Every season after next that has at least one anime announced, soonest first. Dates, services and times fill in as they're announced, so far-off seasons are mostly titles for now.";
@@ -587,7 +614,7 @@ function showFuture(){
     :`<div class="note"><b>Nothing announced yet</b> past ${esc(index.next?index.next.label:"next season")}.</div>`;
 }
 function showArchive(){
-  markSeason("archive");season=null;$("controls").hidden=true;$("upnext").hidden=true;
+  markSeason("archive");season=null;$("controls").hidden=true;$("upnext").hidden=true;$("added").hidden=true;
   $("h1").textContent="Anime Schedule Archive";document.title="Anime Schedule Archive";
   $("note").innerHTML="<b>Archive.</b> Seasons move here once they're older than the previous season. Each one is saved as it was on its last update, with every view and filter still working.";
   // Group by decade, one row per year with its four seasons in order.
@@ -603,7 +630,7 @@ function loadSeason(key){
   if(!slot){location.hash="";return}
   markSeason(slot);$("controls").hidden=false;
   const go=d=>{
-    season=d;shows=d.shows;loadWatchlist(d.key);
+    season=d;shows=d.shows;loadWatchlist(d.key);checkAdded(d);
     P={};Object.entries(d.services||{}).forEach(([k,v])=>P[k]=[v.name,v.color]);P.tba=["Service TBA","var(--tba)"];P.none=["No US stream","var(--tba)"];
     // Services you've turned off stay off (saved in this browser), e.g. hiding shows with no US stream.
     const off=new Set(store.get("svc:off",[]));active=new Set(Object.keys(P).filter(k=>!off.has(k)));
