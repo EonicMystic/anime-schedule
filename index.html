@@ -161,6 +161,9 @@ a.plat:hover .pn,a.plat:focus-visible .pn{text-decoration:underline}
 .added b{font-family:var(--display);font-size:16px}
 .added p{margin:4px 0 0;line-height:1.5}
 .added button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:inherit;border-radius:8px;padding:5px 12px;cursor:pointer}
+.flag.finale{background:#e0a23a26;color:#b06f08}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .flag.finale{color:#f0b85a}}
+:root[data-theme="dark"] .flag.finale{color:#f0b85a}
 .flag.newadd{background:var(--accent);color:var(--surface)}
 .upnext{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .upnext h2{margin:0;display:flex;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font-family:var(--display);font-weight:600;font-size:19px}
@@ -469,8 +472,21 @@ function brk(s){
 // Every episode out on the premiere day (Netflix-style), and premieres whose date isn't confirmed for the US yet.
 // Netflix releases worldwide at once, so its dates count as confirmed.
 function dropTag(s){return (s.drop?`<span class="flag">All ${s.episodes?s.episodes+" episodes":"episodes"} at once</span>`:"")+(s.dateEst&&s.premiere&&!(s.services||[]).includes("nf")?`<span class="flag">US date not confirmed</span>`:"")}
+// Finale badge: a show still airing with 1 or 2 episodes left (by its episode count), with the finale's US date
+// when the schedule has it. Shows with no episode count get none.
+function finaleInfo(s){
+  if(done(s)||!s.episodes||s.episodes<2) return null;
+  const left=s.episodes-(s.aired||0); if(left<1||left>2) return null;
+  const f=(s.upcoming||[]).find(u=>u.ep===s.episodes);
+  const when=f&&f.at?dt(f.at.slice(0,10)).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}):"";
+  return {left,when};
+}
+function finaleTag(s){
+  const f=finaleInfo(s); if(!f) return "";
+  return `<span class="flag finale" title="Episode ${s.episodes} is the last one">${f.left===1?"Finale":"2 eps left"}${f.when?` · ${esc(f.when)}`:""}</span>`;
+}
 function row(s,showDate){
-  const flags=(s.note?`<span class="flag">${esc(s.note)}</span>`:"")+dropTag(s);
+  const flags=(s.note?`<span class="flag">${esc(s.note)}</span>`:"")+finaleTag(s)+dropTag(s);
   const fin=done(s)?`<span class="cont">${s.status==="CANCELLED"?"Cancelled":"Finished"}</span>`:"";
   const date=s.continuing?`<span class="cont">Continuing</span>${s.weekday!=null&&!showDate?`<span>${DOW[s.weekday]}s</span>`:""}`:showDate&&s.premiere?`<span>Starts ${dt(s.premiere).toLocaleDateString("en-US",{month:"short",day:"numeric"})}</span>`:"";
   return `<div class="row">${timeCell(s)}<div class="sh">${cover(s)}<div><div class="t">${title(s)}</div><div class="meta">${plats(s)}${eps(s)}${dubTag(s)}${date}${brk(s)}${fin}${flags}</div>${trk(s)}${firstSeason(s)}</div></div>${watchBtn(s)}</div>`;
@@ -503,7 +519,7 @@ function renderUpNext(){
   box.hidden=false;
   const seg=`<span class="upseg" role="group" aria-label="Which shows"><button data-up="mine" aria-pressed="${upMode==="mine"}">My shows</button><button data-up="all" aria-pressed="${upMode==="all"}">All shows</button></span>`;
   box.innerHTML=`<h2>Up next<small>${upMode==="all"?"this season":"your shows this season"} · CST</small>${seg}</h2>${items.length?shown.map(({s,n,mine})=>`<div class="un">${s.cover?`<img src="${esc(s.cover)}" alt="" loading="lazy" onerror="this.removeAttribute('src');this.onerror=null">`:'<div class="ph"></div>'}
-    <div style="min-width:0"><div class="nm">${upMode==="all"&&mine?'<span class="mine" title="On your list">★</span> ':""}${esc(s.title)}</div><div class="wh">${n.ep?`Ep ${n.ep} · `:""}${n.est?"≈ ":""}${T.whenText(n.at,now)}</div></div>
+    <div style="min-width:0"><div class="nm">${upMode==="all"&&mine?'<span class="mine" title="On your list">★</span> ':""}${esc(s.title)}</div><div class="wh">${n.ep?`Ep ${n.ep}${s.episodes&&n.ep>=s.episodes?' <span class="flag finale">Finale</span>':""} · `:""}${n.est?"≈ ":""}${T.whenText(n.at,now)}</div></div>
     <div class="cd ${n.at<=now?"out":""}" data-at="${n.at}">${T.countdown(n.at,now)}</div></div>`).join(""):`<div class="upempty">None of your shows this season have an episode coming up. Follow a show or add it to your tracker to see it here, or switch to All shows.</div>`}${items.length>5?`<button class="upmore" id="upmore">${upAll?"Show fewer":`Show all ${items.length}`}</button>`:""}`;
   const m=document.getElementById("upmore"); if(m) m.onclick=()=>{upAll=!upAll;renderUpNext()};
   box.querySelectorAll("[data-up]").forEach(b=>b.onclick=()=>{upMode=b.dataset.up;upAll=false;store.set("upnext:mode",upMode);renderUpNext()});
