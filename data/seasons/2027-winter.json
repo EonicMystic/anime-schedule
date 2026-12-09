@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-08T19:53-0600",
+ "updated": "2026-12-09T00:07-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -555,7 +555,7 @@
     "cr"
    ],
    "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00374970TEIN&subId3=justappsvod"
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00374970FRFR&subId3=justappsvod"
    },
    "dub": null,
    "note": null,
@@ -2886,7 +2886,12 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214537-iwCVAJaviFw2.png",
    "aired": 0,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/user/VanguardCH"
+   },
    "dub": null,
    "note": null,
    "est": false,
@@ -4123,10 +4128,6 @@
    "weekday": 1,
    "upcoming": [
     {
-     "ep": 10,
-     "at": "2026-12-08T08:31"
-    },
-    {
      "ep": 11,
      "at": "2026-12-15T08:31"
     }
@@ -4313,10 +4314,6 @@
    "time": "08:30",
    "weekday": 1,
    "upcoming": [
-    {
-     "ep": 10,
-     "at": "2026-12-08T08:30"
-    },
     {
      "ep": 10,
      "at": "2026-12-15T08:30"
@@ -4694,7 +4691,7 @@
    "episodes": 59,
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214974-fM9q0ki7fCVl.jpg",
-   "aired": 22,
+   "aired": 23,
    "services": [
     "yt"
    ],
