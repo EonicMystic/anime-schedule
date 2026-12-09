@@ -21,6 +21,7 @@
 <meta name="theme-color" content="#f3f5f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0e121c" media="(prefers-color-scheme: dark)">
 <script>if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {}));</script>
+<script src="/auth.js"></script>
 <script src="/app-update.js" defer></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
 <style>
@@ -717,6 +718,8 @@ fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.
   window.addEventListener("hashchange",route);
   route();
 }).catch(()=>{$("note").innerHTML="<b>Couldn't load the schedule.</b> If the site was just set up, run the Update schedule action once, then refresh.";});
+// Your follows changed in another tab or on another device (your Blake's Sites account): show the new list.
+addEventListener("storage",ev=>{if(season&&ev.key===wlKey(season.key)){loadWatchlist(season.key);render()}});
 </script>
 <script src="/anime-tracker/core.js?v=2026-12-08b" async onload="window.trackerReady&&trackerReady()"></script>
 <script>
