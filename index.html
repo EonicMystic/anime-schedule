@@ -165,6 +165,10 @@ a.plat:hover .pn,a.plat:focus-visible .pn{text-decoration:underline}
 .flag.finale{background:#e0a23a26;color:#b06f08}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .flag.finale{color:#f0b85a}}
 :root[data-theme="dark"] .flag.finale{color:#f0b85a}
+.icsrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 2px}
+.icsbtn{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);background:var(--surface);color:inherit;border-radius:999px;padding:6px 12px;cursor:pointer}
+.icsbtn:hover{border-color:var(--accent)}
+.icsnote{font-size:13px;color:var(--muted)}
 .flag.newadd{background:var(--accent);color:var(--surface)}
 .upnext{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .upnext h2{margin:0;display:flex;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font-family:var(--display);font-weight:600;font-size:19px}
@@ -229,6 +233,7 @@ footer a{color:var(--accent)}
       <button id="v-myprem" aria-pressed="false">My Premieres<span class="count" id="c1"></span></button>
       <button id="v-myweek" aria-pressed="false">My Weekly<span class="count" id="c2"></span></button>
     </div>
+    <div class="icsrow"><button type="button" id="ics" class="icsbtn">📅 Add my shows to Calendar</button><span id="icsnote" class="icsnote" role="status"></span></div>
     <div class="filters" id="filters" role="group" aria-label="Streaming service filter"></div>
     <div class="filters" id="cfilters" role="group" aria-label="Country filter" hidden style="margin-top:6px"></div>
     <details id="gfilt" hidden><summary><span>Genres</span><span id="gsum" class="gsum"></span></summary>
@@ -561,6 +566,66 @@ function render(){
   document.getElementById("out").innerHTML=`<div style="display:grid;gap:14px">${h}</div>`;
 }
 const VIEWS=["prem","week","myprem","myweek"];
+// Calendar export: every upcoming episode of your shows this season (the ones in My Premieres / My Weekly) as
+// calendar events at their US streaming time, with an alert when each one is out. Re-download after you follow
+// more shows; each episode keeps the same ID, so calendars that support it update instead of duplicating.
+function icsFile(){
+  const mine=shows.filter(isMineShow), now=Date.now(), DAY=864e5;
+  const [yr,sea]=String(season.key).split("-"), m0={winter:0,spring:3,summer:6,fall:9}[sea]??0;
+  const seasonEnd=Date.UTC(Number(yr),m0+3,1)+14*DAY;           // two weeks past the season's last month
+  const at=str=>Date.parse(str+":00-06:00");                     // times are CST (UTC-6) all year
+  const pad=n=>String(n).padStart(2,"0");
+  const stamp=t=>{const d=new Date(t);return `${d.getUTCFullYear()}${pad(d.getUTCMonth()+1)}${pad(d.getUTCDate())}T${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}00Z`};
+  const txt=s=>String(s).replace(/\\/g,"\\\\").replace(/([,;])/g,"\\$1").replace(/\r?\n/g,"\\n");
+  const fold=l=>{const c=[...l];let o="",line=0;for(const ch of c){const b=new TextEncoder().encode(ch).length;if(line+b>73){o+="\r\n ";line=1}o+=ch;line+=b}return o};
+  const ev=[];let n=0;
+  for(const s of mine){
+    const names=(s.services||[]).filter(k=>k!=="tba"&&k!=="none").map(k=>(P[k]||[k])[0]);
+    const where=names.length?names.join(", "):"Streaming service TBA";
+    const link=(s.links&&Object.values(s.links)[0])||s.url||"";
+    const len=Math.max(5,Number(s.length)||24);
+    let eps=[];
+    if(s.drop&&s.premiere&&s.time){eps=[{ep:0,t:at(`${s.premiere}T${s.time}`)}]}
+    else{
+      const up=(s.upcoming||[]).map(u=>({ep:u.ep,t:at(u.at)})).filter(u=>u.t&&u.ep);
+      let first=up[0]||null;
+      if(!first&&s.premiere&&s.time&&!s.continuing) first={ep:(s.aired||0)+1,t:at(`${s.premiere}T${s.time}`)};
+      if(first&&first.t){
+        const last=s.episodes||Infinity;
+        for(let k=0,ep=first.ep;ep<=last&&k<26;k++,ep++){
+          const known=up.find(u=>u.ep===ep), t=known?known.t:first.t+k*7*DAY;
+          if(!s.episodes&&t>seasonEnd) break;
+          eps.push({ep,t});
+        }
+      }
+    }
+    for(const e of eps){
+      if(e.t<now-DAY) continue;
+      const fin=s.episodes&&e.ep===s.episodes;
+      const name=e.ep?`Ep ${e.ep}${fin?" (finale)":""} · ${s.title}`:`${s.title} · all ${s.episodes?s.episodes+" episodes":"episodes"}`;
+      ev.push(["BEGIN:VEVENT",`UID:${sid(s)}-ep${e.ep}@eonicmystic.github.io`,`DTSTAMP:${stamp(now)}`,`DTSTART:${stamp(e.t)}`,`DURATION:PT${len}M`,
+        `SUMMARY:${txt((s.est?"≈ ":"")+name)}`,`LOCATION:${txt(where)}`,
+        `DESCRIPTION:${txt(`${s.est?"Estimated time (only the premiere time is known). ":""}On ${where}.${link?"\n"+link:""}`)}`,link?`URL:${link}`:"",
+        "BEGIN:VALARM","ACTION:DISPLAY",`DESCRIPTION:${txt(name+" is out")}`,"TRIGGER:PT0M","END:VALARM","END:VEVENT"].filter(Boolean).map(fold).join("\r\n"));
+      n++;
+    }
+  }
+  const body=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Blake's Sites//Anime Schedule//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH",`X-WR-CALNAME:${txt("Anime · "+season.label)}`,...ev,"END:VCALENDAR"].join("\r\n")+"\r\n";
+  return {body,n,shows:mine.length};
+}
+function downloadIcs(){
+  const note=$("icsnote");
+  if(!season) return;
+  const f=icsFile();
+  if(!f.shows){note.textContent="Follow some shows first (☆ on a show), then tap this again.";return}
+  if(!f.n){note.textContent="None of your shows have upcoming episode times yet.";return}
+  const url=URL.createObjectURL(new Blob([f.body],{type:"text/calendar;charset=utf-8"}));
+  const a=document.createElement("a");a.href=url;a.download=`anime-${season.key}.ics`;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+  note.textContent=`${f.n} episode${f.n===1?"":"s"} from ${f.shows} show${f.shows===1?"":"s"}. Open the file and choose Add All.`;
+}
+document.addEventListener("click",ev=>{if(ev.target.closest("#ics"))downloadIcs()});
+
 function setView(v){if(!VIEWS.includes(v))v="prem";view=v;store.set("view",v);VIEWS.forEach(x=>document.getElementById("v-"+x).setAttribute("aria-pressed",x===v));
   {const nb=document.getElementById("f-unf");if(nb)nb.hidden=isMine()}  // only for Premieres and Weekly
   if(shows.length)render()}
