@@ -1,0 +1,36 @@
+name: Episode notifications
+
+# Every 15 minutes: sends a notification for each episode that just came out on a US streaming service, to every
+# device that turned notifications on for a Blake's Sites account following that show. See scripts/notify.py.
+# Needs the FIREBASE_SERVICE_ACCOUNT secret. GitHub can start scheduled runs a few minutes late; the script picks
+# up from where the last run stopped, so nothing is skipped or sent twice.
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: notify
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install --quiet google-auth requests
+
+      - name: Send notifications
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: python scripts/notify.py
