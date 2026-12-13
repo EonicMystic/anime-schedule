@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-13T06:24-0600",
+ "updated": "2026-12-13T10:18-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -1274,10 +1274,10 @@
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
    "est": false,
+   "premiere": "2027-01-07",
+   "time": "06:30",
+   "weekday": 3,
    "upcoming": [],
    "status": "NOT_YET_RELEASED"
   },
@@ -1948,15 +1948,15 @@
    "url": "https://anilist.co/anime/199590",
    "episodes": 13,
    "length": null,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199590-gMBbisGLCZxa.png",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199590-bqlV0VQajBkN.jpg",
    "aired": null,
    "services": [],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
    "est": false,
+   "premiere": "2027-01-05",
+   "time": "08:00",
+   "weekday": 1,
    "upcoming": [],
    "status": "NOT_YET_RELEASED"
   },
@@ -2313,7 +2313,7 @@
    "episodes": null,
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185697-hAEKGqiaUF2N.jpg",
-   "aired": null,
+   "aired": 0,
    "services": [
     "yt"
    ],
@@ -3699,7 +3699,7 @@
    "episodes": null,
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206814-PVVzRbf1IQpe.jpg",
-   "aired": 9,
+   "aired": 10,
    "services": [
     "nf",
     "cr",
@@ -4231,6 +4231,10 @@
    },
    "dub": null,
    "note": null,
+   "delay": {
+    "from": "2026-12-11",
+    "until": "2026-12-18"
+   },
    "est": false,
    "premiere": "2026-10-03",
    "time": "09:00",
@@ -4328,7 +4332,7 @@
    "episodes": null,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209463-Yxk2q10RXgg8.jpg",
-   "aired": 10,
+   "aired": 11,
    "services": [
     "cr"
    ],
