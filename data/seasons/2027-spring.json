@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2027,
  "label": "Spring 2027",
- "updated": "2026-12-13T03:59-0600",
+ "updated": "2026-12-13T06:24-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "pc": {
    "name": "Peacock",
    "color": "#e8b10b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -1560,7 +1564,7 @@
    "romaji": "Shuiro no Kamen Part 2",
    "url": "https://myanimelist.net/anime/63811",
    "episodes": null,
-   "cover": "https://cdn.myanimelist.net/images/anime/1360/156303.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1360/156303.webp",
    "length": null,
    "country": "JP",
    "genres": [
@@ -2124,7 +2128,12 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx202846-FI5xpQsZJplm.png",
    "aired": 1,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLa7vmOsBRQX0"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -2175,7 +2184,8 @@
     "start": "2016-04-28"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "2026-12-10",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-13T03:59-0600",
+ "updated": "2026-12-13T06:24-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -2869,7 +2869,12 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx202846-FI5xpQsZJplm.png",
    "aired": 1,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLa7vmOsBRQX0"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -2920,7 +2925,8 @@
     "start": "2016-04-28"
    },
    "related": "sequel",
-   "premiere": null,
+   "premiere": "2026-12-10",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
