@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-13T20:55-0600",
+ "updated": "2026-12-14T07:05-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -552,6 +552,40 @@
    "status": "RELEASING"
   },
   {
+   "id": 213457,
+   "malId": 64459,
+   "title": "Fool Night",
+   "romaji": "Fool Night",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Psychological",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/213457",
+   "episodes": 12,
+   "length": 26,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213457-gN5p1GZjK3zi.jpg",
+   "aired": 12,
+   "services": [
+    "nf"
+   ],
+   "links": {
+    "nf": "https://www.netflix.com/title/81991076"
+   },
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2026-11-26",
+   "time": "02:01",
+   "drop": true,
+   "weekday": 3,
+   "upcoming": [],
+   "status": "FINISHED"
+  },
+  {
    "id": 210482,
    "malId": 61469,
    "title": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
@@ -677,40 +711,6 @@
    "premiere": "2026-09-25",
    "time": "02:01",
    "weekday": 4,
-   "upcoming": [],
-   "status": "FINISHED"
-  },
-  {
-   "id": 213457,
-   "malId": 64459,
-   "title": "Fool Night",
-   "romaji": "Fool Night",
-   "country": "JP",
-   "genres": [
-    "Drama",
-    "Psychological",
-    "Sci-Fi",
-    "Thriller"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/213457",
-   "episodes": 12,
-   "length": 26,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213457-gN5p1GZjK3zi.jpg",
-   "aired": 12,
-   "services": [
-    "nf"
-   ],
-   "links": {
-    "nf": "https://www.netflix.com/title/81991076"
-   },
-   "dub": null,
-   "note": null,
-   "est": false,
-   "premiere": "2026-11-26",
-   "time": "02:01",
-   "drop": true,
-   "weekday": 3,
    "upcoming": [],
    "status": "FINISHED"
   },
@@ -888,7 +888,7 @@
    "episodes": 12,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx207191-VgkIzfH92WoZ.jpg",
-   "aired": 10,
+   "aired": 11,
    "services": [
     "cr"
    ],
@@ -1613,6 +1613,59 @@
    "status": "RELEASING"
   },
   {
+   "id": 204389,
+   "malId": 63140,
+   "title": "A Wild Last Boss Appeared! Season 2",
+   "romaji": "Yasei no Last Boss ga Arawareta! 2nd Season",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/204389",
+   "episodes": 12,
+   "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204389-jCoFCeTthDMy.jpg",
+   "aired": 12,
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GT00361955/a-wild-last-boss-appeared"
+   },
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 180523,
+     "malId": 59644,
+     "title": "A Wild Last Boss Appeared!",
+     "url": "https://anilist.co/anime/180523",
+     "format": "ONA",
+     "episodes": 12,
+     "start": "2025-09-27"
+    }
+   ],
+   "first": {
+    "id": 180523,
+    "malId": 59644,
+    "title": "A Wild Last Boss Appeared!",
+    "url": "https://anilist.co/anime/180523",
+    "format": "ONA",
+    "episodes": 12,
+    "start": "2025-09-27"
+   },
+   "related": "sequel",
+   "est": false,
+   "premiere": "2026-09-26",
+   "time": "07:31",
+   "weekday": 5,
+   "upcoming": [],
+   "status": "FINISHED"
+  },
+  {
    "id": 152677,
    "malId": 52480,
    "title": "The Detective Is Already Dead Season 2",
@@ -1678,59 +1731,6 @@
     }
    ],
    "status": "RELEASING"
-  },
-  {
-   "id": 204389,
-   "malId": 63140,
-   "title": "A Wild Last Boss Appeared! Season 2",
-   "romaji": "Yasei no Last Boss ga Arawareta! 2nd Season",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/204389",
-   "episodes": 12,
-   "length": 24,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204389-jCoFCeTthDMy.jpg",
-   "aired": 12,
-   "services": [
-    "cr"
-   ],
-   "links": {
-    "cr": "https://www.crunchyroll.com/series/GT00361955/a-wild-last-boss-appeared"
-   },
-   "dub": null,
-   "note": null,
-   "chain": [
-    {
-     "id": 180523,
-     "malId": 59644,
-     "title": "A Wild Last Boss Appeared!",
-     "url": "https://anilist.co/anime/180523",
-     "format": "ONA",
-     "episodes": 12,
-     "start": "2025-09-27"
-    }
-   ],
-   "first": {
-    "id": 180523,
-    "malId": 59644,
-    "title": "A Wild Last Boss Appeared!",
-    "url": "https://anilist.co/anime/180523",
-    "format": "ONA",
-    "episodes": 12,
-    "start": "2025-09-27"
-   },
-   "related": "sequel",
-   "est": false,
-   "premiere": "2026-09-26",
-   "time": "07:31",
-   "weekday": 5,
-   "upcoming": [],
-   "status": "FINISHED"
   },
   {
    "id": 209502,
@@ -4227,7 +4227,7 @@
    "episodes": null,
    "length": 2,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx218532-I1GCprJrJ5sm.png",
-   "aired": 10,
+   "aired": 11,
    "services": [
     "yt"
    ],
@@ -4420,7 +4420,7 @@
    "episodes": null,
    "length": 1,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx218938-i29Q90gbQcZQ.png",
-   "aired": 9,
+   "aired": 10,
    "services": [
     "yt"
    ],
@@ -4835,78 +4835,6 @@
    "status": "RELEASING"
   },
   {
-   "id": 206189,
-   "malId": 62990,
-   "title": "Zhu Xian Final",
-   "romaji": "Zhu Xian Final",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/206189",
-   "episodes": 26,
-   "length": 20,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206189-QEJKS9J2xXr7.png",
-   "aired": null,
-   "services": [
-    "yt"
-   ],
-   "links": {
-    "yt": "https://www.youtube.com/playlist?list=PLVn2HJNG4NIs"
-   },
-   "dub": null,
-   "note": null,
-   "chain": [
-    {
-     "id": 122509,
-     "malId": 49759,
-     "title": "Jade Dynasty",
-     "url": "https://anilist.co/anime/122509",
-     "format": "ONA",
-     "episodes": 26,
-     "start": "2022-08-02"
-    },
-    {
-     "id": 168132,
-     "malId": 58509,
-     "title": "Zhu Xian 2",
-     "url": "https://anilist.co/anime/168132",
-     "format": "ONA",
-     "episodes": 26,
-     "start": "2024-03-30"
-    },
-    {
-     "id": 181181,
-     "malId": 61784,
-     "title": "Zhu Xian 3",
-     "url": "https://anilist.co/anime/181181",
-     "format": "ONA",
-     "episodes": 26,
-     "start": "2025-06-12"
-    }
-   ],
-   "first": {
-    "id": 122509,
-    "malId": 49759,
-    "title": "Jade Dynasty",
-    "url": "https://anilist.co/anime/122509",
-    "format": "ONA",
-    "episodes": 26,
-    "start": "2022-08-02"
-   },
-   "related": "sequel",
-   "premiere": "2026-08-21",
-   "dateEst": true,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "RELEASING"
-  },
-  {
    "id": 206215,
    "malId": 62717,
    "title": "Martial Universe 7th Season",
@@ -4997,6 +4925,78 @@
    "time": "20:00",
    "drop": true,
    "weekday": 5,
+   "upcoming": [],
+   "status": "RELEASING"
+  },
+  {
+   "id": 206189,
+   "malId": 62990,
+   "title": "Zhu Xian Final",
+   "romaji": "Zhu Xian Final",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/206189",
+   "episodes": 26,
+   "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206189-QEJKS9J2xXr7.png",
+   "aired": null,
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLVn2HJNG4NIs"
+   },
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 122509,
+     "malId": 49759,
+     "title": "Jade Dynasty",
+     "url": "https://anilist.co/anime/122509",
+     "format": "ONA",
+     "episodes": 26,
+     "start": "2022-08-02"
+    },
+    {
+     "id": 168132,
+     "malId": 58509,
+     "title": "Zhu Xian 2",
+     "url": "https://anilist.co/anime/168132",
+     "format": "ONA",
+     "episodes": 26,
+     "start": "2024-03-30"
+    },
+    {
+     "id": 181181,
+     "malId": 61784,
+     "title": "Zhu Xian 3",
+     "url": "https://anilist.co/anime/181181",
+     "format": "ONA",
+     "episodes": 26,
+     "start": "2025-06-12"
+    }
+   ],
+   "first": {
+    "id": 122509,
+    "malId": 49759,
+    "title": "Jade Dynasty",
+    "url": "https://anilist.co/anime/122509",
+    "format": "ONA",
+    "episodes": 26,
+    "start": "2022-08-02"
+   },
+   "related": "sequel",
+   "premiere": "2026-08-21",
+   "dateEst": true,
+   "time": null,
+   "weekday": null,
+   "est": false,
    "upcoming": [],
    "status": "RELEASING"
   },
