@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-15T03:13-0600",
+ "updated": "2026-12-15T06:52-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -989,7 +989,7 @@
    "episodes": 25,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206949-4HYI3YuP0eLI.png",
-   "aired": 10,
+   "aired": 11,
    "services": [
     "hd"
    ],
@@ -1729,6 +1729,46 @@
    "status": "RELEASING"
   },
   {
+   "id": 209219,
+   "malId": 63712,
+   "title": "So What's Wrong with Getting Reborn as a Goblin?",
+   "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/209219",
+   "episodes": 12,
+   "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209219-3yhKlRx0LX3p.jpg",
+   "aired": 11,
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://www.crunchyroll.com/series/GT00384010/so-whats-wrong-with-getting-reborn-as-a-goblin"
+   },
+   "dub": null,
+   "note": "2-episode premiere",
+   "est": false,
+   "premiere": "2026-10-05",
+   "time": "07:01",
+   "weekday": 0,
+   "upcoming": [
+    {
+     "ep": 12,
+     "at": "2026-12-21T07:01"
+    }
+   ],
+   "status": "RELEASING"
+  },
+  {
    "id": 211778,
    "malId": 64084,
    "title": "The World's Strongest Witch",
@@ -1808,46 +1848,6 @@
     {
      "ep": 12,
      "at": "2026-12-22T07:30"
-    }
-   ],
-   "status": "RELEASING"
-  },
-  {
-   "id": 209219,
-   "malId": 63712,
-   "title": "So What's Wrong with Getting Reborn as a Goblin?",
-   "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Comedy",
-    "Drama",
-    "Fantasy",
-    "Romance"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/209219",
-   "episodes": 12,
-   "length": 24,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209219-3yhKlRx0LX3p.jpg",
-   "aired": 11,
-   "services": [
-    "cr"
-   ],
-   "links": {
-    "cr": "https://www.crunchyroll.com/series/GT00384010/so-whats-wrong-with-getting-reborn-as-a-goblin"
-   },
-   "dub": null,
-   "note": "2-episode premiere",
-   "est": false,
-   "premiere": "2026-10-05",
-   "time": "07:01",
-   "weekday": 0,
-   "upcoming": [
-    {
-     "ep": 12,
-     "at": "2026-12-21T07:01"
     }
    ],
    "status": "RELEASING"
@@ -4821,6 +4821,78 @@
    "status": "RELEASING"
   },
   {
+   "id": 206189,
+   "malId": 62990,
+   "title": "Zhu Xian Final",
+   "romaji": "Zhu Xian Final",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/206189",
+   "episodes": 26,
+   "length": 20,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206189-QEJKS9J2xXr7.png",
+   "aired": null,
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLVn2HJNG4NIs"
+   },
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 122509,
+     "malId": 49759,
+     "title": "Jade Dynasty",
+     "url": "https://anilist.co/anime/122509",
+     "format": "ONA",
+     "episodes": 26,
+     "start": "2022-08-02"
+    },
+    {
+     "id": 168132,
+     "malId": 58509,
+     "title": "Zhu Xian 2",
+     "url": "https://anilist.co/anime/168132",
+     "format": "ONA",
+     "episodes": 26,
+     "start": "2024-03-30"
+    },
+    {
+     "id": 181181,
+     "malId": 61784,
+     "title": "Zhu Xian 3",
+     "url": "https://anilist.co/anime/181181",
+     "format": "ONA",
+     "episodes": 26,
+     "start": "2025-06-12"
+    }
+   ],
+   "first": {
+    "id": 122509,
+    "malId": 49759,
+    "title": "Jade Dynasty",
+    "url": "https://anilist.co/anime/122509",
+    "format": "ONA",
+    "episodes": 26,
+    "start": "2022-08-02"
+   },
+   "related": "sequel",
+   "premiere": "2026-08-21",
+   "dateEst": true,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "RELEASING"
+  },
+  {
    "id": 206215,
    "malId": 62717,
    "title": "Martial Universe 7th Season",
@@ -4911,78 +4983,6 @@
    "time": "20:00",
    "drop": true,
    "weekday": 5,
-   "upcoming": [],
-   "status": "RELEASING"
-  },
-  {
-   "id": 206189,
-   "malId": 62990,
-   "title": "Zhu Xian Final",
-   "romaji": "Zhu Xian Final",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/206189",
-   "episodes": 26,
-   "length": 20,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206189-QEJKS9J2xXr7.png",
-   "aired": null,
-   "services": [
-    "yt"
-   ],
-   "links": {
-    "yt": "https://www.youtube.com/playlist?list=PLVn2HJNG4NIs"
-   },
-   "dub": null,
-   "note": null,
-   "chain": [
-    {
-     "id": 122509,
-     "malId": 49759,
-     "title": "Jade Dynasty",
-     "url": "https://anilist.co/anime/122509",
-     "format": "ONA",
-     "episodes": 26,
-     "start": "2022-08-02"
-    },
-    {
-     "id": 168132,
-     "malId": 58509,
-     "title": "Zhu Xian 2",
-     "url": "https://anilist.co/anime/168132",
-     "format": "ONA",
-     "episodes": 26,
-     "start": "2024-03-30"
-    },
-    {
-     "id": 181181,
-     "malId": 61784,
-     "title": "Zhu Xian 3",
-     "url": "https://anilist.co/anime/181181",
-     "format": "ONA",
-     "episodes": 26,
-     "start": "2025-06-12"
-    }
-   ],
-   "first": {
-    "id": 122509,
-    "malId": 49759,
-    "title": "Jade Dynasty",
-    "url": "https://anilist.co/anime/122509",
-    "format": "ONA",
-    "episodes": 26,
-    "start": "2022-08-02"
-   },
-   "related": "sequel",
-   "premiere": "2026-08-21",
-   "dateEst": true,
-   "time": null,
-   "weekday": null,
-   "est": false,
    "upcoming": [],
    "status": "RELEASING"
   },
@@ -7196,6 +7196,35 @@
    "continuing": "Summer 2026"
   },
   {
+   "id": 212969,
+   "malId": 62707,
+   "title": "Oriental Martial Academy",
+   "romaji": "Dongda Gao Wu Xueyuan",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/212969",
+   "episodes": 25,
+   "length": 22,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212969-Q7tzSDQ1r53V.jpg",
+   "aired": null,
+   "services": [
+    "yt"
+   ],
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2026-07-15",
+   "time": "20:00",
+   "weekday": 2,
+   "upcoming": [],
+   "status": "RELEASING",
+   "continuing": "Summer 2026"
+  },
+  {
    "id": 206282,
    "malId": 62954,
    "title": "The Eternal Supreme, Li Yunxiao",
@@ -7223,35 +7252,6 @@
    "weekday": 6,
    "upcoming": [],
    "status": "FINISHED",
-   "continuing": "Summer 2026"
-  },
-  {
-   "id": 212969,
-   "malId": 62707,
-   "title": "Oriental Martial Academy",
-   "romaji": "Dongda Gao Wu Xueyuan",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/212969",
-   "episodes": 25,
-   "length": 22,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212969-Q7tzSDQ1r53V.jpg",
-   "aired": null,
-   "services": [
-    "yt"
-   ],
-   "dub": null,
-   "note": null,
-   "est": false,
-   "premiere": "2026-07-15",
-   "time": "20:00",
-   "weekday": 2,
-   "upcoming": [],
-   "status": "RELEASING",
    "continuing": "Summer 2026"
   },
   {
