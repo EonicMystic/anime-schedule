@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-14T07:05-0600",
+ "updated": "2026-12-14T22:09-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -902,10 +902,6 @@
    "time": "06:31",
    "weekday": 0,
    "upcoming": [
-    {
-     "ep": 11,
-     "at": "2026-12-14T06:31"
-    },
     {
      "ep": 12,
      "at": "2026-12-21T06:31"
@@ -1835,7 +1831,7 @@
    "episodes": 12,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209219-3yhKlRx0LX3p.jpg",
-   "aired": 10,
+   "aired": 11,
    "services": [
     "cr"
    ],
@@ -1849,10 +1845,6 @@
    "time": "07:01",
    "weekday": 0,
    "upcoming": [
-    {
-     "ep": 11,
-     "at": "2026-12-14T07:01"
-    },
     {
      "ep": 12,
      "at": "2026-12-21T07:01"
@@ -1876,7 +1868,7 @@
    "episodes": null,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204011-j45RZoqYbdZK.jpg",
-   "aired": 7,
+   "aired": 8,
    "services": [
     "cr"
    ],
@@ -1893,10 +1885,6 @@
    "time": "08:30",
    "weekday": 0,
    "upcoming": [
-    {
-     "ep": 8,
-     "at": "2026-12-14T08:30"
-    },
     {
      "ep": 9,
      "at": "2026-12-21T08:30"
@@ -2976,7 +2964,7 @@
    "episodes": 12,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx160803-Rcr3IvhE7q9c.png",
-   "aired": 10,
+   "aired": 11,
    "services": [
     "ov"
    ],
@@ -3082,13 +3070,15 @@
    "length": 1,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx218039-7bOS2WhKremm.jpg",
    "aired": null,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
    "est": false,
+   "premiere": "2026-12-11",
+   "time": "05:30",
+   "weekday": 4,
    "upcoming": [],
    "status": "RELEASING"
   },
@@ -3806,6 +3796,10 @@
     "start": "2022-10-16"
    },
    "related": "sequel",
+   "delay": {
+    "from": "2026-12-12",
+    "until": "2026-12-19"
+   },
    "est": false,
    "premiere": "2026-09-27",
    "time": "07:30",
@@ -5945,6 +5939,32 @@
   },
   {
    "id": null,
+   "malId": 61563,
+   "title": "Absolute Resonance",
+   "romaji": "Wan Xiang Zhi Wang",
+   "url": "https://myanimelist.net/anime/61563",
+   "episodes": null,
+   "cover": "https://cdn.myanimelist.net/images/anime/1976/149540.jpg",
+   "length": null,
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "kids": false,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null
+  },
+  {
+   "id": null,
    "malId": 62039,
    "title": "The Bread Thief",
    "romaji": "Pan Dorobou",
@@ -7770,7 +7790,7 @@
    "episodes": 100,
    "length": 10,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213188-zwmmMVqqUjh8.png",
-   "aired": 27,
+   "aired": 28,
    "services": [
     "iq"
    ],
