@@ -462,7 +462,20 @@ def build_show(m):
         t = ct(first["airingAt"])
         show["premiere"] = t.strftime("%Y-%m-%d")
     elif nodes and nodes[0]["episode"] > 1:
-        show["note"] = f"Starts at episode {nodes[0]['episode']}"
+        # AniList's airing schedule only lists episodes that air one at a time. If its first entry is on the premiere
+        # day, the earlier episodes came out together with it: e.g. episodes 1-3 on day one is a 3-episode premiere.
+        # Otherwise the earlier episodes came out some other way (before the schedule began), so say where it picks up.
+        n0, d0 = nodes[0]["episode"], ct(nodes[0]["airingAt"]).date()
+        sd = m.get("startDate") or {}
+        start = date(sd["year"], sd["month"], sd["day"]) if sd.get("year") and sd.get("month") and sd.get("day") else None
+        if start and abs((d0 - start).days) <= 1:
+            show["premiere"] = d0.strftime("%Y-%m-%d")
+            # AniList's schedule follows the show's home broadcast; a US service can release those episodes on its own
+            # schedule (Crunchyroll often puts out Chinese shows one a week), so name where it happened.
+            home = {"JP": "", "CN": " in China", "KR": " in Korea", "TW": " in Taiwan"}.get(m.get("countryOfOrigin"), " at home")
+            show["note"] = f"{n0}-episode premiere{home}"
+        else:
+            show["note"] = f"Weekly from episode {n0}"
     if slot:
         t = ct(slot["airingAt"])
         show["jpTime"] = t.strftime("%H:%M")
@@ -488,9 +501,40 @@ def build_show(m):
         date(sd["year"], sd["month"], sd["day"]) == show["_end"]
     same_time = len(nodes) >= min(3, eps_n) >= 2 and len({n["airingAt"] for n in nodes[:3]}) == 1
     show["_drop"] = eps_n > 1 and (same_day or same_time)
+    # Only the first 3 scheduled episodes come with the season list, so a big premiere (7 episodes on day one, then
+    # weekly) looks the same as a full drop. check_drops() looks at the whole schedule for these.
+    show["_sametime"] = same_time and not same_day and eps_n > 3
     if show["_drop"] and show["note"] == "2-episode premiere":
         show["note"] = None  # it's every episode, not two
     return show
+
+
+def check_drops(shows):
+    """For shows whose first scheduled episodes all share one release time, read the whole airing schedule: if only
+    some episodes come out that day (then weekly), it's an N-episode premiere, not every episode at once."""
+    todo = [s for s in shows if s.get("_sametime") and s.get("id", 0) > 0]
+    for i in range(0, len(todo), 10):
+        chunk = todo[i:i + 10]
+        try:
+            data = post_json(ANILIST_URL, {"query": "query($ids:[Int]){Page(perPage:50){media(id_in:$ids,type:ANIME){id episodes "
+                                                     "airingSchedule(perPage:50){nodes{airingAt episode}}}}}",
+                                           "variables": {"ids": [s["id"] for s in chunk]}})
+        except Exception as e:
+            print(f"  Full schedule check failed: {e}")
+            return
+        by_id = {m["id"]: m for m in (((data or {}).get("data") or {}).get("Page") or {}).get("media") or []}
+        for s in chunk:
+            m = by_id.get(s["id"])
+            nodes = sorted(((m or {}).get("airingSchedule") or {}).get("nodes") or [], key=lambda n: n["episode"])
+            if not nodes: continue
+            first_t = nodes[0]["airingAt"]
+            day_one = [n for n in nodes if n["airingAt"] - first_t < 6 * 3600]
+            later = [n for n in nodes if n["airingAt"] - first_t >= 6 * 3600]
+            if later:
+                s["_drop"], s["_notdrop"] = False, True
+                s["note"] = f"{len(day_one)}-episode premiere" if nodes[0]["episode"] == 1 else s.get("note")
+                LOOKUP_LOG.append(f"  {s['title']}: {len(day_one)} episodes on day one, then weekly (not a full drop)")
+        time.sleep(1)
 
 
 # ---------- first seasons ----------
@@ -784,7 +828,7 @@ def merge_mal(shows, season, year, client_id):
                 show["premiere"] = sd.isoformat()
             if ed and not show.get("_end"):
                 show["_end"] = ed
-            show["_drop"] = show.get("_drop") or drop
+            show["_drop"] = (show.get("_drop") or drop) and not show.get("_notdrop")
             if not show.get("episodes") and n.get("num_episodes"):
                 show["episodes"] = n["num_episodes"]
             if not show.get("length") and n.get("average_episode_duration"):
@@ -1309,6 +1353,7 @@ def build_season(season, year, mal_id, token):
         print(f"  AniList failed: {e}")
         return None, False
     shows = [build_show(m) for m in media]
+    check_drops(shows)
     print(f"  AniList: {len(shows)} shows")
     if not shows:
         return None, False
@@ -1648,6 +1693,7 @@ def backfill(start_text, end_text, force):
 def build_season_no_times(season, year, mal_id):
     print(f"{season_label(season, year)}:")
     shows = [build_show(m) for m in fetch_anilist(season, year)]
+    check_drops(shows)
     print(f"  AniList: {len(shows)} shows")
     if shows and mal_id:
         merge_mal(shows, season, year, mal_id)
