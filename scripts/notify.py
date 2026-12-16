@@ -166,6 +166,9 @@ def message(s, ep):
         n = s.get("episodes")
         return s["title"], f"All {n} episodes are out on {where}" if n else f"All episodes are out on {where}"
     fin = " (finale)" if s.get("episodes") and ep == s["episodes"] else ""
+    k = s.get("premiereEps") or 1
+    if ep == 1 and k > 1:  # a multi-episode premiere: episodes 1-k come out together
+        return s["title"], f"Eps 1–{k} {'should be' if s.get('est') else 'are'} out on {where}"
     verb = "should be out" if s.get("est") else "is out"
     return s["title"], f"Ep {ep}{fin} {verb} on {where}"
 
@@ -205,9 +208,19 @@ def main():
                 v = read_kv(uid, f"watchlist:{key}")
                 follows[key] = set(v) if isinstance(v, list) else set()
             # A show followed on either season's page counts (continuing shows are in both).
-            mine = [(s, ep) for key, s, ep, t in out if any(sid(s) in f for f in follows.values())]
-            for s, ep in mine:
-                title, body = message(s, ep)
+            mine = [(s, ep, t) for key, s, ep, t in out if any(sid(s) in f for f in follows.values())]
+            # Several episodes of one show at the same time (a multi-episode premiere or drop): one notification.
+            groups = {}
+            for s, ep, t in mine:
+                groups.setdefault((sid(s), t), (s, []))[1].append(ep)
+            for s, eps in groups.values():
+                eps.sort()
+                ep = eps[0]
+                if len(eps) > 1 and ep != 0:
+                    s = dict(s, premiereEps=None)
+                    title, body = s["title"], f"Eps {eps[0]}–{eps[-1]} {'should be' if s.get('est') else 'are'} out on {s['_where']}"
+                else:
+                    title, body = message(s, ep)
                 for doc_id, tok in list(tokens):
                     r = send(tok, title, body, f"{sid(s)}-ep{ep}")
                     if r == "ok": sent += 1

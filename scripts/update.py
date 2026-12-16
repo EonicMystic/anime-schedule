@@ -474,6 +474,8 @@ def build_show(m):
             # schedule (Crunchyroll often puts out Chinese shows one a week), so name where it happened.
             home = {"JP": "", "CN": " in China", "KR": " in Korea", "TW": " in Taiwan"}.get(m.get("countryOfOrigin"), " at home")
             show["note"] = f"{n0}-episode premiere{home}"
+            if not home:
+                show["premiereEps"] = n0  # episodes out on day one (Japan's premiere is the US one too)
         else:
             show["note"] = f"Weekly from episode {n0}"
     if slot:
@@ -488,6 +490,7 @@ def build_show(m):
     # Two episodes on the premiere day means a double premiere.
     if first and len(nodes) > 1 and nodes[1]["episode"] == 2 and nodes[1]["airingAt"] - first["airingAt"] < 6 * 3600:
         show["note"] = "2-episode premiere"
+        show["premiereEps"] = 2
     names = {norm(m["title"]["english"]), norm(m["title"]["romaji"])} | {norm(s) for s in m.get("synonyms") or []}
     show["_names"] = {n for n in names if n}
     show["_native"] = re.sub(r"\s+", "", (m.get("title") or {}).get("native") or "")
@@ -501,6 +504,8 @@ def build_show(m):
         date(sd["year"], sd["month"], sd["day"]) == show["_end"]
     same_time = len(nodes) >= min(3, eps_n) >= 2 and len({n["airingAt"] for n in nodes[:3]}) == 1
     show["_drop"] = eps_n > 1 and (same_day or same_time)
+    if show["_drop"]:
+        show.pop("premiereEps", None)
     # Only the first 3 scheduled episodes come with the season list, so a big premiere (7 episodes on day one, then
     # weekly) looks the same as a full drop. check_drops() looks at the whole schedule for these.
     show["_sametime"] = same_time and not same_day and eps_n > 3
@@ -532,7 +537,9 @@ def check_drops(shows):
             later = [n for n in nodes if n["airingAt"] - first_t >= 6 * 3600]
             if later:
                 s["_drop"], s["_notdrop"] = False, True
-                s["note"] = f"{len(day_one)}-episode premiere" if nodes[0]["episode"] == 1 else s.get("note")
+                if nodes[0]["episode"] == 1:
+                    s["note"] = f"{len(day_one)}-episode premiere"
+                    s["premiereEps"] = len(day_one)  # episodes out on day one; weekly after that
                 LOOKUP_LOG.append(f"  {s['title']}: {len(day_one)} episodes on day one, then weekly (not a full drop)")
         time.sleep(1)
 
