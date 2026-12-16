@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-16T02:34-0600",
+ "updated": "2026-12-16T03:08-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   },
   "yt": {
    "name": "YouTube",
@@ -1744,6 +1748,7 @@
    },
    "dub": null,
    "note": "2-episode premiere",
+   "premiereEps": 2,
    "est": false,
    "premiere": "2026-10-05",
    "time": "07:01",
@@ -2079,6 +2084,7 @@
    },
    "dub": null,
    "note": "2-episode premiere",
+   "premiereEps": 2,
    "est": false,
    "premiere": "2026-10-03",
    "time": "07:01",
@@ -2564,6 +2570,7 @@
    },
    "dub": null,
    "note": "2-episode premiere",
+   "premiereEps": 2,
    "est": false,
    "premiere": "2026-11-06",
    "time": "06:01",
@@ -3422,7 +3429,12 @@
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx188034-oRwVKBMezOOk.jpg",
    "aired": 10,
-   "services": [],
+   "services": [
+    "hd"
+   ],
+   "links": {
+    "hd": "https://www.hidive.com/interstitial/563452"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -3556,7 +3568,8 @@
      "start": "2026-04-10"
     }
    ],
-   "premiere": null,
+   "premiere": "2026-10-08",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -4419,7 +4432,12 @@
    "length": 92,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx217627-PQDw094s6ZbG.jpg",
    "aired": 1,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FG0DUMNZQX&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -4454,7 +4472,8 @@
      "start": "2025-05-30"
     }
    ],
-   "premiere": null,
+   "premiere": "2026-10-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -4864,6 +4883,7 @@
    "services": [],
    "dub": null,
    "note": "3-episode premiere",
+   "premiereEps": 3,
    "chain": [
     {
      "id": 107744,
@@ -5134,6 +5154,7 @@
    },
    "dub": null,
    "note": "3-episode premiere",
+   "premiereEps": 3,
    "chain": [
     {
      "id": 114119,
@@ -6575,6 +6596,7 @@
     "time": "21:01"
    },
    "note": "2-episode premiere",
+   "premiereEps": 2,
    "chain": [
     {
      "id": 126403,
@@ -6757,6 +6779,7 @@
    },
    "dub": null,
    "note": "3-episode premiere",
+   "premiereEps": 3,
    "est": false,
    "premiere": "2026-07-28",
    "time": "19:00",
@@ -6820,6 +6843,7 @@
    ],
    "dub": null,
    "note": "3-episode premiere",
+   "premiereEps": 3,
    "chain": [
     {
      "id": 110595,
@@ -6975,6 +6999,7 @@
    },
    "dub": null,
    "note": "2-episode premiere",
+   "premiereEps": 2,
    "chain": [
     {
      "id": 115844,
@@ -7330,6 +7355,7 @@
    },
    "dub": null,
    "note": "2-episode premiere",
+   "premiereEps": 2,
    "chain": [
     {
      "id": 131251,
@@ -8127,10 +8153,20 @@
     "Fantasy"
    ],
    "kids": true,
-   "services": [],
+   "services": [
+    "nf",
+    "pv",
+    "tb"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "nf": "https://www.netflix.com/title/81288010",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a4ba516b-b2c9-c0b7-fbf7-2ae83fa73431",
+    "tb": "https://tubitv.com/series/300010189/bread-barbershop"
+   },
+   "premiere": "2026-07-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

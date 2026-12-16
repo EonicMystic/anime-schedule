@@ -3,15 +3,31 @@
  "season": "Spring",
  "year": 2027,
  "label": "Spring 2027",
- "updated": "2026-12-16T02:34-0600",
+ "updated": "2026-12-16T03:08-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
   },
+  "nf": {
+   "name": "Netflix",
+   "color": "#e50914"
+  },
   "hd": {
    "name": "HIDIVE",
    "color": "#1a9ad6"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
+  },
+  "pc": {
+   "name": "Peacock",
+   "color": "#e8b10b"
   },
   "yt": {
    "name": "YouTube",
@@ -443,7 +459,12 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx184072-moOrAranX6vj.png",
    "aired": null,
-   "services": [],
+   "services": [
+    "pc"
+   ],
+   "links": {
+    "pc": "https://www.peacocktv.com/watch/asset/tv/laid/8568714747501460112/seasons/1/episodes/brandon-from-college-episode-1/dc97c51d-05c8-3bd3-8230-23771a28bf57"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -593,31 +614,6 @@
    "status": "NOT_YET_RELEASED"
   },
   {
-   "id": 213655,
-   "malId": 64501,
-   "title": "Laboratory of Optics and Neural Analysis",
-   "romaji": "LONA",
-   "country": "JP",
-   "genres": [
-    "Sci-Fi"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/213655",
-   "episodes": null,
-   "length": null,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213655-DVYMaIH4YtEV.jpg",
-   "aired": null,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "NOT_YET_RELEASED"
-  },
-  {
    "id": 210945,
    "malId": 63958,
    "title": "Witch and Mercenary",
@@ -632,6 +628,31 @@
    "episodes": null,
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx210945-uVcWtO8UYiOv.jpg",
+   "aired": null,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
+   "id": 213655,
+   "malId": 64501,
+   "title": "Laboratory of Optics and Neural Analysis",
+   "romaji": "LONA",
+   "country": "JP",
+   "genres": [
+    "Sci-Fi"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/213655",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213655-DVYMaIH4YtEV.jpg",
    "aired": null,
    "services": [],
    "dub": null,
@@ -835,7 +856,12 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx184141-nJr4zaAVefgS.jpg",
    "aired": null,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGG1U2JW39&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1001,7 +1027,12 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx219243-o9iT7Rl7vB4k.png",
    "aired": null,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00384291JAJP&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1134,109 +1165,6 @@
    },
    "dub": null,
    "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "NOT_YET_RELEASED"
-  },
-  {
-   "id": 179088,
-   "malId": 59235,
-   "title": "Minami-ke: Korekara",
-   "romaji": "Minami-ke: Korekara",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Slice of Life"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/179088",
-   "episodes": null,
-   "length": null,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx179088-Lh6Xh2PmW0LC.jpg",
-   "aired": null,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "chain": [
-    {
-     "id": 2963,
-     "malId": 2963,
-     "title": "Minami-ke",
-     "url": "https://anilist.co/anime/2963",
-     "format": "TV",
-     "episodes": 13,
-     "start": "2007-10-08"
-    },
-    {
-     "id": 3225,
-     "malId": 3225,
-     "title": "Minami-ke: Okawari",
-     "url": "https://anilist.co/anime/3225",
-     "format": "TV",
-     "episodes": 13,
-     "start": "2008-01-07"
-    },
-    {
-     "id": 5162,
-     "malId": 5162,
-     "title": "Minami-ke: Okaeri",
-     "url": "https://anilist.co/anime/5162",
-     "format": "TV",
-     "episodes": 13,
-     "start": "2009-01-05"
-    },
-    {
-     "id": 14511,
-     "malId": 14511,
-     "title": "Minami-ke Tadaima",
-     "url": "https://anilist.co/anime/14511",
-     "format": "TV",
-     "episodes": 13,
-     "start": "2013-01-06"
-    }
-   ],
-   "first": {
-    "id": 2963,
-    "malId": 2963,
-    "title": "Minami-ke",
-    "url": "https://anilist.co/anime/2963",
-    "format": "TV",
-    "episodes": 13,
-    "start": "2007-10-08"
-   },
-   "related": "sequel",
-   "extras": [
-    {
-     "id": 5713,
-     "malId": 5713,
-     "title": "Minami-ke: Betsubara",
-     "url": "https://anilist.co/anime/5713",
-     "format": "OVA",
-     "episodes": 1,
-     "start": "2009-06-23"
-    },
-    {
-     "id": 14575,
-     "malId": 14575,
-     "title": "Minami-ke: Omatase",
-     "url": "https://anilist.co/anime/14575",
-     "format": "OVA",
-     "episodes": 1,
-     "start": "2012-10-05"
-    },
-    {
-     "id": 20221,
-     "malId": 20221,
-     "title": "Minami-ke Natsuyasumi",
-     "url": "https://anilist.co/anime/20221",
-     "format": "OVA",
-     "episodes": 1,
-     "start": "2013-08-06"
-    }
-   ],
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -1513,6 +1441,109 @@
    "status": "NOT_YET_RELEASED"
   },
   {
+   "id": 179088,
+   "malId": 59235,
+   "title": "Minami-ke: Korekara",
+   "romaji": "Minami-ke: Korekara",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/179088",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx179088-Lh6Xh2PmW0LC.jpg",
+   "aired": null,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 2963,
+     "malId": 2963,
+     "title": "Minami-ke",
+     "url": "https://anilist.co/anime/2963",
+     "format": "TV",
+     "episodes": 13,
+     "start": "2007-10-08"
+    },
+    {
+     "id": 3225,
+     "malId": 3225,
+     "title": "Minami-ke: Okawari",
+     "url": "https://anilist.co/anime/3225",
+     "format": "TV",
+     "episodes": 13,
+     "start": "2008-01-07"
+    },
+    {
+     "id": 5162,
+     "malId": 5162,
+     "title": "Minami-ke: Okaeri",
+     "url": "https://anilist.co/anime/5162",
+     "format": "TV",
+     "episodes": 13,
+     "start": "2009-01-05"
+    },
+    {
+     "id": 14511,
+     "malId": 14511,
+     "title": "Minami-ke Tadaima",
+     "url": "https://anilist.co/anime/14511",
+     "format": "TV",
+     "episodes": 13,
+     "start": "2013-01-06"
+    }
+   ],
+   "first": {
+    "id": 2963,
+    "malId": 2963,
+    "title": "Minami-ke",
+    "url": "https://anilist.co/anime/2963",
+    "format": "TV",
+    "episodes": 13,
+    "start": "2007-10-08"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 5713,
+     "malId": 5713,
+     "title": "Minami-ke: Betsubara",
+     "url": "https://anilist.co/anime/5713",
+     "format": "OVA",
+     "episodes": 1,
+     "start": "2009-06-23"
+    },
+    {
+     "id": 14575,
+     "malId": 14575,
+     "title": "Minami-ke: Omatase",
+     "url": "https://anilist.co/anime/14575",
+     "format": "OVA",
+     "episodes": 1,
+     "start": "2012-10-05"
+    },
+    {
+     "id": 20221,
+     "malId": 20221,
+     "title": "Minami-ke Natsuyasumi",
+     "url": "https://anilist.co/anime/20221",
+     "format": "OVA",
+     "episodes": 1,
+     "start": "2013-08-06"
+    }
+   ],
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
    "id": 213020,
    "malId": 64354,
    "title": "Juuheisou-gata Joshikousei",
@@ -1601,6 +1632,33 @@
    "episodes": null,
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214246-m8CGI76m0Szh.png",
+   "aired": null,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
+   "id": 220722,
+   "malId": 65608,
+   "title": "Yuriko in Cat's Planet",
+   "romaji": "Kuru Hi mo Neko Me~waku",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/220722",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220722-k5wYFdaS7oGK.jpg",
    "aired": null,
    "services": [],
    "dub": null,
@@ -1744,33 +1802,6 @@
    "status": "NOT_YET_RELEASED"
   },
   {
-   "id": 220722,
-   "malId": 65608,
-   "title": "Yuriko in Cat's Planet",
-   "romaji": "Kuru Hi mo Neko Me~waku",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Slice of Life"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/220722",
-   "episodes": null,
-   "length": null,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220722-k5wYFdaS7oGK.jpg",
-   "aired": null,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "NOT_YET_RELEASED"
-  },
-  {
    "id": 220877,
    "malId": null,
    "title": "Sumida Penguins Relationship Chart",
@@ -1859,7 +1890,9 @@
     "Fantasy"
    ],
    "kids": false,
-   "services": [],
+   "services": [
+    "cr"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -1883,6 +1916,9 @@
     "start": "2026-10-10"
    },
    "related": "sequel",
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00384363THTH&subId3=justappsvod"
+   },
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -1897,7 +1933,7 @@
    "romaji": "Kidou Senshi Gundam RG: XARX-ZERO",
    "url": "https://myanimelist.net/anime/64667",
    "episodes": null,
-   "cover": "https://cdn.myanimelist.net/images/anime/1473/159137.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1473/159137.jpg",
    "length": null,
    "country": "JP",
    "genres": [
@@ -2332,7 +2368,12 @@
     "Fantasy"
    ],
    "kids": false,
-   "services": [],
+   "services": [
+    "nf",
+    "pv",
+    "cr",
+    "tb"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -2376,6 +2417,12 @@
      "start": "2025-06-21"
     }
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/81969861",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
+    "cr": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
+    "tb": "https://tubitv.com/series/300019230/tougen-anki"
+   },
    "premiere": null,
    "time": null,
    "weekday": null,
