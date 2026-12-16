@@ -591,9 +591,9 @@ function icsFile(){
       let first=up[0]||null;
       if(!first&&s.premiere&&s.time&&!s.continuing) first={ep:(s.aired||0)+1,t:at(`${s.premiere}T${s.time}`)};
       if(first&&first.t){
-        const last=s.episodes||Infinity;
-        for(let k=0,ep=first.ep;ep<=last&&k<26;k++,ep++){
-          const known=up.find(u=>u.ep===ep), t=known?known.t:first.t+k*7*DAY;
+        const last=s.episodes||Infinity, pk=Math.max(1,s.premiereEps||1), slot=ep=>ep<=pk?1:ep-pk+1;  // multi-episode premiere
+        for(let k=0,ep=first.ep;ep<=last&&k<40;k++,ep++){
+          const known=up.find(u=>u.ep===ep), t=known?known.t:first.t+(slot(ep)-slot(first.ep))*7*DAY;
           if(!s.episodes&&t>seasonEnd) break;
           eps.push({ep,t});
         }
