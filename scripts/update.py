@@ -1293,6 +1293,10 @@ def season_window(season, year):
     return start - timedelta(days=31), season_start(*shift(season, year, 1)) + timedelta(days=31)
 
 
+JW_WAITED = [0]  # seconds spent waiting on JustWatch's rate limit this run
+JW_SKIP = set()  # seasons not looked up on JustWatch (the one before last, only used for continuing shows)
+
+
 def add_justwatch(shows, season_begun=True, season=None, year=None):
     """Look up on JustWatch, which lists what streams in the US: services for shows that still have none, and an
     announced US release date (coming soon to Disney+ on Dec 23, say) for shows with no date yet."""
@@ -1302,11 +1306,25 @@ def add_justwatch(shows, season_begun=True, season=None, year=None):
         no_date = not (s.get("usPremiere") or s.get("premiere"))
         if not needs_lookup(s, season_begun) and not (no_date and win):
             continue
-        try:
-            hit = justwatch_lookup(s["title"])
-        except Exception as e:
-            note(f"  JustWatch failed ({e}); skipping the rest")
-            return
+        hit = None
+        for attempt in range(3):
+            try:
+                hit = justwatch_lookup(s["title"])
+                break
+            except urllib.error.HTTPError as e:
+                # Too many requests: wait as long as JustWatch asks (or a minute), up to 5 minutes per run in all,
+                # then try the same show again. Past that, skip the rest of this season (the next season still tries).
+                if e.code == 429 and attempt < 2 and JW_WAITED[0] < 300:
+                    wait = min(int(e.headers.get("Retry-After") or 60), 120)
+                    JW_WAITED[0] += wait
+                    print(f"  JustWatch rate limit, waiting {wait}s")
+                    time.sleep(wait)
+                    continue
+                note(f"  JustWatch failed ({e}); skipping the rest of this season")
+                return
+            except Exception as e:
+                note(f"  JustWatch failed ({e}); skipping the rest of this season")
+                return
         if hit:
             msg = []
             if not s["services"] and hit["keys"]:
@@ -1327,7 +1345,7 @@ def add_justwatch(shows, season_begun=True, season=None, year=None):
                 msg.append(f"US date {d} on {k}")
             if msg:
                 note(f"  JustWatch: {s['title']} -> {hit['title']} ({'; '.join(msg)})")
-        time.sleep(0.5)
+        time.sleep(1.5)  # each lookup is up to 3 searches; pace them so JustWatch doesn't cut us off
     if found or dated:
         note(f"  JustWatch: services for {found} more shows, US dates for {dated}")
 
@@ -1371,7 +1389,8 @@ def build_season(season, year, mal_id, token):
     time.sleep(1)
     begun = season_start(season, year) <= datetime.now(TZ).date()
     add_mal_streams(shows, begun)
-    add_justwatch(shows, begun, season, year)
+    if (season, year) not in JW_SKIP:
+        add_justwatch(shows, begun, season, year)
     apply_overrides(shows)
     return shows, ok
 
@@ -1564,6 +1583,7 @@ def main():
     # least one show announced (the Future tab).
     slots = [shift(*cur, -1), cur, shift(*cur, 1)] + [shift(*cur, i) for i in range(2, 2 + FUTURE_SEASONS)]
     before = shift(*cur, -2)  # only used for shows continuing into the previous season
+    JW_SKIP.add(tuple(before))  # saves JustWatch's limited lookups for the seasons on the site
 
     built, any_ok = {}, False
     for sy in [before] + slots:
