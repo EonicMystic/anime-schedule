@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-16T08:06-0600",
+ "updated": "2026-12-16T20:07-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,10 +28,6 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
-  },
-  "tb": {
-   "name": "Tubi",
-   "color": "#7408ff"
   },
   "yt": {
    "name": "YouTube",
@@ -435,7 +431,7 @@
    "episodes": 12,
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx159042-GGFwlDskc5vR.png",
-   "aired": 11,
+   "aired": 12,
    "services": [
     "hd",
     "pv"
@@ -480,7 +476,7 @@
      "at": "2026-12-16T09:30"
     }
    ],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 213457,
@@ -921,7 +917,7 @@
    "episodes": 12,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx172192-W7P5xEUaxF3y.jpg",
-   "aired": 10,
+   "aired": 11,
    "services": [
     "cr"
    ],
@@ -997,6 +993,10 @@
     "time": "11:00"
    },
    "note": null,
+   "delay": {
+    "from": "2026-12-28",
+    "until": "2027-01-04"
+   },
    "est": false,
    "premiere": "2026-10-06",
    "time": "06:55",
@@ -1710,10 +1710,6 @@
    "weekday": 2,
    "upcoming": [
     {
-     "ep": 11,
-     "at": "2026-12-16T07:30"
-    },
-    {
      "ep": 12,
      "at": "2026-12-23T07:30"
     }
@@ -1830,10 +1826,6 @@
    "time": "07:01",
    "weekday": 2,
    "upcoming": [
-    {
-     "ep": 11,
-     "at": "2026-12-16T07:01"
-    },
     {
      "ep": 12,
      "at": "2026-12-23T07:01"
@@ -2497,10 +2489,6 @@
    "time": "07:01",
    "weekday": 2,
    "upcoming": [
-    {
-     "ep": 11,
-     "at": "2026-12-16T07:01"
-    },
     {
      "ep": 12,
      "at": "2026-12-23T07:01"
@@ -3652,7 +3640,7 @@
    "episodes": 12,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213068-aFSedkY5bQ4m.png",
-   "aired": 10,
+   "aired": 11,
    "services": [
     "cr"
    ],
@@ -3874,7 +3862,7 @@
    "episodes": 13,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199068-2afNaytl50Ko.png",
-   "aired": 11,
+   "aired": 12,
    "services": [
     "cr"
    ],
@@ -5906,7 +5894,7 @@
    "title": "Absolute Resonance",
    "romaji": "Wan Xiang Zhi Wang",
    "url": "https://myanimelist.net/anime/61563",
-   "episodes": null,
+   "episodes": 36,
    "cover": "https://cdn.myanimelist.net/images/anime/1976/149540.jpg",
    "length": null,
    "country": "CN",
@@ -5916,10 +5904,16 @@
     "Fantasy"
    ],
    "kids": false,
-   "services": [],
+   "services": [
+    "iq"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "iq": "https://www.iq.com/album/absolute-resonance-2026-1csjqxsnro5?lang=en_us"
+   },
+   "premiere": "2026-12-27",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -5955,7 +5949,7 @@
    "romaji": "Xue Zhong Han Dao Xing",
    "url": "https://myanimelist.net/anime/62740",
    "episodes": null,
-   "cover": "https://cdn.myanimelist.net/images/anime/1818/161583.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1298/162125.jpg",
    "length": null,
    "country": "CN",
    "genres": [
@@ -6967,9 +6961,9 @@
    },
    "related": "sequel",
    "est": false,
-   "premiere": "2026-06-20",
-   "time": "04:00",
-   "weekday": 5,
+   "premiere": "2026-06-19",
+   "time": "20:00",
+   "weekday": 4,
    "upcoming": [],
    "status": "RELEASING",
    "continuing": "Summer 2026"
@@ -8153,20 +8147,10 @@
     "Fantasy"
    ],
    "kids": true,
-   "services": [
-    "nf",
-    "pv",
-    "tb"
-   ],
+   "services": [],
    "dub": null,
    "note": null,
-   "links": {
-    "nf": "https://www.netflix.com/title/81288010",
-    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a4ba516b-b2c9-c0b7-fbf7-2ae83fa73431",
-    "tb": "https://tubitv.com/series/300010189/bread-barbershop"
-   },
-   "premiere": "2026-07-02",
-   "dateEst": true,
+   "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
