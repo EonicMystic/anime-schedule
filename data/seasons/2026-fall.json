@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-16T20:07-0600",
+ "updated": "2026-12-17T03:08-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   },
   "yt": {
    "name": "YouTube",
@@ -470,12 +474,7 @@
    "premiere": "2026-09-30",
    "time": "09:30",
    "weekday": 2,
-   "upcoming": [
-    {
-     "ep": 12,
-     "at": "2026-12-16T09:30"
-    }
-   ],
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -955,10 +954,6 @@
    "time": "11:15",
    "weekday": 2,
    "upcoming": [
-    {
-     "ep": 11,
-     "at": "2026-12-16T11:15"
-    },
     {
      "ep": 12,
      "at": "2026-12-23T11:15"
@@ -2661,10 +2656,6 @@
    "upcoming": [
     {
      "ep": 11,
-     "at": "2026-12-16T09:15"
-    },
-    {
-     "ep": 11,
      "at": "2026-12-23T09:15"
     }
    ],
@@ -3655,10 +3646,6 @@
    "weekday": 2,
    "upcoming": [
     {
-     "ep": 11,
-     "at": "2026-12-16T11:00"
-    },
-    {
      "ep": 12,
      "at": "2026-12-23T11:00"
     }
@@ -4055,10 +4042,6 @@
    "time": "10:00",
    "weekday": 2,
    "upcoming": [
-    {
-     "ep": 12,
-     "at": "2026-12-16T10:00"
-    },
     {
      "ep": 13,
      "at": "2026-12-23T10:00"
@@ -4960,7 +4943,7 @@
    "episodes": 59,
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214974-fM9q0ki7fCVl.jpg",
-   "aired": 25,
+   "aired": 26,
    "services": [
     "yt"
    ],
@@ -5948,9 +5931,9 @@
    "title": "Warriors Brisk in Snow",
    "romaji": "Xue Zhong Han Dao Xing",
    "url": "https://myanimelist.net/anime/62740",
-   "episodes": null,
+   "episodes": 30,
    "cover": "https://cdn.myanimelist.net/images/anime/1298/162125.jpg",
-   "length": null,
+   "length": 29,
    "country": "CN",
    "genres": [
     "Action",
@@ -8147,10 +8130,20 @@
     "Fantasy"
    ],
    "kids": true,
-   "services": [],
+   "services": [
+    "nf",
+    "pv",
+    "tb"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "nf": "https://www.netflix.com/title/81288010",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a4ba516b-b2c9-c0b7-fbf7-2ae83fa73431",
+    "tb": "https://tubitv.com/series/300010189/bread-barbershop"
+   },
+   "premiere": "2026-07-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

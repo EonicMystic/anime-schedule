@@ -3,15 +3,31 @@
  "season": "Spring",
  "year": 2027,
  "label": "Spring 2027",
- "updated": "2026-12-16T20:07-0600",
+ "updated": "2026-12-17T03:08-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
    "color": "#f47521"
   },
+  "nf": {
+   "name": "Netflix",
+   "color": "#e50914"
+  },
   "hd": {
    "name": "HIDIVE",
    "color": "#1a9ad6"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
+  },
+  "pc": {
+   "name": "Peacock",
+   "color": "#e8b10b"
   },
   "yt": {
    "name": "YouTube",
@@ -443,7 +459,12 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx184072-moOrAranX6vj.png",
    "aired": null,
-   "services": [],
+   "services": [
+    "pc"
+   ],
+   "links": {
+    "pc": "https://www.peacocktv.com/watch/asset/tv/laid/8568714747501460112/seasons/1/episodes/brandon-from-college-episode-1/dc97c51d-05c8-3bd3-8230-23771a28bf57"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -835,7 +856,12 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx184141-nJr4zaAVefgS.jpg",
    "aired": null,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGG1U2JW39&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1028,7 +1054,12 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx219243-o9iT7Rl7vB4k.png",
    "aired": null,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00384291JAJP&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -1640,6 +1671,33 @@
    "status": "NOT_YET_RELEASED"
   },
   {
+   "id": 220722,
+   "malId": 65608,
+   "title": "Yuriko in Cat's Planet",
+   "romaji": "Kuru Hi mo Neko Me~waku",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/220722",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220722-k5wYFdaS7oGK.jpg",
+   "aired": null,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
    "id": 195881,
    "malId": null,
    "title": "A Record Of Mortal's Journey To Immortality Movie",
@@ -1771,33 +1829,6 @@
    "status": "NOT_YET_RELEASED"
   },
   {
-   "id": 220722,
-   "malId": 65608,
-   "title": "Yuriko in Cat's Planet",
-   "romaji": "Kuru Hi mo Neko Me~waku",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Fantasy",
-    "Slice of Life"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/220722",
-   "episodes": null,
-   "length": null,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220722-k5wYFdaS7oGK.jpg",
-   "aired": null,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "NOT_YET_RELEASED"
-  },
-  {
    "id": 220877,
    "malId": null,
    "title": "Sumida Penguins Relationship Chart",
@@ -1830,7 +1861,7 @@
    "romaji": "Free Fire Daybreak",
    "url": "https://myanimelist.net/anime/58849",
    "episodes": null,
-   "cover": "https://cdn.myanimelist.net/images/anime/1300/159272.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1300/159272.webp",
    "length": null,
    "country": null,
    "genres": [
@@ -1886,7 +1917,9 @@
     "Fantasy"
    ],
    "kids": false,
-   "services": [],
+   "services": [
+    "cr"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -1910,6 +1943,9 @@
     "start": "2026-10-10"
    },
    "related": "sequel",
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00384363THTH&subId3=justappsvod"
+   },
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -2359,7 +2395,12 @@
     "Fantasy"
    ],
    "kids": false,
-   "services": [],
+   "services": [
+    "nf",
+    "pv",
+    "cr",
+    "tb"
+   ],
    "dub": null,
    "note": null,
    "chain": [
@@ -2403,6 +2444,12 @@
      "start": "2025-06-21"
     }
    ],
+   "links": {
+    "nf": "https://www.netflix.com/title/81969861",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
+    "cr": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
+    "tb": "https://tubitv.com/series/300018441/tougen-anki"
+   },
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -2487,6 +2534,56 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
+   "status": "RELEASING",
+   "continuing": "Winter 2027"
+  },
+  {
+   "id": 206283,
+   "malId": 62945,
+   "title": "The First Order 2",
+   "romaji": "Diyi Xulie 2",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/206283",
+   "episodes": 26,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206283-pvaO7h1CYzpr.jpg",
+   "aired": 1,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 141857,
+     "malId": 55733,
+     "title": "The First Order",
+     "url": "https://anilist.co/anime/141857",
+     "format": "ONA",
+     "episodes": 16,
+     "start": "2023-07-19"
+    }
+   ],
+   "first": {
+    "id": 141857,
+    "malId": 55733,
+    "title": "The First Order",
+    "url": "https://anilist.co/anime/141857",
+    "format": "ONA",
+    "episodes": 16,
+    "start": "2023-07-19"
+   },
+   "related": "sequel",
+   "est": false,
+   "premiere": "2026-12-16",
+   "time": "21:00",
+   "weekday": 2,
    "upcoming": [],
    "status": "RELEASING",
    "continuing": "Winter 2027"
