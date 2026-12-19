@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2027,
  "label": "Fall 2027",
- "updated": "2026-12-19T00:40-0600",
+ "updated": "2026-12-19T04:48-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -12,6 +12,14 @@
   "nf": {
    "name": "Netflix",
    "color": "#e50914"
+  },
+  "pv": {
+   "name": "Prime Video",
+   "color": "#1399c6"
+  },
+  "hu": {
+   "name": "Hulu",
+   "color": "#1ce783"
   },
   "tb": {
    "name": "Tubi",
@@ -151,6 +159,103 @@
     "start": "2024-01-04"
    },
    "related": "sequel",
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
+   "id": 209895,
+   "malId": 63824,
+   "title": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+   "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Kouhen",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Supernatural"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/209895",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209895-vTRv4YqkdAbX.jpg",
+   "aired": null,
+   "services": [
+    "nf",
+    "pv",
+    "hu",
+    "cr"
+   ],
+   "links": {
+    "nf": "https://www.netflix.com/title/81278456",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7f4a4aae-cf85-49e4-a5bf-dc9041ab21a2",
+    "hu": "https://www.hulu.com/watch/51c5c0c7-1b1a-4ce8-ac17-5b9079a94471",
+    "cr": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7f4a4aae-cf85-49e4-a5bf-dc9041ab21a2"
+   },
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 113415,
+     "malId": 40748,
+     "title": "JUJUTSU KAISEN",
+     "url": "https://anilist.co/anime/113415",
+     "format": "TV",
+     "episodes": 24,
+     "start": "2020-10-03"
+    },
+    {
+     "id": 145064,
+     "malId": 51009,
+     "title": "JUJUTSU KAISEN Season 2",
+     "url": "https://anilist.co/anime/145064",
+     "format": "TV",
+     "episodes": 23,
+     "start": "2023-07-06"
+    },
+    {
+     "id": 172463,
+     "malId": 57658,
+     "title": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+     "url": "https://anilist.co/anime/172463",
+     "format": "TV",
+     "episodes": 12,
+     "start": "2026-01-09"
+    }
+   ],
+   "first": {
+    "id": 113415,
+    "malId": 40748,
+    "title": "JUJUTSU KAISEN",
+    "url": "https://anilist.co/anime/113415",
+    "format": "TV",
+    "episodes": 24,
+    "start": "2020-10-03"
+   },
+   "related": "sequel",
+   "extras": [
+    {
+     "id": 131573,
+     "malId": 48561,
+     "title": "JUJUTSU KAISEN 0",
+     "url": "https://anilist.co/anime/131573",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2021-12-24"
+    },
+    {
+     "id": 204066,
+     "malId": 62392,
+     "title": "JUJUTSU KAISEN: Execution -Shibuya Incident x The Culling Game Begins-",
+     "url": "https://anilist.co/anime/204066",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2025-11-07"
+    }
+   ],
    "premiere": null,
    "time": null,
    "weekday": null,
