@@ -3,11 +3,19 @@
  "season": "Fall",
  "year": 2027,
  "label": "Fall 2027",
- "updated": "2026-12-18T15:04-0600",
+ "updated": "2026-12-19T00:40-0600",
  "services": {
+  "cr": {
+   "name": "Crunchyroll",
+   "color": "#f47521"
+  },
   "nf": {
    "name": "Netflix",
    "color": "#e50914"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   }
  },
  "shows": [
@@ -143,6 +151,42 @@
     "start": "2024-01-04"
    },
    "related": "sequel",
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
+   "id": 203448,
+   "malId": 63048,
+   "title": "World Trigger: 1st SEASON",
+   "romaji": "World Trigger: 1st SEASON",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/203448",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx203448-lzXoU41UeJCU.jpg",
+   "aired": null,
+   "services": [
+    "cr",
+    "nf",
+    "tb"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGRW4W33EY&subId3=justappsvod",
+    "nf": "https://www.netflix.com/title/80149562",
+    "tb": "https://tubitv.com/series/2061/world-trigger-subtitled"
+   },
+   "dub": null,
+   "note": null,
    "premiere": null,
    "time": null,
    "weekday": null,
