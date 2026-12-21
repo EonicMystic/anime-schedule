@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-21T06:06-0600",
+ "updated": "2026-12-21T16:17-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -1372,7 +1372,7 @@
    "url": "https://anilist.co/anime/209661",
    "episodes": null,
    "length": null,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209661-RHN7Jp3VPdFV.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209661-zEjpDrMrMWw7.png",
    "aired": null,
    "services": [
     "cr"
@@ -1746,9 +1746,9 @@
    "dub": null,
    "note": null,
    "est": false,
-   "premiere": "2027-01-04",
+   "premiere": "2026-12-31",
    "time": "08:30",
-   "weekday": 0,
+   "weekday": 3,
    "upcoming": [],
    "status": "NOT_YET_RELEASED"
   },
@@ -4470,6 +4470,10 @@
    },
    "dub": null,
    "note": null,
+   "delay": {
+    "from": "2026-12-26",
+    "until": "2027-01-02"
+   },
    "est": false,
    "premiere": "2026-10-04",
    "time": "10:00",
@@ -4480,7 +4484,7 @@
      "at": "2026-12-27T10:00"
     },
     {
-     "ep": 14,
+     "ep": 13,
      "at": "2027-01-03T10:00"
     }
    ],
@@ -4550,47 +4554,6 @@
    "continuing": "Fall 2026"
   },
   {
-   "id": 187990,
-   "malId": 63818,
-   "title": "Battle Spirits [Re] Zekkai No Ku",
-   "romaji": "Battle Spirits [Re] Zekkai no Kuu",
-   "country": "JP",
-   "genres": [
-    "Action",
-    "Fantasy"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/187990",
-   "episodes": null,
-   "length": 24,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx187990-tNyQPmr9TkYi.png",
-   "aired": 10,
-   "services": [
-    "cr"
-   ],
-   "links": {
-    "cr": "https://www.crunchyroll.com/series/GT00385703/battle-spirits-re-zekkai-no-ku"
-   },
-   "dub": null,
-   "note": null,
-   "est": false,
-   "premiere": "2026-10-06",
-   "time": "08:30",
-   "weekday": 1,
-   "upcoming": [
-    {
-     "ep": 11,
-     "at": "2026-12-22T08:30"
-    },
-    {
-     "ep": 12,
-     "at": "2026-12-29T08:30"
-    }
-   ],
-   "status": "RELEASING",
-   "continuing": "Fall 2026"
-  },
-  {
    "id": 216557,
    "malId": 63157,
    "title": "KERORO☆",
@@ -4632,68 +4595,6 @@
      "at": "2027-01-01T19:00"
     }
    ],
-   "status": "RELEASING",
-   "continuing": "Fall 2026"
-  },
-  {
-   "id": 218532,
-   "malId": 65119,
-   "title": "Maomao no Hitorigoto 3rd Season",
-   "romaji": "Maomao no Hitorigoto 3rd Season",
-   "country": "JP",
-   "genres": [
-    "Comedy"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/218532",
-   "episodes": null,
-   "length": 2,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx218532-I1GCprJrJ5sm.png",
-   "aired": null,
-   "services": [
-    "yt"
-   ],
-   "links": {
-    "yt": "https://www.youtube.com/playlist?list=PLtdSPZNWT1AtlB6oZ-OLqZKXwMdMnIDiC"
-   },
-   "dub": null,
-   "note": null,
-   "chain": [
-    {
-     "id": 170508,
-     "malId": 56975,
-     "title": "Maomao no Hitorigoto",
-     "url": "https://anilist.co/anime/170508",
-     "format": "ONA",
-     "episodes": 24,
-     "start": "2023-10-23"
-    },
-    {
-     "id": 186148,
-     "malId": 60749,
-     "title": "Maomao no Hitorigoto 2nd Season",
-     "url": "https://anilist.co/anime/186148",
-     "format": "ONA",
-     "episodes": 24,
-     "start": "2025-01-13"
-    }
-   ],
-   "first": {
-    "id": 170508,
-    "malId": 56975,
-    "title": "Maomao no Hitorigoto",
-    "url": "https://anilist.co/anime/170508",
-    "format": "ONA",
-    "episodes": 24,
-    "start": "2023-10-23"
-   },
-   "related": "sequel",
-   "premiere": "2026-10-04",
-   "dateEst": true,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
    "status": "RELEASING",
    "continuing": "Fall 2026"
   },
