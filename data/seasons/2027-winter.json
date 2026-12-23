@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-23T12:07-0600",
+ "updated": "2026-12-23T14:25-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -382,10 +382,10 @@
    },
    "dub": null,
    "note": null,
-   "est": true,
-   "premiere": "2027-01-07",
-   "time": "18:00",
-   "weekday": 3,
+   "est": false,
+   "premiere": "2027-01-06",
+   "time": "07:30",
+   "weekday": 2,
    "upcoming": [],
    "status": "NOT_YET_RELEASED"
   },
@@ -910,7 +910,7 @@
    ],
    "kids": false,
    "url": "https://anilist.co/anime/186741",
-   "episodes": null,
+   "episodes": 13,
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx186741-jfAFI71jie1x.jpg",
    "aired": 0,
@@ -2026,7 +2026,8 @@
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx202282-gGj9USPkRIJ6.jpg",
    "aired": 1,
    "services": [
-    "dp"
+    "dp",
+    "hu"
    ],
    "links": {
     "dp": "https://www.disneyplus.com/browse/entity-dea589b3-2f6d-4991-a875-c67d625a4e37"
@@ -2062,10 +2063,6 @@
    "time": "02:01",
    "weekday": 2,
    "upcoming": [
-    {
-     "ep": 1,
-     "at": "2026-12-23T02:01"
-    },
     {
      "ep": 2,
      "at": "2026-12-30T02:01"
@@ -2202,7 +2199,7 @@
    ],
    "kids": false,
    "url": "https://anilist.co/anime/211258",
-   "episodes": null,
+   "episodes": 13,
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211258-fVTbozNEWTJ1.jpg",
    "aired": 0,
@@ -3011,9 +3008,9 @@
    "dub": null,
    "note": null,
    "est": false,
-   "premiere": "2027-01-04",
+   "premiere": "2027-01-01",
    "time": "11:00",
-   "weekday": 0,
+   "weekday": 4,
    "upcoming": [],
    "status": "NOT_YET_RELEASED"
   },
@@ -4555,10 +4552,14 @@
    },
    "dub": null,
    "note": null,
+   "delay": {
+    "from": "2026-12-28",
+    "until": "2027-01-04"
+   },
    "est": false,
    "premiere": "2026-10-03",
    "time": "08:31",
-   "weekday": 1,
+   "weekday": 5,
    "upcoming": [
     {
      "ep": 13,
