@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2026,
  "label": "Summer 2026",
- "updated": "2026-12-24T11:59-0600",
+ "updated": "2026-12-24T13:30-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   },
   "yt": {
    "name": "YouTube",
@@ -5560,7 +5564,7 @@
    "romaji": "Bungou Stray Dogs Wan! 2",
    "url": "https://myanimelist.net/anime/62883",
    "episodes": 12,
-   "cover": "https://cdn.myanimelist.net/images/anime/1591/157071.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1591/157071.jpg",
    "length": 12,
    "country": "JP",
    "genres": [
@@ -5613,7 +5617,7 @@
    "romaji": "The Ribbon Hero",
    "url": "https://myanimelist.net/anime/64012",
    "episodes": 1,
-   "cover": "https://cdn.myanimelist.net/images/anime/1048/158218.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1048/158218.webp",
    "length": 109,
    "country": "JP",
    "genres": [
@@ -5813,10 +5817,20 @@
     "Fantasy"
    ],
    "kids": true,
-   "services": [],
+   "services": [
+    "nf",
+    "pv",
+    "tb"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "nf": "https://www.netflix.com/title/81288010",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a4ba516b-b2c9-c0b7-fbf7-2ae83fa73431",
+    "tb": "https://tubitv.com/series/300010189/bread-barbershop"
+   },
+   "premiere": "2026-07-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

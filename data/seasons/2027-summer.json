@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2027,
  "label": "Summer 2027",
- "updated": "2026-12-24T11:59-0600",
+ "updated": "2026-12-24T13:30-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -12,6 +12,10 @@
   "nf": {
    "name": "Netflix",
    "color": "#e50914"
+  },
+  "hu": {
+   "name": "Hulu",
+   "color": "#1ce783"
   }
  },
  "shows": [
@@ -98,7 +102,14 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204429-9scYA2ab3Zz3.jpg",
    "aired": null,
-   "services": [],
+   "services": [
+    "hu",
+    "cr"
+   ],
+   "links": {
+    "hu": "https://www.hulu.com/watch/ca334573-c995-4084-b9fa-d92617290c39",
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00199446PLPL&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
