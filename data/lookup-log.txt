@@ -1,4 +1,4 @@
-Service lookups, run 2026-12-24T04:05-0600
+Service lookups, run 2026-12-24T11:59-0600
 
 Spring 2026:
 MyAnimeList (page): Seasons of Blossom -> no service (links: nothing)
@@ -56,10 +56,10 @@ MyAnimeList (page): Guyu Jie Hou Xiang -> no service (links: nothing)
 MyAnimeList (page): Dinoster 4th Season -> no service (links: nothing)
 MyAnimeList (page): Cha A Er Zhong 6th Season -> no service (links: nothing)
 MyAnimeList (page): Bread Barbershop 5 -> no service (links: nothing)
+MyAnimeList (page): Maca and Roni 4 -> no service (links: nothing)
 MyAnimeList: services for 6 more shows
 JustWatch: Cyborg 009: Nemesis -> Cyborg 009 (pv)
-JustWatch: Bread Barbershop 5 -> Bread Barbershop (nf, pv, tb)
-JustWatch: services for 2 more shows, US dates for 0
+JustWatch failed (HTTP Error 429: Too Many Requests); skipping the rest of this season
 Fall 2026:
   Wu Dong Qiankun 7: 3 episodes on day one, then weekly (not a full drop)
   White Cat Legend 3: 3 episodes on day one, then weekly (not a full drop)
@@ -92,11 +92,11 @@ MyAnimeList (page): The Great Ruler 3 -> iq (links: iQIYI)
 MyAnimeList (page): Three-Body Animated Anthology: Parallel Realms -> no service (links: nothing)
 MyAnimeList (page): Shinkalion Trads -> yt (links: YouTube)
 MyAnimeList (page): Salon de Monde -> no service (links: nothing)
+MyAnimeList (page): Gumihodyeon: Yeonui Sijag -> no service (links: nothing)
+MyAnimeList (page): Tobot: Daedosiui Yeongungdeul Season 4 — Evolution -> no service (links: nothing)
+MyAnimeList (page): Idol Fairy Mongly -> no service (links: nothing)
 MyAnimeList: services for 12 more shows
-JustWatch: Girls und Panzer: Motto Love Love Sakusen desu! -> Girls und Panzer (hd)
-JustWatch: Renegade Immortal: Slaying the Blood Progenitor -> Renegade Immortal (cr)
-JustWatch: Disney Twisted-Wonderland The Animation: Episode of Savanaclaw -> Disney Twisted-Wonderland: The Animation (hu)
-JustWatch: services for 3 more shows, US dates for 0
+JustWatch failed (HTTP Error 429: Too Many Requests); skipping the rest of this season
 Winter 2027:
   Spirit Circle: 7 episodes on day one, then weekly (not a full drop)
   Warriors Brisk in Snow: 3 episodes on day one, then weekly (not a full drop)
@@ -129,18 +129,12 @@ MyAnimeList (page): Fei Ren Zai 3rd Season Part 3 -> no service (links: nothing)
 MyAnimeList (page): Neko Neko Sangokushi -> no service (links: nothing)
 MyAnimeList (page): Theatre of Darkness: Yamishibai 18 -> no service (links: nothing)
 MyAnimeList: services for 4 more shows
-JustWatch: Ramen Akaneko Season 2 -> Ramen Akaneko (cr)
-JustWatch: services for 1 more shows, US dates for 0
+JustWatch failed (HTTP Error 429: Too Many Requests); skipping the rest of this season
 Spring 2027:
 JustWatch: Laid-Back Camp Season 4 -> Laid (pc)
-JustWatch: Oblivion Battery Season 2 -> Oblivion Battery (cr)
-JustWatch: Romelia War Chronicle Part 2 -> Romelia War Chronicle (cr)
-JustWatch: Tougen Anki: Nikko Kegon Falls Arc Part 2 -> Tougen Anki (nf, pv, cr, tb)
-JustWatch: The Vermilion Mask -> The Vermilion Mask (cr)
-JustWatch: services for 5 more shows, US dates for 0
+JustWatch failed (HTTP Error 429: Too Many Requests); skipping the rest of this season
 Summer 2027:
-JustWatch: Chainsaw Man: Assassins Arc -> Chainsaw Man (hu, cr)
-JustWatch: services for 1 more shows, US dates for 0
+JustWatch failed (HTTP Error 429: Too Many Requests); skipping the rest of this season
 Fall 2027:
 JustWatch: Witch Watch 2nd Season -> Witch Watch (nf, hu, cr)
 JustWatch: World Trigger: 1st SEASON -> World Trigger (cr, nf, tb)
@@ -148,9 +142,11 @@ JustWatch: services for 2 more shows, US dates for 0
 Winter 2028:
 Spring 2028:
 MyAnimeList (page): Qin Shi Mingyue: Tian Xing Jiu Ge -> no service (links: nothing)
+JustWatch failed (HTTP Error 429: Too Many Requests); skipping the rest of this season
 Summer 2028:
 Fall 2028:
 MyAnimeList (page): Wan Jie Du Zun 3 -> no service (links: nothing)
+JustWatch failed (HTTP Error 429: Too Many Requests); skipping the rest of this season
 Winter 2029:
 Spring 2029:
 Summer 2029:
@@ -334,4 +330,4 @@ YouTube links (check result - url, language, notes):
   Yowayowa Sensei: blocked - https://www.youtube.com/playlist?list=PLxSscENEp7JgXUB10c8pdjrn7SUPo4IdI  Ani-One Asia
   Zhu Xian Final: full - https://www.youtube.com/playlist?list=PLVn2HJNG4NIs  YouTube
 
-Streaming services not in services.json: apple (170), Bilibili TV (66), bilibili (60), iQ (41), Tencent Video (34), Bilibili (24), Rakuten Viki (16), WeTV (13), Youku (8), Viki (4), Youku TV (3), Laftel (3), The Roku Channel (2), Plex (2), Sling TV (2), Bandai Channel (1), Hoopla (1)
+Streaming services not in services.json: apple (170), Bilibili TV (66), bilibili (60), iQ (42), Tencent Video (32), Bilibili (24), WeTV (13), Youku (8), Rakuten Viki (8), Viki (4), Youku TV (3), Laftel (3), Bandai Channel (1), Hoopla (1)

@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-24T04:05-0600",
+ "updated": "2026-12-24T11:59-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,10 @@
   "yt": {
    "name": "YouTube",
    "color": "#ff0033"
+  },
+  "iq": {
+   "name": "iQIYI",
+   "color": "#00be06"
   },
   "ov": {
    "name": "OceanVeil",
@@ -1029,11 +1033,10 @@
      "start": "2026-06-20"
     }
    ],
-   "premiere": "2027-01-15",
-   "dateEst": true,
-   "time": null,
-   "weekday": null,
    "est": false,
+   "premiere": "2027-01-15",
+   "time": "20:00",
+   "weekday": 4,
    "upcoming": [],
    "status": "NOT_YET_RELEASED"
   },
@@ -2828,12 +2831,7 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185699-LBNuYhvjYoHB.jpg",
    "aired": 0,
-   "services": [
-    "cr"
-   ],
-   "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGZ7UVG892&subId3=justappsvod"
-   },
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -3464,6 +3462,69 @@
    "premiere": "2027-01-01",
    "time": "03:00",
    "weekday": 4,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
+   "id": 221557,
+   "malId": 65517,
+   "title": "The Great Ruler 3",
+   "romaji": "Da Zhuzai 3",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/221557",
+   "episodes": 52,
+   "length": 22,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221557-sk5YktezG8C2.jpg",
+   "aired": null,
+   "services": [
+    "iq"
+   ],
+   "links": {
+    "iq": "https://www.iqiyi.com/v_1zt2hkyriwo.html"
+   },
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 134088,
+     "malId": 55151,
+     "title": "The Great Ruler",
+     "url": "https://anilist.co/anime/134088",
+     "format": "ONA",
+     "episodes": 52,
+     "start": "2023-06-30"
+    },
+    {
+     "id": 198706,
+     "malId": 61556,
+     "title": "The Great Ruler 2nd Season",
+     "url": "https://anilist.co/anime/198706",
+     "format": "ONA",
+     "episodes": 52,
+     "start": "2026-01-09"
+    }
+   ],
+   "first": {
+    "id": 134088,
+    "malId": 55151,
+    "title": "The Great Ruler",
+    "url": "https://anilist.co/anime/134088",
+    "format": "ONA",
+    "episodes": 52,
+    "start": "2023-06-30"
+   },
+   "related": "sequel",
+   "est": false,
+   "premiere": "2026-12-24",
+   "time": "19:00",
+   "weekday": 3,
    "upcoming": [],
    "status": "NOT_YET_RELEASED"
   },

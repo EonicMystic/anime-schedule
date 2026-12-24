@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-24T04:05-0600",
+ "updated": "2026-12-24T11:59-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,10 +28,6 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
-  },
-  "tb": {
-   "name": "Tubi",
-   "color": "#7408ff"
   },
   "yt": {
    "name": "YouTube",
@@ -697,7 +693,7 @@
    "episodes": 13,
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213805-Nokui3uWlIlw.png",
-   "aired": 12,
+   "aired": 13,
    "services": [
     "nf"
    ],
@@ -737,7 +733,7 @@
      "at": "2026-12-24T09:30"
     }
    ],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 178083,
@@ -1801,7 +1797,7 @@
    "episodes": 12,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212503-sXBpRZr96c4e.jpg",
-   "aired": 11,
+   "aired": null,
    "services": [
     "cr"
    ],
@@ -2049,10 +2045,6 @@
     {
      "ep": 12,
      "at": "2026-12-26T03:30"
-    },
-    {
-     "ep": 13,
-     "at": "2027-01-02T03:30"
     }
    ],
    "status": "RELEASING"
@@ -3135,7 +3127,7 @@
    "episodes": 12,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199594-moYKzlfIH03U.jpg",
-   "aired": 11,
+   "aired": 12,
    "services": [
     "hd"
    ],
@@ -3157,7 +3149,7 @@
      "at": "2026-12-24T10:00"
     }
    ],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 199353,
@@ -3234,13 +3226,8 @@
    "episodes": 12,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx188034-oRwVKBMezOOk.jpg",
-   "aired": 11,
-   "services": [
-    "hd"
-   ],
-   "links": {
-    "hd": "https://www.hidive.com/interstitial/563452"
-   },
+   "aired": 12,
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -3374,13 +3361,12 @@
      "start": "2026-04-10"
     }
    ],
-   "premiere": "2026-10-08",
-   "dateEst": true,
+   "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
    "upcoming": [],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 199426,
@@ -4203,12 +4189,7 @@
    "length": 92,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx217627-PQDw094s6ZbG.jpg",
    "aired": 1,
-   "services": [
-    "cr"
-   ],
-   "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FG0DUMNZQX&subId3=justappsvod"
-   },
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -4243,8 +4224,7 @@
      "start": "2025-05-30"
     }
    ],
-   "premiere": "2026-10-01",
-   "dateEst": true,
+   "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
@@ -5837,69 +5817,6 @@
   },
   {
    "id": null,
-   "malId": 65517,
-   "title": "The Great Ruler 3",
-   "romaji": "Da Zhuzai: Nian Fan 3",
-   "url": "https://myanimelist.net/anime/65517",
-   "episodes": 52,
-   "cover": "https://cdn.myanimelist.net/images/anime/1783/161319.jpg",
-   "length": 22,
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy",
-    "Romance"
-   ],
-   "kids": false,
-   "services": [
-    "iq"
-   ],
-   "dub": null,
-   "note": null,
-   "chain": [
-    {
-     "id": 134088,
-     "malId": 55151,
-     "title": "The Great Ruler",
-     "url": "https://anilist.co/anime/134088",
-     "format": "ONA",
-     "episodes": 52,
-     "start": "2023-06-30"
-    },
-    {
-     "id": 198706,
-     "malId": 61556,
-     "title": "The Great Ruler 2nd Season",
-     "url": "https://anilist.co/anime/198706",
-     "format": "ONA",
-     "episodes": 52,
-     "start": "2026-01-09"
-    }
-   ],
-   "first": {
-    "id": 134088,
-    "malId": 55151,
-    "title": "The Great Ruler",
-    "url": "https://anilist.co/anime/134088",
-    "format": "ONA",
-    "episodes": 52,
-    "start": "2023-06-30"
-   },
-   "related": "sequel",
-   "links": {
-    "iq": "https://www.iq.com/album/the-great-ruler-2023-123o36k0uo9"
-   },
-   "premiere": "2026-12-25",
-   "dateEst": true,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": null
-  },
-  {
-   "id": null,
    "malId": 65605,
    "title": "Shinkalion Trads",
    "romaji": "Shinkalion Trads",
@@ -5941,6 +5858,82 @@
     "Supernatural"
    ],
    "kids": false,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null
+  },
+  {
+   "id": null,
+   "malId": 65818,
+   "title": "Gumihodyeon: Yeonui Sijag",
+   "romaji": "Gumihodyeon: Yeonui Sijag",
+   "url": "https://myanimelist.net/anime/65818",
+   "episodes": 4,
+   "cover": "https://cdn.myanimelist.net/images/anime/1643/162296.jpg",
+   "length": null,
+   "country": "KR",
+   "genres": [
+    "Fantasy",
+    "Romance"
+   ],
+   "kids": false,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "drop": true,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null
+  },
+  {
+   "id": null,
+   "malId": 65823,
+   "title": "Tobot: Daedosiui Yeongungdeul Season 4 — Evolution",
+   "romaji": "Tobot: Daedosiui Yeongungdeul Season 4 — Evolution",
+   "url": "https://myanimelist.net/anime/65823",
+   "episodes": 12,
+   "cover": "https://cdn.myanimelist.net/images/anime/1794/162301.jpg",
+   "length": 11,
+   "country": "KR",
+   "genres": [
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": true,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null
+  },
+  {
+   "id": null,
+   "malId": 65824,
+   "title": "Idol Fairy Mongly",
+   "romaji": "Somangyojeong Mongly",
+   "url": "https://myanimelist.net/anime/65824",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1440/162302.jpg",
+   "length": 15,
+   "country": "KR",
+   "genres": [
+    "Mahou Shoujo",
+    "Music"
+   ],
+   "kids": true,
    "services": [],
    "dub": null,
    "note": null,
@@ -6108,7 +6101,7 @@
    "episodes": 26,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx180136-gtMTCRlOD4OE.jpg",
-   "aired": 25,
+   "aired": 26,
    "services": [
     "cr",
     "pv"
@@ -6131,7 +6124,7 @@
      "at": "2026-12-24T10:00"
     }
    ],
-   "status": "RELEASING",
+   "status": "FINISHED",
    "continuing": "Summer 2026"
   },
   {
@@ -7867,20 +7860,10 @@
     "Fantasy"
    ],
    "kids": true,
-   "services": [
-    "nf",
-    "pv",
-    "tb"
-   ],
+   "services": [],
    "dub": null,
    "note": null,
-   "links": {
-    "nf": "https://www.netflix.com/title/81288010",
-    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a4ba516b-b2c9-c0b7-fbf7-2ae83fa73431",
-    "tb": "https://tubitv.com/series/300010189/bread-barbershop"
-   },
-   "premiere": "2026-07-02",
-   "dateEst": true,
+   "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,

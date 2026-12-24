@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2027,
  "label": "Spring 2027",
- "updated": "2026-12-24T04:05-0600",
+ "updated": "2026-12-24T11:59-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -16,14 +16,6 @@
   "hd": {
    "name": "HIDIVE",
    "color": "#1a9ad6"
-  },
-  "pv": {
-   "name": "Prime Video",
-   "color": "#1399c6"
-  },
-  "tb": {
-   "name": "Tubi",
-   "color": "#7408ff"
   },
   "pc": {
    "name": "Peacock",
@@ -968,12 +960,7 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx184141-MDS46wH6VhRV.jpg",
    "aired": null,
-   "services": [
-    "cr"
-   ],
-   "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGG1U2JW39&subId3=justappsvod"
-   },
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -1021,12 +1008,7 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx219243-o9iT7Rl7vB4k.png",
    "aired": null,
-   "services": [
-    "cr"
-   ],
-   "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00384291JAJP&subId3=justappsvod"
-   },
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -1246,18 +1228,7 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221292-wWLi2MUTD980.jpg",
    "aired": null,
-   "services": [
-    "nf",
-    "pv",
-    "cr",
-    "tb"
-   ],
-   "links": {
-    "nf": "https://www.netflix.com/title/81969861",
-    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
-    "cr": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
-    "tb": "https://tubitv.com/series/300019230/tougen-anki"
-   },
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -1916,7 +1887,7 @@
   },
   {
    "id": 221491,
-   "malId": null,
+   "malId": 65843,
    "title": "Korette Proseka?",
    "romaji": "Korette Proseka?",
    "country": "JP",
@@ -2160,9 +2131,7 @@
     "Fantasy"
    ],
    "kids": false,
-   "services": [
-    "cr"
-   ],
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -2186,9 +2155,6 @@
     "start": "2026-10-10"
    },
    "related": "sequel",
-   "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00384363THTH&subId3=justappsvod"
-   },
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -2640,6 +2606,49 @@
    "services": [],
    "dub": null,
    "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null
+  },
+  {
+   "id": null,
+   "malId": 65832,
+   "title": "Chikyuu no Latair Season 2",
+   "romaji": "Chikyuu no Latair Season 2",
+   "url": "https://myanimelist.net/anime/65832",
+   "episodes": 5,
+   "cover": "https://cdn.myanimelist.net/images/anime/1036/162310.jpg",
+   "length": 10,
+   "country": "JP",
+   "genres": [],
+   "kids": false,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 198408,
+     "malId": 62268,
+     "title": "Chikyuu no Latair",
+     "url": "https://anilist.co/anime/198408",
+     "format": "TV_SHORT",
+     "episodes": 5,
+     "start": "2025-09-05"
+    }
+   ],
+   "first": {
+    "id": 198408,
+    "malId": 62268,
+    "title": "Chikyuu no Latair",
+    "url": "https://anilist.co/anime/198408",
+    "format": "TV_SHORT",
+    "episodes": 5,
+    "start": "2025-09-05"
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
