@@ -3,7 +3,7 @@
  "season": "Summer",
  "year": 2026,
  "label": "Summer 2026",
- "updated": "2026-12-24T23:39-0600",
+ "updated": "2026-12-25T12:00-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,10 +28,6 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
-  },
-  "tb": {
-   "name": "Tubi",
-   "color": "#7408ff"
   },
   "yt": {
    "name": "YouTube",
@@ -4723,54 +4719,6 @@
    "status": "FINISHED"
   },
   {
-   "id": 216176,
-   "malId": 64451,
-   "title": "One Hundred Thousand Years of Qi Training: Yang Ascendant",
-   "romaji": "Lian Qi Shi Wan Nian Special: Yangji Tianxia",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Fantasy"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/216176",
-   "episodes": 1,
-   "length": 65,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216176-C1mL50UgW6fU.jpg",
-   "aired": 1,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "chain": [
-    {
-     "id": 165524,
-     "malId": 54437,
-     "title": "Lian Qi Shiwan Nian",
-     "url": "https://anilist.co/anime/165524",
-     "format": "ONA",
-     "episodes": 420,
-     "start": "2023-02-18"
-    }
-   ],
-   "first": {
-    "id": 165524,
-    "malId": 54437,
-    "title": "Lian Qi Shiwan Nian",
-    "url": "https://anilist.co/anime/165524",
-    "format": "ONA",
-    "episodes": 420,
-    "start": "2023-02-18"
-   },
-   "related": "spinoff",
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "FINISHED"
-  },
-  {
    "id": 219969,
    "malId": null,
    "title": "One-Room TA Special Episode",
@@ -4811,6 +4759,54 @@
     "start": "2026-08-28"
    },
    "related": "sequel",
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "FINISHED"
+  },
+  {
+   "id": 216176,
+   "malId": 64451,
+   "title": "One Hundred Thousand Years of Qi Training: Yang Ascendant",
+   "romaji": "Lian Qi Shi Wan Nian Special: Yangji Tianxia",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/216176",
+   "episodes": 1,
+   "length": 65,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216176-C1mL50UgW6fU.jpg",
+   "aired": 1,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 165524,
+     "malId": 54437,
+     "title": "Lian Qi Shiwan Nian",
+     "url": "https://anilist.co/anime/165524",
+     "format": "ONA",
+     "episodes": 420,
+     "start": "2023-02-18"
+    }
+   ],
+   "first": {
+    "id": 165524,
+    "malId": 54437,
+    "title": "Lian Qi Shiwan Nian",
+    "url": "https://anilist.co/anime/165524",
+    "format": "ONA",
+    "episodes": 420,
+    "start": "2023-02-18"
+   },
+   "related": "spinoff",
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -5010,7 +5006,7 @@
   },
   {
    "id": 213638,
-   "malId": null,
+   "malId": 65894,
    "title": "Xi Yangyang Yu Hui Tailang: Po Jie Shanhai Jue",
    "romaji": "Xi Yangyang Yu Hui Tailang: Po Jie Shanhai Jue",
    "country": "CN",
@@ -5612,7 +5608,7 @@
    "romaji": "The Ribbon Hero",
    "url": "https://myanimelist.net/anime/64012",
    "episodes": 1,
-   "cover": "https://cdn.myanimelist.net/images/anime/1048/158218.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1048/158218.jpg",
    "length": 109,
    "country": "JP",
    "genres": [
@@ -5710,10 +5706,16 @@
     "Supernatural"
    ],
    "kids": false,
-   "services": [],
+   "services": [
+    "yt"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "yt": "https://www.youtube.com/@tengutosen"
+   },
+   "premiere": "2026-07-24",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -5812,20 +5814,10 @@
     "Fantasy"
    ],
    "kids": true,
-   "services": [
-    "nf",
-    "pv",
-    "tb"
-   ],
+   "services": [],
    "dub": null,
    "note": null,
-   "links": {
-    "nf": "https://www.netflix.com/title/81288010",
-    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a4ba516b-b2c9-c0b7-fbf7-2ae83fa73431",
-    "tb": "https://tubitv.com/series/300010189/bread-barbershop"
-   },
-   "premiere": "2026-07-02",
-   "dateEst": true,
+   "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,

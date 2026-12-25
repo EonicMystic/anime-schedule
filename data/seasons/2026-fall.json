@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-24T23:39-0600",
+ "updated": "2026-12-25T12:00-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -297,7 +297,7 @@
    "episodes": 12,
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx205909-DM0fAzNQulod.jpg",
-   "aired": 11,
+   "aired": 12,
    "services": [
     "cr"
    ],
@@ -319,7 +319,7 @@
      "at": "2026-12-25T10:00"
     }
    ],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 191656,
@@ -751,7 +751,7 @@
    "episodes": 13,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178083-bg7pg6TCHwtG.jpg",
-   "aired": 12,
+   "aired": 13,
    "services": [
     "hu",
     "dp"
@@ -824,7 +824,7 @@
      "at": "2026-12-25T11:00"
     }
    ],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 207191,
@@ -2123,7 +2123,7 @@
    "episodes": 11,
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx186742-v7yfbefc8fuO.png",
-   "aired": 10,
+   "aired": 11,
    "services": [
     "cr"
    ],
@@ -2237,7 +2237,7 @@
      "at": "2026-12-25T09:30"
     }
    ],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 198727,
@@ -2395,7 +2395,7 @@
    "episodes": null,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b203275-YyNHygkzIjMC.jpg",
-   "aired": 8,
+   "aired": 9,
    "services": [
     "pv"
    ],
@@ -2971,10 +2971,6 @@
    "time": "13:00",
    "weekday": 3,
    "upcoming": [
-    {
-     "ep": 9,
-     "at": "2026-12-24T13:00"
-    },
     {
      "ep": 10,
      "at": "2026-12-31T13:00"
@@ -4233,34 +4229,6 @@
    "status": "FINISHED"
   },
   {
-   "id": 209709,
-   "malId": 63901,
-   "title": "Sirotan",
-   "romaji": "Sirotan",
-   "country": "JP",
-   "genres": [],
-   "kids": true,
-   "url": "https://anilist.co/anime/209709",
-   "episodes": null,
-   "length": 1,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209709-Wz8BKL1fm5MC.png",
-   "aired": null,
-   "services": [
-    "yt"
-   ],
-   "links": {
-    "yt": "https://www.youtube.com/playlist?list=PLFfQVHFy9rLo"
-   },
-   "dub": null,
-   "note": null,
-   "est": false,
-   "premiere": "2026-10-03",
-   "time": "01:29",
-   "weekday": 5,
-   "upcoming": [],
-   "status": "RELEASING"
-  },
-  {
    "id": 214974,
    "malId": 62218,
    "title": "The Guardian of Daxia",
@@ -4289,6 +4257,34 @@
    "time": null,
    "weekday": null,
    "est": false,
+   "upcoming": [],
+   "status": "RELEASING"
+  },
+  {
+   "id": 209709,
+   "malId": 63901,
+   "title": "Sirotan",
+   "romaji": "Sirotan",
+   "country": "JP",
+   "genres": [],
+   "kids": true,
+   "url": "https://anilist.co/anime/209709",
+   "episodes": null,
+   "length": 1,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209709-Wz8BKL1fm5MC.png",
+   "aired": null,
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLFfQVHFy9rLo"
+   },
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2026-10-03",
+   "time": "01:29",
+   "weekday": 5,
    "upcoming": [],
    "status": "RELEASING"
   },
@@ -5557,7 +5553,7 @@
    "romaji": "Kizu darake Seijo yori Houfuku wo Komete Season 2",
    "url": "https://myanimelist.net/anime/64180",
    "episodes": 12,
-   "cover": "https://cdn.myanimelist.net/images/anime/1782/158664.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1782/158664.webp",
    "length": 13,
    "country": "JP",
    "genres": [
@@ -5954,6 +5950,52 @@
    "services": [],
    "dub": null,
    "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null
+  },
+  {
+   "id": null,
+   "malId": 65874,
+   "title": "Tiger Coming In 2",
+   "romaji": "Horangi Deureowayo 2",
+   "url": "https://myanimelist.net/anime/65874",
+   "episodes": 6,
+   "cover": "https://cdn.myanimelist.net/images/anime/1691/162359.jpg",
+   "length": 12,
+   "country": "KR",
+   "genres": [
+    "Comedy",
+    "Supernatural"
+   ],
+   "kids": false,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 168630,
+     "malId": 59382,
+     "title": "Horangi Deureowayo",
+     "url": "https://anilist.co/anime/168630",
+     "format": "ONA",
+     "episodes": 8,
+     "start": "2024-07-22"
+    }
+   ],
+   "first": {
+    "id": 168630,
+    "malId": 59382,
+    "title": "Horangi Deureowayo",
+    "url": "https://anilist.co/anime/168630",
+    "format": "ONA",
+    "episodes": 8,
+    "start": "2024-07-22"
+   },
+   "related": "sequel",
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -7872,20 +7914,10 @@
     "Fantasy"
    ],
    "kids": true,
-   "services": [
-    "nf",
-    "pv",
-    "tb"
-   ],
+   "services": [],
    "dub": null,
    "note": null,
-   "links": {
-    "nf": "https://www.netflix.com/title/81288010",
-    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a4ba516b-b2c9-c0b7-fbf7-2ae83fa73431",
-    "tb": "https://tubitv.com/series/300010189/bread-barbershop"
-   },
-   "premiere": "2026-07-02",
-   "dateEst": true,
+   "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,

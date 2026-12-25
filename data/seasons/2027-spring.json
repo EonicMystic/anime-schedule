@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2027,
  "label": "Spring 2027",
- "updated": "2026-12-24T23:39-0600",
+ "updated": "2026-12-25T12:00-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -17,21 +17,13 @@
    "name": "HIDIVE",
    "color": "#1a9ad6"
   },
-  "pv": {
-   "name": "Prime Video",
-   "color": "#1399c6"
-  },
-  "tb": {
-   "name": "Tubi",
-   "color": "#7408ff"
-  },
-  "pc": {
-   "name": "Peacock",
-   "color": "#e8b10b"
-  },
   "yt": {
    "name": "YouTube",
    "color": "#ff0033"
+  },
+  "iq": {
+   "name": "iQIYI",
+   "color": "#00be06"
   }
  },
  "shows": [
@@ -459,12 +451,7 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx184072-moOrAranX6vj.png",
    "aired": null,
-   "services": [
-    "pc"
-   ],
-   "links": {
-    "pc": "https://www.peacocktv.com/watch/asset/tv/laid/8568714747501460112/seasons/1/episodes/brandon-from-college-episode-1/dc97c51d-05c8-3bd3-8230-23771a28bf57"
-   },
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -968,12 +955,7 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx184141-MDS46wH6VhRV.jpg",
    "aired": null,
-   "services": [
-    "cr"
-   ],
-   "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGG1U2JW39&subId3=justappsvod"
-   },
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -1021,12 +1003,7 @@
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx219243-o9iT7Rl7vB4k.png",
    "aired": null,
-   "services": [
-    "cr"
-   ],
-   "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00384291JAJP&subId3=justappsvod"
-   },
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -1204,32 +1181,6 @@
    "status": "NOT_YET_RELEASED"
   },
   {
-   "id": 216312,
-   "malId": 64877,
-   "title": "My Crush's Crush",
-   "romaji": "Boku no Suki na Hito ga Suki na Hito",
-   "country": "JP",
-   "genres": [
-    "Comedy",
-    "Romance"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/216312",
-   "episodes": null,
-   "length": null,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216312-gbIA5ujUIr37.jpg",
-   "aired": null,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "NOT_YET_RELEASED"
-  },
-  {
    "id": 221292,
    "malId": 65023,
    "title": "Tougen Anki: Nikko Kegon Falls Arc Part 2",
@@ -1246,18 +1197,7 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221292-wWLi2MUTD980.jpg",
    "aired": null,
-   "services": [
-    "nf",
-    "pv",
-    "cr",
-    "tb"
-   ],
-   "links": {
-    "nf": "https://www.netflix.com/title/81969861",
-    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
-    "cr": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
-    "tb": "https://tubitv.com/series/300019230/tougen-anki"
-   },
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -1309,6 +1249,32 @@
    "status": "NOT_YET_RELEASED"
   },
   {
+   "id": 216312,
+   "malId": 64877,
+   "title": "My Crush's Crush",
+   "romaji": "Boku no Suki na Hito ga Suki na Hito",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/216312",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216312-gbIA5ujUIr37.jpg",
+   "aired": null,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
    "id": 218439,
    "malId": 65205,
    "title": "Happy Kanako's Killer Life",
@@ -1322,6 +1288,33 @@
    "episodes": null,
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx218439-deyWUlrU5uk4.jpg",
+   "aired": null,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
+   "id": 213929,
+   "malId": 64569,
+   "title": "Seven Sleeping Beauties",
+   "romaji": "7-nin no Nemuri Hime",
+   "country": "JP",
+   "genres": [
+    "Ecchi",
+    "Fantasy",
+    "Romance"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/213929",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213929-Bdnd6nUcLlFU.jpg",
    "aired": null,
    "services": [],
    "dub": null,
@@ -1355,33 +1348,6 @@
    "links": {
     "cr": "https://www.crunchyroll.com"
    },
-   "dub": null,
-   "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "NOT_YET_RELEASED"
-  },
-  {
-   "id": 213929,
-   "malId": 64569,
-   "title": "Seven Sleeping Beauties",
-   "romaji": "7-nin no Nemuri Hime",
-   "country": "JP",
-   "genres": [
-    "Ecchi",
-    "Fantasy",
-    "Romance"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/213929",
-   "episodes": null,
-   "length": null,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213929-Bdnd6nUcLlFU.jpg",
-   "aired": null,
-   "services": [],
    "dub": null,
    "note": null,
    "premiere": null,
@@ -2160,9 +2126,7 @@
     "Fantasy"
    ],
    "kids": false,
-   "services": [
-    "cr"
-   ],
+   "services": [],
    "dub": null,
    "note": null,
    "chain": [
@@ -2172,7 +2136,7 @@
      "title": "The Vermilion Mask",
      "url": "https://anilist.co/anime/195571",
      "format": "TV",
-     "episodes": null,
+     "episodes": 12,
      "start": "2026-10-10"
     }
    ],
@@ -2182,13 +2146,10 @@
     "title": "The Vermilion Mask",
     "url": "https://anilist.co/anime/195571",
     "format": "TV",
-    "episodes": null,
+    "episodes": 12,
     "start": "2026-10-10"
    },
    "related": "sequel",
-   "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGE00384363THTH&subId3=justappsvod"
-   },
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -2691,6 +2652,30 @@
    "status": null
   },
   {
+   "id": null,
+   "malId": 65845,
+   "title": "Shinigami-san wa Yomei Hantoshi",
+   "romaji": "Shinigami-san wa Yomei Hantoshi",
+   "url": "https://myanimelist.net/anime/65845",
+   "episodes": null,
+   "cover": "https://cdn.myanimelist.net/images/anime/1240/162326.jpg",
+   "length": null,
+   "country": "JP",
+   "genres": [
+    "Supernatural"
+   ],
+   "kids": false,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null
+  },
+  {
    "id": 202846,
    "malId": 62958,
    "title": "RAKSHASA STREET 5",
@@ -2852,6 +2837,70 @@
    "est": false,
    "premiere": "2026-12-17",
    "time": "04:00",
+   "weekday": 3,
+   "upcoming": [],
+   "status": "RELEASING",
+   "continuing": "Winter 2027"
+  },
+  {
+   "id": 221557,
+   "malId": 65517,
+   "title": "The Great Ruler 3",
+   "romaji": "Da Zhuzai 3",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Romance"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/221557",
+   "episodes": 52,
+   "length": 22,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221557-sk5YktezG8C2.jpg",
+   "aired": null,
+   "services": [
+    "iq"
+   ],
+   "links": {
+    "iq": "https://www.iqiyi.com/v_1zt2hkyriwo.html"
+   },
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 134088,
+     "malId": 55151,
+     "title": "The Great Ruler",
+     "url": "https://anilist.co/anime/134088",
+     "format": "ONA",
+     "episodes": 52,
+     "start": "2023-06-30"
+    },
+    {
+     "id": 198706,
+     "malId": 61556,
+     "title": "The Great Ruler 2nd Season",
+     "url": "https://anilist.co/anime/198706",
+     "format": "ONA",
+     "episodes": 52,
+     "start": "2026-01-09"
+    }
+   ],
+   "first": {
+    "id": 134088,
+    "malId": 55151,
+    "title": "The Great Ruler",
+    "url": "https://anilist.co/anime/134088",
+    "format": "ONA",
+    "episodes": 52,
+    "start": "2023-06-30"
+   },
+   "related": "sequel",
+   "est": false,
+   "premiere": "2026-12-24",
+   "time": "19:00",
    "weekday": 3,
    "upcoming": [],
    "status": "RELEASING",
