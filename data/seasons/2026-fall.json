@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-26T01:03-0600",
+ "updated": "2026-12-26T11:06-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -181,7 +181,7 @@
    "episodes": 13,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195604-tSZcfKbVqSEG.jpg",
-   "aired": 12,
+   "aired": 13,
    "services": [
     "cr"
    ],
@@ -244,7 +244,7 @@
      "at": "2026-12-26T09:20"
     }
    ],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 212888,
@@ -332,7 +332,7 @@
    "episodes": 12,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191656-xFHtxM8SUTdU.png",
-   "aired": 11,
+   "aired": 12,
    "services": [
     "ov"
    ],
@@ -354,7 +354,7 @@
      "at": "2026-12-26T11:00"
     }
    ],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 207329,
@@ -2012,7 +2012,7 @@
    "episodes": 12,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx195571-fvj7u5GI7BRT.jpg",
-   "aired": 11,
+   "aired": 12,
    "services": [
     "cr"
    ],
@@ -2031,7 +2031,7 @@
      "at": "2026-12-26T03:30"
     }
    ],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 209872,
@@ -2420,7 +2420,7 @@
    "episodes": 12,
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199007-8R1HsnflnHJE.jpg",
-   "aired": 11,
+   "aired": 12,
    "services": [
     "cr"
    ],
@@ -2442,7 +2442,7 @@
      "at": "2026-12-26T09:00"
     }
    ],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 178868,
@@ -2650,7 +2650,7 @@
    "episodes": 20,
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212799-n7WDdic7IL1z.png",
-   "aired": 11,
+   "aired": 12,
    "services": [
     "pv"
    ],
@@ -2820,7 +2820,7 @@
    "episodes": 12,
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b203473-pzyaqV432Qko.jpg",
-   "aired": 11,
+   "aired": null,
    "services": [
     "cr"
    ],
@@ -3591,10 +3591,6 @@
    "upcoming": [
     {
      "ep": 13,
-     "at": "2026-12-25T19:00"
-    },
-    {
-     "ep": 13,
      "at": "2027-01-01T19:00"
     }
    ],
@@ -3860,12 +3856,7 @@
    "premiere": "2026-10-09",
    "time": "18:01",
    "weekday": 4,
-   "upcoming": [
-    {
-     "ep": 12,
-     "at": "2026-12-25T18:01"
-    }
-   ],
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -5044,58 +5035,6 @@
    "status": "RELEASING"
   },
   {
-   "id": 207217,
-   "malId": 65079,
-   "title": "Delivery Kitten Unyan (2026)",
-   "romaji": "Koneko no Haitatsuin Uunyan (2026)",
-   "country": "JP",
-   "genres": [
-    "Slice of Life"
-   ],
-   "kids": true,
-   "url": "https://anilist.co/anime/207217",
-   "episodes": 3,
-   "length": 3,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b207217-IxKfwpEZZzLh.png",
-   "aired": null,
-   "services": [
-    "yt"
-   ],
-   "links": {
-    "yt": "https://www.youtube.com/watch?v=Rya5HXrNeww"
-   },
-   "dub": null,
-   "note": null,
-   "chain": [
-    {
-     "id": 159455,
-     "malId": 54330,
-     "title": "Delivery Kitten Unyan",
-     "url": "https://anilist.co/anime/159455",
-     "format": "ONA",
-     "episodes": 1,
-     "start": "2022-08-13"
-    }
-   ],
-   "first": {
-    "id": 159455,
-    "malId": 54330,
-    "title": "Delivery Kitten Unyan",
-    "url": "https://anilist.co/anime/159455",
-    "format": "ONA",
-    "episodes": 1,
-    "start": "2022-08-13"
-   },
-   "related": "sequel",
-   "premiere": "2026-09-27",
-   "dateEst": true,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "RELEASING"
-  },
-  {
    "id": 220171,
    "malId": 59953,
    "title": "Mu Shen Ji 5",
@@ -5169,6 +5108,58 @@
    },
    "related": "sequel",
    "premiere": "2026-10-18",
+   "dateEst": true,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "RELEASING"
+  },
+  {
+   "id": 207217,
+   "malId": 65079,
+   "title": "Delivery Kitten Unyan (2026)",
+   "romaji": "Koneko no Haitatsuin Uunyan (2026)",
+   "country": "JP",
+   "genres": [
+    "Slice of Life"
+   ],
+   "kids": true,
+   "url": "https://anilist.co/anime/207217",
+   "episodes": 3,
+   "length": 3,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b207217-IxKfwpEZZzLh.png",
+   "aired": null,
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/watch?v=Rya5HXrNeww"
+   },
+   "dub": null,
+   "note": null,
+   "chain": [
+    {
+     "id": 159455,
+     "malId": 54330,
+     "title": "Delivery Kitten Unyan",
+     "url": "https://anilist.co/anime/159455",
+     "format": "ONA",
+     "episodes": 1,
+     "start": "2022-08-13"
+    }
+   ],
+   "first": {
+    "id": 159455,
+    "malId": 54330,
+    "title": "Delivery Kitten Unyan",
+    "url": "https://anilist.co/anime/159455",
+    "format": "ONA",
+    "episodes": 1,
+    "start": "2022-08-13"
+   },
+   "related": "sequel",
+   "premiere": "2026-09-27",
    "dateEst": true,
    "time": null,
    "weekday": null,
@@ -7677,38 +7668,6 @@
    "continuing": "Summer 2026"
   },
   {
-   "id": 216643,
-   "malId": 64873,
-   "title": "Matsuken Anime: Can I Pass Judgment on This?",
-   "romaji": "Matsuken Anime: Kore Seibaishite mo Ii desu ka?",
-   "country": "JP",
-   "genres": [
-    "Music"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/216643",
-   "episodes": null,
-   "length": 2,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216643-QwcfobjfgC8f.jpg",
-   "aired": null,
-   "services": [
-    "yt"
-   ],
-   "links": {
-    "yt": "https://www.youtube.com/@matsuken_anime"
-   },
-   "dub": null,
-   "note": null,
-   "premiere": "2026-08-29",
-   "dateEst": true,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "RELEASING",
-   "continuing": "Summer 2026"
-  },
-  {
    "id": 214829,
    "malId": 64754,
    "title": "Divine Love 2nd Season",
@@ -7760,6 +7719,38 @@
    "est": false,
    "upcoming": [],
    "status": "FINISHED",
+   "continuing": "Summer 2026"
+  },
+  {
+   "id": 216643,
+   "malId": 64873,
+   "title": "Matsuken Anime: Can I Pass Judgment on This?",
+   "romaji": "Matsuken Anime: Kore Seibaishite mo Ii desu ka?",
+   "country": "JP",
+   "genres": [
+    "Music"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/216643",
+   "episodes": null,
+   "length": 2,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216643-QwcfobjfgC8f.jpg",
+   "aired": null,
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/@matsuken_anime"
+   },
+   "dub": null,
+   "note": null,
+   "premiere": "2026-08-29",
+   "dateEst": true,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "RELEASING",
    "continuing": "Summer 2026"
   },
   {
