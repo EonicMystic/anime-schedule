@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-25T12:00-0600",
+ "updated": "2026-12-25T20:17-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -1878,9 +1878,14 @@
    "note": null,
    "est": false,
    "premiere": "2027-01-01",
-   "time": "10:00",
+   "time": "10:30",
    "weekday": 4,
-   "upcoming": [],
+   "upcoming": [
+    {
+     "ep": 1,
+     "at": "2027-01-01T10:30"
+    }
+   ],
    "status": "NOT_YET_RELEASED"
   },
   {
@@ -2180,7 +2185,7 @@
     "cr"
    ],
    "links": {
-    "cr": "https://www.crunchyroll.com"
+    "cr": "https://www.crunchyroll.com/series/GT00392387"
    },
    "dub": null,
    "note": null,
@@ -2831,7 +2836,12 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185699-LBNuYhvjYoHB.jpg",
    "aired": 0,
-   "services": [],
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGZ7UVG892&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -3572,7 +3582,7 @@
    "romaji": "Heibai Shuanglong",
    "url": "https://myanimelist.net/anime/64584",
    "episodes": null,
-   "cover": "https://cdn.myanimelist.net/images/anime/1020/158945.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1020/158945.webp",
    "length": null,
    "country": "CN",
    "genres": [
@@ -4497,10 +4507,6 @@
    "time": "06:01",
    "weekday": 4,
    "upcoming": [
-    {
-     "ep": 9,
-     "at": "2026-12-25T06:01"
-    },
     {
      "ep": 10,
      "at": "2027-01-01T06:01"

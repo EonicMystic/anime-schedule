@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-25T12:00-0600",
+ "updated": "2026-12-25T20:17-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -2410,10 +2410,6 @@
    "time": "06:01",
    "weekday": 4,
    "upcoming": [
-    {
-     "ep": 9,
-     "at": "2026-12-25T06:01"
-    },
     {
      "ep": 10,
      "at": "2027-01-01T06:01"
@@ -5553,7 +5549,7 @@
    "romaji": "Kizu darake Seijo yori Houfuku wo Komete Season 2",
    "url": "https://myanimelist.net/anime/64180",
    "episodes": 12,
-   "cover": "https://cdn.myanimelist.net/images/anime/1782/158664.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1782/158664.jpg",
    "length": 13,
    "country": "JP",
    "genres": [
@@ -6881,7 +6877,7 @@
    "episodes": 30,
    "length": 20,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214260-m2fg5OwduwSt.jpg",
-   "aired": 25,
+   "aired": 26,
    "services": [
     "yt"
    ],
@@ -7914,10 +7910,20 @@
     "Fantasy"
    ],
    "kids": true,
-   "services": [],
+   "services": [
+    "nf",
+    "pv",
+    "tb"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "nf": "https://www.netflix.com/title/81288010",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a4ba516b-b2c9-c0b7-fbf7-2ae83fa73431",
+    "tb": "https://tubitv.com/series/300010189/bread-barbershop"
+   },
+   "premiere": "2026-07-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
