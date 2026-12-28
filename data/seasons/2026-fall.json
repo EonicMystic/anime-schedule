@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-27T22:56-0600",
+ "updated": "2026-12-28T15:45-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   },
   "yt": {
    "name": "YouTube",
@@ -1725,7 +1729,7 @@
    "episodes": 10,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204011-j45RZoqYbdZK.jpg",
-   "aired": 9,
+   "aired": 10,
    "services": [
     "cr"
    ],
@@ -1747,7 +1751,7 @@
      "at": "2026-12-28T08:30"
     }
    ],
-   "status": "RELEASING"
+   "status": "FINISHED"
   },
   {
    "id": 212503,
@@ -4074,7 +4078,7 @@
    "episodes": null,
    "length": 1,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx218938-i29Q90gbQcZQ.png",
-   "aired": 11,
+   "aired": null,
    "services": [
     "yt"
    ],
@@ -5797,10 +5801,20 @@
     "Romance"
    ],
    "kids": false,
-   "services": [],
+   "services": [
+    "pv",
+    "nf",
+    "tb"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5a9cdc87-7d04-45b9-895b-156dca6a69bb",
+    "nf": "https://www.netflix.com/title/81357286",
+    "tb": "https://tubitv.com/series/300016167/tale-of-the-nine-tailed"
+   },
+   "premiere": "2026-12-28",
+   "dateEst": true,
    "time": null,
    "drop": true,
    "weekday": null,
@@ -5823,10 +5837,16 @@
     "Sci-Fi"
    ],
    "kids": true,
-   "services": [],
+   "services": [
+    "tb"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "tb": "https://tubitv.com/series/300006666/tobot"
+   },
+   "premiere": "2026-11-07",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -5897,6 +5917,30 @@
     "start": "2024-07-22"
    },
    "related": "sequel",
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null
+  },
+  {
+   "id": null,
+   "malId": 65987,
+   "title": "Meng Bao Zhan Jing: Shenhai Qi Yuan",
+   "romaji": "Meng Bao Zhan Jing: Shenhai Qi Yuan",
+   "url": "https://myanimelist.net/anime/65987",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1827/162494.jpg",
+   "length": 12,
+   "country": "CN",
+   "genres": [
+    "Mecha"
+   ],
+   "kids": true,
+   "services": [],
+   "dub": null,
+   "note": null,
    "premiere": null,
    "time": null,
    "weekday": null,
@@ -7815,10 +7859,20 @@
     "Fantasy"
    ],
    "kids": true,
-   "services": [],
+   "services": [
+    "nf",
+    "pv",
+    "tb"
+   ],
    "dub": null,
    "note": null,
-   "premiere": null,
+   "links": {
+    "nf": "https://www.netflix.com/title/81288010",
+    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a4ba516b-b2c9-c0b7-fbf7-2ae83fa73431",
+    "tb": "https://tubitv.com/series/300010189/bread-barbershop"
+   },
+   "premiere": "2026-07-02",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,

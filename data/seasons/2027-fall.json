@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2027,
  "label": "Fall 2027",
- "updated": "2026-12-27T22:56-0600",
+ "updated": "2026-12-28T15:45-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -12,6 +12,14 @@
   "nf": {
    "name": "Netflix",
    "color": "#e50914"
+  },
+  "hu": {
+   "name": "Hulu",
+   "color": "#1ce783"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   }
  },
  "shows": [
@@ -333,6 +341,33 @@
    "status": "NOT_YET_RELEASED"
   },
   {
+   "id": 204738,
+   "malId": 63188,
+   "title": "Ruri Dragon",
+   "romaji": "Ruri Dragon",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/204738",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204738-1XTZMgqStFXc.jpg",
+   "aired": null,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "NOT_YET_RELEASED"
+  },
+  {
    "id": 199793,
    "malId": 62650,
    "title": "Witch Watch 2nd Season",
@@ -352,7 +387,16 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199793-iud36DyT5X1K.png",
    "aired": null,
-   "services": [],
+   "services": [
+    "nf",
+    "hu",
+    "cr"
+   ],
+   "links": {
+    "nf": "https://www.netflix.com/watch/81991689",
+    "hu": "https://www.hulu.com/watch/98aa6407-4b86-4836-bbc2-3befcf71797a",
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGJWUQ177W&subId3=justappsvod"
+   },
    "dub": null,
    "note": null,
    "chain": [
@@ -400,7 +444,16 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx203448-lzXoU41UeJCU.jpg",
    "aired": null,
-   "services": [],
+   "services": [
+    "cr",
+    "nf",
+    "tb"
+   ],
+   "links": {
+    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGRW4W33EY&subId3=justappsvod",
+    "nf": "https://www.netflix.com/title/80149562",
+    "tb": "https://tubitv.com/series/2061/world-trigger-subtitled"
+   },
    "dub": null,
    "note": null,
    "premiere": null,
