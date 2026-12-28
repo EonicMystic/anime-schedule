@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-27T11:39-0600",
+ "updated": "2026-12-27T22:56-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,10 +28,6 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
-  },
-  "tb": {
-   "name": "Tubi",
-   "color": "#7408ff"
   },
   "yt": {
    "name": "YouTube",
@@ -236,7 +232,7 @@
    ],
    "est": false,
    "premiere": "2026-10-03",
-   "time": "09:20",
+   "time": "09:00",
    "weekday": 5,
    "upcoming": [],
    "status": "FINISHED"
@@ -527,12 +523,7 @@
    "premiere": "2026-10-04",
    "time": "02:00",
    "weekday": 6,
-   "upcoming": [
-    {
-     "ep": 12,
-     "at": "2026-12-27T02:00"
-    }
-   ],
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -932,6 +923,10 @@
     {
      "ep": 13,
      "at": "2026-12-29T06:55"
+    },
+    {
+     "ep": 13,
+     "at": "2027-01-05T06:55"
     }
    ],
    "status": "RELEASING"
@@ -971,12 +966,7 @@
    "premiere": "2026-10-04",
    "time": "08:00",
    "weekday": 6,
-   "upcoming": [
-    {
-     "ep": 13,
-     "at": "2026-12-27T08:00"
-    }
-   ],
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -1061,7 +1051,7 @@
    "episodes": null,
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206814-PVVzRbf1IQpe.jpg",
-   "aired": null,
+   "aired": 12,
    "services": [
     "nf",
     "cr",
@@ -1324,18 +1314,22 @@
      "start": "2016-07-01"
     }
    ],
+   "delay": {
+    "from": "2027-01-02",
+    "until": "2027-01-09"
+   },
    "est": false,
    "premiere": "2026-10-11",
    "time": "10:00",
    "weekday": 6,
    "upcoming": [
     {
-     "ep": 12,
-     "at": "2026-12-27T10:00"
+     "ep": 13,
+     "at": "2027-01-03T10:00"
     },
     {
      "ep": 13,
-     "at": "2027-01-03T10:00"
+     "at": "2027-01-10T10:00"
     }
    ],
    "status": "RELEASING"
@@ -1440,12 +1434,7 @@
    "premiere": "2026-10-11",
    "time": "08:31",
    "weekday": 6,
-   "upcoming": [
-    {
-     "ep": 12,
-     "at": "2026-12-27T08:31"
-    }
-   ],
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -2383,6 +2372,10 @@
     {
      "ep": 10,
      "at": "2027-01-01T06:01"
+    },
+    {
+     "ep": 11,
+     "at": "2027-01-08T06:01"
     }
    ],
    "status": "RELEASING"
@@ -2465,6 +2458,10 @@
     {
      "ep": 11,
      "at": "2026-12-30T09:15"
+    },
+    {
+     "ep": 11,
+     "at": "2027-01-06T09:15"
     }
    ],
    "status": "RELEASING"
@@ -2544,12 +2541,7 @@
    "premiere": "2026-10-11",
    "time": "02:30",
    "weekday": 6,
-   "upcoming": [
-    {
-     "ep": 12,
-     "at": "2026-12-27T02:30"
-    }
-   ],
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -2651,6 +2643,10 @@
     {
      "ep": 13,
      "at": "2027-01-02T09:00"
+    },
+    {
+     "ep": 13,
+     "at": "2027-01-09T09:00"
     }
    ],
    "status": "RELEASING"
@@ -2721,11 +2717,15 @@
    "est": false,
    "premiere": "2026-10-03",
    "time": "08:31",
-   "weekday": 5,
+   "weekday": 1,
    "upcoming": [
     {
      "ep": 13,
      "at": "2026-12-29T08:31"
+    },
+    {
+     "ep": 13,
+     "at": "2027-01-05T08:31"
     }
    ],
    "status": "RELEASING"
@@ -2886,11 +2886,11 @@
    "upcoming": [
     {
      "ep": 13,
-     "at": "2026-12-27T10:00"
+     "at": "2027-01-03T10:00"
     },
     {
-     "ep": 13,
-     "at": "2027-01-03T10:00"
+     "ep": 14,
+     "at": "2027-01-10T10:00"
     }
    ],
    "status": "RELEASING"
@@ -2930,6 +2930,10 @@
     {
      "ep": 10,
      "at": "2026-12-31T13:00"
+    },
+    {
+     "ep": 11,
+     "at": "2027-01-07T13:00"
     }
    ],
    "status": "FINISHED"
@@ -3051,12 +3055,7 @@
    "premiere": "2026-10-11",
    "time": "03:00",
    "weekday": 6,
-   "upcoming": [
-    {
-     "ep": 12,
-     "at": "2026-12-27T03:00"
-    }
-   ],
+   "upcoming": [],
    "status": "FINISHED"
   },
   {
@@ -3330,7 +3329,7 @@
    "episodes": 13,
    "length": 23,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199426-0nBgTV9BrcJn.jpg",
-   "aired": null,
+   "aired": 13,
    "services": [
     "cr"
    ],
@@ -3364,13 +3363,8 @@
    "premiere": "2026-10-04",
    "time": "09:15",
    "weekday": 6,
-   "upcoming": [
-    {
-     "ep": 13,
-     "at": "2026-12-27T09:15"
-    }
-   ],
-   "status": "RELEASING"
+   "upcoming": [],
+   "status": "FINISHED"
   },
   {
    "id": 213068,
@@ -3527,6 +3521,10 @@
     {
      "ep": 12,
      "at": "2026-12-29T08:30"
+    },
+    {
+     "ep": 13,
+     "at": "2027-01-05T08:30"
     }
    ],
    "status": "RELEASING"
@@ -3567,6 +3565,10 @@
     {
      "ep": 13,
      "at": "2027-01-01T19:00"
+    },
+    {
+     "ep": 13,
+     "at": "2027-01-08T19:00"
     }
    ],
    "status": "RELEASING"
@@ -5568,6 +5570,28 @@
   },
   {
    "id": null,
+   "malId": 62039,
+   "title": "The Bread Thief",
+   "romaji": "Pan Dorobou",
+   "url": "https://myanimelist.net/anime/62039",
+   "episodes": 26,
+   "cover": "https://cdn.myanimelist.net/images/anime/1630/160103.jpg",
+   "length": 10,
+   "country": "JP",
+   "genres": [],
+   "kids": true,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2026-10-02",
+   "time": "03:40",
+   "weekday": 4,
+   "upcoming": [],
+   "status": null
+  },
+  {
+   "id": null,
    "malId": 65167,
    "title": "Kanojo no Tomodachi Mini Anime Gekijou",
    "romaji": "Kanojo no Tomodachi Mini Anime Gekijou",
@@ -5587,28 +5611,6 @@
    "time": null,
    "weekday": null,
    "est": false,
-   "upcoming": [],
-   "status": null
-  },
-  {
-   "id": null,
-   "malId": 62039,
-   "title": "The Bread Thief",
-   "romaji": "Pan Dorobou",
-   "url": "https://myanimelist.net/anime/62039",
-   "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/1630/160103.jpg",
-   "length": 10,
-   "country": "JP",
-   "genres": [],
-   "kids": true,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "est": false,
-   "premiere": "2026-10-02",
-   "time": "03:40",
-   "weekday": 4,
    "upcoming": [],
    "status": null
   },
@@ -5795,20 +5797,10 @@
     "Romance"
    ],
    "kids": false,
-   "services": [
-    "pv",
-    "nf",
-    "tb"
-   ],
+   "services": [],
    "dub": null,
    "note": null,
-   "links": {
-    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.5a9cdc87-7d04-45b9-895b-156dca6a69bb",
-    "nf": "https://www.netflix.com/title/81357286",
-    "tb": "https://tubitv.com/series/300016167/tale-of-the-nine-tailed"
-   },
-   "premiere": "2026-12-28",
-   "dateEst": true,
+   "premiere": null,
    "time": null,
    "drop": true,
    "weekday": null,
@@ -5831,16 +5823,10 @@
     "Sci-Fi"
    ],
    "kids": true,
-   "services": [
-    "tb"
-   ],
+   "services": [],
    "dub": null,
    "note": null,
-   "links": {
-    "tb": "https://tubitv.com/series/300006666/tobot"
-   },
-   "premiere": "2026-11-07",
-   "dateEst": true,
+   "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
@@ -7829,20 +7815,10 @@
     "Fantasy"
    ],
    "kids": true,
-   "services": [
-    "nf",
-    "pv",
-    "tb"
-   ],
+   "services": [],
    "dub": null,
    "note": null,
-   "links": {
-    "nf": "https://www.netflix.com/title/81288010",
-    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a4ba516b-b2c9-c0b7-fbf7-2ae83fa73431",
-    "tb": "https://tubitv.com/series/300010189/bread-barbershop"
-   },
-   "premiere": "2026-07-02",
-   "dateEst": true,
+   "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
