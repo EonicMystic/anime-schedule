@@ -517,7 +517,7 @@ def build_show(m):
 def check_drops(shows):
     """For shows whose first scheduled episodes all share one release time, read the whole airing schedule: if only
     some episodes come out that day (then weekly), it's an N-episode premiere, not every episode at once."""
-    todo = [s for s in shows if s.get("_sametime") and s.get("id", 0) > 0]
+    todo = [s for s in shows if s.get("_sametime") and (s.get("id") or 0) > 0]
     for i in range(0, len(todo), 10):
         chunk = todo[i:i + 10]
         try:
@@ -1659,7 +1659,7 @@ def add_motn(shows):
     st.setdefault("ids", {}); st.setdefault("out", {})
     by_sid = {}
     for s in shows:
-        sid = f"al{s['id']}" if s.get("id", 0) > 0 else f"mal{s.get('malId')}"
+        sid = f"al{s['id']}" if (s.get("id") or 0) > 0 else f"mal{s.get('malId')}"  # MAL-only shows have id None
         by_sid.setdefault(sid, []).append(s)
 
     def wanted(s):
