@@ -20,8 +20,14 @@ MAX_PAGES = 36
 def get(params):
     q = urllib.parse.urlencode(params)
     req = urllib.request.Request(f"https://api.movieofthenight.com/v4/changes?{q}", headers={"X-API-Key": KEY, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    # The change list can be slow to answer: wait up to 2 minutes, and try a page twice more if it times out.
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.load(r)
+        except (TimeoutError, urllib.error.URLError) as e:
+            if isinstance(e, urllib.error.HTTPError) or attempt == 2: raise
+            print(f"  (slow answer, trying again: {e})")
 
 
 def ts(t): return datetime.fromtimestamp(int(t), CST).strftime("%b %d %H:%M CST") if t else "date not known"
@@ -36,6 +42,8 @@ def run(label, params, pages):
             d = get(p)
         except urllib.error.HTTPError as e:
             print(f"  error {e.code}: {e.read()[:300]!r}"); break
+        except Exception as e:
+            print(f"  gave up on this list: {e}"); break
         used += 1
         for c in d.get("changes", []):
             total += 1
@@ -44,6 +52,7 @@ def run(label, params, pages):
                 found += 1
                 print(f"  {name}: {c.get('changeType')} season {c.get('season')} ep {c.get('episode')} on "
                       f"{(c.get('service') or {}).get('id')} ({(c.get('service') or {}).get('streamingOptionType', '')}) at {ts(c.get('timestamp'))}")
+        print(f"  page {used}: {len(d.get('changes', []))} changes")
         if not d.get("hasMore"): break
         cursor = d.get("nextCursor")
     print(f"  ({total} changes read in {used} requests; {found} for our shows{'; stopped at the page limit' if used >= pages else ''})\n")
@@ -53,10 +62,10 @@ def run(label, params, pages):
 def main():
     if not KEY:
         print("MOTN_API_KEY isn't set."); return
-    start = int(datetime(2026, 12, 5, tzinfo=CST).timestamp())
-    end = int(datetime(2026, 12, 21, tzinfo=CST).timestamp())
+    start = int(datetime(2026, 12, 8, tzinfo=CST).timestamp())
+    end = int(datetime(2026, 12, 18, tzinfo=CST).timestamp())
     base = {"country": "us", "item_type": "episode", "catalogs": "crunchyroll", "show_type": "series", "order_direction": "asc"}
-    used = run("New Crunchyroll episodes, Dec 5-20", dict(base, change_type="new", **{"from": start, "to": end}), MAX_PAGES - 3)
+    used = run("New Crunchyroll episodes, Dec 8-17", dict(base, change_type="new", **{"from": start, "to": end}), MAX_PAGES - 3)
     run("Upcoming Crunchyroll episodes (next 31 days)", dict(base, change_type="upcoming", include_unknown_dates="true"), 3)
 
 
