@@ -1596,6 +1596,7 @@ def main():
 
     dedupe_across_seasons(built)
     apply_this_week([s for shows in built.values() if shows for s in shows], token)
+    add_motn([s for shows in built.values() if shows for s in shows])
 
     now = datetime.now(TZ).strftime("%Y-%m-%dT%H:%M%z")
     for sy in slots:
@@ -1609,6 +1610,117 @@ def main():
     write_streaming_index()
     report_unlisted()
     write_lookup_log(now)
+
+
+# ---------- Streaming Availability API (Movie of the Night) ----------
+# How many episodes a US service actually has out, episode by episode, for shows where our other sources can be
+# wrong: shows from outside Japan (a US service can be behind or catch up in a batch, like Huo Wang on Crunchyroll)
+# and multi-episode premieres. The free plan allows 1,000 requests a month, so this looks up at most 25 shows a day
+# and stops at 900 a month; data/motn.json keeps the count, the matches it found and the last results.
+MOTN_URL = "https://api.movieofthenight.com/v4"
+MOTN_SERVICES = {"crunchyroll": "cr", "netflix": "nf", "hulu": "hu", "prime": "pv", "disney": "dp", "hidive": "hd"}
+MOTN_DAY_CAP, MOTN_MONTH_CAP = 25, 900
+
+
+def motn_get(path, params, key):
+    req = urllib.request.Request(f"{MOTN_URL}{path}?{urllib.parse.urlencode(params)}",
+                                 headers={"X-API-Key": key, "Accept": "application/json", **UA})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def motn_count(show, keys):
+    """(episodes out, {episode: CST time first seen}) on any of our services, from the season most recently added to."""
+    best = None
+    for se in show.get("seasons") or []:
+        out = {}
+        for i, ep in enumerate(se.get("episodes") or [], 1):
+            for o in (ep.get("streamingOptions") or {}).get("us", []):
+                if MOTN_SERVICES.get(o["service"]["id"]) in keys:
+                    t = o.get("availableSince")
+                    if t and (i not in out or t < out[i]): out[i] = t
+                    elif i not in out: out[i] = None
+        if out and (best is None or max((t or 0) for t in out.values()) >= max((t or 0) for t in best.values())):
+            best = out
+    if not best: return 0, {}
+    return max(best), {n: ct(t).strftime("%Y-%m-%dT%H:%M") for n, t in best.items() if t}
+
+
+def add_motn(shows):
+    key = os.environ.get("MOTN_API_KEY", "").strip()
+    if not key: return
+    path = os.path.join(DATA_DIR, "motn.json")
+    try:
+        with open(path, encoding="utf-8") as f: st = json.load(f)
+    except (OSError, ValueError):
+        st = {}
+    month, today = datetime.now(TZ).strftime("%Y-%m"), datetime.now(TZ).strftime("%Y-%m-%d")
+    if st.get("month") != month: st.update(month=month, used=0)
+    st.setdefault("ids", {}); st.setdefault("out", {})
+    by_sid = {}
+    for s in shows:
+        sid = f"al{s['id']}" if s.get("id", 0) > 0 else f"mal{s.get('malId')}"
+        by_sid.setdefault(sid, []).append(s)
+
+    def wanted(s):
+        keys = set(s.get("services") or []) & set(MOTN_SERVICES.values())
+        if not keys or s.get("_status") not in ("RELEASING", "NOT_YET_RELEASED"): return False
+        started = (s.get("usPremiere") or s.get("premiere") or "9999") <= today
+        recent = (s.get("usPremiere") or s.get("premiere") or "") >= (datetime.now(TZ) - timedelta(days=21)).strftime("%Y-%m-%d")
+        # From outside Japan: every day while it airs. A multi-episode premiere: its first three weeks.
+        return started and (s.get("country", "JP") != "JP" or ((s.get("premiereEps") or 1) > 1 and recent))
+    todo = [sid for sid, group in by_sid.items() if wanted(group[0])]
+    # Not-from-Japan first, then the ones checked longest ago.
+    todo.sort(key=lambda sid: (by_sid[sid][0].get("country", "JP") == "JP", (st["out"].get(sid) or {}).get("day", "")))
+    looked = 0
+    for sid in todo:
+        s = by_sid[sid][0]
+        cached = st["out"].get(sid)
+        if not (cached and cached.get("day") == today):
+            if looked >= MOTN_DAY_CAP or st["used"] >= MOTN_MONTH_CAP:
+                break
+            keys = set(s.get("services") or [])
+            try:
+                params = {"country": "us", "series_granularity": "episode", "output_language": "en"}
+                year = int((s.get("usPremiere") or s.get("premiere") or "0000")[:4] or 0)
+                if st["ids"].get(sid):
+                    show = motn_get(f"/shows/{st['ids'][sid]}", params, key); st["used"] += 1; looked += 1
+                else:
+                    show = None
+                    for name in [s["title"]] + [n for n in (s.get("romaji"),) if n and n != s["title"]]:
+                        res = motn_get("/shows/search/title", {**params, "title": name, "show_type": "series"}, key)
+                        st["used"] += 1; looked += 1
+                        res = res if isinstance(res, list) else res.get("shows", [])
+                        # Only a new series (first aired this year or last) on one of this show's US services:
+                        # a long-running franchise entry lumps seasons together and can't be counted reliably.
+                        ok = [r for r in res if abs((r.get("firstAirYear") or 0) - year) <= 1 and
+                              {MOTN_SERVICES.get(o["service"]["id"]) for o in (r.get("streamingOptions") or {}).get("us", [])} & keys]
+                        if ok:
+                            show = ok[0]
+                            st["ids"][sid] = show.get("id")
+                            break
+                    if not show:
+                        st["out"][sid] = {"day": today, "none": True}
+                        note(f"  Streaming Availability: {s['title']} -> no match")
+                        continue
+                n, dates = motn_count(show, keys)
+                cached = st["out"][sid] = {"day": today, "n": n, "at": dates, "title": show.get("title")}
+                note(f"  Streaming Availability: {s['title']} -> {show.get('title')!r}: {n} episodes out in the US")
+            except Exception as e:
+                note(f"  Streaming Availability failed ({e}); stopping for today")
+                break
+            time.sleep(1)
+        if not cached or cached.get("none") or not cached.get("n"): continue
+        n = cached["n"]
+        for x in by_sid[sid]:
+            x["usOut"] = n
+            x["usOutAt"] = [cached.get("at", {}).get(str(i)) or cached.get("at", {}).get(i) for i in range(1, n + 1)]
+            # The US timetable can lag behind (it still had Huo Wang's episode 5 as coming when 6 were out):
+            # drop timetable entries for episodes that are already out.
+            for epn in [k for k, v in (x.get("_eps") or {}).items() if (v.get("ep") or 0) <= n]:
+                x["_eps"].pop(epn, None)
+    write_json(path, st)
+    if looked: print(f"  Streaming Availability: {looked} lookups today, {st['used']} this month")
 
 
 def write_streaming_index():
