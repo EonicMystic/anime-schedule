@@ -1,0 +1,23 @@
+name: MOTN test
+
+# One-time, read-only test of the Streaming Availability API (see scripts/motn_test.py). Uses about 6 requests.
+# Run it from the Actions tab and read the log. You can delete this file and scripts/motn_test.py afterwards.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Look up shows
+        env:
+          MOTN_API_KEY: ${{ secrets.MOTN_API_KEY }}
+        run: python scripts/motn_test.py
