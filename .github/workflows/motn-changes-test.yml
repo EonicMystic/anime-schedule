@@ -1,0 +1,22 @@
+name: MOTN changes test
+
+# One-time, read-only test (see scripts/motn_changes_test.py). Uses at most 36 requests. Delete both files afterwards.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read change history
+        env:
+          MOTN_API_KEY: ${{ secrets.MOTN_API_KEY }}
+        run: python scripts/motn_changes_test.py
