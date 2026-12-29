@@ -1,0 +1,63 @@
+"""One-time test: does the Streaming Availability API's change history have Huo Wang's real Crunchyroll dates?
+
+Its /changes list records each episode Crunchyroll adds, with a timestamp, for the last 31 days, and episodes
+coming up. This pages through Crunchyroll's new US episodes from Dec 5 to Dec 20 (where Huo Wang's episodes 2-4
+should be) and the upcoming ones, and prints every Huo Wang and Spirit Circle change it finds.
+Uses at most 40 requests of the free 1,000 a month. Needs the MOTN_API_KEY secret.
+"""
+import json
+import os
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+KEY = os.environ.get("MOTN_API_KEY", "").strip()
+CST = timezone(timedelta(hours=-6))
+WANT = {"28684725": "Huo Wang", "28678154": "Spirit Circle"}
+MAX_PAGES = 36
+
+
+def get(params):
+    q = urllib.parse.urlencode(params)
+    req = urllib.request.Request(f"https://api.movieofthenight.com/v4/changes?{q}", headers={"X-API-Key": KEY, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def ts(t): return datetime.fromtimestamp(int(t), CST).strftime("%b %d %H:%M CST") if t else "date not known"
+
+
+def run(label, params, pages):
+    print(f"=== {label}")
+    cursor, used, found, total = None, 0, 0, 0
+    while used < pages:
+        p = dict(params, **({"cursor": cursor} if cursor else {}))
+        try:
+            d = get(p)
+        except urllib.error.HTTPError as e:
+            print(f"  error {e.code}: {e.read()[:300]!r}"); break
+        used += 1
+        for c in d.get("changes", []):
+            total += 1
+            name = WANT.get(str(c.get("showId")))
+            if name:
+                found += 1
+                print(f"  {name}: {c.get('changeType')} season {c.get('season')} ep {c.get('episode')} on "
+                      f"{(c.get('service') or {}).get('id')} ({(c.get('service') or {}).get('streamingOptionType', '')}) at {ts(c.get('timestamp'))}")
+        if not d.get("hasMore"): break
+        cursor = d.get("nextCursor")
+    print(f"  ({total} changes read in {used} requests; {found} for our shows{'; stopped at the page limit' if used >= pages else ''})\n")
+    return used
+
+
+def main():
+    if not KEY:
+        print("MOTN_API_KEY isn't set."); return
+    start = int(datetime(2026, 12, 5, tzinfo=CST).timestamp())
+    end = int(datetime(2026, 12, 21, tzinfo=CST).timestamp())
+    base = {"country": "us", "item_type": "episode", "catalogs": "crunchyroll", "show_type": "series", "order_direction": "asc"}
+    used = run("New Crunchyroll episodes, Dec 5-20", dict(base, change_type="new", **{"from": start, "to": end}), MAX_PAGES - 3)
+    run("Upcoming Crunchyroll episodes (next 31 days)", dict(base, change_type="upcoming", include_unknown_dates="true"), 3)
+
+
+main()
