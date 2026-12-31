@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-30T12:43-0600",
+ "updated": "2026-12-31T02:01-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -28,6 +28,10 @@
   "dp": {
    "name": "Disney+",
    "color": "#3d63f2"
+  },
+  "tb": {
+   "name": "Tubi",
+   "color": "#7408ff"
   },
   "yt": {
    "name": "YouTube",
@@ -654,7 +658,7 @@
     "cr"
    ],
    "links": {
-    "cr": "https://www.crunchyroll.com/"
+    "cr": "https://www.crunchyroll.com/series/GT00392332"
    },
    "dub": null,
    "note": null,
@@ -1382,10 +1386,6 @@
    "weekday": 2,
    "upcoming": [
     {
-     "ep": 1,
-     "at": "2026-12-30T10:00"
-    },
-    {
      "ep": 2,
      "at": "2027-01-06T10:00"
     }
@@ -2044,10 +2044,6 @@
    "weekday": 2,
    "upcoming": [
     {
-     "ep": 2,
-     "at": "2026-12-30T02:01"
-    },
-    {
      "ep": 3,
      "at": "2027-01-06T02:01"
     }
@@ -2138,7 +2134,7 @@
     "cr"
    ],
    "links": {
-    "cr": "https://www.crunchyroll.com/"
+    "cr": "https://www.crunchyroll.com/series/GT00392341"
    },
    "dub": null,
    "note": null,
@@ -2254,7 +2250,7 @@
     "cr"
    ],
    "links": {
-    "cr": "https://www.crunchyroll.com"
+    "cr": "https://www.crunchyroll.com/series/GT00392349"
    },
    "dub": null,
    "note": null,
@@ -2504,7 +2500,7 @@
   {
    "id": 188546,
    "malId": 61282,
-   "title": "Ore to Yuu-nii!",
+   "title": "Yu-ni and Me!",
    "romaji": "Ore to Yuu-nii!",
    "country": "JP",
    "genres": [
@@ -3353,10 +3349,10 @@
    ],
    "kids": false,
    "url": "https://anilist.co/anime/168102",
-   "episodes": null,
+   "episodes": 15,
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx168102-wtI0o8nmm6bn.jpg",
-   "aired": 0,
+   "aired": 3,
    "services": [
     "cr"
    ],
@@ -3364,13 +3360,18 @@
     "cr": "https://www.crunchyroll.com/series/GT00384012"
    },
    "dub": null,
-   "note": null,
+   "note": "3-episode premiere",
+   "premiereEps": 3,
    "est": false,
+   "usOut": 1,
+   "usOutAt": [
+    "2026-12-30T22:09"
+   ],
    "premiere": "2026-12-30",
    "time": "20:00",
    "weekday": 2,
    "upcoming": [],
-   "status": "NOT_YET_RELEASED"
+   "status": "RELEASING"
   },
   {
    "id": 220211,
@@ -3423,7 +3424,7 @@
    "episodes": 26,
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx206283-pvaO7h1CYzpr.jpg",
-   "aired": 2,
+   "aired": 3,
    "services": [
     "yt"
    ],
@@ -3476,7 +3477,7 @@
    "episodes": 30,
    "length": 29,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx122510-DJKXCRJcpxdF.jpg",
-   "aired": 5,
+   "aired": 6,
    "services": [
     "yt"
    ],
@@ -4197,6 +4198,37 @@
    "status": null
   },
   {
+   "id": null,
+   "malId": 66022,
+   "title": "Zhao Lin de Tanxian Riji III",
+   "romaji": "Zhao Lin de Tanxian Riji III",
+   "url": "https://myanimelist.net/anime/66022",
+   "episodes": 52,
+   "cover": "https://cdn.myanimelist.net/images/anime/1044/162541.jpg",
+   "length": 13,
+   "country": "CN",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ],
+   "kids": true,
+   "services": [
+    "tb"
+   ],
+   "dub": null,
+   "note": null,
+   "links": {
+    "tb": "https://tubitv.com/series/300016229/adventurer-carly"
+   },
+   "premiere": "2026-12-25",
+   "dateEst": true,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": null
+  },
+  {
    "id": 206949,
    "malId": 63382,
    "title": "Nia Liston: The Merciless Maiden",
@@ -4623,10 +4655,6 @@
    "upcoming": [
     {
      "ep": 11,
-     "at": "2026-12-30T09:15"
-    },
-    {
-     "ep": 11,
      "at": "2027-01-06T09:15"
     }
    ],
@@ -4921,7 +4949,7 @@
    "episodes": 59,
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214974-fM9q0ki7fCVl.jpg",
-   "aired": 29,
+   "aired": 30,
    "services": [
     "yt"
    ],
@@ -5336,10 +5364,6 @@
     "start": "2021-04-23"
    },
    "related": "sequel",
-   "delay": {
-    "from": "2026-09-30",
-    "until": "2026-12-30"
-   },
    "est": false,
    "premiere": "2026-09-17",
    "time": "04:00",
