@@ -14,7 +14,8 @@ from datetime import datetime, timedelta, timezone
 KEY = os.environ.get("MOTN_API_KEY", "").strip()
 CST = timezone(timedelta(hours=-6))
 WANT = {"28684725": "Huo Wang", "28678154": "Spirit Circle"}
-MAX_PAGES = 36
+WANT_EPS, FOUND_EPS = {2, 3, 4}, set()
+MAX_PAGES = 450  # December's requests reset on Jan 1, so this can use most of what's left
 
 
 def get(params):
@@ -50,9 +51,15 @@ def run(label, params, pages):
             name = WANT.get(str(c.get("showId")))
             if name:
                 found += 1
+                if name == "Huo Wang" and c.get("episode"): FOUND_EPS.add(c["episode"])
                 print(f"  {name}: {c.get('changeType')} season {c.get('season')} ep {c.get('episode')} on "
                       f"{(c.get('service') or {}).get('id')} ({(c.get('service') or {}).get('streamingOptionType', '')}) at {ts(c.get('timestamp'))}")
-        print(f"  page {used}: {len(d.get('changes', []))} changes")
+        ch = d.get("changes", [])
+        if ch and (used % 10 == 1 or not d.get("hasMore")):
+            print(f"  page {used}: changes from {ts(ch[0].get('timestamp'))} to {ts(ch[-1].get('timestamp'))}")
+        # Stop once Huo Wang's episodes 2-4 have all turned up.
+        if WANT_EPS and WANT_EPS <= FOUND_EPS:
+            print("  found Huo Wang's episodes 2-4, stopping"); break
         if not d.get("hasMore"): break
         cursor = d.get("nextCursor")
     print(f"  ({total} changes read in {used} requests; {found} for our shows{'; stopped at the page limit' if used >= pages else ''})\n")
@@ -62,11 +69,12 @@ def run(label, params, pages):
 def main():
     if not KEY:
         print("MOTN_API_KEY isn't set."); return
-    start = int(datetime(2026, 12, 8, tzinfo=CST).timestamp())
-    end = int(datetime(2026, 12, 18, tzinfo=CST).timestamp())
+    # Episode 1 was first seen Dec 9 and episode 2 was out by Dec 15, so episodes 2-4 were added in between.
+    start = int(datetime(2026, 12, 9, 4, 0, tzinfo=CST).timestamp())
+    end = int(datetime(2026, 12, 23, tzinfo=CST).timestamp())
     base = {"country": "us", "item_type": "episode", "catalogs": "crunchyroll", "show_type": "series", "order_direction": "asc"}
-    used = run("New Crunchyroll episodes, Dec 8-17", dict(base, change_type="new", **{"from": start, "to": end}), MAX_PAGES - 3)
-    run("Upcoming Crunchyroll episodes (next 31 days)", dict(base, change_type="upcoming", include_unknown_dates="true"), 3)
+    run("Upcoming Crunchyroll episodes (next 31 days)", dict(base, change_type="upcoming", include_unknown_dates="true"), 5)
+    run("New Crunchyroll episodes, Dec 9-22", dict(base, change_type="new", **{"from": start, "to": end}), MAX_PAGES)
 
 
 main()
