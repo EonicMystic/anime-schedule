@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 2027,
  "label": "Winter 2027",
- "updated": "2026-12-31T12:57-0600",
+ "updated": "2026-12-31T16:41-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -915,6 +915,7 @@
    "premiereEps": 7,
    "est": false,
    "usOut": 7,
+   "usOutBy": null,
    "usOutAt": [
     "2026-12-27T03:12",
     "2026-12-27T03:12",
@@ -3136,13 +3137,21 @@
    "note": "3-episode premiere in China",
    "est": false,
    "usOut": 6,
-   "usOutAt": [
-    "2026-12-09T04:07",
+   "usOutBy": [
+    null,
     "2026-12-26T11:12",
     "2026-12-26T11:12",
     "2026-12-26T11:12",
     "2026-12-26T11:12",
     "2026-12-26T11:12"
+   ],
+   "usOutAt": [
+    "2026-12-09T04:07",
+    null,
+    null,
+    null,
+    null,
+    null
    ],
    "premiere": "2026-12-05",
    "dateEst": true,
@@ -3373,6 +3382,7 @@
    "premiereEps": 3,
    "est": false,
    "usOut": 1,
+   "usOutBy": null,
    "usOutAt": [
     "2026-12-30T22:09"
    ],

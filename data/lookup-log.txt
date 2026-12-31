@@ -1,11 +1,11 @@
-Service lookups, run 2026-12-31T12:57-0600
+Service lookups, run 2026-12-31T16:41-0600
 
 Spring 2026:
 MyAnimeList (page): Seasons of Blossom -> no service (links: nothing)
 MyAnimeList (page): Blades of the Guardians 2 -> yt (links: YouTube)
 MyAnimeList (page): Komekami! Girls -> no service (links: nothing)
 MyAnimeList (page): Onegai AiPri -> no service (links: nothing)
-MyAnimeList page for Genshin Impact: "The Final Gift" failed: HTTP Error 404: Not Found
+MyAnimeList page for Genshin Impact: "The Final Gift" failed: <urlopen error _ssl.c:994: The handshake operation timed out>
 MyAnimeList via Jikan for Genshin Impact: "The Final Gift" failed: <urlopen error [Errno 101] Network is unreachable>
 MyAnimeList (page): Dao Yao Xing -> yt (links: YouTube)
 MyAnimeList (page): Swallowed Star: Showdown on Primeval Star -> no service (links: nothing)
@@ -66,7 +66,8 @@ JustWatch: services for 2 more shows, US dates for 0
 Fall 2026:
   Wu Dong Qiankun 7: 3 episodes on day one, then weekly (not a full drop)
   White Cat Legend 3: 3 episodes on day one, then weekly (not a full drop)
-MyAnimeList (page): Master's Mercy 3 -> yt (links: YouTube)
+YouTube check failed for https://www.youtube.com/playlist?list=PLExsTZ1sMC2A: HTTP Error 500: Internal Server Error
+MyAnimeList (page): Master's Mercy 3 -> no service (links: nothing)
 MyAnimeList (page): Girls und Panzer: Motto Love Love Sakusen desu! -> no service (links: nothing)
 MyAnimeList (page): Renegade Immortal: Slaying the Blood Progenitor -> no service (links: nothing)
 MyAnimeList (page): The Guardian of Daxia -> yt (links: YouTube)
@@ -102,7 +103,7 @@ MyAnimeList (page): Meng Bao Zhan Jing: Shenhai Qi Yuan -> no service (links: no
 MyAnimeList (page): Jewel Star Catch! Tiniping -> no service (links: nothing)
 MyAnimeList (page): Mindu Xiaxian Zhuan: Jinggu -> no service (links: nothing)
 MyAnimeList (page): Wo Jiao Bai Xiaofei: Hei Xiaofei Juexing -> no service (links: nothing)
-MyAnimeList: services for 13 more shows
+MyAnimeList: services for 12 more shows
 JustWatch: Girls und Panzer: Motto Love Love Sakusen desu! -> Girls und Panzer (hd)
 JustWatch: Renegade Immortal: Slaying the Blood Progenitor -> Renegade Immortal (cr)
 JustWatch: Disney Twisted-Wonderland The Animation: Episode of Savanaclaw -> Disney Twisted-Wonderland: The Animation (hu)
@@ -255,7 +256,6 @@ YouTube links (check result - url, language, notes):
   Magical Sisters LuluttoLilly Part 2: full - https://www.youtube.com/playlist?list=PLKPsuBIKuejMR6v7XCBOMy7Xesql1re66  Bandai Namco
   Magical Sisters LuluttoLilly: full - https://www.youtube.com/playlist?list=PLKPsuBIKuejMR6v7XCBOMy7Xesql1re66  Bandai Namco
   Maomao no Hitorigoto 3rd Season: full - https://www.youtube.com/playlist?list=PLtdSPZNWT1AtlB6oZ-OLqZKXwMdMnIDiC  Playlist
-  Master's Mercy 3: full - https://www.youtube.com/playlist?list=PLExsTZ1sMC2A  YouTube
   Matsuken Anime: Kore Seibaishite mo Ii desu ka?: full - https://www.youtube.com/@matsuken_anime  Channel
   Mistress Kanan is Devilishly Easy: blocked - https://www.youtube.com/playlist?list=PLxSscENEp7JhVy3KHGqdAMw_lVe9Vq5UN  Ani-One Asia
   Monster Eater: blocked - https://www.youtube.com/channel/UC0wNSTMWIL3qaorLx0jie6A  Ani-One Asia
