@@ -1656,7 +1656,7 @@ def add_motn(shows):
         st = {}
     month, today = datetime.now(TZ).strftime("%Y-%m"), datetime.now(TZ).strftime("%Y-%m-%d")
     if st.get("month") != month: st.update(month=month, used=0)
-    st.setdefault("ids", {}); st.setdefault("out", {})
+    st.setdefault("ids", {}); st.setdefault("out", {}); st.setdefault("seen", {})
     by_sid = {}
     for s in shows:
         sid = f"al{s['id']}" if (s.get("id") or 0) > 0 else f"mal{s.get('malId')}"  # MAL-only shows have id None
@@ -1710,14 +1710,36 @@ def add_motn(shows):
                 note(f"  Streaming Availability failed ({e}); stopping for today")
                 break
             time.sleep(1)
+        # US timetable times for episodes as they come out, kept so dates stay right after the timetable drops them.
+        seen = st["seen"].setdefault(sid, {})
+        now_s = datetime.now(TZ).strftime("%Y-%m-%dT%H:%M")
+        for v in (s.get("_eps") or {}).values():
+            if v.get("ep") and v.get("at") and v["at"] <= now_s and not v.get("est"):
+                seen[str(v["ep"])] = min(seen.get(str(v["ep"]), v["at"]), v["at"])
         if not cached or cached.get("none") or not cached.get("n"): continue
         n = cached["n"]
+        at = {str(k): v for k, v in (cached.get("at") or {}).items()}
+        # The API's date is when it first saw each episode, which can be much later than its release (it had Huo
+        # Wang's episodes 2-6 all on Dec 26, though episode 2 was out by Dec 15). So no dates are guessed:
+        #   - a US timetable time we saw for the episode is used first;
+        #   - otherwise the API's date, but only if it's that episode's own (not shared with the episode before or
+        #     after, except within a multi-episode premiere, where sharing a date is real);
+        #   - otherwise the episode is out but its date isn't known: usOutBy has the latest it could have come out.
+        k = s.get("premiereEps") or 1
+        dates, by = {}, {}
+        for i in range(1, n + 1):
+            cur = at.get(str(i))
+            shared = cur and (cur == at.get(str(i - 1)) or cur == at.get(str(i + 1)))
+            if seen.get(str(i)): dates[i] = seen[str(i)]
+            elif cur and (not shared or i <= k): dates[i] = cur
+            elif cur: by[i] = cur
         for x in by_sid[sid]:
             x["usOut"] = n
-            x["usOutAt"] = [cached.get("at", {}).get(str(i)) or cached.get("at", {}).get(i) for i in range(1, n + 1)]
+            x["usOutBy"] = [by.get(i) for i in range(1, n + 1)] if by else None
+            x["usOutAt"] = [dates.get(i) for i in range(1, n + 1)]
             # The US timetable can lag behind (it still had Huo Wang's episode 5 as coming when 6 were out):
             # drop timetable entries for episodes that are already out.
-            for epn in [k for k, v in (x.get("_eps") or {}).items() if (v.get("ep") or 0) <= n]:
+            for epn in [e for e, v in (x.get("_eps") or {}).items() if (v.get("ep") or 0) <= n]:
                 x["_eps"].pop(epn, None)
     write_json(path, st)
     if looked: print(f"  Streaming Availability: {looked} lookups today, {st['used']} this month")
