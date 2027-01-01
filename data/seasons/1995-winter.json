@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 1995,
  "label": "Winter 1995",
- "updated": "2026-12-06T05:21-0600",
+ "updated": "2027-01-01T03:10-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -40,6 +44,13 @@
    "malId": 2559,
    "title": "Romeo's Blue Skies",
    "romaji": "Romeo no Aoi Sora",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Slice of Life"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/2559",
    "episodes": 33,
    "length": 23,
@@ -68,6 +79,16 @@
    "malId": 1573,
    "title": "Zenki",
    "romaji": "Kishin Douji ZENKI",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Ecchi",
+    "Fantasy",
+    "Horror"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1573",
    "episodes": 51,
    "length": 24,
@@ -88,15 +109,26 @@
    "malId": 912,
    "title": "NINKŪ",
    "romaji": "NINKU",
+   "country": "JP",
+   "genres": [
+    "Adventure"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/912",
    "episodes": 55,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx912-3uK0m0NF29Br.jpg",
    "aired": 55,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLXcBQZVH1ze4"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1995-01-14",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -108,6 +140,15 @@
    "malId": 5440,
    "title": "The Brave of Gold Goldran",
    "romaji": "Ougon Yuusha Goldran",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/5440",
    "episodes": 48,
    "length": 24,
@@ -128,6 +169,14 @@
    "malId": 2980,
    "title": "Fantascience World Gulliver Boy",
    "romaji": "Kuusou Kagaku Sekai Gulliver Boy",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Mecha"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2980",
    "episodes": 50,
    "length": 24,
@@ -152,6 +201,11 @@
    "episodes": null,
    "cover": "https://cdn.myanimelist.net/images/anime/1678/153148.jpg",
    "length": 23,
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "kids": false,
    "services": [
     "cr"
    ],
@@ -198,6 +252,10 @@
      "start": "1991-07-21"
     }
    ],
+   "delay": {
+    "from": "2027-01-02",
+    "until": "2027-01-09"
+   },
    "est": false,
    "links": {
     "cr": "http://www.crunchyroll.com/series-283797"
@@ -213,6 +271,17 @@
    "malId": 435,
    "title": "Magic Knight Rayearth",
    "romaji": "Magic Knight Rayearth",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Mecha"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/435",
    "episodes": 20,
    "length": 24,
@@ -246,6 +315,16 @@
    "malId": 1397,
    "title": "Macross 7",
    "romaji": "Macross 7",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Mecha",
+    "Music",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1397",
    "episodes": 49,
    "length": 25,
@@ -316,6 +395,15 @@
    "malId": 998,
    "title": "Blue Seed",
    "romaji": "BLUE SEED",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/998",
    "episodes": 26,
    "length": 23,
@@ -347,6 +435,11 @@
    "malId": 1674,
    "title": "Captain Tsubasa J",
    "romaji": "Captain Tsubasa J",
+   "country": "JP",
+   "genres": [
+    "Sports"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1674",
    "episodes": 47,
    "length": 27,
@@ -368,6 +461,13 @@
    "malId": 331,
    "title": "Magical Circle Guru Guru",
    "romaji": "Mahoujin Guru Guru",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/331",
    "episodes": 45,
    "length": 23,
@@ -377,7 +477,7 @@
     "cr"
    ],
    "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGR2P9438R&subId3=justappsvod"
+    "cr": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.f486aeb3-311a-4b0a-9e8b-9b8ab630f8e5"
    },
    "dub": null,
    "note": null,
@@ -395,6 +495,15 @@
    "malId": 2041,
    "title": "Super Pig",
    "romaji": "Ai to Yuuki no Pig Girl Tonde Buurin",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2041",
    "episodes": 51,
    "length": 25,
@@ -416,6 +525,9 @@
    "malId": 21553,
    "title": "Asobo Toy-chan",
    "romaji": "Asobo Toy-chan",
+   "country": "JP",
+   "genres": [],
+   "kids": true,
    "url": "https://anilist.co/anime/108751",
    "episodes": 53,
    "length": 25,

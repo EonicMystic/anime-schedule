@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1999,
  "label": "Spring 1999",
- "updated": "2026-12-06T05:21-0600",
+ "updated": "2027-01-01T03:10-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -36,6 +36,16 @@
    "malId": 552,
    "title": "Digimon: Digital Monsters",
    "romaji": "Digimon Adventure",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/552",
    "episodes": 54,
    "length": 23,
@@ -85,6 +95,15 @@
    "malId": 95,
    "title": "Turn A Gundam",
    "romaji": "∀ Gundam",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/95",
    "episodes": 50,
    "length": 24,
@@ -100,15 +119,6 @@
    "note": null,
    "chain": [
     {
-     "id": 108039,
-     "malId": 39592,
-     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
-     "url": "https://anilist.co/anime/108039",
-     "format": "TV",
-     "episodes": 13,
-     "start": "2019-04-29"
-    },
-    {
      "id": 80,
      "malId": 80,
      "title": "Mobile Suit Gundam",
@@ -116,19 +126,64 @@
      "format": "TV",
      "episodes": 43,
      "start": "1979-04-07"
+    },
+    {
+     "id": 85,
+     "malId": 85,
+     "title": "Mobile Suit Zeta Gundam",
+     "url": "https://anilist.co/anime/85",
+     "format": "TV",
+     "episodes": 50,
+     "start": "1985-03-02"
+    },
+    {
+     "id": 86,
+     "malId": 86,
+     "title": "Mobile Suit Gundam ZZ",
+     "url": "https://anilist.co/anime/86",
+     "format": "TV",
+     "episodes": 47,
+     "start": "1986-03-08"
+    },
+    {
+     "id": 108039,
+     "malId": 39592,
+     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+     "url": "https://anilist.co/anime/108039",
+     "format": "TV",
+     "episodes": 13,
+     "start": "2019-04-29"
     }
    ],
    "first": {
-    "id": 108039,
-    "malId": 39592,
-    "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
-    "url": "https://anilist.co/anime/108039",
+    "id": 80,
+    "malId": 80,
+    "title": "Mobile Suit Gundam",
+    "url": "https://anilist.co/anime/80",
     "format": "TV",
-    "episodes": 13,
-    "start": "2019-04-29"
+    "episodes": 43,
+    "start": "1979-04-07"
    },
    "related": "spinoff",
    "extras": [
+    {
+     "id": 1092,
+     "malId": 1092,
+     "title": "Mobile Suit Gundam III: Encounters in Space",
+     "url": "https://anilist.co/anime/1092",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "1982-03-13"
+    },
+    {
+     "id": 87,
+     "malId": 87,
+     "title": "Mobile Suit Gundam: Char's Counterattack",
+     "url": "https://anilist.co/anime/87",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "1988-03-12"
+    },
     {
      "id": 2302,
      "malId": 2302,
@@ -146,6 +201,15 @@
      "format": "OVA",
      "episodes": 6,
      "start": "1989-03-25"
+    },
+    {
+     "id": 84,
+     "malId": 84,
+     "title": "Mobile Suit Gundam 0083: Stardust Memory",
+     "url": "https://anilist.co/anime/84",
+     "format": "OVA",
+     "episodes": 13,
+     "start": "1991-05-23"
     },
     {
      "id": 96,
@@ -206,6 +270,14 @@
    "malId": 1469,
    "title": "Monster Rancher",
    "romaji": "Monster Farm: Enbanseki no Himitsu",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/1469",
    "episodes": 48,
    "length": 24,
@@ -234,6 +306,13 @@
    "malId": 472,
    "title": "To Heart",
    "romaji": "ToHeart",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Romance",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/472",
    "episodes": 13,
    "length": 25,
@@ -254,6 +333,14 @@
    "malId": 111,
    "title": "Corrector Yui",
    "romaji": "Corrector Yui",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Mahou Shoujo",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/111",
    "episodes": 26,
    "length": 25,
@@ -274,6 +361,18 @@
    "malId": 1136,
    "title": "Betterman",
    "romaji": "Betterman",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Horror",
+    "Mecha",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1136",
    "episodes": 26,
    "length": 24,
@@ -294,6 +393,14 @@
    "malId": 635,
    "title": "Jubei-chan the Ninja Girl: Secret of the Lovely Eyepatch",
    "romaji": "Juubei-chan: Lovely Gantai no Himitsu",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/635",
    "episodes": 13,
    "length": 25,
@@ -320,6 +427,14 @@
    "malId": 992,
    "title": "Dual! Parallel Trouble Adventure",
    "romaji": "Dual! Parallel Lunlun Monogatari",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/992",
    "episodes": 13,
    "length": 25,
@@ -361,6 +476,13 @@
    "malId": 2409,
    "title": "Gokudo",
    "romaji": "Gokudou-kun Manyuuki",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2409",
    "episodes": 26,
    "length": 23,
@@ -391,6 +513,13 @@
    "malId": 1349,
    "title": "A.D. Police: To Protect and Serve",
    "romaji": "A.D. Police",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1349",
    "episodes": 12,
    "length": 24,
@@ -438,6 +567,15 @@
    "malId": 1226,
    "title": "Angel Links",
    "romaji": "Seihou Tenshi Angel Links",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1226",
    "episodes": 13,
    "length": 24,
@@ -490,6 +628,15 @@
    "malId": 55,
    "title": "Arc the Lad",
    "romaji": "Arc the Lad",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Horror",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/55",
    "episodes": 26,
    "length": 22,
@@ -510,6 +657,13 @@
    "malId": 605,
    "title": "I'm Gonna Be an Angel!",
    "romaji": "Tenshi ni Narumon!",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/605",
    "episodes": 26,
    "length": 23,
@@ -536,6 +690,13 @@
    "malId": 1618,
    "title": "Soreyuke! Uchuu Senkan Yamamoto Youko (1999)",
    "romaji": "Soreyuke! Uchuu Senkan Yamamoto Youko (1999)",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1618",
    "episodes": 26,
    "length": 25,
@@ -556,6 +717,13 @@
    "malId": 1021,
    "title": "Sensual Phrase",
    "romaji": "Kaikan Phrase",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1021",
    "episodes": 44,
    "length": 24,
@@ -576,6 +744,13 @@
    "malId": 163,
    "title": "Power Stone",
    "romaji": "Power Stone",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/163",
    "episodes": 26,
    "length": 23,
@@ -596,6 +771,13 @@
    "malId": 1823,
    "title": "Shin Hakkenden",
    "romaji": "Shin Hakkenden",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1823",
    "episodes": 26,
    "length": 26,
@@ -616,6 +798,14 @@
    "malId": 1899,
    "title": "Cybuster",
    "romaji": "Masou Kishin Cybuster",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1899",
    "episodes": 26,
    "length": 24,
@@ -646,6 +836,12 @@
    "malId": 1189,
    "title": "Eden's Bowy",
    "romaji": "Eden's Bowy",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1189",
    "episodes": 26,
    "length": 24,
@@ -666,6 +862,12 @@
    "malId": 4054,
    "title": "BuBu ChaCha",
    "romaji": "BuBu ChaCha",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/4054",
    "episodes": 26,
    "length": 25,
@@ -690,6 +892,11 @@
    "episodes": 26,
    "cover": "https://cdn.myanimelist.net/images/anime/8/72148.jpg",
    "length": 11,
+   "country": "JP",
+   "genres": [
+    "Adventure"
+   ],
+   "kids": true,
    "services": [],
    "dub": null,
    "note": null,
@@ -707,8 +914,13 @@
    "romaji": "Susie-chan to Marvy",
    "url": "https://myanimelist.net/anime/2701",
    "episodes": 104,
-   "cover": "https://cdn.myanimelist.net/images/anime/10/3640.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/10/3640.webp",
    "length": 15,
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "kids": true,
    "services": [],
    "dub": null,
    "note": null,
@@ -724,6 +936,15 @@
    "malId": 350,
    "title": "Magical DoReMi",
    "romaji": "Ojamajo Doremi",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Slice of Life"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/350",
    "episodes": 51,
    "length": 24,
@@ -745,6 +966,19 @@
    "malId": 142,
    "title": "Kamikaze Kaitou Jeanne",
    "romaji": "Kamikaze Kaitou Jeanne",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Mystery",
+    "Romance",
+    "Supernatural"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/142",
    "episodes": 44,
    "length": 24,
@@ -766,6 +1000,14 @@
    "malId": 360,
    "title": "Legend of Himiko",
    "romaji": "Himiko-Den",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/360",
    "episodes": 12,
    "length": 24,
@@ -787,6 +1029,13 @@
    "malId": 6511,
    "title": "Beast Wars Neo",
    "romaji": "Chou Seimeitai Transformers Beast Wars Neo",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mecha"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/6511",
    "episodes": 35,
    "length": 20,
@@ -840,6 +1089,11 @@
    "malId": 1673,
    "title": "Bomberman B-Daman Bakugaiden V",
    "romaji": "Bomberman B-Daman Bakugaiden V",
+   "country": "JP",
+   "genres": [
+    "Sci-Fi"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/1673",
    "episodes": 50,
    "length": 26,
@@ -882,6 +1136,15 @@
    "malId": 3114,
    "title": "Chiisana Kyojin Microman",
    "romaji": "Chiisana Kyojin Microman",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/3114",
    "episodes": 52,
    "length": 20,
@@ -903,6 +1166,11 @@
    "malId": 2702,
    "title": "Bakukyuu Renpatsu! Super Bedaman",
    "romaji": "Bakukyuu Renpatsu! Super Bedaman",
+   "country": "JP",
+   "genres": [
+    "Adventure"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/2702",
    "episodes": 18,
    "length": 40,
@@ -924,6 +1192,14 @@
    "malId": 3690,
    "title": "Chou Hatsumei BOY Kanipan",
    "romaji": "Chou Hatsumei BOY Kanipan",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Mecha",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3690",
    "episodes": 21,
    "length": 25,
@@ -962,14 +1238,22 @@
    "continuing": "Winter 1999"
   },
   {
-   "id": null,
-   "malId": 4023,
-   "title": "Hello Kitty's Paradise",
-   "romaji": "Kitty's Paradise",
-   "url": "https://myanimelist.net/anime/4023",
-   "episodes": 16,
-   "cover": "https://cdn.myanimelist.net/images/anime/6/29203.jpg",
-   "length": 20,
+   "id": 5636,
+   "malId": 5636,
+   "title": "RESTOL, The Full-Armed Rescue Squad",
+   "romaji": "Restol Teuksugujodae",
+   "country": "KR",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mecha"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/5636",
+   "episodes": 26,
+   "length": 25,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b5636-usBxbIicYnCR.png",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -978,18 +1262,23 @@
    "weekday": null,
    "est": false,
    "upcoming": [],
-   "status": null,
+   "status": "FINISHED",
    "continuing": "Winter 1999"
   },
   {
    "id": null,
-   "malId": 5636,
-   "title": "RESTOL, The Full-Armed Rescue Squad",
-   "romaji": "Restol: Teugsu Gujo Dae",
-   "url": "https://myanimelist.net/anime/5636",
-   "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/1379/97015.jpg",
-   "length": 25,
+   "malId": 4023,
+   "title": "Hello Kitty's Paradise",
+   "romaji": "Kitty's Paradise",
+   "url": "https://myanimelist.net/anime/4023",
+   "episodes": 16,
+   "cover": "https://cdn.myanimelist.net/images/anime/6/29203.jpg",
+   "length": 20,
+   "country": "JP",
+   "genres": [
+    "Fantasy"
+   ],
+   "kids": true,
    "services": [],
    "dub": null,
    "note": null,

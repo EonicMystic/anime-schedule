@@ -3,11 +3,15 @@
  "season": "Spring",
  "year": 1975,
  "label": "Spring 1975",
- "updated": "2026-12-06T05:21-0600",
+ "updated": "2027-01-01T03:10-0600",
  "services": {
   "pv": {
    "name": "Prime Video",
    "color": "#1399c6"
+  },
+  "dp": {
+   "name": "Disney+",
+   "color": "#3d63f2"
   },
   "tb": {
    "name": "Tubi",
@@ -20,6 +24,12 @@
    "malId": 2571,
    "title": "Maya the Bee",
    "romaji": "Mitsubachi Maya no Bouken",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/2571",
    "episodes": 52,
    "length": 25,
@@ -27,11 +37,13 @@
    "aired": 52,
    "services": [
     "pv",
-    "tb"
+    "tb",
+    "dp"
    ],
    "links": {
     "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.c5afd1cc-8ebf-49cc-a47f-ed95bcf55b6a",
-    "tb": "https://tubitv.com/series/300021539/maya-the-bee"
+    "tb": "https://tubitv.com/series/300021539/maya-the-bee",
+    "dp": "https://www.disneyplus.com/browse/entity-97ce2f85-490d-4651-90a7-f60a281b4f80"
    },
    "dub": null,
    "note": null,
@@ -48,6 +60,11 @@
    "malId": 5267,
    "title": "Gamba's Adventure",
    "romaji": "Gamba no Bouken",
+   "country": "JP",
+   "genres": [
+    "Adventure"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/5267",
    "episodes": 26,
    "length": 25,
@@ -68,6 +85,13 @@
    "malId": 2128,
    "title": "Yuusha Raideen",
    "romaji": "Yuusha Raideen",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2128",
    "episodes": 50,
    "length": 20,
@@ -88,6 +112,11 @@
    "malId": 4486,
    "title": "Getter Robo G",
    "romaji": "Getter Robo G",
+   "country": "JP",
+   "genres": [
+    "Mecha"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/4486",
    "episodes": 39,
    "length": 24,
@@ -140,6 +169,13 @@
    "malId": 3054,
    "title": "Star of the Seine",
    "romaji": "La Seine no Hoshi",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3054",
    "episodes": 39,
    "length": 23,
@@ -160,6 +196,12 @@
    "malId": 2575,
    "title": "Don Chuck Stories",
    "romaji": "Don Chuck Monogatari",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Slice of Life"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/2575",
    "episodes": 26,
    "length": 25,
@@ -180,6 +222,11 @@
    "malId": 20223,
    "title": "Shounen Tokugawa Ieyasu",
    "romaji": "Shounen Tokugawa Ieyasu",
+   "country": "JP",
+   "genres": [
+    "Drama"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/20223",
    "episodes": 20,
    "length": 25,
@@ -200,6 +247,12 @@
    "malId": 2553,
    "title": "A Dog of Flanders",
    "romaji": "Flanders no Inu",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2553",
    "episodes": 52,
    "length": 26,

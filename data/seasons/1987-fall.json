@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 1987,
  "label": "Fall 1987",
- "updated": "2026-12-06T05:21-0600",
+ "updated": "2027-01-01T03:10-0600",
  "services": {
   "pv": {
    "name": "Prime Video",
@@ -16,6 +16,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -24,6 +28,11 @@
    "malId": 2227,
    "title": "Lady Lady!!",
    "romaji": "Lady Lady!!",
+   "country": "JP",
+   "genres": [
+    "Drama"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2227",
    "episodes": 21,
    "length": 23,
@@ -44,6 +53,13 @@
    "malId": 4060,
    "title": "Grimm's Fairy Tale Classics",
    "romaji": "Grimm Meisaku Gekijou",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/4060",
    "episodes": 24,
    "length": 20,
@@ -70,6 +86,13 @@
    "malId": 2333,
    "title": "The Three Musketeers",
    "romaji": "Anime Sanjuushi",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2333",
    "episodes": 52,
    "length": 25,
@@ -96,6 +119,12 @@
    "malId": 3437,
    "title": "Mister Ajikko",
    "romaji": "Mister Ajikko",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3437",
    "episodes": 99,
    "length": 24,
@@ -116,6 +145,12 @@
    "malId": 2579,
    "title": "Around the World with Willy Fog",
    "romaji": "Anime 80-nichikan Sekai Isshuu",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Romance"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/2579",
    "episodes": 26,
    "length": 25,
@@ -144,6 +179,12 @@
    "malId": 3909,
    "title": "Bikkuriman",
    "romaji": "Bikkuriman",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/3909",
    "episodes": 75,
    "length": 24,
@@ -164,6 +205,12 @@
    "malId": 13769,
    "title": "Kamen no Ninja Akakage",
    "romaji": "Kamen no Ninja Akakage",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Fantasy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/13769",
    "episodes": 23,
    "length": 23,
@@ -184,6 +231,11 @@
    "malId": 6917,
    "title": "Anyway, It Doesn't Matter",
    "romaji": "Tsuide ni Tonchinkan",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/6917",
    "episodes": 43,
    "length": 25,
@@ -204,6 +256,12 @@
    "malId": 16393,
    "title": "Norakuro-kun",
    "romaji": "Norakuro-kun",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Mystery"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/16393",
    "episodes": 50,
    "length": 25,
@@ -218,6 +276,15 @@
      "malId": 30019,
      "title": "Norakuro Ittouhei",
      "url": "https://anilist.co/anime/118118",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "1935"
+    },
+    {
+     "id": 118119,
+     "malId": 30018,
+     "title": "Norakuro Nitouhei",
+     "url": "https://anilist.co/anime/118119",
      "format": "MOVIE",
      "episodes": 1,
      "start": "1935"
@@ -245,6 +312,11 @@
    "malId": 11873,
    "title": "Oraa Guzura Dado (1987)",
    "romaji": "Oraa Guzura Dado (1987)",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/11873",
    "episodes": 44,
    "length": 30,
@@ -265,6 +337,11 @@
    "malId": 10709,
    "title": "Manga Nihon Keizai Nyuumon",
    "romaji": "Manga Nihon Keizai Nyuumon",
+   "country": "JP",
+   "genres": [
+    "Drama"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/10709",
    "episodes": 25,
    "length": 25,
@@ -281,30 +358,74 @@
    "status": "FINISHED"
   },
   {
-   "id": null,
+   "id": 17088,
    "malId": 17088,
    "title": "Little Dino Dooly",
-   "romaji": "Agigongryong Doolie",
-   "url": "https://myanimelist.net/anime/17088",
+   "romaji": "Agigongnyong Dooly",
+   "country": "KR",
+   "genres": [
+    "Adventure"
+   ],
+   "kids": true,
+   "url": "https://anilist.co/anime/17088",
    "episodes": 6,
-   "cover": "https://cdn.myanimelist.net/images/anime/8/45785.jpg",
-   "length": 15,
-   "services": [],
+   "length": 17,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/17088.jpg",
+   "aired": 6,
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/watch?v=ZWR8-8Dusxo"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1987-10-07",
+   "dateEst": true,
    "time": null,
    "drop": true,
    "weekday": null,
    "est": false,
    "upcoming": [],
-   "status": null
+   "status": "FINISHED"
+  },
+  {
+   "id": 138673,
+   "malId": null,
+   "title": "Qin Mo Zhuan",
+   "romaji": "Qin Mo Zhuan",
+   "country": "CN",
+   "genres": [
+    "Fantasy"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/138673",
+   "episodes": 6,
+   "length": 26,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx138673-Ltj7UaxS5QzB.png",
+   "aired": 6,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "FINISHED"
   },
   {
    "id": 925,
    "malId": 925,
    "title": "Transformers The Headmasters",
    "romaji": "Transformers: The☆Headmasters",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/925",
    "episodes": 35,
    "length": 23,
@@ -326,6 +447,13 @@
    "malId": 16131,
    "title": "Machine Robo Battle Hackers",
    "romaji": "Machine Robo: Butchigiri Battle Hackers",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/16131",
    "episodes": 31,
    "length": 25,

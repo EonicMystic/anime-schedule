@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 1982,
  "label": "Fall 1982",
- "updated": "2026-12-06T05:21-0600",
+ "updated": "2027-01-01T03:10-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -16,6 +16,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -24,6 +28,16 @@
    "malId": 1088,
    "title": "Macross",
    "romaji": "Choujikuu Yousai Macross",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Music",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1088",
    "episodes": 36,
    "length": 26,
@@ -71,16 +85,23 @@
    "malId": 2451,
    "title": "Space Adventure Cobra",
    "romaji": "Space Cobra",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2451",
    "episodes": 31,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2451-nNs4TE6zKxjW.jpg",
    "aired": 31,
    "services": [
-    "rc"
+    "yt"
    ],
    "links": {
-    "rc": "https://www.retrocrush.tv/watch/1000000023014/resurrection-the-psycho-gun"
+    "yt": "https://www.youtube.com/watch?v=nw6e0p8RgGY&list=PLj2Ugc-vxcWE-tx8wM6xB1fiO3XvnJA4d"
    },
    "dub": null,
    "note": null,
@@ -97,6 +118,13 @@
    "malId": 3125,
    "title": "Tokimeki Tonight",
    "romaji": "Tokimeki Tonight",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3125",
    "episodes": 34,
    "length": 24,
@@ -117,6 +145,14 @@
    "malId": 2203,
    "title": "Captain Harlock: Arcadia of my Youth - Endless Orbit SSX",
    "romaji": "Waga Seishun no Arcadia: Mugen Kidou SSX",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2203",
    "episodes": 22,
    "length": 25,
@@ -165,6 +201,12 @@
    "malId": 8373,
    "title": "The New Adventures of Maya the Honey Bee",
    "romaji": "Shin Mitsubachi Maya no Bouken",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/8373",
    "episodes": 52,
    "length": 25,
@@ -206,6 +248,15 @@
    "malId": 3806,
    "title": "Amazing Sarutobi",
    "romaji": "Sasuga no Sarutobi",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Romance",
+    "Sports"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3806",
    "episodes": 69,
    "length": 20,
@@ -226,6 +277,12 @@
    "malId": 11307,
    "title": "Once Upon a Time... Space",
    "romaji": "Ginga Patrol PJ",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/11307",
    "episodes": 26,
    "length": 25,
@@ -246,6 +303,14 @@
    "malId": 8285,
    "title": "Ai no Senshi Rainbowman",
    "romaji": "Ai no Senshi Rainbowman",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/8285",
    "episodes": 22,
    "length": 25,
@@ -266,6 +331,12 @@
    "malId": 7956,
    "title": "Robby the Rascal",
    "romaji": "Cybot Robocchi",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/7956",
    "episodes": 39,
    "length": 24,
@@ -286,6 +357,12 @@
    "malId": 21549,
    "title": "The Super Grandma of the Hitotsuboshi Family",
    "romaji": "Hitotsuboshi-ke no Ultra Baasan",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/126437",
    "episodes": 13,
    "length": 25,
@@ -306,6 +383,12 @@
    "malId": 21491,
    "title": "Ninjaman Ippei",
    "romaji": "Ninjaman Ippei",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/159416",
    "episodes": 13,
    "length": 25,
@@ -326,6 +409,12 @@
    "malId": 1279,
    "title": "The Mysterious Cities of Gold",
    "romaji": "Taiyou no Ko Esteban",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1279",
    "episodes": 39,
    "length": 22,
@@ -353,6 +442,13 @@
    "malId": 3159,
    "title": "The Pumpkin Wine",
    "romaji": "The♥Kabocha Wine",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3159",
    "episodes": 95,
    "length": 25,
@@ -374,6 +470,11 @@
    "malId": 4242,
    "title": "Galactic Gale Baxingar",
    "romaji": "Ginga Reppuu Baxingar",
+   "country": "JP",
+   "genres": [
+    "Mecha"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/4242",
    "episodes": 39,
    "length": 20,
@@ -416,6 +517,11 @@
    "malId": 6730,
    "title": "Tonde Mon Pe",
    "romaji": "Tonde Mon Pe",
+   "country": "JP",
+   "genres": [
+    "Supernatural"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/6730",
    "episodes": 42,
    "length": 23,

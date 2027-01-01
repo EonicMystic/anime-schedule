@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2002,
  "label": "Fall 2002",
- "updated": "2026-12-06T05:21-0600",
+ "updated": "2027-01-01T03:10-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -48,6 +48,16 @@
    "malId": 20,
    "title": "Naruto",
    "romaji": "NARUTO",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Supernatural"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/20",
    "episodes": 220,
    "length": 23,
@@ -80,6 +90,15 @@
    "malId": 387,
    "title": "Haibane Renmei",
    "romaji": "Haibane Renmei",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Mystery",
+    "Psychological",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/387",
    "episodes": 13,
    "length": 24,
@@ -102,6 +121,14 @@
    "malId": 467,
    "title": "Ghost in the Shell: Stand Alone Complex",
    "romaji": "Koukaku Kidoutai: STAND ALONE COMPLEX",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Mystery",
+    "Psychological",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/467",
    "episodes": 26,
    "length": 25,
@@ -109,11 +136,13 @@
    "aired": 26,
    "services": [
     "as",
-    "nf"
+    "nf",
+    "tb"
    ],
    "links": {
     "as": "https://www.adultswim.com/videos/ghost-in-the-shell",
-    "nf": "https://www.netflix.com/title/70213091"
+    "nf": "https://www.netflix.com/title/70213091",
+    "tb": "https://tubitv.com/series/300015461/ghost-in-the-shell-stand-alone-complex"
    },
    "dub": null,
    "note": null,
@@ -129,6 +158,14 @@
    "malId": 1564,
    "title": "Pokémon the Series: Ruby and Sapphire",
    "romaji": "Pocket Monsters Advanced Generation",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/1564",
    "episodes": 192,
    "length": 24,
@@ -262,6 +299,14 @@
    "malId": 93,
    "title": "Mobile Suit Gundam Seed",
    "romaji": "Kidou Senshi Gundam SEED",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/93",
    "episodes": 50,
    "length": 24,
@@ -281,15 +326,6 @@
    "note": null,
    "chain": [
     {
-     "id": 108039,
-     "malId": 39592,
-     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
-     "url": "https://anilist.co/anime/108039",
-     "format": "TV",
-     "episodes": 13,
-     "start": "2019-04-29"
-    },
-    {
      "id": 80,
      "malId": 80,
      "title": "Mobile Suit Gundam",
@@ -297,19 +333,64 @@
      "format": "TV",
      "episodes": 43,
      "start": "1979-04-07"
+    },
+    {
+     "id": 85,
+     "malId": 85,
+     "title": "Mobile Suit Zeta Gundam",
+     "url": "https://anilist.co/anime/85",
+     "format": "TV",
+     "episodes": 50,
+     "start": "1985-03-02"
+    },
+    {
+     "id": 86,
+     "malId": 86,
+     "title": "Mobile Suit Gundam ZZ",
+     "url": "https://anilist.co/anime/86",
+     "format": "TV",
+     "episodes": 47,
+     "start": "1986-03-08"
+    },
+    {
+     "id": 108039,
+     "malId": 39592,
+     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+     "url": "https://anilist.co/anime/108039",
+     "format": "TV",
+     "episodes": 13,
+     "start": "2019-04-29"
     }
    ],
    "first": {
-    "id": 108039,
-    "malId": 39592,
-    "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
-    "url": "https://anilist.co/anime/108039",
+    "id": 80,
+    "malId": 80,
+    "title": "Mobile Suit Gundam",
+    "url": "https://anilist.co/anime/80",
     "format": "TV",
-    "episodes": 13,
-    "start": "2019-04-29"
+    "episodes": 43,
+    "start": "1979-04-07"
    },
    "related": "spinoff",
    "extras": [
+    {
+     "id": 1092,
+     "malId": 1092,
+     "title": "Mobile Suit Gundam III: Encounters in Space",
+     "url": "https://anilist.co/anime/1092",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "1982-03-13"
+    },
+    {
+     "id": 87,
+     "malId": 87,
+     "title": "Mobile Suit Gundam: Char's Counterattack",
+     "url": "https://anilist.co/anime/87",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "1988-03-12"
+    },
     {
      "id": 2302,
      "malId": 2302,
@@ -327,6 +408,15 @@
      "format": "OVA",
      "episodes": 6,
      "start": "1989-03-25"
+    },
+    {
+     "id": 84,
+     "malId": 84,
+     "title": "Mobile Suit Gundam 0083: Stardust Memory",
+     "url": "https://anilist.co/anime/84",
+     "format": "OVA",
+     "episodes": 13,
+     "start": "1991-05-23"
     },
     {
      "id": 96,
@@ -390,6 +480,15 @@
      "format": "OVA",
      "episodes": 15,
      "start": "2001-05-17"
+    },
+    {
+     "id": 8839,
+     "malId": 8839,
+     "title": "Gundam Neo Experience 0087: Green Divers",
+     "url": "https://anilist.co/anime/8839",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "2001-08-10"
     }
    ],
    "est": false,
@@ -404,6 +503,14 @@
    "malId": 132,
    "title": "GetBackers",
    "romaji": "GetBackers: Dakkanya",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/132",
    "episodes": 49,
    "length": 24,
@@ -429,6 +536,14 @@
    "malId": 274,
    "title": "Kiddy Grade",
    "romaji": "Kiddy Grade",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Ecchi",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/274",
    "episodes": 24,
    "length": 23,
@@ -456,6 +571,13 @@
    "malId": 341,
    "title": "Spiral: Bond of Reasoning",
    "romaji": "Spiral: Suiri no Kizuna",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Mystery"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/341",
    "episodes": 25,
    "length": 23,
@@ -481,6 +603,15 @@
    "malId": 277,
    "title": "Mahoromatic: Something More Beautiful",
    "romaji": "Mahoromatic: Motto Utsukushii Mono",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Ecchi",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/277",
    "episodes": 14,
    "length": 24,
@@ -529,6 +660,14 @@
    "malId": 1792,
    "title": "OVERMAN King Gainer",
    "romaji": "OVERMAN King Gainer",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1792",
    "episodes": 26,
    "length": 25,
@@ -549,6 +688,14 @@
    "malId": 2004,
    "title": "Hanada Shounen-shi",
    "romaji": "Hanada Shounen-shi",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Slice of Life",
+    "Supernatural"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2004",
    "episodes": 25,
    "length": 25,
@@ -569,6 +716,14 @@
    "malId": 958,
    "title": "Heat Guy J",
    "romaji": "HeatGuy J",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/958",
    "episodes": 25,
    "length": 24,
@@ -596,6 +751,13 @@
    "malId": 17,
    "title": "Hungry Heart: Wild Striker",
    "romaji": "Hungry Heart: Wild Striker",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life",
+    "Sports"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/17",
    "episodes": 52,
    "length": 23,
@@ -622,6 +784,15 @@
    "malId": 327,
    "title": "Petite Princess Yucie",
    "romaji": "Puchi Puri * Yuushi",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Romance",
+    "Slice of Life"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/327",
    "episodes": 26,
    "length": 25,
@@ -642,6 +813,13 @@
    "malId": 1685,
    "title": "Duel Masters",
    "romaji": "Duel Masters",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/1685",
    "episodes": 26,
    "length": 21,
@@ -690,6 +868,14 @@
    "malId": 833,
    "title": "Gravion",
    "romaji": "Choujuushin Gravion",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/833",
    "episodes": 13,
    "length": 23,
@@ -715,6 +901,12 @@
    "malId": 653,
    "title": "Galaxy Angel A",
    "romaji": "Galaxy Angel A",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/653",
    "episodes": 26,
    "length": 24,
@@ -790,6 +982,12 @@
    "malId": 835,
    "title": "Sister Princess RePure",
    "romaji": "Sister Princess RePure",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/835",
    "episodes": 13,
    "length": 23,
@@ -810,6 +1008,14 @@
    "malId": 328,
    "title": "Piano: The Melody of a Young Girl's Heart",
    "romaji": "PIANO",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Music",
+    "Romance",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/328",
    "episodes": 10,
    "length": 24,
@@ -835,6 +1041,12 @@
    "malId": 446,
    "title": "Knight Hunters Eternity",
    "romaji": "Weiß kreuz Glühen",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/446",
    "episodes": 13,
    "length": 20,
@@ -881,6 +1093,14 @@
    "malId": 751,
    "title": "Bomberman Jetters",
    "romaji": "Bomberman Jetters",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/751",
    "episodes": 52,
    "length": 23,
@@ -901,6 +1121,12 @@
    "malId": 3193,
    "title": "Monkey Typhoon",
    "romaji": "Asobot Senki Gokuu",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3193",
    "episodes": 52,
    "length": 23,
@@ -921,6 +1147,13 @@
    "malId": 1667,
    "title": "Barom One",
    "romaji": "Barom One",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1667",
    "episodes": 13,
    "length": 24,
@@ -941,6 +1174,12 @@
    "malId": 1712,
    "title": "Shin Seiki Den Mars",
    "romaji": "Shin Seiki Den Mars",
+   "country": "JP",
+   "genres": [
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1712",
    "episodes": 13,
    "length": 25,
@@ -961,6 +1200,13 @@
    "malId": 4068,
    "title": "Shin Megami Tensei: Devil Children - Light & Dark",
    "romaji": "Shin Megami Tensei: Devil Children - Light & Dark",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/4068",
    "episodes": 52,
    "length": 20,
@@ -1002,6 +1248,12 @@
    "malId": 27723,
    "title": "Kasumin 2nd Series",
    "romaji": "Kasumin 2nd Series",
+   "country": "JP",
+   "genres": [
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/20857",
    "episodes": 26,
    "length": 25,
@@ -1043,6 +1295,12 @@
    "malId": 5473,
    "title": "Tsuri Baka Nisshi",
    "romaji": "Tsuri Baka Nisshi",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/5473",
    "episodes": 36,
    "length": 20,
@@ -1067,6 +1325,12 @@
    "episodes": 28,
    "cover": "https://cdn.myanimelist.net/images/anime/8/6844.jpg",
    "length": 12,
+   "country": "JP",
+   "genres": [
+    "Fantasy",
+    "Mecha"
+   ],
+   "kids": false,
    "services": [],
    "dub": null,
    "note": null,
@@ -1084,8 +1348,11 @@
    "romaji": "Pecola",
    "url": "https://myanimelist.net/anime/12359",
    "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/1740/144036.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1740/144036.webp",
    "length": 25,
+   "country": "JP",
+   "genres": [],
+   "kids": true,
    "services": [
     "pv"
    ],
@@ -1109,8 +1376,14 @@
    "romaji": "Kyojin no Hoshi: Tokubetsu-hen - Hanagata Mitsuru",
    "url": "https://myanimelist.net/anime/51085",
    "episodes": 13,
-   "cover": "https://cdn.myanimelist.net/images/anime/1900/121045.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1900/121045.webp",
    "length": 25,
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Sports"
+   ],
+   "kids": false,
    "services": [],
    "dub": null,
    "note": null,
@@ -1128,8 +1401,16 @@
    "romaji": "Jyuragi Wonsijeon",
    "url": "https://myanimelist.net/anime/58697",
    "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/1555/152331.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/1555/152331.webp",
    "length": 12,
+   "country": "KR",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": true,
    "services": [],
    "dub": null,
    "note": null,
@@ -1145,6 +1426,16 @@
    "malId": 721,
    "title": "Princess Tutu",
    "romaji": "Princess Tutu",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Mystery",
+    "Psychological",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/721",
    "episodes": 38,
    "length": 16,
@@ -1173,6 +1464,14 @@
    "malId": 7,
    "title": "Witch Hunter Robin",
    "romaji": "Witch Hunter ROBIN",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mystery",
+    "Supernatural"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/7",
    "episodes": 26,
    "length": 25,
@@ -1199,6 +1498,14 @@
    "malId": 419,
    "title": "Samurai Deeper Kyo",
    "romaji": "SAMURAI DEEPER KYO",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/419",
    "episodes": 26,
    "length": 24,
@@ -1220,6 +1527,15 @@
    "malId": 296,
    "title": "Dragon Drive",
    "romaji": "Dragon Drive",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/296",
    "episodes": 38,
    "length": 25,
@@ -1241,6 +1557,13 @@
    "malId": 1628,
    "title": "Demon Lord Dante",
    "romaji": "Maou Dante",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Horror",
+    "Supernatural"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1628",
    "episodes": 13,
    "length": 22,
@@ -1269,6 +1592,14 @@
    "malId": 1623,
    "title": "G-on Riders",
    "romaji": "G-on Riders",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Ecchi",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1623",
    "episodes": 13,
    "length": 24,
@@ -1290,6 +1621,11 @@
    "malId": 3355,
    "title": "Fortune Dogs",
    "romaji": "Fortune Dogs",
+   "country": "JP",
+   "genres": [
+    "Adventure"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3355",
    "episodes": 39,
    "length": 25,
@@ -1311,6 +1647,11 @@
    "malId": 10237,
    "title": "Ki Fighter",
    "romaji": "Ki-Fighter Taerang",
+   "country": "JP",
+   "genres": [
+    "Adventure"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/10237",
    "episodes": 26,
    "length": 25,
@@ -1336,6 +1677,12 @@
    "episodes": 26,
    "cover": "https://cdn.myanimelist.net/images/anime/10/75213.jpg",
    "length": 13,
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "kids": true,
    "services": [],
    "dub": null,
    "note": null,
@@ -1356,6 +1703,13 @@
    "episodes": 26,
    "cover": "https://cdn.myanimelist.net/images/anime/3/75196.jpg",
    "length": 12,
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Supernatural"
+   ],
+   "kids": false,
    "services": [
     "cr",
     "tb",
@@ -1384,6 +1738,12 @@
    "episodes": 26,
    "cover": "https://cdn.myanimelist.net/images/anime/1529/92094.jpg",
    "length": 24,
+   "country": "KR",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "kids": true,
    "services": [],
    "dub": null,
    "note": null,

@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2000,
  "label": "Spring 2000",
- "updated": "2026-12-06T05:21-0600",
+ "updated": "2027-01-01T03:10-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -44,6 +44,12 @@
    "malId": 481,
    "title": "Yu-Gi-Oh!",
    "romaji": "Yu☆Gi☆Oh! Duel Monsters",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Fantasy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/481",
    "episodes": 224,
    "length": 23,
@@ -77,6 +83,14 @@
    "malId": 189,
    "title": "Love Hina",
    "romaji": "Love Hina",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Romance",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/189",
    "episodes": 24,
    "length": 23,
@@ -102,6 +116,16 @@
    "malId": 1313,
    "title": "Digimon: Digital Monsters 02",
    "romaji": "Digimon Adventure 02",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/1313",
    "episodes": 50,
    "length": 25,
@@ -170,6 +194,13 @@
    "malId": 800,
    "title": "NieA_7",
    "romaji": "NieA Under 7",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Sci-Fi",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/800",
    "episodes": 13,
    "length": 23,
@@ -180,7 +211,7 @@
    "note": null,
    "est": false,
    "premiere": "2000-04-26",
-   "time": "03:30",
+   "time": "03:31",
    "weekday": 2,
    "upcoming": [],
    "status": "FINISHED"
@@ -190,6 +221,14 @@
    "malId": 129,
    "title": "Saiyuki",
    "romaji": "Gensou Maden Saiyuuki",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Supernatural"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/129",
    "episodes": 50,
    "length": 23,
@@ -207,6 +246,15 @@
    "note": null,
    "chain": [
     {
+     "id": 2143,
+     "malId": 2143,
+     "title": "Saiyuuki RELOAD: burial",
+     "url": "https://anilist.co/anime/2143",
+     "format": "OVA",
+     "episodes": 3,
+     "start": "2007-04-28"
+    },
+    {
      "id": 9088,
      "malId": 9088,
      "title": "Saiyuuki Gaiden",
@@ -223,25 +271,16 @@
      "format": "OVA",
      "episodes": 1,
      "start": "2013-04-26"
-    },
-    {
-     "id": 2143,
-     "malId": 2143,
-     "title": "Saiyuuki RELOAD: burial",
-     "url": "https://anilist.co/anime/2143",
-     "format": "OVA",
-     "episodes": 3,
-     "start": "2007-04-28"
     }
    ],
    "first": {
-    "id": 9088,
-    "malId": 9088,
-    "title": "Saiyuuki Gaiden",
-    "url": "https://anilist.co/anime/9088",
+    "id": 2143,
+    "malId": 2143,
+    "title": "Saiyuuki RELOAD: burial",
+    "url": "https://anilist.co/anime/2143",
     "format": "OVA",
     "episodes": 3,
-    "start": "2011-03-25"
+    "start": "2007-04-28"
    },
    "related": "sequel",
    "est": false,
@@ -256,6 +295,15 @@
    "malId": 104,
    "title": "Ceres, Celestial Legend",
    "romaji": "Ayashi no Ceres",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Horror",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/104",
    "episodes": 24,
    "length": 21,
@@ -287,6 +335,13 @@
    "malId": 396,
    "title": "Banner of the Stars",
    "romaji": "Seikai no Senki",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/396",
    "episodes": 13,
    "length": 25,
@@ -341,6 +396,16 @@
    "malId": 561,
    "title": "Sakura Wars",
    "romaji": "Sakura Taisen",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Mecha",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/561",
    "episodes": 25,
    "length": 24,
@@ -366,10 +431,18 @@
    "malId": 233,
    "title": "UFO Baby",
    "romaji": "Daa! Daa! Daa!",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Sci-Fi",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/233",
    "episodes": 78,
    "length": 25,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/233.jpg",
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx233-LdZPRkvTyokk.jpg",
    "aired": 78,
    "services": [],
    "dub": null,
@@ -386,6 +459,15 @@
    "malId": 127,
    "title": "Gate Keepers",
    "romaji": "Gate Keepers",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Fantasy",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/127",
    "episodes": 24,
    "length": 25,
@@ -411,6 +493,13 @@
    "malId": 105,
    "title": "Boys Be...",
    "romaji": "BOYS BE ...",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/105",
    "episodes": 13,
    "length": 23,
@@ -431,6 +520,14 @@
    "malId": 13201,
    "title": "Monster Rancher (2000)",
    "romaji": "Monster Farm: Legend e no Michi",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/13201",
    "episodes": 25,
    "length": 24,
@@ -479,6 +576,11 @@
    "malId": 2694,
    "title": "Tree in the Sun",
    "romaji": "Hidamari no Ki",
+   "country": "JP",
+   "genres": [
+    "Drama"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2694",
    "episodes": 25,
    "length": 23,
@@ -499,6 +601,12 @@
    "malId": 832,
    "title": "Ginsoukikou Ordian",
    "romaji": "Ginsoukikou Ordian",
+   "country": "JP",
+   "genres": [
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/832",
    "episodes": 24,
    "length": 25,
@@ -519,6 +627,14 @@
    "malId": 2284,
    "title": "Transformers: Robots in Disguise",
    "romaji": "Transformers: Car Robots",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2284",
    "episodes": 39,
    "length": 21,
@@ -546,6 +662,12 @@
    "malId": 332,
    "title": "Magical Circle Guru Guru 2",
    "romaji": "Doki♡Doki Densetsu: Mahoujin Guru Guru",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/332",
    "episodes": 38,
    "length": 23,
@@ -555,7 +677,7 @@
     "cr"
    ],
    "links": {
-    "cr": "https://crunchyroll.pxf.io/xk92Nv?u=https%3A%2F%2Fwww.crunchyroll.com%2Fwatch%2FGR2P9438R&subId3=justappsvod"
+    "cr": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.f486aeb3-311a-4b0a-9e8b-9b8ab630f8e5"
    },
    "dub": null,
    "note": null,
@@ -603,6 +725,14 @@
    "malId": null,
    "title": "Corrector Yui Season 2",
    "romaji": "Corrector Yui 2",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Mahou Shoujo",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/146664",
    "episodes": 26,
    "length": 25,
@@ -644,6 +774,12 @@
    "malId": 5475,
    "title": "Time Bokan 2000: Kaitou Kiramekiman",
    "romaji": "Time Bokan 2000: Kaitou Kiramekiman",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/5475",
    "episodes": 26,
    "length": 25,
@@ -741,6 +877,11 @@
    "malId": 5088,
    "title": "Dr. Fabre is a Detective",
    "romaji": "Fabre Sensei wa Meitantei",
+   "country": "JP",
+   "genres": [
+    "Mystery"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/5088",
    "episodes": 26,
    "length": 25,
@@ -761,6 +902,11 @@
    "malId": 2566,
    "title": "Taro the Space Alien",
    "romaji": "Uchuujin Tanaka Tarou",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/2566",
    "episodes": 24,
    "length": 20,
@@ -781,6 +927,12 @@
    "malId": 25063,
    "title": "Anime Roukyoku Kikou Shimizu no Jirochouden",
    "romaji": "Anime Roukyoku Kikou Shimizu no Jirochouden",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/108747",
    "episodes": 10,
    "length": 25,
@@ -801,6 +953,15 @@
    "malId": 351,
    "title": "Magical DoReMi 2nd Season",
    "romaji": "Ojamajo Doremi Sharp",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Slice of Life"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/351",
    "episodes": 49,
    "length": 24,
@@ -843,6 +1004,12 @@
    "malId": 606,
    "title": "Carried by the Wind: Tsukikage Ran",
    "romaji": "Kazemakase Tsukikage Ran",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/606",
    "episodes": 13,
    "length": 24,
@@ -871,6 +1038,14 @@
    "malId": 1137,
    "title": "Shinzo",
    "romaji": "Mushrambo",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1137",
    "episodes": 32,
    "length": 20,
@@ -892,6 +1067,12 @@
    "malId": 783,
    "title": "Miami☆Guns",
    "romaji": "Miami☆Guns",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/783",
    "episodes": 13,
    "length": 23,
@@ -913,6 +1094,13 @@
    "malId": 1769,
    "title": "The Super Milk-Chan Show",
    "romaji": "OH! Super Milk-Chan",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1769",
    "episodes": 12,
    "length": 21,
@@ -960,6 +1148,13 @@
    "malId": 4962,
    "title": "Mon Colle Knights",
    "romaji": "Rokumon Tengai Mon Colle Knights",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/4962",
    "episodes": 51,
    "length": 25,
@@ -986,6 +1181,11 @@
    "malId": 9810,
    "title": "Nyani ga Nyandaa Nyandaa Kamen",
    "romaji": "Nyani ga Nyandaa Nyandaa Kamen",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/9810",
    "episodes": 83,
    "length": 25,
@@ -1003,14 +1203,20 @@
    "continuing": "Winter 2000"
   },
   {
-   "id": null,
+   "id": 12361,
    "malId": 12361,
    "title": "Track City",
    "romaji": "Track City",
-   "url": "https://myanimelist.net/anime/12361",
+   "country": "KR",
+   "genres": [
+    "Action"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/12361",
    "episodes": 26,
-   "cover": "https://cdn.myanimelist.net/images/anime/6/34761.jpg",
    "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/12361.jpg",
+   "aired": 26,
    "services": [],
    "dub": null,
    "note": null,
@@ -1019,7 +1225,7 @@
    "time": "18:00",
    "weekday": 1,
    "upcoming": [],
-   "status": null,
+   "status": "FINISHED",
    "continuing": "Winter 2000"
   }
  ]

@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 1995,
  "label": "Spring 1995",
- "updated": "2026-12-06T05:21-0600",
+ "updated": "2027-01-01T03:10-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -24,6 +24,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -32,6 +36,15 @@
    "malId": 90,
    "title": "Mobile Suit Gundam Wing",
    "romaji": "Shin Kidou Senki Gundam Wing",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/90",
    "episodes": 49,
    "length": 24,
@@ -49,15 +62,6 @@
    "note": null,
    "chain": [
     {
-     "id": 108039,
-     "malId": 39592,
-     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
-     "url": "https://anilist.co/anime/108039",
-     "format": "TV",
-     "episodes": 13,
-     "start": "2019-04-29"
-    },
-    {
      "id": 80,
      "malId": 80,
      "title": "Mobile Suit Gundam",
@@ -65,19 +69,64 @@
      "format": "TV",
      "episodes": 43,
      "start": "1979-04-07"
+    },
+    {
+     "id": 85,
+     "malId": 85,
+     "title": "Mobile Suit Zeta Gundam",
+     "url": "https://anilist.co/anime/85",
+     "format": "TV",
+     "episodes": 50,
+     "start": "1985-03-02"
+    },
+    {
+     "id": 86,
+     "malId": 86,
+     "title": "Mobile Suit Gundam ZZ",
+     "url": "https://anilist.co/anime/86",
+     "format": "TV",
+     "episodes": 47,
+     "start": "1986-03-08"
+    },
+    {
+     "id": 108039,
+     "malId": 39592,
+     "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+     "url": "https://anilist.co/anime/108039",
+     "format": "TV",
+     "episodes": 13,
+     "start": "2019-04-29"
     }
    ],
    "first": {
-    "id": 108039,
-    "malId": 39592,
-    "title": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
-    "url": "https://anilist.co/anime/108039",
+    "id": 80,
+    "malId": 80,
+    "title": "Mobile Suit Gundam",
+    "url": "https://anilist.co/anime/80",
     "format": "TV",
-    "episodes": 13,
-    "start": "2019-04-29"
+    "episodes": 43,
+    "start": "1979-04-07"
    },
    "related": "spinoff",
    "extras": [
+    {
+     "id": 1092,
+     "malId": 1092,
+     "title": "Mobile Suit Gundam III: Encounters in Space",
+     "url": "https://anilist.co/anime/1092",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "1982-03-13"
+    },
+    {
+     "id": 87,
+     "malId": 87,
+     "title": "Mobile Suit Gundam: Char's Counterattack",
+     "url": "https://anilist.co/anime/87",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "1988-03-12"
+    },
     {
      "id": 2302,
      "malId": 2302,
@@ -95,6 +144,15 @@
      "format": "OVA",
      "episodes": 6,
      "start": "1989-03-25"
+    },
+    {
+     "id": 84,
+     "malId": 84,
+     "title": "Mobile Suit Gundam 0083: Stardust Memory",
+     "url": "https://anilist.co/anime/84",
+     "format": "OVA",
+     "episodes": 13,
+     "start": "1991-05-23"
     },
     {
      "id": 96,
@@ -119,6 +177,13 @@
    "malId": 534,
    "title": "The Slayers",
    "romaji": "Slayers",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/534",
    "episodes": 26,
    "length": 23,
@@ -136,13 +201,13 @@
    "note": null,
    "chain": [
     {
-     "id": 1171,
-     "malId": 1171,
-     "title": "Slayers Excellent",
-     "url": "https://anilist.co/anime/1171",
-     "format": "OVA",
-     "episodes": 3,
-     "start": "1998-10-25"
+     "id": 536,
+     "malId": 536,
+     "title": "Slayers: The Motion Picture",
+     "url": "https://anilist.co/anime/536",
+     "format": "MOVIE",
+     "episodes": 1,
+     "start": "1995-07-29"
     },
     {
      "id": 1170,
@@ -154,23 +219,23 @@
      "start": "1996-07-25"
     },
     {
-     "id": 536,
-     "malId": 536,
-     "title": "Slayers: The Motion Picture",
-     "url": "https://anilist.co/anime/536",
-     "format": "MOVIE",
-     "episodes": 1,
-     "start": "1995-07-29"
+     "id": 1171,
+     "malId": 1171,
+     "title": "Slayers Excellent",
+     "url": "https://anilist.co/anime/1171",
+     "format": "OVA",
+     "episodes": 3,
+     "start": "1998-10-25"
     }
    ],
    "first": {
-    "id": 1171,
-    "malId": 1171,
-    "title": "Slayers Excellent",
-    "url": "https://anilist.co/anime/1171",
-    "format": "OVA",
-    "episodes": 3,
-    "start": "1998-10-25"
+    "id": 536,
+    "malId": 536,
+    "title": "Slayers: The Motion Picture",
+    "url": "https://anilist.co/anime/536",
+    "format": "MOVIE",
+    "episodes": 1,
+    "start": "1995-07-29"
    },
    "related": "sequel",
    "premiere": "1995-04-07",
@@ -186,6 +251,16 @@
    "malId": 1239,
    "title": "Sailor Moon SuperS",
    "romaji": "Bishoujo Senshi Sailor Moon SuperS",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1239",
    "episodes": 39,
    "length": 24,
@@ -271,6 +346,15 @@
    "malId": 123,
    "title": "Fushigi Yugi: The Mysterious Play",
    "romaji": "Fushigi Yuugi",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/123",
    "episodes": 52,
    "length": 23,
@@ -297,6 +381,13 @@
    "malId": 696,
    "title": "Tenchi Muyo! Tenchi Universe",
    "romaji": "Tenchi Muyou!",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/696",
    "episodes": 26,
    "length": 23,
@@ -320,6 +411,16 @@
    "malId": 1563,
    "title": "Magic Knight Rayearth II",
    "romaji": "Magic Knight Rayearth II",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Mahou Shoujo",
+    "Mecha",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1563",
    "episodes": 29,
    "length": 24,
@@ -373,6 +474,13 @@
    "malId": 876,
    "title": "Street Fighter II: The Animated Series",
    "romaji": "Street Fighter II V",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Mystery"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/876",
    "episodes": 29,
    "length": 24,
@@ -396,6 +504,14 @@
    "malId": 1533,
    "title": "Wedding Peach",
    "romaji": "Ai Tenshi Densetsu Wedding Peach",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Mahou Shoujo",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1533",
    "episodes": 51,
    "length": 24,
@@ -416,6 +532,13 @@
    "malId": 914,
    "title": "The Ping-Pong Club",
    "romaji": "Ike! Ina-chuu Takkyuubu",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Ecchi",
+    "Sports"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/914",
    "episodes": 26,
    "length": 24,
@@ -432,30 +555,18 @@
    "status": "FINISHED"
   },
   {
-   "id": 1893,
-   "malId": 1893,
-   "title": "Azuki-chan",
-   "romaji": "Azuki-chan",
-   "url": "https://anilist.co/anime/1893",
-   "episodes": 117,
-   "length": 24,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b1893-mbbkRT2dg08o.png",
-   "aired": 117,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "FINISHED"
-  },
-  {
    "id": 3036,
    "malId": 3036,
    "title": "Soar High! Isami",
    "romaji": "Tobe! Isami",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3036",
    "episodes": 50,
    "length": 25,
@@ -472,10 +583,44 @@
    "status": "FINISHED"
   },
   {
+   "id": 1893,
+   "malId": 1893,
+   "title": "Azuki-chan",
+   "romaji": "Azuki-chan",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Slice of Life"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/1893",
+   "episodes": 117,
+   "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b1893-mbbkRT2dg08o.png",
+   "aired": 117,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "FINISHED"
+  },
+  {
    "id": 3099,
    "malId": 3099,
    "title": "Wild Knights Gulkeeva",
    "romaji": "Juusenshi Gulkeeva",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Fantasy",
+    "Mecha"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3099",
    "episodes": 26,
    "length": 23,
@@ -496,6 +641,14 @@
    "malId": 2487,
    "title": "Kyouryuu Boukenki Jura Tripper",
    "romaji": "Kyouryuu Boukenki Jura Tripper",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2487",
    "episodes": 39,
    "length": 25,
@@ -516,6 +669,12 @@
    "malId": 2757,
    "title": "12 Senshi Bakuretsu Eto Ranger",
    "romaji": "12 Senshi Bakuretsu Eto Ranger",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/2757",
    "episodes": 39,
    "length": 25,
@@ -536,6 +695,11 @@
    "malId": 4286,
    "title": "Bonobono",
    "romaji": "BONOBONO",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/4286",
    "episodes": 48,
    "length": 15,
@@ -556,6 +720,11 @@
    "malId": 7245,
    "title": "The World's Most Famous Tales",
    "romaji": "Sekai Meisaku Douwa: Wow! Maerchen Oukoku",
+   "country": "JP",
+   "genres": [
+    "Fantasy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/7245",
    "episodes": 26,
    "length": 24,
@@ -576,6 +745,12 @@
    "malId": 18819,
    "title": "Alice's Detective Agency",
    "romaji": "Alice Tantei Kyoku",
+   "country": "JP",
+   "genres": [
+    "Fantasy",
+    "Mystery"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/18819",
    "episodes": 56,
    "length": 25,
@@ -596,6 +771,11 @@
    "malId": 11197,
    "title": "Kuma no Puutarou",
    "romaji": "Kuma no Puutarou",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/11197",
    "episodes": 30,
    "length": 24,
@@ -616,6 +796,11 @@
    "malId": 12793,
    "title": "Yanbo Ninbo Tonbo",
    "romaji": "Yanbo Ninbo Tonbo",
+   "country": "JP",
+   "genres": [
+    "Fantasy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/12793",
    "episodes": 39,
    "length": 25,
@@ -638,8 +823,13 @@
    "romaji": "Bit the Cupid",
    "url": "https://myanimelist.net/anime/9812",
    "episodes": 48,
-   "cover": "https://cdn.myanimelist.net/images/anime/9/27208.jpg",
+   "cover": "https://cdn.myanimelist.net/images/anime/9/27208.webp",
    "length": 12,
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "kids": false,
    "services": [],
    "dub": null,
    "note": null,
@@ -659,6 +849,11 @@
    "episodes": 4,
    "cover": "https://cdn.myanimelist.net/images/anime/1653/154380.jpg",
    "length": 22,
+   "country": "KR",
+   "genres": [
+    "Fantasy"
+   ],
+   "kids": true,
    "services": [],
    "dub": null,
    "note": null,
@@ -674,6 +869,13 @@
    "malId": 2559,
    "title": "Romeo's Blue Skies",
    "romaji": "Romeo no Aoi Sora",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Slice of Life"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/2559",
    "episodes": 33,
    "length": 23,
@@ -703,6 +905,16 @@
    "malId": 1573,
    "title": "Zenki",
    "romaji": "Kishin Douji ZENKI",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Drama",
+    "Ecchi",
+    "Fantasy",
+    "Horror"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1573",
    "episodes": 51,
    "length": 24,
@@ -724,15 +936,26 @@
    "malId": 912,
    "title": "NINKŪ",
    "romaji": "NINKU",
+   "country": "JP",
+   "genres": [
+    "Adventure"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/912",
    "episodes": 55,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx912-3uK0m0NF29Br.jpg",
    "aired": 55,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/playlist?list=PLXcBQZVH1ze4"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1995-01-14",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -745,6 +968,15 @@
    "malId": 5440,
    "title": "The Brave of Gold Goldran",
    "romaji": "Ougon Yuusha Goldran",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/5440",
    "episodes": 48,
    "length": 24,
@@ -766,6 +998,14 @@
    "malId": 2980,
    "title": "Fantascience World Gulliver Boy",
    "romaji": "Kuusou Kagaku Sekai Gulliver Boy",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Mecha"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2980",
    "episodes": 50,
    "length": 24,

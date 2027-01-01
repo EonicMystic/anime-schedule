@@ -3,11 +3,15 @@
  "season": "Spring",
  "year": 1973,
  "label": "Spring 1973",
- "updated": "2026-12-06T05:21-0600",
+ "updated": "2027-01-01T03:10-0600",
  "services": {
   "nf": {
    "name": "Netflix",
    "color": "#e50914"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -16,15 +20,28 @@
    "malId": 501,
    "title": "Doraemon",
    "romaji": "Doraemon",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/501",
    "episodes": 26,
    "length": 25,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/501.jpg",
    "aired": 26,
-   "services": [],
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/@Doraemon_F_Channel"
+   },
    "dub": null,
    "note": null,
-   "premiere": null,
+   "premiere": "1973-04-01",
+   "dateEst": true,
    "time": null,
    "weekday": null,
    "est": false,
@@ -36,6 +53,12 @@
    "malId": 4597,
    "title": "Kouya no Shounen Isamu",
    "romaji": "Kouya no Shounen Isamu",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/4597",
    "episodes": 52,
    "length": 20,
@@ -56,6 +79,12 @@
    "malId": 6868,
    "title": "Little Wansa",
    "romaji": "Wansa-kun",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/6868",
    "episodes": 26,
    "length": 25,
@@ -76,6 +105,11 @@
    "malId": 3846,
    "title": "Microid S",
    "romaji": "Microid S",
+   "country": "JP",
+   "genres": [
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3846",
    "episodes": 26,
    "length": 25,
@@ -96,6 +130,11 @@
    "malId": 10889,
    "title": "Jungle Kurobee",
    "romaji": "Jungle Kurobee",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/10889",
    "episodes": 31,
    "length": 25,
@@ -116,6 +155,13 @@
    "malId": 4615,
    "title": "Fables of the Green Forest",
    "romaji": "Yama Nezumi Rocky Chuck",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Slice of Life"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/4615",
    "episodes": 52,
    "length": 26,
@@ -137,6 +183,14 @@
    "malId": 1666,
    "title": "Babel II",
    "romaji": "Babel Nisei (1973)",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Mecha",
+    "Sci-Fi",
+    "Supernatural"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1666",
    "episodes": 39,
    "length": 25,
@@ -158,6 +212,11 @@
    "malId": 307,
    "title": "Adventures On Rainbow Pond",
    "romaji": "Kerokko Demetan",
+   "country": "JP",
+   "genres": [
+    "Comedy"
+   ],
+   "kids": true,
    "url": "https://anilist.co/anime/307",
    "episodes": 39,
    "length": 20,
@@ -183,6 +242,13 @@
    "episodes": 92,
    "cover": "https://cdn.myanimelist.net/images/anime/1485/144735.jpg",
    "length": 25,
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "services": [
     "nf"
    ],

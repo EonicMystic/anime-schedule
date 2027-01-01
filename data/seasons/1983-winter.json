@@ -3,7 +3,7 @@
  "season": "Winter",
  "year": 1983,
  "label": "Winter 1983",
- "updated": "2026-12-06T05:21-0600",
+ "updated": "2027-01-01T03:10-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -16,6 +16,10 @@
   "rc": {
    "name": "RetroCrush",
    "color": "#e0457b"
+  },
+  "yt": {
+   "name": "YouTube",
+   "color": "#ff0033"
   }
  },
  "shows": [
@@ -24,6 +28,14 @@
    "malId": 929,
    "title": "Aura Battler Dunbine",
    "romaji": "Seisenshi Dunbine",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Fantasy",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/929",
    "episodes": 49,
    "length": 24,
@@ -50,6 +62,12 @@
    "malId": 2546,
    "title": "Alps Stories: My Annette",
    "romaji": "Alps Monogatari: Watashi no Annette",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2546",
    "episodes": 48,
    "length": 25,
@@ -70,6 +88,13 @@
    "malId": 2933,
    "title": "Urashiman",
    "romaji": "Mirai Keisatsu Urashiman",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2933",
    "episodes": 50,
    "length": 23,
@@ -93,6 +118,13 @@
    "malId": 6452,
    "title": "Macron One",
    "romaji": "Akuu Daisakusen Srungle",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/6452",
    "episodes": 53,
    "length": 25,
@@ -113,6 +145,11 @@
    "malId": 9905,
    "title": "Captain (TV)",
    "romaji": "Captain (TV)",
+   "country": "JP",
+   "genres": [
+    "Sports"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/9905",
    "episodes": 26,
    "length": 25,
@@ -133,6 +170,16 @@
    "malId": 1088,
    "title": "Macross",
    "romaji": "Choujikuu Yousai Macross",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Drama",
+    "Mecha",
+    "Music",
+    "Romance",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/1088",
    "episodes": 36,
    "length": 26,
@@ -181,16 +228,23 @@
    "malId": 2451,
    "title": "Space Adventure Cobra",
    "romaji": "Space Cobra",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2451",
    "episodes": 31,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx2451-nNs4TE6zKxjW.jpg",
    "aired": 31,
    "services": [
-    "rc"
+    "yt"
    ],
    "links": {
-    "rc": "https://www.retrocrush.tv/watch/1000000023014/resurrection-the-psycho-gun"
+    "yt": "https://www.youtube.com/watch?v=nw6e0p8RgGY&list=PLj2Ugc-vxcWE-tx8wM6xB1fiO3XvnJA4d"
    },
    "dub": null,
    "note": null,
@@ -208,6 +262,13 @@
    "malId": 3125,
    "title": "Tokimeki Tonight",
    "romaji": "Tokimeki Tonight",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3125",
    "episodes": 34,
    "length": 24,
@@ -229,6 +290,14 @@
    "malId": 2203,
    "title": "Captain Harlock: Arcadia of my Youth - Endless Orbit SSX",
    "romaji": "Waga Seishun no Arcadia: Mugen Kidou SSX",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/2203",
    "episodes": 22,
    "length": 25,
@@ -278,6 +347,12 @@
    "malId": 8373,
    "title": "The New Adventures of Maya the Honey Bee",
    "romaji": "Shin Mitsubachi Maya no Bouken",
+   "country": "JP",
+   "genres": [
+    "Adventure",
+    "Comedy"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/8373",
    "episodes": 52,
    "length": 25,
@@ -320,6 +395,15 @@
    "malId": 3806,
    "title": "Amazing Sarutobi",
    "romaji": "Sasuga no Sarutobi",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Romance",
+    "Sports"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/3806",
    "episodes": 69,
    "length": 20,
@@ -341,6 +425,12 @@
    "malId": 11307,
    "title": "Once Upon a Time... Space",
    "romaji": "Ginga Patrol PJ",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/11307",
    "episodes": 26,
    "length": 25,
@@ -362,6 +452,14 @@
    "malId": 8285,
    "title": "Ai no Senshi Rainbowman",
    "romaji": "Ai no Senshi Rainbowman",
+   "country": "JP",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Mecha",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/8285",
    "episodes": 22,
    "length": 25,
@@ -383,6 +481,12 @@
    "malId": 7956,
    "title": "Robby the Rascal",
    "romaji": "Cybot Robocchi",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/7956",
    "episodes": 39,
    "length": 24,
@@ -404,6 +508,12 @@
    "malId": 21549,
    "title": "The Super Grandma of the Hitotsuboshi Family",
    "romaji": "Hitotsuboshi-ke no Ultra Baasan",
+   "country": "JP",
+   "genres": [
+    "Comedy",
+    "Slice of Life"
+   ],
+   "kids": false,
    "url": "https://anilist.co/anime/126437",
    "episodes": 13,
    "length": 25,
