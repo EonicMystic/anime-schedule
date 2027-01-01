@@ -3,7 +3,7 @@
  "season": "Fall",
  "year": 2026,
  "label": "Fall 2026",
- "updated": "2026-12-31T21:52-0600",
+ "updated": "2027-01-01T11:00-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -2344,7 +2344,7 @@
    "episodes": null,
    "length": 24,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b203275-YyNHygkzIjMC.jpg",
-   "aired": 9,
+   "aired": 10,
    "services": [
     "pv"
    ],
@@ -2910,10 +2910,6 @@
    "weekday": 3,
    "upcoming": [
     {
-     "ep": 10,
-     "at": "2026-12-31T13:00"
-    },
-    {
      "ep": 11,
      "at": "2027-01-07T13:00"
     }
@@ -3464,6 +3460,10 @@
     "start": "2022-10-16"
    },
    "related": "sequel",
+   "delay": {
+    "from": "2027-01-02",
+    "until": "2027-01-16"
+   },
    "est": false,
    "premiere": "2026-09-27",
    "time": "07:30",
@@ -4867,6 +4867,33 @@
    "status": "FINISHED"
   },
   {
+   "id": 216620,
+   "malId": 62734,
+   "title": "Spiritual Realm Walker",
+   "romaji": "Lingjing Xingzhe",
+   "country": "CN",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Supernatural"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/216620",
+   "episodes": 24,
+   "length": 24,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216620-gmh5YqN85UQn.jpg",
+   "aired": null,
+   "services": [],
+   "dub": null,
+   "note": null,
+   "premiere": null,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "RELEASING"
+  },
+  {
    "id": 206244,
    "malId": 65072,
    "title": "Luo Xiaohei Zhan Ji: Xue Qian Pian",
@@ -4960,33 +4987,6 @@
    "weekday": 3,
    "upcoming": [],
    "status": "FINISHED"
-  },
-  {
-   "id": 216620,
-   "malId": 62734,
-   "title": "Spiritual Realm Walker",
-   "romaji": "Lingjing Xingzhe",
-   "country": "CN",
-   "genres": [
-    "Action",
-    "Adventure",
-    "Supernatural"
-   ],
-   "kids": false,
-   "url": "https://anilist.co/anime/216620",
-   "episodes": 24,
-   "length": 24,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216620-gmh5YqN85UQn.jpg",
-   "aired": null,
-   "services": [],
-   "dub": null,
-   "note": null,
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "RELEASING"
   },
   {
    "id": 220171,
@@ -5345,6 +5345,35 @@
    "status": "RELEASING"
   },
   {
+   "id": 221808,
+   "malId": 65689,
+   "title": "SALON de MONDE PILOT",
+   "romaji": "SALON de MONDE (Pilot)",
+   "country": "JP",
+   "genres": [],
+   "kids": false,
+   "url": "https://anilist.co/anime/221808",
+   "episodes": 1,
+   "length": 13,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221808-3WzjbBRwdlLt.jpg",
+   "aired": 1,
+   "services": [
+    "yt"
+   ],
+   "links": {
+    "yt": "https://www.youtube.com/watch?v=aM51079QtxI"
+   },
+   "dub": null,
+   "note": null,
+   "premiere": "2026-12-11",
+   "dateEst": true,
+   "time": null,
+   "weekday": null,
+   "est": false,
+   "upcoming": [],
+   "status": "FINISHED"
+  },
+  {
    "id": 219034,
    "malId": 65141,
    "title": "Asura S2",
@@ -5391,35 +5420,6 @@
    },
    "related": "sequel",
    "premiere": "2026-10-08",
-   "dateEst": true,
-   "time": null,
-   "weekday": null,
-   "est": false,
-   "upcoming": [],
-   "status": "FINISHED"
-  },
-  {
-   "id": 221808,
-   "malId": 65689,
-   "title": "SALON de MONDE PILOT",
-   "romaji": "SALON de MONDE (Pilot)",
-   "country": "JP",
-   "genres": [],
-   "kids": false,
-   "url": "https://anilist.co/anime/221808",
-   "episodes": 1,
-   "length": 13,
-   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221808-3WzjbBRwdlLt.jpg",
-   "aired": 1,
-   "services": [
-    "yt"
-   ],
-   "links": {
-    "yt": "https://www.youtube.com/watch?v=aM51079QtxI"
-   },
-   "dub": null,
-   "note": null,
-   "premiere": "2026-12-11",
    "dateEst": true,
    "time": null,
    "weekday": null,
@@ -5504,7 +5504,7 @@
    "romaji": "Kizu darake Seijo yori Houfuku wo Komete Season 2",
    "url": "https://myanimelist.net/anime/64180",
    "episodes": 12,
-   "cover": "https://cdn.myanimelist.net/images/anime/1782/158664.webp",
+   "cover": "https://cdn.myanimelist.net/images/anime/1782/158664.jpg",
    "length": 13,
    "country": "JP",
    "genres": [
@@ -8023,20 +8023,10 @@
     "Fantasy"
    ],
    "kids": true,
-   "services": [
-    "nf",
-    "pv",
-    "tb"
-   ],
+   "services": [],
    "dub": null,
    "note": null,
-   "links": {
-    "nf": "https://www.netflix.com/title/81288010",
-    "pv": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.a4ba516b-b2c9-c0b7-fbf7-2ae83fa73431",
-    "tb": "https://tubitv.com/series/300010189/bread-barbershop"
-   },
-   "premiere": "2026-07-02",
-   "dateEst": true,
+   "premiere": null,
    "time": null,
    "weekday": null,
    "est": false,
