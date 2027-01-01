@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2027,
  "label": "Spring 2027",
- "updated": "2027-01-01T11:00-0600",
+ "updated": "2027-01-01T13:05-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -32,6 +32,10 @@
   "iq": {
    "name": "iQIYI",
    "color": "#00be06"
+  },
+  "ov": {
+   "name": "OceanVeil",
+   "color": "#1fb5c9"
   }
  },
  "shows": [
@@ -2967,9 +2971,18 @@
    "note": null,
    "est": false,
    "premiere": "2027-01-01",
-   "time": "07:30",
+   "time": "08:30",
    "weekday": 4,
-   "upcoming": [],
+   "upcoming": [
+    {
+     "ep": 1,
+     "at": "2027-01-01T08:30"
+    },
+    {
+     "ep": 2,
+     "at": "2027-01-08T08:30"
+    }
+   ],
    "status": "RELEASING",
    "continuing": "Winter 2027"
   },
@@ -2991,7 +3004,9 @@
    "length": null,
    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx174427-ozv3bFtwB08m.jpg",
    "aired": 1,
-   "services": [],
+   "services": [
+    "ov"
+   ],
    "dub": null,
    "note": null,
    "est": false,
@@ -3008,6 +3023,38 @@
      "at": "2027-01-08T10:30"
     }
    ],
+   "status": "RELEASING",
+   "continuing": "Winter 2027"
+  },
+  {
+   "id": 217008,
+   "malId": 65053,
+   "title": "Shin Oishinbo",
+   "romaji": "Shin Oishinbo",
+   "country": "JP",
+   "genres": [
+    "Drama",
+    "Slice of Life"
+   ],
+   "kids": false,
+   "url": "https://anilist.co/anime/217008",
+   "episodes": null,
+   "length": null,
+   "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx217008-F5nigq5dj2hI.png",
+   "aired": 1,
+   "services": [
+    "cr"
+   ],
+   "links": {
+    "cr": "https://www.crunchyroll.com"
+   },
+   "dub": null,
+   "note": null,
+   "est": false,
+   "premiere": "2027-01-01",
+   "time": "11:00",
+   "weekday": 4,
+   "upcoming": [],
    "status": "RELEASING",
    "continuing": "Winter 2027"
   },
