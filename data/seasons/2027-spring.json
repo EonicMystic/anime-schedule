@@ -3,7 +3,7 @@
  "season": "Spring",
  "year": 2027,
  "label": "Spring 2027",
- "updated": "2027-01-01T18:21-0600",
+ "updated": "2027-01-01T20:56-0600",
  "services": {
   "cr": {
    "name": "Crunchyroll",
@@ -583,10 +583,10 @@
      "start": "2024-06-26"
     }
    ],
-   "premiere": null,
-   "time": null,
-   "weekday": null,
-   "est": false,
+   "est": true,
+   "premiere": "2027-03-31",
+   "time": "18:00",
+   "weekday": 2,
    "upcoming": [],
    "status": "NOT_YET_RELEASED"
   },
@@ -2886,7 +2886,7 @@
    "usOut": 7,
    "usOutBy": null,
    "usOutAt": [
-    "2026-12-27T03:12",
+    "2026-12-27T03:01",
     "2026-12-27T03:12",
     "2026-12-27T03:12",
     "2026-12-27T03:12",
@@ -2974,10 +2974,6 @@
    "time": "08:30",
    "weekday": 4,
    "upcoming": [
-    {
-     "ep": 1,
-     "at": "2027-01-01T08:30"
-    },
     {
      "ep": 2,
      "at": "2027-01-08T08:30"
@@ -3081,13 +3077,13 @@
     "cr": "https://www.crunchyroll.com/series/GT00384012"
    },
    "dub": null,
-   "note": "3-episode premiere",
-   "premiereEps": 3,
+   "note": "3-episode premiere in China",
    "est": false,
-   "usOut": 1,
+   "usOut": 2,
    "usOutBy": null,
    "usOutAt": [
-    "2026-12-30T22:09"
+    "2026-12-30T20:01",
+    "2026-12-30T20:01"
    ],
    "premiere": "2026-12-30",
    "time": "20:01",
@@ -3203,8 +3199,7 @@
     "yt"
    ],
    "dub": null,
-   "note": "3-episode premiere",
-   "premiereEps": 3,
+   "note": "3-episode premiere in China",
    "est": false,
    "premiere": "2026-12-17",
    "time": "04:00",
