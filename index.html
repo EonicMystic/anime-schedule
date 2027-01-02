@@ -786,7 +786,7 @@ fetch("data/index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.
 // Your follows changed in another tab or on another device (your Blake's Sites account): show the new list.
 addEventListener("storage",ev=>{if(season&&ev.key===wlKey(season.key)){loadWatchlist(season.key);render()}});
 </script>
-<script src="/anime-tracker/core.js?v=2026-12-08b" async onload="window.trackerReady&&trackerReady()"></script>
+<script src="/anime-tracker/core.js?v=2027-01-01" async onload="window.trackerReady&&trackerReady()"></script>
 <script>
 // The tracker is optional: if it isn't deployed, the schedule works without it.
 function trackerReady(){
