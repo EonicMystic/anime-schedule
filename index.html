@@ -326,7 +326,7 @@ function plats(s){return svc(s).map(p=>{const[n,c]=P[p]||[p,"var(--tba)"],u=(s.l
   return u&&/^https?:\/\//.test(u)?`<a class="plat" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Watch ${esc(s.title)} on ${esc(n)}"><span class="dot" style="background:${c}"></span><span class="pn">${esc(n)}</span><span class="ext" aria-hidden="true">↗</span></a>`
     :`<span class="plat"><span class="dot" style="background:${c}"></span>${esc(n)}</span>`}).join("")}
 // All times are US streaming release times in CST (UTC-6) all year.
-function timeCell(s){return `<div class="time ${s.time?"":"na"}">${s.time&&s.est?"≈ ":""}${fmtTime(s.time)}${s.time&&s.est?'<span class="sub" title="Estimated from the premiere time; the US upload may be up to an hour or so later">est.</span>':""}</div>`}
+function timeCell(s){const un=s.time&&!s.est&&s.dateEst&&!(s.services||[]).includes("nf");return `<div class="time ${s.time?"":"na"}">${s.time&&(s.est||un)?"≈ ":""}${fmtTime(s.time)}${s.time&&s.est?'<span class="sub" title="Estimated from the premiere time; the US upload may be up to an hour or so later">est.</span>':un?'<span class="sub" title="Only the release time in Japan is known so far; the US service may put it out later">Japan</span>':""}</div>`}
 function title(s){return (s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>`:esc(s.title))+(NEWIDS.has(sid(s))?` <span class="flag newadd" title="Added since you last checked this season">New</span>`:"")}
 // Shows added to a season since you last opened it. Saved per season in this browser:
 // "seen:<season>" = every show id seen last time, "added:<season>" = new ones you haven't dismissed yet.
