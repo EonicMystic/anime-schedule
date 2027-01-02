@@ -538,8 +538,14 @@ def check_drops(shows):
             if later:
                 s["_drop"], s["_notdrop"] = False, True
                 if nodes[0]["episode"] == 1:
-                    s["note"] = f"{len(day_one)}-episode premiere"
-                    s["premiereEps"] = len(day_one)  # episodes out on day one; weekly after that
+                    # AniList's schedule is the home broadcast; only Japan's premiere is also the US one (a US service
+                    # can put a Chinese show's premiere episodes out one at a time, like Star Gate on Crunchyroll).
+                    home = {"JP": "", "CN": " in China", "KR": " in Korea", "TW": " in Taiwan"}.get(s.get("country") or "JP", " at home")
+                    s["note"] = f"{len(day_one)}-episode premiere{home}"
+                    if not home:
+                        s["premiereEps"] = len(day_one)  # episodes out on day one; weekly after that
+                    else:
+                        s.pop("premiereEps", None)
                 LOOKUP_LOG.append(f"  {s['title']}: {len(day_one)} episodes on day one, then weekly (not a full drop)")
         time.sleep(1)
 
@@ -1716,8 +1722,14 @@ def add_motn(shows):
         for v in (s.get("_eps") or {}).values():
             if v.get("ep") and v.get("at") and v["at"] <= now_s and not v.get("est"):
                 seen[str(v["ep"])] = min(seen.get(str(v["ep"]), v["at"]), v["at"])
+        # The US premiere time (AnimeSchedule) is episode 1's real time, if it has passed.
+        if s.get("usPremiere") and s.get("usTime") and f"{s['usPremiere']}T{s['usTime']}" <= now_s:
+            t1 = f"{s['usPremiere']}T{s['usTime']}"
+            seen["1"] = min(seen.get("1", t1), t1)
         if not cached or cached.get("none") or not cached.get("n"): continue
-        n = cached["n"]
+        # Episodes out: the API's count, or more if the US timetable has since passed a later one (the API is
+        # checked once a day, so it can be a day behind: it had Star Gate at 1 after episode 2 was out).
+        n = max([cached["n"]] + [int(e) for e in seen if e.isdigit()])
         at = {str(k): v for k, v in (cached.get("at") or {}).items()}
         # The API's date is when it first saw each episode, which can be much later than its release (it had Huo
         # Wang's episodes 2-6 all on Dec 26, though episode 2 was out by Dec 15). So no dates are guessed:
