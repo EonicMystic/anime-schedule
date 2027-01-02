@@ -1051,8 +1051,6 @@ def add_us_times(shows, season, year, token):
             # No US sub date from AnimeSchedule, only the Japanese premiere date with a sub time: the US date isn't
             # confirmed (a US service can follow the TV airing days later, like Shin Oishinbo on Crunchyroll).
             show["_subGuess"] = how == "subtime"
-            if how == "subtime" and show["usPremiere"] >= datetime.now(TZ).strftime("%Y-%m-%d"):
-                LOOKUP_LOG.append(f"  AnimeSchedule: {show['title']} has only Japan's date so far ({show['usPremiere']}), marked not confirmed")
             sources[how] += 1
             matched += 1
     print(f"  AnimeSchedule: {len(entries)} listed, {found} matched, {matched} with a US time "
@@ -1427,9 +1425,14 @@ def finish(s):
         out["premiere"] = s["premiere"]
         out["dateEst"] = True
     out["time"] = s.get("usTime")
-    # Only Japan's date so far (see _subGuess), and no US timetable entries yet to confirm it.
-    if s.get("_subGuess") and not s.get("_eps"):
+    # Only Japan's date (see _subGuess), that date has passed, and the US timetable still has no episode for it:
+    # the US release hasn't been seen, so the date isn't confirmed. (Before the date, AnimeSchedule's timetable
+    # usually has nothing yet either, so upcoming shows aren't marked: that would be nearly all of them.)
+    if s.get("_subGuess") and not s.get("_eps") \
+            and (datetime.now(TZ) - timedelta(days=21)).strftime("%Y-%m-%d") <= (s.get("usPremiere") or "9999") <= datetime.now(TZ).strftime("%Y-%m-%d") \
+            and s.get("services") and s.get("_status") != "FINISHED":
         out["dateEst"] = True
+        LOOKUP_LOG.append(f"  AnimeSchedule: {s['title']} has only Japan's date ({s['usPremiere']}) and no US release on the timetable yet, marked not confirmed")
     if s.get("_drop"):
         out["drop"] = True  # every episode comes out on the premiere day
         # Streaming drops come out worldwide at once, so the release time AniList lists works as an estimate.
